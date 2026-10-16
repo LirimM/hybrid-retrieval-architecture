@@ -1,5 +1,17 @@
 # Plan progress — 17 October 2026
 
+## Milestone bars
+
+Bars show completed deliverables, not elapsed time or an estimate of thesis completion.
+
+| Deliverable | Progress | State |
+|---|---|---|
+| Pilot vector database and local retrieval | `██████████` 100% | Built and verified on eight provisional documents |
+| Reviewed and frozen corpus | `░░░░░░░░░░` 0% | Source review and selection pending |
+| Verified semantic graph | `░░░░░░░░░░` 0% | Assertions and provenance pending |
+| Complete A–D pipelines | `░░░░░░░░░░` 0% | Retrieval foundation exists; generation, reranking, and graph integration pending |
+| Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | Pending |
+
 ## Current milestone: pilot vector database ready
 
 - [x] Kept every PDF in `resources/` unchanged. All code, virtual environment, canonical text, and indexes are under `derived/`.
