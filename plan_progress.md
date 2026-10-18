@@ -1,6 +1,6 @@
-# Plan progress — 18 October 2026
+# Plan progress — 19 October 2026
 
-Bars mark completed implementation gates within the **eight-document development pilot**, not a thesis-completion estimate.
+Bars mark completed implementation gates, not a thesis-completion estimate. The full candidate index is available for development; final corpus review and evaluation remain separate.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -9,7 +9,8 @@ Bars mark completed implementation gates within the **eight-document development
 | Pilot semantic graph | `██████████` 100% | Eight scoped assessments, 40 source-checked assertions, SHACL and offset checks |
 | A–D end-to-end wiring | `██████████` 100% | A abstention, B dense abstention, C sourced answer, D distinct findings observed in smoke tests |
 | Final source-review workflow | `██████████` 100% | Durable candidate decisions, source-hash checks, duplicate rules, guarded manifest freeze |
-| Final thesis corpus freeze | `░░░░░░░░░░` 0% | 66 final selections remain pending; no final manifest exists |
+| Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,374 chunks; Chroma/BM25/exact checks passed |
+| Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion decisions recorded; source/legal review incomplete; no final manifest |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
 ## Completed in this milestone
@@ -22,12 +23,18 @@ Bars mark completed implementation gates within the **eight-document development
 - [x] Installed and pinned the local Qwen3.5 4B generator and Qwen3 0.6B reranker. Exposed `/search`, `/expand`, and A–D `/answer`; logged evidence, model identity, and fingerprints.
 - [x] Rechecked Article 40 after narrowing single-article evidence packing: C used both page 13 and 14 spans and returned the specific limitation grounds with citations to both.
 - [x] Verified chunk offsets/source hashes, sampled approximate Recall@10 against exact vectors, graph SHACL and support links, and local service health.
-- [x] Added `derived/review/candidates.json` for 67 original PDFs and the Italy XML replacement. Two source-defect/duplicate exclusions are recorded; 66 final selections remain pending, including eight development-pilot sources. A freeze attempt correctly refused to write a final manifest. The review validator checks hashes, completeness, scoped findings, and source evidence, and protects an existing frozen manifest from replacement.
+- [x] Added `derived/review/candidates.json` for 67 original PDFs and the Italy XML replacement. Two source-defect/duplicate exclusions are recorded. A freeze attempt correctly refused to write a final manifest while source and legal reviews remain incomplete. The validator checks hashes, completeness, scoped findings, and source evidence, and protects an existing frozen manifest from replacement.
 - [x] Generated `derived/review/triage.csv` with 47 judgment operative-section leads and clearly unverified date hints; the review workflow tests cover blocked, valid synthetic, and immutable-freeze cases.
+- [x] Byte-matched three pilot judgments (KI105/24, KI11/24, KI108/22) against official Constitutional Court PDFs. Recorded the official URLs, exact hashes, case IDs, and unofficial-translation notices in the review workspace. Their legal-content checks remain pending.
+- [x] Verified operative decision dates and separate Official Gazette publication dates for four pilot judgments (KI02/23, KI04/24, KI108/22, KI11/24), with repeatable Gazette/operative checks and source URLs.
+- [x] Flagged a source-quality inconsistency in KI105/24: its English cover names the Supreme Court, while its own paragraph 2 and operative clause, and the Albanian court PDF cover, identify the Court of Appeals. This remains a review flag, not a silently corrected source.
+- [x] Applied the user's coverage-first selection: all 66 distinct usable texts included for the candidate corpus; duplicate KI185/23 and defective Italy PDF excluded, with Italy XML/text replacement included. `resources/` remains unchanged.
+- [x] Built a separate full candidate collection from cleaned text under `derived/adjusted_sources/candidate_text/`: 6,374 chunks, 768-dimensional Nomic embeddings, persistent Chroma plus BM25 and exact vectors. Verified 6,374 offsets and sampled approximate Recall@10 mean/min 1.0 on 20 stored-vector probes. Search smoke checks found KI105/24, Kosovo Article 40 across pages, and Italy Art 3. This is technical integrity, not retrieval accuracy on gold questions.
 
 ## Open gates before final experiments
 
-- [ ] Review the 66 pending final selections against official records: source URLs, decision/publication dates, translation status, amendment coverage, legal-content diversity, operative findings, and exclusions. This includes the 57 previously unresolved PDFs, eight pilot sources awaiting final selection, and the Italy XML replacement. Then freeze the **final** corpus.
+- [ ] Complete source/version, translation, extraction-quality, and scoped legal-finding checks for the 66 included texts; document repeated issues rather than excluding them. Then freeze the **final** corpus.
+- [ ] Build and review the semantic graph for the full cohort, then enable system D on the candidate/final profile. The current full candidate API serves vector, BM25, and hybrid retrieval; D remains available only on the eight-document pilot.
 - [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. The corrected extraction has only automated integrity checks so far.
 - [ ] Develop and freeze questions and gold spans after the final corpus freeze; use development questions to compare chunking, embeddings, candidate depth, and reranker quality. The reranker overranked generic constitutional passages in one Article 40 probe.
 - [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.

@@ -1,0 +1,282 @@
+"""Build a separate, explicitly provisional index over every usable local source.
+
+The original PDFs are read only. Adjusted canonical text lives under
+derived/adjusted_sources/candidate_text; generated DB files live under
+derived/artifacts/candidate. Final selection and legal findings are separate.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sqlite3
+import socket
+from pathlib import Path
+
+import numpy as np
+import pdfplumber
+from pypdf import PdfReader
+
+from pipeline import HERE, ROOT, TOKEN, embed, model_digest, sha
+from review_workflow import sources
+
+ART = HERE / "artifacts" / "candidate"
+CANON = HERE / "adjusted_sources" / "candidate_text"
+EXTRACTION = "candidate-body-ranges-structure-v2"
+SKIP = {"resources/constitutional_court_decisions/KI185-23.pdf",
+        "resources/constitutions/Italy.pdf"}
+LAYOUT = json.loads((HERE / "candidate_layout.json").read_text(encoding="utf-8"))["body_pages"]
+HEADING = re.compile(r"(?im)^\s*(Article|Art|Section)\s+(\d+[A-Za-z]*|[IVXLC]+)\b")
+JUDGMENT_PARA = re.compile(r"(?m)^\s*(\d{1,3})\.\s+(?=\S)")
+DENMARK_SECTION = JUDGMENT_PARA
+
+
+def records() -> list[dict]:
+    inventory = sources()
+    selected = [path for path in sorted(inventory) if path not in SKIP]
+    if len(selected) != 66 or sum(inventory[p]["kind"] == "judgment" for p in selected) != 46:
+        raise RuntimeError("Candidate source coverage differs from audited 46 judgments and 20 constitutions")
+    result = []
+    for rel in selected:
+        source = inventory[rel]
+        raw = (ROOT / rel).read_bytes()
+        if sha(raw) != source["sha256"]:
+            raise RuntimeError(f"Source hash differs from audit: {rel}")
+        kind = source["kind"]
+        name = "Italy" if rel.endswith("Italy_2020_constitute.xml") else Path(rel).stem
+        doc_id = ("case_" if kind == "judgment" else "constitution_") + name.lower().replace("-", "_")
+        result.append({"id": doc_id, "path": rel, "sha256": source["sha256"],
+                       "kind": kind, "origin": source["origin"],
+                       "case_ids": source["screening"].get("case_ids_on_first_two_pages", []) if kind == "judgment" else [],
+                       "jurisdiction": "Kosovo" if kind == "judgment" else name,
+                       "version": source["sha256"][:12],
+                       "selection_status": "user_requested_all_usable_candidate_sources",
+                       "source_url": source["screening"].get("source_url") if source["origin"] == "adjusted_source" else None,
+                       "rights_reviewed": False})
+    if len({r["id"] for r in result}) != len(result):
+        raise RuntimeError("Document IDs collide")
+    return result
+
+
+def cleaned(text: str) -> str:
+    # A missing glyph has no safe inferred replacement; mark it explicitly.
+    return text.replace("\r\n", "\n").replace("\x00", "\ufffd")
+
+
+def extract_pages(rec: dict) -> list[str]:
+    if rec["origin"] == "adjusted_source":
+        italy_text = HERE / "adjusted_sources" / "Italy_2020.en.txt"
+        text = italy_text.read_text(encoding="utf-8")
+        if sha(italy_text.read_bytes()) != sources()[rec["path"]]["canonical_text_sha256"]:
+            raise RuntimeError("Italy adjusted text hash differs from provenance")
+        rec["indexed_pages"] = [1, 1]
+        rec["page_kind"] = "structured_text_virtual_page"
+        return [cleaned(text)]
+    path = ROOT / rec["path"]
+    if rec["kind"] == "judgment":
+        pages = [cleaned(page.extract_text() or "") for page in PdfReader(str(path)).pages]
+        rec["indexed_pages"] = [1, len(pages)]
+        rec["page_kind"] = "pdf_page"
+        return pages
+    body = LAYOUT.get(rec["jurisdiction"])
+    if not body:
+        raise RuntimeError(f"No checked body-page layout: {rec['path']}")
+    pages = []
+    with pdfplumber.open(path) as pdf:
+        if not 1 <= body[0] <= body[1] <= len(pdf.pages):
+            raise RuntimeError(f"Body-page range outside PDF: {rec['path']}")
+        for number, page in enumerate(pdf.pages, 1):
+            if body[0] <= number <= body[1]:
+                page_text = page.crop((180, 0, page.width, page.height)).extract_text() or ""
+                page_text = re.sub(r"(?m)^PDF generated:.*\n?", "", page_text)
+                page_text = re.sub(r"(?m)^Page \d+\s*$", "", page_text)
+                pages.append(cleaned(page_text).strip())
+            else:
+                pages.append("")
+    rec["indexed_pages"] = body
+    rec["page_kind"] = "pdf_page"
+    return pages
+
+
+def page_units(text: str, kind: str, jurisdiction: str, current: tuple[str, int]) -> tuple[list[tuple[int, int, str, int]], tuple[str, int]]:
+    label, sequence = current
+    if kind == "judgment":
+        matches = [(m.start(), "paragraph_" + m.group(1)) for m in JUDGMENT_PARA.finditer(text)]
+    elif jurisdiction == "Denmark":
+        matches = [(m.start(), "section_" + m.group(1)) for m in DENMARK_SECTION.finditer(text)]
+    else:
+        matches = [(m.start(), m.group(1).lower() + "_" + m.group(2).lower()) for m in HEADING.finditer(text)]
+    starts = sorted({0, len(text), *(pos for pos, _ in matches)})
+    by_start = dict(matches)
+    units = []
+    for begin, end in zip(starts, starts[1:]):
+        if begin in by_start:
+            label = by_start[begin]
+            sequence += 1
+        if text[begin:end].strip():
+            units.append((begin, end, label, sequence))
+    return units, (label, sequence)
+
+
+def chunks_from_units(units: list[dict]) -> list[dict]:
+    chunks: list[dict] = []
+    current: list[dict] = []
+    token_count = 0
+
+    def flush() -> None:
+        nonlocal current, token_count
+        if current:
+            first, last = current[0], current[-1]
+            chunks.append({"doc_id": first["doc_id"], "page": first["page"],
+                           "start": first["start"], "end": last["end"], "label": first["label"],
+                           "unit_ids": [u["id"] for u in current]})
+        current, token_count = [], 0
+
+    for unit in units:
+        offsets = [m.start() for m in TOKEN.finditer(unit["text"])]
+        if len(offsets) > 768:
+            flush()
+            for index in range(0, len(offsets), 600):
+                begin = offsets[index]
+                end = offsets[index + 600] if index + 600 < len(offsets) else len(unit["text"])
+                piece = dict(unit, start=unit["start"] + begin, end=unit["start"] + end,
+                             text=unit["text"][begin:end])
+                current = [piece]
+                flush()
+            continue
+        if current and (token_count + len(offsets) > 512 or unit["page"] != current[0]["page"] or
+                        unit["doc_id"] != current[0]["doc_id"] or
+                        (unit["kind"] == "constitution" and unit["sequence"] != current[0]["sequence"])):
+            flush()
+        current.append(unit)
+        token_count += len(offsets)
+    flush()
+    for chunk in chunks:
+        chunk["id"] = sha(f'{chunk["doc_id"]}:{chunk["start"]}:{chunk["end"]}:{EXTRACTION}'.encode())[:24]
+    return chunks
+
+
+def prepare() -> tuple[list[dict], list[dict]]:
+    ART.mkdir(parents=True, exist_ok=True)
+    CANON.mkdir(parents=True, exist_ok=True)
+    selected = records()
+    all_units = []
+    for index, rec in enumerate(selected, 1):
+        pages = extract_pages(rec)
+        rec["pages"] = len(pages)
+        rec["empty_pages"] = [i + 1 for i, page in enumerate(pages)
+                              if rec["indexed_pages"][0] <= i + 1 <= rec["indexed_pages"][1]
+                              and len(page.strip()) < 30]
+        rec["replacement_glyphs"] = sum(page.count("\ufffd") for page in pages)
+        rec["extracted_chars"] = sum(map(len, pages))
+        canonical = "\f".join(pages)
+        target = CANON / f'{rec["id"]}.txt'
+        target.write_text(canonical, encoding="utf-8")
+        rec["canonical_text_path"] = target.relative_to(ROOT).as_posix()
+        rec["canonical_text_sha256"] = sha(target.read_bytes())
+        base = 0
+        carry = ("unclassified", 0)
+        for number, page in enumerate(pages, 1):
+            if not rec["indexed_pages"][0] <= number <= rec["indexed_pages"][1]:
+                base += len(page) + 1
+                continue
+            parts, carry = page_units(page, rec["kind"], rec["jurisdiction"], carry)
+            for begin, end, label, sequence in parts:
+                fragment = page[begin:end]
+                if len(fragment.strip()) < 25:
+                    continue
+                start, stop = base + begin, base + end
+                all_units.append({"id": sha(f'{rec["id"]}:{start}:{stop}:{EXTRACTION}'.encode())[:24],
+                                  "doc_id": rec["id"], "page": number, "start": start, "end": stop,
+                                  "label": label, "sequence": sequence, "kind": rec["kind"], "text": fragment})
+            base += len(page) + 1
+        print(f"extracted {index}/{len(selected)} {rec['path']} ({rec['extracted_chars']} chars)", flush=True)
+    chunks = chunks_from_units(all_units)
+    by_id = {r["id"]: r for r in selected}
+    canonical_cache = {r["id"]: (ROOT / r["canonical_text_path"]).read_text(encoding="utf-8") for r in selected}
+    for chunk in chunks:
+        chunk["text"] = canonical_cache[chunk["doc_id"]][chunk["start"]:chunk["end"]]
+    for rec in selected:
+        rec["units"] = sum(u["doc_id"] == rec["id"] for u in all_units)
+        rec["chunks"] = sum(c["doc_id"] == rec["id"] for c in chunks)
+        if rec["chunks"] == 0:
+            raise RuntimeError(f"No searchable chunks extracted: {rec['path']}")
+    (ART / "source_manifest.json").write_text(json.dumps(selected, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    db = sqlite3.connect(ART / "lookup.sqlite3")
+    db.executescript("DROP TABLE IF EXISTS documents; DROP TABLE IF EXISTS units; DROP TABLE IF EXISTS chunks; DROP TABLE IF EXISTS chunk_units;"
+                     "CREATE TABLE documents(id TEXT PRIMARY KEY,path TEXT,sha256 TEXT,kind TEXT,jurisdiction TEXT,version TEXT);"
+                     "CREATE TABLE units(id TEXT PRIMARY KEY,doc_id TEXT,page INTEGER,start INTEGER,end INTEGER,label TEXT,text TEXT);"
+                     "CREATE TABLE chunks(id TEXT PRIMARY KEY,doc_id TEXT,page INTEGER,start INTEGER,end INTEGER,label TEXT,text TEXT);"
+                     "CREATE TABLE chunk_units(chunk_id TEXT,unit_id TEXT,PRIMARY KEY(chunk_id,unit_id));")
+    db.executemany("INSERT INTO documents VALUES(?,?,?,?,?,?)", [tuple(r[k] for k in ("id", "path", "sha256", "kind", "jurisdiction", "version")) for r in selected])
+    db.executemany("INSERT INTO units VALUES(?,?,?,?,?,?,?)", [tuple(u[k] for k in ("id", "doc_id", "page", "start", "end", "label", "text")) for u in all_units])
+    db.executemany("INSERT INTO chunks VALUES(?,?,?,?,?,?,?)", [tuple(c[k] for k in ("id", "doc_id", "page", "start", "end", "label", "text")) for c in chunks])
+    db.executemany("INSERT INTO chunk_units VALUES(?,?)", [(c["id"], u) for c in chunks for u in c["unit_ids"]])
+    db.commit()
+    db.close()
+    return selected, chunks
+
+
+def build() -> None:
+    import chromadb
+
+    for port in (8000, 8001):
+        with socket.socket() as connection:
+            connection.settimeout(0.3)
+            if connection.connect_ex(("127.0.0.1", port)) == 0:
+                raise RuntimeError(f"Stop Chroma and search API before building (port {port} is open)")
+    digest = model_digest()
+    selected, chunks = prepare()
+    corpus_hash = sha(json.dumps([(r["path"], r["sha256"], r["canonical_text_sha256"]) for r in selected], sort_keys=True).encode())
+    name = "candidate_nomic_" + corpus_hash[:8] + "_" + sha(EXTRACTION.encode())[:4]
+    client = chromadb.PersistentClient(path=str(ART / "chroma"))
+    try:
+        collection = client.get_collection(name)
+        if collection.metadata.get("model_digest") != digest or collection.metadata.get("extraction") != EXTRACTION:
+            raise RuntimeError("Candidate collection fingerprint mismatch")
+    except chromadb.errors.NotFoundError:
+        collection = client.create_collection(name=name,
+            metadata={"corpus_hash": corpus_hash, "model_digest": digest, "extraction": EXTRACTION},
+            configuration={"hnsw": {"space": "cosine", "max_neighbors": 16,
+                                    "ef_construction": 200, "ef_search": 100}})
+    existing = set(collection.get(include=[], limit=collection.count())["ids"]) if collection.count() else set()
+    remaining = [c for c in chunks if c["id"] not in existing]
+    by_id = {r["id"]: r for r in selected}
+    for index in range(0, len(remaining), 24):
+        batch = remaining[index:index+24]
+        vectors = embed(["search_document: " + c["text"] for c in batch])
+        collection.add(ids=[c["id"] for c in batch], embeddings=vectors.tolist(),
+            documents=[c["text"] for c in batch],
+            metadatas=[{"doc_id": c["doc_id"], "page": c["page"],
+                        "jurisdiction": by_id[c["doc_id"]]["jurisdiction"],
+                        "version": by_id[c["doc_id"]]["version"],
+                        "start": c["start"], "end": c["end"]} for c in batch])
+        if index % 240 == 0 or index + 24 >= len(remaining):
+            print(f"embedded {min(index+24,len(remaining))}/{len(remaining)}", flush=True)
+    if collection.count() != len(chunks):
+        raise RuntimeError(f"Chroma count {collection.count()} != chunk count {len(chunks)}")
+    ids, vectors = [], []
+    for index in range(0, len(chunks), 500):
+        data = collection.get(ids=[c["id"] for c in chunks[index:index+500]], include=["embeddings"])
+        ids.extend(data["ids"])
+        vectors.extend(data["embeddings"])
+    np.savez_compressed(ART / "exact_vectors.npz", ids=np.asarray(ids), vectors=np.asarray(vectors, dtype=np.float32))
+    info = {"collection": name, "corpus_hash": corpus_hash, "model": "nomic-embed-text:latest",
+            "model_digest": digest, "extraction": EXTRACTION, "documents": len(selected),
+            "judgments": sum(r["kind"] == "judgment" for r in selected),
+            "constitutions": sum(r["kind"] == "constitution" for r in selected),
+            "chunks": len(chunks), "dimension": len(vectors[0]),
+            "status": "all_usable_sources_candidate_not_finally_reviewed"}
+    (ART / "build.json").write_text(json.dumps(info, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(info, indent=2))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("command", choices=["prepare", "build"])
+    args = parser.parse_args()
+    if args.command == "prepare":
+        selected, chunks = prepare()
+        print(json.dumps({"documents": len(selected), "chunks": len(chunks)}))
+    else:
+        build()

@@ -1,9 +1,10 @@
-param([switch]$Stop)
+param([switch]$Stop, [ValidateSet('pilot','candidate')][string]$Corpus = 'pilot')
 $ErrorActionPreference = 'Stop'
 $base = $PSScriptRoot
 $python = Join-Path $base '.venv\Scripts\python.exe'
 $chroma = Join-Path $base '.venv\Scripts\chroma.exe'
 $art = Join-Path $base 'artifacts'
+if ($Corpus -eq 'candidate') { $art = Join-Path $art 'candidate' }
 function Test-LocalPort([int]$port) {
   $tcp = [System.Net.Sockets.TcpClient]::new()
   try {
@@ -32,10 +33,18 @@ if ($Stop) {
   }
   return
 }
-if (-not (Test-Path (Join-Path $art 'build.json'))) { throw 'Build the index first: .\derived\.venv\Scripts\python.exe derived\pipeline.py build' }
+if (-not (Test-Path (Join-Path $art 'build.json'))) { throw "Build the $Corpus index first" }
 if (-not (Test-Path $python) -or -not (Test-Path $chroma)) { throw 'Install derived/requirements.txt in derived/.venv first' }
 try { Invoke-RestMethod 'http://127.0.0.1:11434/api/tags' -TimeoutSec 3 | Out-Null }
 catch { throw 'Ollama must be running on 127.0.0.1:11434' }
+if (Test-LocalPort 8001) {
+  $running = Invoke-RestMethod 'http://127.0.0.1:8001/health' -TimeoutSec 5
+  $runningProfile = if ($running.profile) { $running.profile } else { 'pilot' }
+  if ($runningProfile -ne $Corpus) { throw "Search API is serving $runningProfile; stop it before starting $Corpus" }
+}
+if ((Test-LocalPort 8000) -and -not (Test-LocalPort 8001)) {
+  throw 'Chroma is already running without a search API; stop it before selecting a corpus profile'
+}
 # Three local processes: existing Ollama, Chroma server, retrieval API.
 $startedChroma = $false
 $startedSearch = $false
@@ -44,7 +53,11 @@ if (-not (Test-LocalPort 8000)) {
   $startedChroma = $true
 }
 if (-not (Test-LocalPort 8001)) {
+  $previousProfile = $env:RETRIEVAL_PROFILE
+  $env:RETRIEVAL_PROFILE = $Corpus
+  try {
   $proc = Start-Process -FilePath $python -ArgumentList @('-m','uvicorn','search_api:app','--host','127.0.0.1','--port','8001') -WorkingDirectory $base -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $art 'search.out.log') -RedirectStandardError (Join-Path $art 'search.err.log')
+  } finally { $env:RETRIEVAL_PROFILE = $previousProfile }
   $startedSearch = $true
 }
 for ($attempt = 0; $attempt -lt 30; $attempt++) {
@@ -56,4 +69,4 @@ if (-not (Test-LocalPort 8000) -or -not (Test-LocalPort 8001)) {
 }
 if ($startedChroma) { Set-Content (Join-Path $art 'chroma.pid') (Get-LocalListenerPid 8000) }
 if ($startedSearch) { Set-Content (Join-Path $art 'search.pid') (Get-LocalListenerPid 8001) }
-Write-Output 'Ollama 11434, Chroma 8000, search API 8001. Check http://127.0.0.1:8001/health'
+Write-Output "$Corpus corpus: Ollama 11434, Chroma 8000, search API 8001. Check http://127.0.0.1:8001/health"

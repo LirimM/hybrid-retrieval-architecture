@@ -22,9 +22,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": "https://www.constituteproject.org/constitution/Italy_2020.xml?lang=en",
@@ -117,27 +117,35 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
-        "identifiers_checked": false,
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
+        "identifiers_checked": true,
         "source": {
           "url": null,
           "checked": false,
           "matched_identifiers": false,
-          "record_url": null,
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113336",
           "note": ""
         },
         "dates": {
           "decision_date": "2025-11-05",
-          "publication_date": null,
+          "publication_date": "2025-12-12",
           "publication_unknown_reason": "",
           "effective_date": null,
           "effective_unknown_reason": "",
           "amendments_through": null,
           "revision_label": null,
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Decision date: local PDF p.28 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113336",
+          "gazette_check": {
+            "method": "gazette_act_number_and_date_plus_local_operative_clause",
+            "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113336",
+            "decision_date": "2025-11-05",
+            "publication_date": "2025-12-12",
+            "operative_page": 28,
+            "checked_on": "2026-10-18"
+          }
         },
         "translation": {
           "status": "unofficial",
@@ -213,27 +221,35 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
-        "identifiers_checked": false,
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
+        "identifiers_checked": true,
         "source": {
           "url": null,
           "checked": false,
           "matched_identifiers": false,
-          "record_url": null,
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113061",
           "note": ""
         },
         "dates": {
           "decision_date": "2025-11-05",
-          "publication_date": null,
+          "publication_date": "2025-12-03",
           "publication_unknown_reason": "",
           "effective_date": null,
           "effective_unknown_reason": "",
           "amendments_through": null,
           "revision_label": null,
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Decision date: local PDF p.36 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113061",
+          "gazette_check": {
+            "method": "gazette_act_number_and_date_plus_local_operative_clause",
+            "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113061",
+            "decision_date": "2025-11-05",
+            "publication_date": "2025-12-03",
+            "operative_page": 36,
+            "checked_on": "2026-10-18"
+          }
         },
         "translation": {
           "status": "unofficial",
@@ -294,16 +310,21 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
-        "identifiers_checked": false,
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
+        "identifiers_checked": true,
         "source": {
-          "url": null,
-          "checked": false,
-          "matched_identifiers": false,
+          "url": "https://gjk-ks.org/wp-content/uploads/2024/12/ki105-24_agj_ang.pdf",
+          "checked": true,
+          "matched_identifiers": true,
           "record_url": null,
-          "note": ""
+          "note": "Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched.",
+          "byte_match": {
+            "method": "downloaded_official_pdf_exact_sha256_and_first_page",
+            "sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+            "checked_on": "2026-10-18"
+          }
         },
         "dates": {
           "decision_date": "2024-11-26",
@@ -318,14 +339,14 @@
         },
         "translation": {
           "status": "unofficial",
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.'"
         },
         "text_quality": {
           "checked": false,
           "sample_pages": [],
           "attribution_checked": false,
-          "note": "Operative and conclusion extractable; source has replacement characters in names and quotations."
+          "note": "Operative and conclusion extractable; source has replacement characters in names and quotations. Source-quality flag: English cover calls Ac. no. 2125/22 a Supreme Court judgment, while English paragraph 2 and operative II identify the Court of Appeals; the court's Albanian PDF cover also identifies the Court of Appeals. Check this discrepancy before using the title as gold evidence."
         },
         "legal_content": {
           "checked": false,
@@ -388,9 +409,9 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -485,32 +506,45 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
-        "identifiers_checked": false,
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
+        "identifiers_checked": true,
         "source": {
-          "url": null,
-          "checked": false,
-          "matched_identifiers": false,
-          "record_url": null,
-          "note": ""
+          "url": "https://gjk-ks.org/wp-content/uploads/2023/03/ki_108_22_agj_ang.pdf",
+          "checked": true,
+          "matched_identifiers": true,
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=71695",
+          "note": "Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched.",
+          "byte_match": {
+            "method": "downloaded_official_pdf_exact_sha256_and_first_page",
+            "sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+            "checked_on": "2026-10-18"
+          }
         },
         "dates": {
           "decision_date": "2023-01-25",
-          "publication_date": null,
+          "publication_date": "2023-03-30",
           "publication_unknown_reason": "",
           "effective_date": null,
           "effective_unknown_reason": "",
           "amendments_through": null,
           "revision_label": null,
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Decision date: local PDF p.28 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=71695",
+          "gazette_check": {
+            "method": "gazette_act_number_and_date_plus_local_operative_clause",
+            "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=71695",
+            "decision_date": "2023-01-25",
+            "publication_date": "2023-03-30",
+            "operative_page": 28,
+            "checked_on": "2026-10-18"
+          }
         },
         "translation": {
           "status": "unofficial",
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.'"
         },
         "text_quality": {
           "checked": false,
@@ -568,32 +602,45 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
-        "identifiers_checked": false,
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
+        "identifiers_checked": true,
         "source": {
-          "url": null,
-          "checked": false,
-          "matched_identifiers": false,
-          "record_url": null,
-          "note": ""
+          "url": "https://gjk-ks.org/wp-content/uploads/2024/12/ki11-24_agj_ang.pdf",
+          "checked": true,
+          "matched_identifiers": true,
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=100041",
+          "note": "Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched.",
+          "byte_match": {
+            "method": "downloaded_official_pdf_exact_sha256_and_first_page",
+            "sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+            "checked_on": "2026-10-18"
+          }
         },
         "dates": {
           "decision_date": "2024-10-30",
-          "publication_date": null,
+          "publication_date": "2024-12-27",
           "publication_unknown_reason": "",
           "effective_date": null,
           "effective_unknown_reason": "",
           "amendments_through": null,
           "revision_label": null,
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Decision date: local PDF p.16 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=100041",
+          "gazette_check": {
+            "method": "gazette_act_number_and_date_plus_local_operative_clause",
+            "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=100041",
+            "decision_date": "2024-10-30",
+            "publication_date": "2024-12-27",
+            "operative_page": 16,
+            "checked_on": "2026-10-18"
+          }
         },
         "translation": {
           "status": "unofficial",
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.'"
         },
         "text_quality": {
           "checked": false,
@@ -660,9 +707,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -757,9 +804,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -832,9 +879,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -924,9 +971,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1009,9 +1056,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1098,9 +1145,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1195,9 +1242,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1281,9 +1328,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1376,9 +1423,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1471,9 +1518,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1558,9 +1605,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1663,9 +1710,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1764,9 +1811,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1856,9 +1903,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -1938,9 +1985,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2017,9 +2064,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2108,9 +2155,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2199,9 +2246,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2288,9 +2335,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2371,9 +2418,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2458,9 +2505,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2551,9 +2598,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2639,9 +2686,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2739,9 +2786,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2915,9 +2962,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -2998,9 +3045,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3091,9 +3138,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3183,9 +3230,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3273,9 +3320,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3357,9 +3404,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3453,9 +3500,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3537,9 +3584,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3634,9 +3681,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3720,9 +3767,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3816,9 +3863,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3898,9 +3945,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -3990,9 +4037,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -4077,9 +4124,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -4169,9 +4216,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -4262,9 +4309,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -4511,9 +4558,9 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": "https://www.constituteproject.org/constitution/Albania_2016?lang=en",
@@ -4611,9 +4658,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -4875,9 +4922,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -5115,9 +5162,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -5333,9 +5380,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -5514,9 +5561,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -5579,9 +5626,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -5644,9 +5691,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -5790,9 +5837,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -6053,9 +6100,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -6243,9 +6290,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -6363,9 +6410,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -6656,9 +6703,9 @@
         "development_pilot": true
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": "https://www.constituteproject.org/constitution/Kosovo_2020?lang=en",
@@ -6843,9 +6890,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -7054,9 +7101,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -7363,9 +7410,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -7606,9 +7653,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -7671,9 +7718,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,
@@ -7760,9 +7807,9 @@
         "development_pilot": false
       },
       "review": {
-        "decision": "pending",
-        "reason": "",
-        "decision_evidence": "",
+        "decision": "include",
+        "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
+        "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
         "identifiers_checked": false,
         "source": {
           "url": null,

@@ -10,7 +10,7 @@ from review_workflow import HERE, REVIEW, issues
 
 data = json.loads(REVIEW.read_text(encoding="utf-8"))
 assert len(data["records"]) == 68
-assert any("selection remains pending" in x for x in issues(data))
+assert any("included source needs verified HTTPS URL" in x for x in issues(data))
 
 tampered = copy.deepcopy(data)
 tampered["records"][0]["source_sha256"] = "0" * 64
@@ -32,7 +32,8 @@ for row in complete["records"]:
         continue
     review.update(decision="include", reason="Synthetic gate test inclusion only",
                   decision_evidence="Synthetic gate test record", identifiers_checked=True)
-    review["source"].update(url="https://example.test/source", record_url="https://example.test/record",
+    review["source"].update(url="https://example.test/source",
+                            record_url=review["source"].get("record_url") or "https://example.test/record",
                             checked=True, matched_identifiers=True, note="Synthetic gate test")
     review["dates"].update(checked=True, evidence="Synthetic gate test",
                            publication_unknown_reason="Unavailable in synthetic test",
@@ -48,6 +49,17 @@ for row in complete["records"]:
             "quote": "it has found a violation of (i ) Article 46"}]
 
 assert not issues(complete), issues(complete)
+bad_gazette = copy.deepcopy(complete)
+gazette_row = next(r for r in bad_gazette["records"] if r["path"].endswith("KI02-23.pdf"))
+gazette_row["review"]["dates"]["publication_date"] = "2025-12-11"
+assert any("Gazette publication evidence is inconsistent" in x for x in issues(bad_gazette))
+
+bad_official_pdf = copy.deepcopy(complete)
+official_row = next(r for r in bad_official_pdf["records"] if r["path"].endswith("KI11-24.pdf"))
+official_row["review"]["decision"] = "include"
+official_row["review"]["source"]["byte_match"]["sha256"] = "0" * 64
+assert any("official PDF byte-match evidence is inconsistent" in x for x in issues(bad_official_pdf))
+
 with tempfile.TemporaryDirectory() as folder:
     directory = Path(folder)
     synthetic_review = directory / "review.json"
@@ -65,4 +77,4 @@ with tempfile.TemporaryDirectory() as folder:
     changed = subprocess.run(command, text=True, capture_output=True)
     assert changed.returncode != 0
     assert json.loads(synthetic_manifest.read_text(encoding="utf-8"))["freeze_hash"] == frozen_hash
-print("Review gate: pending, hashes, duplicates, positive synthetic freeze, and immutable manifest verified")
+print("Review gate: incomplete source checks, hashes, duplicates, official evidence consistency, synthetic freeze, and immutable manifest verified")

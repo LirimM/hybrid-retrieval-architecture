@@ -1,6 +1,21 @@
-# Local development pilot
+# Local hybrid retrieval
 
-`resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`; the **final thesis corpus is not frozen**.
+`resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`. A separate full candidate index contains all 46 distinct judgments and 20 constitution texts; the **final thesis corpus is not frozen**.
+
+## Full candidate index
+
+The user selected all distinct usable local files. `candidate_pipeline.py` verifies each source hash, omits the duplicate KI185/23 PDF and defective Italy PDF, and includes the Italy structured replacement. The 66 cleaned canonical texts are under `adjusted_sources/candidate_text/`; the independent Chroma index, SQLite lookup, exact vectors, and build manifest are under ignored `artifacts/candidate/`. `candidate_layout.json` records constitution body-page ranges, so contents and topic indexes are not embedded. Unknown PDF glyphs are marked `�` and counted in the source manifest, not guessed.
+
+```powershell
+.\derived\start-local.ps1 -Stop -Corpus candidate
+derived/.venv/Scripts/python.exe derived/candidate_pipeline.py build
+derived/.venv/Scripts/python.exe derived/verify_candidate.py
+.\derived\start-local.ps1 -Corpus candidate
+Invoke-RestMethod http://127.0.0.1:8001/health
+.\derived\start-local.ps1 -Stop -Corpus candidate
+```
+
+Ollama must be running for a rebuild. Stop the Chroma/API services before rebuilding; the build resumes an interrupted candidate collection. The candidate API supports dense, BM25, hybrid, and exact retrieval and A–C answers. Graph retrieval and system D return 503 for this profile until a graph tied to the full corpus is built. The existing pilot profile still supports A–D; start it with `-Corpus pilot`. Only one profile uses ports 8000/8001 at a time.
 
 ## Setup and build
 
@@ -19,11 +34,11 @@ derived/.venv/Scripts/python.exe derived/build_graph.py
 derived/.venv/Scripts/python.exe derived/download_reranker.py
 ```
 
-The first run downloads the reranker into ignored `derived/models/` and builds ignored data in `derived/artifacts/`. The frozen pilot manifest verifies each original PDF hash. Stop Chroma and the API before a rebuild. `audit/summary.json` and `audit/candidate_register.csv` are screening records; unresolved candidates require source review before final selection. `adjusted_sources/` holds a separately sourced Italy XML/text candidate because the original Italy PDF is defective; it is not part of the pilot index.
+The first run downloads the reranker into ignored `derived/models/` and builds ignored data in `derived/artifacts/`. The frozen pilot manifest verifies each original PDF hash. Stop Chroma and the API before a rebuild. `audit/summary.json` and `audit/candidate_register.csv` are screening records, not source or legal verification. `adjusted_sources/` holds the separately sourced Italy XML/text replacement because the original Italy PDF is defective; it is included in the full candidate index but not the pilot.
 
 ## Final corpus review gate
 
-The durable review file is `review/candidates.json`, separate from regenerated audit CSVs. Read [review/README.md](review/README.md) for the evidence fields and commands. `review_workflow.py status` checks all original source hashes, the Italy replacement text, duplicate treatment, and selection coverage. `review_workflow.py freeze` currently refuses to write a final manifest because 66 candidate decisions remain pending. The existing pilot index stays a development artifact until a reviewed final manifest is frozen and the index/graph are rebuilt from it.
+The durable review file is `review/candidates.json`, separate from regenerated audit CSVs. Read [review/README.md](review/README.md) for the evidence fields and commands. All 66 usable texts now have inclusion decisions. Three pilot judgments have exact matches to court PDFs; four have checked Official Gazette publication dates. `review_workflow.py status` checks original source hashes, the Italy replacement text, duplicate treatment, and review completeness. `review_workflow.py freeze` still refuses to write a final manifest because source/version, text-quality, and legal-content checks are incomplete. The candidate index is usable for development; final benchmark claims require the reviewed manifest.
 
 ## Run and inspect
 
@@ -50,4 +65,4 @@ derived/.venv/Scripts/python.exe derived/verify.py
 derived/.venv/Scripts/python.exe derived/verify_graph.py
 ```
 
-The source audit found a byte-identical joined judgment under KI184/23 and KI185/23, visually blank pages, and a defective Italy PDF. The pilot constitution extraction now excludes marginal topic labels and carries article labels across pages; its article text still needs manual quality review before becoming gold evidence. The graph covers the six pilot judgments only. Candidate source URLs, publication dates, amendment coverage, full corpus selection, benchmark questions, and quality evaluation remain open gates. Do not treat pilot performance as final thesis results.
+The source audit found a byte-identical joined judgment under KI184/23 and KI185/23, visually blank pages, and a defective Italy PDF. The pilot and candidate constitution extraction exclude marginal topic labels; the article text still needs manual quality review before becoming gold evidence. The graph covers the six pilot judgments only. Remaining source URLs and publication dates, amendment coverage, final corpus review/freeze, benchmark questions, and quality evaluation remain open gates. Do not treat pilot or candidate smoke performance as final thesis results.

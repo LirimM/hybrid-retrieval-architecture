@@ -34,9 +34,11 @@ Without legal reviewers, evaluate faithful retrieval and reporting of explicit s
 
 ### 2.1 Preserve and formalize case selection
 
-Treat the downloaded judgments as the starting shortlist, rather than an automatically finalized corpus.
+**Implementation scope decision, 19 October 2026:** The user chose to include all distinct, usable files already in the local source archive. The candidate index therefore covers 46 unique judgments and 20 constitution texts, using the Italy structured replacement and omitting the byte-identical KI185/23 copy. Repetitive legal issues remain in the corpus. Source, text-quality, and legal-finding review still gate the final benchmark manifest; they do not block building or searching the candidate vector database.
 
-Continue reviewing the previously considered 2024–2026 publication lists alongside the existing older candidates. Record actual decision and publication dates; the year in a case identifier is not necessarily the judgment year.
+Treat the downloaded judgments as a coverage-first local cohort. Deduplicate identical files and replace unusable sources; do not exclude a distinct readable judgment because its topic overlaps another.
+
+Review the existing local files against publication records. Record actual decision and publication dates; the year in a case identifier is not necessarily the judgment year.
 
 For each candidate, record:
 
@@ -49,11 +51,11 @@ For each candidate, record:
 - Translation availability and text quality.
 - Inclusion or exclusion decision and reason.
 
-Select for **source quality and legal-content diversity**. Examine shared articles and citations to describe the resulting corpus, but do not require high graph connectivity or expected retrieval gains.
+Include all distinct readable local texts. Examine source quality, legal-content diversity, shared articles, and citations to describe the resulting corpus, without selecting for expected retrieval gains.
 
-Limit repetitive length-of-proceedings cases by retaining examples that add a distinct explicit issue, procedural setting, finding, or remedy. Preserve naturally disconnected cases.
+Retain repetitive length-of-proceedings cases and naturally disconnected cases; document their frequency and effects in the evaluation.
 
-Finalize the current cohort through documented exclusions, replacements, and gap-filling. Do not add documents simply to reach a larger count.
+Document the duplicate exclusion and Italy replacement. Do not add documents simply to reach a larger count.
 
 **Freeze order:**
 

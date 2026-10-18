@@ -1,0 +1,41 @@
+{
+  "scope": "official_pdf_byte_matches",
+  "records": [
+    {
+      "path": "resources/constitutional_court_decisions/KI105-24.pdf",
+      "official_pdf_url": "https://gjk-ks.org/wp-content/uploads/2024/12/ki105-24_agj_ang.pdf",
+      "source_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+      "official_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+      "case_ids_on_first_page": [
+        "KI105/24"
+      ],
+      "translation_notice": "unofficial",
+      "checked_on": "2026-10-18",
+      "method": "downloaded_official_pdf_exact_sha256_and_first_page"
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI11-24.pdf",
+      "official_pdf_url": "https://gjk-ks.org/wp-content/uploads/2024/12/ki11-24_agj_ang.pdf",
+      "source_sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+      "official_sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+      "case_ids_on_first_page": [
+        "KI11/24"
+      ],
+      "translation_notice": "unofficial",
+      "checked_on": "2026-10-18",
+      "method": "downloaded_official_pdf_exact_sha256_and_first_page"
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI108-22.pdf",
+      "official_pdf_url": "https://gjk-ks.org/wp-content/uploads/2023/03/ki_108_22_agj_ang.pdf",
+      "source_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+      "official_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+      "case_ids_on_first_page": [
+        "KI108/22"
+      ],
+      "translation_notice": "unofficial",
+      "checked_on": "2026-10-18",
+      "method": "downloaded_official_pdf_exact_sha256_and_first_page"
+    }
+  ]
+}

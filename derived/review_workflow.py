@@ -197,6 +197,12 @@ def issues(review_data: dict) -> list[str]:
             continue
         included_by_hash[source["sha256"]].append(rel)
         metadata = as_dict(review.get("source"))
+        byte_match = as_dict(metadata.get("byte_match"))
+        if byte_match and (byte_match.get("method") != "downloaded_official_pdf_exact_sha256_and_first_page" or
+                           byte_match.get("sha256") != source["sha256"] or
+                           not valid_date(byte_match.get("checked_on")) or
+                           not str(metadata.get("url", "")).startswith("https://gjk-ks.org/")):
+            errors.append(prefix + "official PDF byte-match evidence is inconsistent")
         if metadata.get("checked") is not True or metadata.get("matched_identifiers") is not True or \
            not has_text(metadata.get("url")) or \
            not str(metadata.get("url")).startswith("https://") or \
@@ -205,6 +211,14 @@ def issues(review_data: dict) -> list[str]:
            not has_text(metadata.get("note")):
             errors.append(prefix + "included source needs verified HTTPS URL, record URL, and check note")
         dates = as_dict(review.get("dates"))
+        gazette_check = as_dict(dates.get("gazette_check"))
+        if gazette_check and (gazette_check.get("method") != "gazette_act_number_and_date_plus_local_operative_clause" or
+                              gazette_check.get("record_url") != metadata.get("record_url") or
+                              gazette_check.get("decision_date") != dates.get("decision_date") or
+                              gazette_check.get("publication_date") != dates.get("publication_date") or
+                              not isinstance(gazette_check.get("operative_page"), int) or
+                              not valid_date(gazette_check.get("checked_on"))):
+            errors.append(prefix + "Gazette publication evidence is inconsistent")
         if dates.get("checked") is not True or not has_text(dates.get("evidence")):
             errors.append(prefix + "dates/version need explicit checked evidence")
         if source["kind"] == "judgment":
@@ -239,9 +253,8 @@ def issues(review_data: dict) -> list[str]:
             if any(not isinstance(page, int) or not 1 <= page <= pages for page in quality["sample_pages"]):
                 errors.append(prefix + "text-quality page sample is outside source PDF")
         content = as_dict(review.get("legal_content"))
-        if content.get("checked") is not True or not content.get("articles") or \
-           not has_text(content.get("distinct_contribution")):
-            errors.append(prefix + "legal content needs checked articles and distinct contribution")
+        if content.get("checked") is not True or not content.get("articles"):
+            errors.append(prefix + "legal content needs checked articles")
         if source["kind"] == "judgment" and not content.get("findings"):
             errors.append(prefix + "judgment needs reviewed scoped findings")
         if source["kind"] == "judgment":
@@ -280,7 +293,12 @@ def issues(review_data: dict) -> list[str]:
 def status(review_data: dict, blockers: list[str]) -> dict:
     decisions = Counter(as_dict(r.get("review")).get("decision", "invalid") for r in review_data.get("records", [])
                         if isinstance(r, dict))
+    official_matches = sum(bool(as_dict(as_dict(as_dict(r.get("review")).get("source")).get("byte_match")))
+                           for r in review_data.get("records", []) if isinstance(r, dict))
+    gazette_checks = sum(bool(as_dict(as_dict(as_dict(r.get("review")).get("dates")).get("gazette_check")))
+                         for r in review_data.get("records", []) if isinstance(r, dict))
     return {"candidates": len(review_data.get("records", [])), "decisions": dict(decisions),
+            "official_pdf_byte_matches": official_matches, "gazette_publication_checks": gazette_checks,
             "freeze_ready": not blockers, "blockers": blockers}
 
 

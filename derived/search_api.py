@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import hashlib
+import os
 import re
 import sqlite3
 import time
@@ -16,10 +17,14 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from graph_retrieval import PilotGraph
-from pipeline import ART, HERE, TOKEN, api, embed, model_digest
+from pipeline import HERE, TOKEN, api, embed, model_digest
 from reranker import Reranker
 
-app = FastAPI(title="Pilot hybrid retrieval", version="0.1")
+PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
+if PROFILE not in {"pilot", "candidate"}:
+    raise RuntimeError(f"Unknown retrieval profile: {PROFILE}")
+ART = HERE / "artifacts" / ("candidate" if PROFILE == "candidate" else "")
+app = FastAPI(title=f"{PROFILE.capitalize()} hybrid retrieval", version="0.2")
 state = {}
 
 
@@ -58,19 +63,28 @@ def startup():
     rows = db.execute("SELECT c.id,c.doc_id,c.page,c.start,c.end,c.text,c.label,d.jurisdiction,d.version,d.path,d.kind "
                       "FROM chunks c JOIN documents d ON d.id=c.doc_id ORDER BY c.id").fetchall()
     items = [dict(zip(("id","doc_id","page","start","end","text","label","jurisdiction","version","path","kind"), row)) for row in rows]
+    source_records = json.loads((ART / "source_manifest.json").read_text(encoding="utf-8"))
+    case_ids_by_doc = {row["id"]: row.get("case_ids", []) for row in source_records}
+    for item in items:
+        item["case_ids"] = case_ids_by_doc.get(item["doc_id"], [])
+        item["source_location"] = (item["label"].replace("art_", "Art ", 1) + " (structured text)"
+                                   if item["path"].endswith(".xml") and item["label"].startswith("art_")
+                                   else f'p.{item["page"]}')
     retriever = bm25s.BM25()
     retriever.index(bm25s.tokenize([x["text"] for x in items], show_progress=False))
     vectors = np.load(ART / "exact_vectors.npz")
     state.update(info=info, lock=lock, client=client, collection=collection, db=db,
                  items=items, by_id={x["id"]: x for x in items}, bm25=retriever,
                  exact_ids=vectors["ids"], exact_vectors=vectors["vectors"],
-                 graph=PilotGraph(info["corpus_hash"]), reranker=Reranker())
+                 graph=PilotGraph(info["corpus_hash"]) if PROFILE == "pilot" else None,
+                 reranker=Reranker())
 
 
 @app.get("/health")
 def health():
     return {"status": "ready", "corpus_hash": state["info"]["corpus_hash"],
-            "graph_hash": state["graph"].index["graph_hash"],
+            "profile": PROFILE,
+            "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
             "reranker_available": state["reranker"].available,
             "chunks": state["info"]["chunks"], "chroma_heartbeat": state["client"].heartbeat()}
 
@@ -89,6 +103,8 @@ def maybe_rerank(result: dict, query: str, enabled: bool) -> dict:
 
 @app.post("/expand")
 def expand(req: SearchRequest):
+    if state["graph"] is None:
+        raise HTTPException(503, "Graph is not built for the candidate corpus")
     if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
         raise HTTPException(409, "Corpus fingerprint mismatch")
     baseline = search(req.model_copy(update={"mode": "hybrid", "top_k": 50}))
@@ -105,6 +121,8 @@ def search(req: SearchRequest):
     if not eligible:
         return {"results": [], "corpus_hash": state["info"]["corpus_hash"]}
     if req.mode == "graph":
+        if state["graph"] is None:
+            raise HTTPException(503, "Graph is not built for the candidate corpus")
         baseline = search(req.model_copy(update={"mode": "hybrid", "top_k": 50}))
         seeds = [x["doc_id"] for x in baseline["results"][:10]]
         expanded = state["graph"].expand(req.query, seeds, eligible, state["by_id"], limit=20)
@@ -141,9 +159,11 @@ def search(req: SearchRequest):
         lexical = [state["items"][int(i)]["id"] for i in indices[0]
                    if state["items"][int(i)]["id"] in eligible][:50]
     ranks = {}
-    article_ids = {m.group(1).lower() for m in re.finditer(r"\bArticle\s+(\d+[A-Za-z]?)\b", req.query, re.I)}
+    article_ids = {m.group(1).lower() for m in re.finditer(r"\b(?:Article|Art\.?|Section)\s+(\d+[A-Za-z]?)\b", req.query, re.I)}
     structure = [x["id"] for x in state["items"] if x["id"] in eligible and
-                 x["kind"] == "constitution" and x["label"].removeprefix("article_") in article_ids]
+                 x["kind"] == "constitution" and
+                 any(x["label"] == prefix + article for article in article_ids
+                     for prefix in ("article_", "art_", "section_"))]
     for method, ids in (("dense", dense), ("bm25", lexical),
                         ("structure", structure if req.mode == "hybrid" else [])):
         for rank, chunk_id in enumerate(ids, 1):
@@ -160,18 +180,21 @@ def answer(req: AnswerRequest):
     if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
         raise HTTPException(409, "Corpus fingerprint mismatch")
     modes = {"A": None, "B": "dense", "C": "hybrid", "D": "graph"}
+    if req.system == "D" and state["graph"] is None:
+        raise HTTPException(503, "System D requires a graph built for this corpus")
     mode = modes[req.system]
     retrieved = None if mode is None else search(SearchRequest(query=req.question, mode=mode,
         jurisdiction=req.jurisdiction, version=req.version, top_k=50,
         rerank=req.system in "CD"))
     candidates = [] if retrieved is None else retrieved["results"]
     evidence_policy = "ranked"
-    named_articles = {m.group(1).lower() for m in re.finditer(r"\bArticle\s+(\d+[A-Za-z]?)\b", req.question, re.I)}
+    named_articles = {m.group(1).lower() for m in re.finditer(r"\b(?:Article|Art\.?|Section)\s+(\d+[A-Za-z]?)\b", req.question, re.I)}
     case_named = bool(re.search(r"\bKI\s*\d{1,3}\s*[/\-]\s*\d{2}\b", req.question, re.I))
     comparative = bool(re.search(r"\b(compare|versus|vs\.?|between|alongside|relation to)\b", req.question, re.I))
     if req.system in "CD" and len(named_articles) == 1 and not case_named and not comparative:
         targeted = [x for x in candidates if x["kind"] == "constitution" and
-                    x["label"] == "article_" + next(iter(named_articles))]
+                    x["label"] in {prefix + next(iter(named_articles))
+                                   for prefix in ("article_", "art_", "section_")}]
         if targeted:
             candidates = sorted(targeted, key=lambda x: (x["doc_id"], x["page"], x["start"]))
             evidence_policy = "single_named_article"
@@ -182,7 +205,7 @@ def answer(req: AnswerRequest):
         if used + tokens > 3000: continue
         used += tokens
         evidence.append(item)
-    parts = [f'[E{i}] {x["path"]} p.{x["page"]} span={x["id"]}\n{x["text"]}'
+    parts = [f'[E{i}] {x["path"]} {x["source_location"]} span={x["id"]}\n{x["text"]}'
              for i, x in enumerate(evidence, 1)]
     prompt = ("Answer the factual research question. Preserve attribution, qualifications, and distinct outcomes. "
               "When the question names an exact article, answer from that article's text first; "
@@ -223,7 +246,7 @@ def answer(req: AnswerRequest):
            "generator_options": options, "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
            "collection": state["info"]["collection"], "extraction": state["info"]["extraction"],
            "corpus_hash": state["info"]["corpus_hash"],
-           "graph_hash": state["graph"].index["graph_hash"] if req.system == "D" else None,
+           "graph_hash": state["graph"].index["graph_hash"] if req.system == "D" and state["graph"] else None,
            "evidence_token_estimate": used, "latency_seconds": round(time.perf_counter() - started, 3)}
     folder = ART / "runs"; folder.mkdir(exist_ok=True)
     (folder / (run["run_id"] + ".json")).write_text(json.dumps(run, indent=2), encoding="utf-8")
