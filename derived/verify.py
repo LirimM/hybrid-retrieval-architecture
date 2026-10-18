@@ -19,6 +19,13 @@ for doc_id, start, end, content in db.execute("SELECT doc_id,start,end,text FROM
     assert canonical[start:end] == content, (doc_id, start, end)
 count = db.execute("SELECT count(*) FROM chunks").fetchone()[0]
 assert count == info["chunks"]
+article_40 = db.execute("SELECT page,text FROM chunks WHERE doc_id='constitution_kosovo' "
+                        "AND label='article_40' ORDER BY page").fetchall()
+assert [page for page, _ in article_40] == [13, 14]
+assert "freedom of expression is guaranteed" in article_40[0][1].lower()
+assert "freedom of expression can be limited by law" in article_40[1][1].lower()
+assert all("PDF generated:" not in text and "Extradition procedure" not in text
+           for _, text in article_40)
 client = chromadb.PersistentClient(path=str(ART / "chroma"))
 collection = client.get_collection(info["collection"])
 assert collection.count() == count

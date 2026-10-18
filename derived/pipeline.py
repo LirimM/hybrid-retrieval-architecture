@@ -9,18 +9,20 @@ import hashlib
 import json
 import re
 import sqlite3
+import socket
 import urllib.request
 from pathlib import Path
 
 import numpy as np
 from pypdf import PdfReader
+import pdfplumber
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
 ART = HERE / "artifacts"
 MODEL = "nomic-embed-text:latest"
 OLLAMA = "http://127.0.0.1:11434"
-EXTRACTION = "pypdf6-body-page-units-v2"
+EXTRACTION = "constitution-body-crop-article-carry-v4"
 TOKEN = re.compile(r"\w+|[^\w\s]", re.UNICODE)
 ARTICLE = re.compile(r"(?im)^\s*Article\s+(\d+[A-Za-z]?)\b")
 PARA = re.compile(r"(?m)^\s*(\d{1,3})\.\s+(?=\S)")
@@ -55,32 +57,40 @@ def embed(texts: list[str]) -> np.ndarray:
 
 
 def source_records() -> list[dict]:
-    selected = json.loads((HERE / "pilot.json").read_text(encoding="utf-8"))["documents"]
+    selected = json.loads((HERE / "pilot_freeze.json").read_text(encoding="utf-8"))["records"]
     records = []
-    for rel in selected:
+    for reviewed in selected:
+        rel = reviewed["path"]
         path = ROOT / rel
         raw = path.read_bytes()
+        if sha(raw) != reviewed["sha256"]:
+            raise RuntimeError(f"Frozen source hash mismatch: {rel}")
         kind = "judgment" if "court_decisions" in rel else "constitution"
         jurisdiction = "Kosovo" if kind == "judgment" else path.stem
         doc_id = ("case_" if kind == "judgment" else "constitution_") + path.stem.lower().replace("-", "_")
         records.append({"id": doc_id, "path": rel.replace("\\", "/"), "sha256": sha(raw),
                         "kind": kind, "jurisdiction": jurisdiction,
-                        "translation_status": "unofficial" if kind == "judgment" else "verify_source_version",
-                        "selection_status": "pilot_only", "version": sha(raw)[:12],
-                        "source_url": None, "decision_date": None, "publication_date": None,
-                        "effective_date": None, "amendments_through": None,
+                        "translation_status": reviewed["translation_status"],
+                        "selection_status": "frozen_development_pilot", "version": sha(raw)[:12],
+                        "source_url": reviewed.get("source_url"),
+                        "decision_date": reviewed.get("decision_date"),
+                        "publication_date": reviewed.get("publication_date"),
+                        "effective_date": reviewed.get("effective_date"),
+                        "amendments_through": reviewed.get("amendments_through"),
+                        "selection_reason": reviewed["selection_reason"],
+                        "quality_note": reviewed["quality_note"],
                         "rights_reviewed": False})
     return records
 
 
-def spans(text: str, kind: str) -> list[tuple[int, int, str]]:
+def spans(text: str, kind: str, carried_article: str = "") -> tuple[list[tuple[int, int, str]], str]:
     regex = ARTICLE if kind == "constitution" else PARA
     matches = list(regex.finditer(text))
     # A page preamble stays a separate unit. Never infer court attribution from it.
     cuts = [0] + [m.start() for m in matches if m.start() > 0] + [len(text)]
     cuts = sorted(set(cuts))
     out = []
-    current_article = ""
+    current_article = carried_article
     for start, end in zip(cuts, cuts[1:]):
         fragment = text[start:end]
         m = ARTICLE.match(fragment)
@@ -92,7 +102,7 @@ def spans(text: str, kind: str) -> list[tuple[int, int, str]]:
             label = "paragraph_" + p.group(1) if p else "unclassified"
         if fragment.strip():
             out.append((start, end, label))
-    return out
+    return out, current_article
 
 
 def chunk_units(units: list[dict]) -> list[dict]:
@@ -141,13 +151,23 @@ def prepare() -> tuple[list[dict], list[dict]]:
     all_units = []
     for rec in records:
         reader = PdfReader(str(ROOT / rec["path"]))
-        pages = [(page.extract_text() or "").replace("\r\n", "\n") for page in reader.pages]
+        raw_pages = [(page.extract_text() or "").replace("\r\n", "\n") for page in reader.pages]
+        pages = raw_pages
+        if rec["kind"] == "constitution":
+            # Constitute places topic vocabulary in a left margin. Cropping the
+            # main column prevents those labels from becoming article evidence.
+            with pdfplumber.open(ROOT / rec["path"]) as pdf:
+                pages = [(page.crop((180, 0, page.width, page.height)).extract_text() or "")
+                         for page in pdf.pages]
+            pages = [re.sub(r"(?m)^Page \d+\s*$", "",
+                    re.sub(r"(?m)^PDF generated:.*\n?", "", page)).rstrip()
+                     for page in pages]
         rec["pages"] = len(pages)
         rec["empty_pages"] = [i + 1 for i, page in enumerate(pages) if len(page.strip()) < 30]
         rec["extracted_chars"] = sum(map(len, pages))
         if rec["kind"] == "constitution":
-            starts = [i for i, page in enumerate(pages) if re.search(r"(?im)^Preamble\s*$", page)]
-            ends = [i for i, page in enumerate(pages) if re.search(r"(?im)^Topic index\s*$", page)]
+            starts = [i for i, page in enumerate(raw_pages) if re.search(r"(?im)^Preamble\s*$", page)]
+            ends = [i for i, page in enumerate(raw_pages) if re.search(r"(?im)^Topic index\s*$", page)]
             if len(starts) != 1 or len(ends) != 1 or starts[0] >= ends[0]:
                 raise RuntimeError(f'Cannot identify constitution body pages: {rec["path"]}')
             rec["indexed_pages"] = [starts[0] + 1, ends[0]]
@@ -157,11 +177,13 @@ def prepare() -> tuple[list[dict], list[dict]]:
         (canon / f'{rec["id"]}.txt').write_text(text, encoding="utf-8")
         base = 0
         units = []
+        carried_article = ""
         for page_num, page in enumerate(pages, 1):
             if not (rec["indexed_pages"][0] <= page_num <= rec["indexed_pages"][1]):
                 base += len(page) + 1
                 continue
-            for a, b, label in spans(page, rec["kind"]):
+            page_spans, carried_article = spans(page, rec["kind"], carried_article)
+            for a, b, label in page_spans:
                 fragment = page[a:b]
                 if len(fragment.strip()) < 25:
                     continue
@@ -195,9 +217,13 @@ def prepare() -> tuple[list[dict], list[dict]]:
 
 def build() -> None:
     import chromadb
-    from chromadb.api.types import EmbeddingFunction
-    records, chunks = prepare()
+    for port in (8000, 8001):
+        with socket.socket() as connection:
+            connection.settimeout(0.3)
+            if connection.connect_ex(("127.0.0.1", port)) == 0:
+                raise RuntimeError(f"Stop the local services before rebuilding (port {port} is open)")
     digest = model_digest()
+    records, chunks = prepare()
     corpus_hash = sha(json.dumps([(r["path"], r["sha256"]) for r in records], sort_keys=True).encode())
     name = "pilot_nomic_" + corpus_hash[:8] + "_" + sha(EXTRACTION.encode())[:4]
     client = chromadb.PersistentClient(path=str(ART / "chroma"))
@@ -232,7 +258,7 @@ def build() -> None:
     np.savez_compressed(ART / "exact_vectors.npz", ids=np.asarray(ids), vectors=np.asarray(vectors, dtype=np.float32))
     info = {"collection": name, "corpus_hash": corpus_hash, "model": MODEL,
             "model_digest": digest, "extraction": EXTRACTION, "documents": len(records),
-            "chunks": len(chunks), "dimension": len(vectors[0]), "status": "pilot_only"}
+            "chunks": len(chunks), "dimension": len(vectors[0]), "status": "frozen_development_pilot"}
     (ART / "build.json").write_text(json.dumps(info, indent=2), encoding="utf-8")
     print(json.dumps(info, indent=2))
 

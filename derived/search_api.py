@@ -2,7 +2,11 @@
 from __future__ import annotations
 
 import json
+import hashlib
+import re
 import sqlite3
+import time
+import uuid
 from pathlib import Path
 
 import bm25s
@@ -11,7 +15,9 @@ import numpy as np
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from pipeline import ART, embed, model_digest
+from graph_retrieval import PilotGraph
+from pipeline import ART, HERE, TOKEN, api, embed, model_digest
+from reranker import Reranker
 
 app = FastAPI(title="Pilot hybrid retrieval", version="0.1")
 state = {}
@@ -19,49 +25,100 @@ state = {}
 
 class SearchRequest(BaseModel):
     query: str = Field(min_length=2)
-    mode: str = Field(default="hybrid", pattern="^(dense|bm25|hybrid|exact)$")
+    mode: str = Field(default="hybrid", pattern="^(dense|bm25|hybrid|exact|graph)$")
     jurisdiction: str | None = None
     version: str | None = None
     top_k: int = Field(default=8, ge=1, le=50)
+    corpus_hash: str | None = None
+    rerank: bool = False
+
+
+class AnswerRequest(BaseModel):
+    question: str = Field(min_length=2)
+    system: str = Field(pattern="^[ABCD]$")
+    jurisdiction: str | None = None
+    version: str | None = None
     corpus_hash: str | None = None
 
 
 @app.on_event("startup")
 def startup():
     info = json.loads((ART / "build.json").read_text(encoding="utf-8"))
+    lock = json.loads((HERE / "model_lock.json").read_text(encoding="utf-8"))
     if model_digest() != info["model_digest"]:
         raise RuntimeError("Ollama embedding model digest differs from built index")
+    tags = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
+    if tags.get(lock["generator"]["name"]) != lock["generator"]["digest"]:
+        raise RuntimeError("Pinned generator model is unavailable or changed")
     client = chromadb.HttpClient(host="127.0.0.1", port=8000)
     collection = client.get_collection(info["collection"])
     if collection.count() != info["chunks"]:
         raise RuntimeError("Chroma index count differs from build manifest")
     db = sqlite3.connect(ART / "lookup.sqlite3", check_same_thread=False)
-    rows = db.execute("SELECT c.id,c.doc_id,c.page,c.start,c.end,c.text,d.jurisdiction,d.version,d.path "
+    rows = db.execute("SELECT c.id,c.doc_id,c.page,c.start,c.end,c.text,c.label,d.jurisdiction,d.version,d.path,d.kind "
                       "FROM chunks c JOIN documents d ON d.id=c.doc_id ORDER BY c.id").fetchall()
-    items = [dict(zip(("id","doc_id","page","start","end","text","jurisdiction","version","path"), row)) for row in rows]
+    items = [dict(zip(("id","doc_id","page","start","end","text","label","jurisdiction","version","path","kind"), row)) for row in rows]
     retriever = bm25s.BM25()
     retriever.index(bm25s.tokenize([x["text"] for x in items], show_progress=False))
     vectors = np.load(ART / "exact_vectors.npz")
-    state.update(info=info, client=client, collection=collection, db=db,
+    state.update(info=info, lock=lock, client=client, collection=collection, db=db,
                  items=items, by_id={x["id"]: x for x in items}, bm25=retriever,
-                 exact_ids=vectors["ids"], exact_vectors=vectors["vectors"])
+                 exact_ids=vectors["ids"], exact_vectors=vectors["vectors"],
+                 graph=PilotGraph(info["corpus_hash"]), reranker=Reranker())
 
 
 @app.get("/health")
 def health():
     return {"status": "ready", "corpus_hash": state["info"]["corpus_hash"],
+            "graph_hash": state["graph"].index["graph_hash"],
+            "reranker_available": state["reranker"].available,
             "chunks": state["info"]["chunks"], "chroma_heartbeat": state["client"].heartbeat()}
+
+
+def eligible_ids(jurisdiction: str | None, version: str | None) -> set[str]:
+    return {x["id"] for x in state["items"] if
+            (not jurisdiction or x["jurisdiction"] == jurisdiction) and
+            (not version or x["version"] == version)}
+
+
+def maybe_rerank(result: dict, query: str, enabled: bool) -> dict:
+    if enabled:
+        result["results"], result["reranker_status"] = state["reranker"].rerank(query, result["results"])
+    return result
+
+
+@app.post("/expand")
+def expand(req: SearchRequest):
+    if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
+        raise HTTPException(409, "Corpus fingerprint mismatch")
+    baseline = search(req.model_copy(update={"mode": "hybrid", "top_k": 50}))
+    seeds = [x["doc_id"] for x in baseline["results"][:10]]
+    return state["graph"].expand(req.query, seeds,
+        eligible_ids(req.jurisdiction, req.version), state["by_id"], limit=20)
 
 
 @app.post("/search")
 def search(req: SearchRequest):
     if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
         raise HTTPException(409, "Corpus fingerprint mismatch")
-    eligible = {x["id"] for x in state["items"] if
-                (not req.jurisdiction or x["jurisdiction"] == req.jurisdiction) and
-                (not req.version or x["version"] == req.version)}
+    eligible = eligible_ids(req.jurisdiction, req.version)
     if not eligible:
         return {"results": [], "corpus_hash": state["info"]["corpus_hash"]}
+    if req.mode == "graph":
+        baseline = search(req.model_copy(update={"mode": "hybrid", "top_k": 50}))
+        seeds = [x["doc_id"] for x in baseline["results"][:10]]
+        expanded = state["graph"].expand(req.query, seeds, eligible, state["by_id"], limit=20)
+        ranks = {}
+        for method, ids in (("baseline", [x["id"] for x in baseline["results"]]),
+                            ("graph", [x["id"] for x in expanded["candidates"]])):
+            for rank, chunk_id in enumerate(ids, 1):
+                item = ranks.setdefault(chunk_id, {"score": 0.0, "methods": []})
+                item["score"] += 1 / (60 + rank)
+                item["methods"].append(method)
+        ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
+        return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
+                "graph_hash": expanded["graph_hash"], "graph_paths": expanded["paths"],
+                "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
     dense = []
     lexical = []
     if req.mode in ("dense", "hybrid", "exact"):
@@ -84,11 +141,90 @@ def search(req: SearchRequest):
         lexical = [state["items"][int(i)]["id"] for i in indices[0]
                    if state["items"][int(i)]["id"] in eligible][:50]
     ranks = {}
-    for method, ids in (("dense", dense), ("bm25", lexical)):
+    article_ids = {m.group(1).lower() for m in re.finditer(r"\bArticle\s+(\d+[A-Za-z]?)\b", req.query, re.I)}
+    structure = [x["id"] for x in state["items"] if x["id"] in eligible and
+                 x["kind"] == "constitution" and x["label"].removeprefix("article_") in article_ids]
+    for method, ids in (("dense", dense), ("bm25", lexical),
+                        ("structure", structure if req.mode == "hybrid" else [])):
         for rank, chunk_id in enumerate(ids, 1):
             record = ranks.setdefault(chunk_id, {"score": 0.0, "methods": []})
-            record["score"] += 1 / (60 + rank)
+            record["score"] += (2 if method == "structure" else 1) / (60 + rank)
             record["methods"].append(method)
     ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
-    return {"corpus_hash": state["info"]["corpus_hash"],
-            "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}
+    return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
+            "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
+
+
+@app.post("/answer")
+def answer(req: AnswerRequest):
+    if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
+        raise HTTPException(409, "Corpus fingerprint mismatch")
+    modes = {"A": None, "B": "dense", "C": "hybrid", "D": "graph"}
+    mode = modes[req.system]
+    retrieved = None if mode is None else search(SearchRequest(query=req.question, mode=mode,
+        jurisdiction=req.jurisdiction, version=req.version, top_k=50,
+        rerank=req.system in "CD"))
+    candidates = [] if retrieved is None else retrieved["results"]
+    evidence_policy = "ranked"
+    named_articles = {m.group(1).lower() for m in re.finditer(r"\bArticle\s+(\d+[A-Za-z]?)\b", req.question, re.I)}
+    case_named = bool(re.search(r"\bKI\s*\d{1,3}\s*[/\-]\s*\d{2}\b", req.question, re.I))
+    comparative = bool(re.search(r"\b(compare|versus|vs\.?|between|alongside|relation to)\b", req.question, re.I))
+    if req.system in "CD" and len(named_articles) == 1 and not case_named and not comparative:
+        targeted = [x for x in candidates if x["kind"] == "constitution" and
+                    x["label"] == "article_" + next(iter(named_articles))]
+        if targeted:
+            candidates = sorted(targeted, key=lambda x: (x["doc_id"], x["page"], x["start"]))
+            evidence_policy = "single_named_article"
+    evidence, used = [], 0
+    for item in candidates:
+        tokens = len(TOKEN.findall(item["text"]))
+        if len(evidence) >= 8: break
+        if used + tokens > 3000: continue
+        used += tokens
+        evidence.append(item)
+    parts = [f'[E{i}] {x["path"]} p.{x["page"]} span={x["id"]}\n{x["text"]}'
+             for i, x in enumerate(evidence, 1)]
+    prompt = ("Answer the factual research question. Preserve attribution, qualifications, and distinct outcomes. "
+              "When the question names an exact article, answer from that article's text first; "
+              "do not replace its specific conditions with a general limitation rule from another article. "
+              "State each explicit condition or exception needed to answer the question. "
+              "Return JSON with keys answer (string), abstained (boolean), claims (array of strings), "
+              "citations (array of E identifiers). Cite only evidence supplied below. "
+              "When evidence is insufficient, say so and set abstained to true.\n\n"
+              f"Question: {req.question}\n\nEvidence:\n" + ("\n\n".join(parts) or "None"))
+    models = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
+    model = state["lock"]["generator"]["name"]
+    if models.get(model) != state["lock"]["generator"]["digest"]:
+        raise HTTPException(503, "Pinned generator model is unavailable or changed")
+    options = {"num_ctx": 8192, "num_predict": 768, "temperature": 0}
+    payload = {"model": model, "prompt": prompt, "stream": False, "format": "json",
+               "options": options}
+    if model.startswith("qwen3.5"):
+        payload["think"] = False
+    started = time.perf_counter()
+    result = api("/api/generate", payload)
+    try:
+        parsed = json.loads(result["response"])
+    except (ValueError, KeyError):
+        parsed = {"answer": result.get("response", ""), "abstained": False,
+                  "claims": [], "citations": []}
+    valid_citations = {f"E{i}" for i in range(1, len(evidence) + 1)}
+    citations = [] if bool(parsed.get("abstained", False)) else [x for x in parsed.get("citations", []) if x in valid_citations]
+    run = {"run_id": uuid.uuid4().hex, "system": req.system, "question": req.question,
+           "answer": str(parsed.get("answer", "")), "abstained": bool(parsed.get("abstained", False)),
+           "claims": parsed.get("claims", []), "citations": citations,
+           "cited_passages": [{"citation": key, "span_id": evidence[int(key[1:]) - 1]["id"],
+                               "quote": evidence[int(key[1:]) - 1]["text"]} for key in citations],
+           "citation_support_checked": False,
+           "evidence": [{"id": x["id"], "doc_id": x["doc_id"], "page": x["page"]} for x in evidence],
+           "retrieval_mode": mode, "reranker": retrieved.get("reranker_status") if retrieved else None,
+           "evidence_policy": evidence_policy,
+           "model": model, "model_digest": models[model],
+           "generator_options": options, "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
+           "collection": state["info"]["collection"], "extraction": state["info"]["extraction"],
+           "corpus_hash": state["info"]["corpus_hash"],
+           "graph_hash": state["graph"].index["graph_hash"] if req.system == "D" else None,
+           "evidence_token_estimate": used, "latency_seconds": round(time.perf_counter() - started, 3)}
+    folder = ART / "runs"; folder.mkdir(exist_ok=True)
+    (folder / (run["run_id"] + ".json")).write_text(json.dumps(run, indent=2), encoding="utf-8")
+    return run

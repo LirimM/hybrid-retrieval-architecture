@@ -1,37 +1,35 @@
 # Plan progress — 17 October 2026
 
-## Milestone bars
+Bars mark completed implementation gates within the **eight-document development pilot**, not a thesis-completion estimate.
 
-Bars show completed deliverables, not elapsed time or an estimate of thesis completion.
-
-| Deliverable | Progress | State |
+| Gate | Progress | Evidence |
 |---|---|---|
-| Pilot vector database and local retrieval | `██████████` 100% | Built and verified on eight provisional documents |
-| Reviewed and frozen corpus | `░░░░░░░░░░` 0% | Source review and selection pending |
-| Verified semantic graph | `░░░░░░░░░░` 0% | Assertions and provenance pending |
-| Complete A–D pipelines | `░░░░░░░░░░` 0% | Retrieval foundation exists; generation, reranking, and graph integration pending |
-| Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | Pending |
+| Pilot source inventory and freeze | `██████████` 100% | 67 PDFs screened; eight source hashes and review notes frozen for development only |
+| Pilot vector and hybrid retrieval | `██████████` 100% | Chroma, exact vectors, BM25, three local processes; rebuilt after extraction repair |
+| Pilot semantic graph | `██████████` 100% | Eight scoped assessments, 40 source-checked assertions, SHACL and offset checks |
+| A–D end-to-end wiring | `██████████` 100% | A abstention, B dense abstention, C sourced answer, D distinct findings observed in smoke tests |
+| Final thesis corpus freeze | `░░░░░░░░░░` 0% | 57 candidate PDFs still need source and legal-content review |
+| Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
-## Current milestone: pilot vector database ready
+## Completed in this milestone
 
-- [x] Kept every PDF in `resources/` unchanged. All code, virtual environment, canonical text, and indexes are under `derived/`.
-- [x] Created an explicitly provisional eight-document pilot: six Kosovo judgments and the Kosovo and Albania constitutions. This is **not** the reviewed or frozen thesis corpus.
-- [x] Recorded source SHA-256 hashes, provisional selection status, translation flags, and unresolved date/source metadata in `derived/artifacts/source_manifest.json`.
-- [x] Extracted canonical page text and created SQLite mappings for documents, structural units, chunks, page numbers, and character offsets.
-- [x] Removed Constitute table-of-contents and topic-index pages from the searchable body, while preserving their text in canonical files.
-- [x] Embedded 733 chunks with the installed Ollama `nomic-embed-text` model (digest `0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f`) and built a persistent 768-dimensional Chroma cosine collection. HNSW uses `max_neighbors=16`, `ef_construction=200`, `ef_search=100`.
-- [x] Saved an exact NumPy vector reference and exposed dense, exact, BM25, and RRF hybrid retrieval with jurisdiction/version filters and corpus-hash checks.
-- [x] Started the local three-process arrangement: Ollama `:11434`, Chroma `:8000`, retrieval API `:8001` on loopback. The API returned Kosovo Constitution Article 40 first for a filtered “freedom of expression” query.
-- [x] Verified 733/733 chunk offsets against canonical text and all eight source hashes; sampled 20 stored vectors and measured mean/minimum approximate Recall@10 of 1.00/1.00 against exact search. A wrong corpus hash returned HTTP 409.
+- [x] Preserved every file in `resources/`; all adjusted sources, code, notes, models, and generated data are under `derived/`.
+- [x] Audited 47 judgment and 20 constitution PDFs. Identified the byte-identical KI184/23–KI185/23 pair, visually blank pages, and defective Italy PDF. Saved a separate Italy structured-text candidate with provenance; it is not indexed.
+- [x] Published a selection rubric and candidate register. Froze the eight-document **development pilot** with explicit source hashes, review reasons, and unresolved metadata.
+- [x] Corrected constitution extraction to use the main text column and carry article identity across pages. Rebuilt the persistent Chroma index and graph against this extraction.
+- [x] Built RDF and GraphML from reviewed court findings, with scoped article/issue/outcome relationships and supporting chunks. Verified ten non-citing case pairs connected by a reviewed fair-trial right.
+- [x] Installed and pinned the local Qwen3.5 4B generator and Qwen3 0.6B reranker. Exposed `/search`, `/expand`, and A–D `/answer`; logged evidence, model identity, and fingerprints.
+- [x] Rechecked Article 40 after narrowing single-article evidence packing: C used both page 13 and 14 spans and returned the specific limitation grounds with citations to both.
+- [x] Verified chunk offsets/source hashes, sampled approximate Recall@10 against exact vectors, graph SHACL and support links, and local service health.
 
-## Known limits and next gate
+## Open gates before final experiments
 
-- [ ] Review selection and source metadata, resolve duplicates and defective PDFs, and freeze the actual corpus before scaling the index. The pilot includes one nearly empty final page in `KI04-24.pdf`; inspect it visually before promotion.
-- [ ] Check paragraph/article boundaries and attribution in the extracted text. Page continuation text can still include repeated headers and may lack a carried article label. Do not use these pilot spans as gold evidence without source review.
-- [ ] Build and verify the small semantic graph, including scoped assessments and source-supported rights/issues. No semantic claims have been inferred from the current index.
-- [ ] Add the reranker, answer generation, and graph service; then complete systems A–D on the reviewed pilot. Current hybrid retrieval is a pre-reranking baseline, not complete system C or D.
-- [ ] Evaluate fixed-window chunking and further embedding models on development questions; freeze the chosen settings before final testing.
+- [ ] Review the 57 unresolved candidates against official records: source URLs, decision/publication dates, translation status, amendment coverage, legal-content diversity, operative findings, and exclusions. Then freeze the **final** corpus.
+- [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. The corrected extraction has only automated integrity checks so far.
+- [ ] Develop and freeze questions and gold spans after the final corpus freeze; use development questions to compare chunking, embeddings, candidate depth, and reranker quality. The reranker overranked generic constitutional passages in one Article 40 probe.
+- [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.
+- [ ] Freeze system settings and run the planned A–D retrieval, answer-quality, latency, and ablation evaluation. The smoke tests establish execution, not accuracy.
 
-## Reproduction
+## Reproduce
 
-See `derived/README.md`. Run `derived/.venv/Scripts/python.exe derived/verify.py` for the current integrity and approximate-search check. Generated data is in `derived/artifacts/` and is rebuildable from `derived/pilot.json` plus unchanged PDFs.
+See [derived/README.md](derived/README.md) for setup, build, start/stop, API calls, and verification commands. Generated indexes and run logs are local under ignored `derived/artifacts/`.

@@ -1,0 +1,66 @@
+{
+  "scope": "source_checked_development_pilot_v1",
+  "review_method": "manual_check_of_court_assessment_and_operative_text_in_local_PDF_extraction",
+  "assessments": [
+    {
+      "id": "ki02_property", "case_id": "case_ki02_23", "article": "46",
+      "right": "property", "issue": "de_facto_confiscation", "outcome": "violation",
+      "page": 27, "anchor": "it has found a violation of (i ) Article 46",
+      "qualification": "Finding concerns de facto confiscation of the applicant's property; compensation procedure ordered separately.",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki02_res_judicata", "case_id": "case_ki02_23", "article": "31",
+      "right": "fair_trial", "issue": "res_judicata", "outcome": "violation",
+      "page": 27, "anchor": "Article 31 [Right to Fair and Impartial Trial]",
+      "qualification": "The Article 31 finding is limited to the res judicata principle identified in paragraph 124.",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki04_reasonable_time", "case_id": "case_ki04_24", "article": "31",
+      "right": "fair_trial", "issue": "reasonable_time", "outcome": "violation",
+      "page": 36, "anchor": "trial within a reasonable time",
+      "qualification": "Operative finding under Article 31(2) and ECHR Article 6(1).",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki04_legal_certainty", "case_id": "case_ki04_24", "article": "31",
+      "right": "fair_trial", "issue": "legal_certainty", "outcome": "violation",
+      "page": 36, "anchor": "violation of the principle of legal certainty",
+      "qualification": "Separate operative Article 31 and ECHR Article 6 finding; Special Chamber ordered to decide merits.",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki105_adversarial", "case_id": "case_ki105_24", "article": "31",
+      "right": "fair_trial", "issue": "adversarial_proceedings", "outcome": "violation",
+      "page": 13, "anchor": "failure to notify the Applicant of the response to the appeal",
+      "qualification": "Finding is declaratory; paragraph 57 says the challenged judgment should not be repealed. Article 46 allegation is unsubstantiated, not a property finding.",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki106_review_competence", "case_id": "case_ki106_25", "article": "31",
+      "right": "fair_trial", "issue": "supreme_court_review_competence", "outcome": "no_violation",
+      "page": 21, "anchor": "is in compliance with paragraph 2 of Article 31",
+      "qualification": "Court held the Supreme Court judgment compliant with Article 31(2), read with ECHR Article 6(1).",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki108_hearing", "case_id": "case_ki108_22", "article": "31",
+      "right": "fair_trial", "issue": "right_to_hearing", "outcome": "violation",
+      "page": 28, "anchor": "there has been a violation of Article 31",
+      "qualification": "Paragraph 99 limits the finding to procedural hearing guarantees; merits outcome is not prejudged. Challenged judgment invalidated and remanded.",
+      "attribution": "court_finding", "review_status": "source_checked"
+    },
+    {
+      "id": "ki11_chosen_counsel", "case_id": "case_ki11_24", "article": "30",
+      "right": "rights_of_accused", "issue": "counsel_of_choice", "outcome": "no_violation",
+      "page": 16, "anchor": "is not contrary to paragraph 5 of Article 30",
+      "qualification": "Court rejected interim measure separately; no-violation conclusion concerns Article 30(5) and ECHR Article 6(3)(c).",
+      "attribution": "court_finding", "review_status": "source_checked"
+    }
+  ],
+  "unresolved": [
+    {"case_id": "case_ki105_24", "matter": "Article 46 property allegation", "reason": "Court describes it as unsubstantiated; no merits outcome admitted for Article 46."},
+    {"case_id": "case_ki04_24", "matter": "Decision/publication date", "reason": "First-page date is blank; official record check remains pending."}
+  ]
+}
