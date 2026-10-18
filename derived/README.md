@@ -21,6 +21,10 @@ derived/.venv/Scripts/python.exe derived/download_reranker.py
 
 The first run downloads the reranker into ignored `derived/models/` and builds ignored data in `derived/artifacts/`. The frozen pilot manifest verifies each original PDF hash. Stop Chroma and the API before a rebuild. `audit/summary.json` and `audit/candidate_register.csv` are screening records; unresolved candidates require source review before final selection. `adjusted_sources/` holds a separately sourced Italy XML/text candidate because the original Italy PDF is defective; it is not part of the pilot index.
 
+## Final corpus review gate
+
+The durable review file is `review/candidates.json`, separate from regenerated audit CSVs. Read [review/README.md](review/README.md) for the evidence fields and commands. `review_workflow.py status` checks all original source hashes, the Italy replacement text, duplicate treatment, and selection coverage. `review_workflow.py freeze` currently refuses to write a final manifest because 66 candidate decisions remain pending. The existing pilot index stays a development artifact until a reviewed final manifest is frozen and the index/graph are rebuilt from it.
+
 ## Run and inspect
 
 ```powershell

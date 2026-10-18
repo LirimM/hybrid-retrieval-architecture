@@ -1,4 +1,4 @@
-# Plan progress — 17 October 2026
+# Plan progress — 18 October 2026
 
 Bars mark completed implementation gates within the **eight-document development pilot**, not a thesis-completion estimate.
 
@@ -8,7 +8,8 @@ Bars mark completed implementation gates within the **eight-document development
 | Pilot vector and hybrid retrieval | `██████████` 100% | Chroma, exact vectors, BM25, three local processes; rebuilt after extraction repair |
 | Pilot semantic graph | `██████████` 100% | Eight scoped assessments, 40 source-checked assertions, SHACL and offset checks |
 | A–D end-to-end wiring | `██████████` 100% | A abstention, B dense abstention, C sourced answer, D distinct findings observed in smoke tests |
-| Final thesis corpus freeze | `░░░░░░░░░░` 0% | 57 candidate PDFs still need source and legal-content review |
+| Final source-review workflow | `██████████` 100% | Durable candidate decisions, source-hash checks, duplicate rules, guarded manifest freeze |
+| Final thesis corpus freeze | `░░░░░░░░░░` 0% | 66 final selections remain pending; no final manifest exists |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
 ## Completed in this milestone
@@ -21,10 +22,12 @@ Bars mark completed implementation gates within the **eight-document development
 - [x] Installed and pinned the local Qwen3.5 4B generator and Qwen3 0.6B reranker. Exposed `/search`, `/expand`, and A–D `/answer`; logged evidence, model identity, and fingerprints.
 - [x] Rechecked Article 40 after narrowing single-article evidence packing: C used both page 13 and 14 spans and returned the specific limitation grounds with citations to both.
 - [x] Verified chunk offsets/source hashes, sampled approximate Recall@10 against exact vectors, graph SHACL and support links, and local service health.
+- [x] Added `derived/review/candidates.json` for 67 original PDFs and the Italy XML replacement. Two source-defect/duplicate exclusions are recorded; 66 final selections remain pending, including eight development-pilot sources. A freeze attempt correctly refused to write a final manifest. The review validator checks hashes, completeness, scoped findings, and source evidence, and protects an existing frozen manifest from replacement.
+- [x] Generated `derived/review/triage.csv` with 47 judgment operative-section leads and clearly unverified date hints; the review workflow tests cover blocked, valid synthetic, and immutable-freeze cases.
 
 ## Open gates before final experiments
 
-- [ ] Review the 57 unresolved candidates against official records: source URLs, decision/publication dates, translation status, amendment coverage, legal-content diversity, operative findings, and exclusions. Then freeze the **final** corpus.
+- [ ] Review the 66 pending final selections against official records: source URLs, decision/publication dates, translation status, amendment coverage, legal-content diversity, operative findings, and exclusions. This includes the 57 previously unresolved PDFs, eight pilot sources awaiting final selection, and the Italy XML replacement. Then freeze the **final** corpus.
 - [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. The corrected extraction has only automated integrity checks so far.
 - [ ] Develop and freeze questions and gold spans after the final corpus freeze; use development questions to compare chunking, embeddings, candidate depth, and reranker quality. The reranker overranked generic constitutional passages in one Article 40 probe.
 - [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.
