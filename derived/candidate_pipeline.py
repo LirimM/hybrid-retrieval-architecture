@@ -50,9 +50,17 @@ def records() -> list[dict]:
         kind = source["kind"]
         name = "Italy" if rel.endswith("Italy_2020_constitute.xml") else Path(rel).stem
         doc_id = ("case_" if kind == "judgment" else "constitution_") + name.lower().replace("-", "_")
+        case_ids = []
+        if kind == "judgment":
+            cover_id = re.fullmatch(r"KI(\d+)-(\d{2})", Path(rel).stem, re.I)
+            if cover_id is None:
+                raise RuntimeError(f"Judgment filename lacks a primary case ID: {rel}")
+            case_ids = [f"KI{int(cover_id.group(1)):02d}/{cover_id.group(2)}"]
+            if rel.endswith("KI184-23.pdf"):
+                case_ids.append("KI185/23")
         result.append({"id": doc_id, "path": rel, "sha256": source["sha256"],
                        "kind": kind, "origin": source["origin"],
-                       "case_ids": source["screening"].get("case_ids_on_first_two_pages", []) if kind == "judgment" else [],
+                       "case_ids": case_ids,
                        "jurisdiction": "Kosovo" if kind == "judgment" else name,
                        "version": source["sha256"][:12],
                        "selection_status": "user_requested_all_usable_candidate_sources",
@@ -80,6 +88,9 @@ def extract_pages(rec: dict) -> list[str]:
     path = ROOT / rec["path"]
     if rec["kind"] == "judgment":
         pages = [cleaned(page.extract_text() or "") for page in PdfReader(str(path)).pages]
+        cover = re.sub(r"\W", "", pages[0]).upper()
+        if any(re.sub(r"\W", "", case_id).upper() not in cover for case_id in rec["case_ids"]):
+            raise RuntimeError(f"Selected case ID absent from judgment cover: {rec['path']}")
         rec["indexed_pages"] = [1, len(pages)]
         rec["page_kind"] = "pdf_page"
         return pages

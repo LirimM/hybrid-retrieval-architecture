@@ -30,19 +30,19 @@
           "url": "https://www.constituteproject.org/constitution/Italy_2020.xml?lang=en",
           "checked": false,
           "matched_identifiers": false,
-          "record_url": null,
-          "note": ""
+          "record_url": "https://www.constituteproject.org/constitution/Italy_2020?lang=en",
+          "note": "On 2026-10-20, the English Constitute record displayed the matching Italy 1947 (rev. 2020) title and Art 1, Art 3, and Art 139 wording. The XML URL could not be independently byte-matched in this environment; source identity remains unchecked."
         },
         "dates": {
           "decision_date": null,
           "publication_date": null,
           "publication_unknown_reason": "",
           "effective_date": null,
-          "effective_unknown_reason": "",
-          "amendments_through": null,
+          "effective_unknown_reason": "The consolidated Constitute record does not establish one effective date for every provision in this snapshot.",
+          "amendments_through": "2020 Constitute revision snapshot; later amendments are explicitly indicated but not included in this indexed version",
           "revision_label": "Italy 1947 (rev. 2020)",
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Constitute English record https://www.constituteproject.org/constitution/Italy_2020?lang=en, checked 2026-10-20: title 'Italy 1947 (rev. 2020)' and 'Subsequently amended' flag. This verifies the snapshot label only, not current law or individual amendment effective dates."
         },
         "translation": {
           "status": "unknown",
@@ -369,8 +369,7 @@
       "canonical_text_path": null,
       "canonical_text_sha256": null,
       "case_ids": [
-        "KI106/25",
-        "KI55/21"
+        "KI106/25"
       ],
       "duplicate_of": null,
       "replaces": null,

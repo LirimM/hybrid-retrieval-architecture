@@ -1,4 +1,4 @@
-# Plan progress — 19 October 2026
+# Plan progress — 20 October 2026
 
 Bars mark completed implementation gates, not a thesis-completion estimate. The full candidate index is available for development; final corpus review and evaluation remain separate.
 
@@ -12,6 +12,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,450 chunks after extraction repair; Chroma/BM25/exact checks passed |
 | Candidate extraction repair | `██████████` 100% | 4,575 original null glyphs fixed; 95 constitution headings split from article chunks; source PDFs unchanged |
 | Judgment numbering triage | `██████████` 100% | Candidate labels now say `numbered_N`; 461 source-linked resets/skips queued across 46 judgments; visual sample confirms quoted numbered provisions |
+| Full-cohort graph review leads | `██████████` 100% | 267 section leads and 28 in-corpus case mentions with source pages and offsets; all remain unreviewed |
 | Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion decisions recorded; source/legal review incomplete; no final manifest |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
@@ -34,11 +35,14 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Built a separate full candidate collection from cleaned text under `derived/adjusted_sources/candidate_text/`: 6,450 chunks, 768-dimensional Nomic embeddings, persistent Chroma plus in-memory BM25 and exact vectors. Verified 6,450 offsets and sampled approximate Recall@10 mean/min 1.0 on 20 stored-vector probes. Search smoke checks found KI105/24, Kosovo Article 40 across pages, and Italy Art 3. This is technical integrity, not retrieval accuracy on gold questions.
 - [x] Audited the 19 original Constitute PDF body texts: 4,575 null glyphs came from two Lato `/ToUnicode` ligature mappings. Checked both against rendered Albania pages 7 and 8, repaired the mappings in memory, and rebuilt all 66 adjusted texts. Split 95 PART/CHAPTER/TITLE/BOOK headings into separate chunks; automated check found zero headings absorbed by article chunks. The pinned rules, baseline counts, hashes, and reproduction commands are in `derived/extraction_method.md`.
 - [x] Corrected candidate judgment unit labels from `paragraph_N` to `numbered_N` without changing text, offsets, chunk IDs, vectors, or corpus hash. Rendered original KI02/23 pages 14 and 18 to confirm that quoted numbered provisions can appear among Court paragraphs. Added a reproducible, source-hash-checked audit and queue of 461 numbering transitions across 46 judgments. These are review leads, not 461 confirmed errors or legal findings.
+- [x] Corrected KI106/25 candidate and review case identity: the cover names KI106/25, while the first-two-page screening had also captured cited KI55/21. Added cover-ID and freeze-gate checks so cited cases cannot become a judgment's own ID. Rebuilt the 66-document candidate manifest with unchanged corpus hash, collection, and 6,450 vectors.
+- [x] Generated reproducible full-cohort graph review leads: 267 section-heading locations and 28 mentions of included cases across 15 distinct source-target pairs, each with page and offset. No lead was promoted to a citation or semantic edge. Checked the Italy Constitute 2020 snapshot label and three article samples against the displayed English record; the XML byte match, later amendments, and translation status remain open.
 
 ## Open gates before final experiments
 
 - [ ] Complete source/version, translation, extraction-quality, and scoped legal-finding checks for the 66 included texts; document repeated issues rather than excluding them. Then freeze the **final** corpus.
 - [ ] Build and review the semantic graph for the full cohort, then enable system D on the candidate/final profile. The current full candidate API serves vector, BM25, and hybrid retrieval; D remains available only on the eight-document pilot.
+- [ ] Review the 28 in-corpus case mentions against original judgment pages and admit only genuine, attributed citations to the full graph. The section leads help separate allegations, relevant law, merits, and operative text; they do not establish attribution.
 - [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. Use `derived/review/numbering_queue.csv` to prioritize the 461 judgment numbering transitions; the queue does not resolve their attribution.
 - [ ] Develop and freeze questions and gold spans after the final corpus freeze; use development questions to compare chunking, embeddings, candidate depth, and reranker quality. The reranker overranked generic constitutional passages in one Article 40 probe.
 - [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.

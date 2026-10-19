@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import re
 import sqlite3
+from pathlib import Path
 
 import chromadb
 import numpy as np
@@ -33,6 +34,12 @@ for rec in records:
     assert sha((ROOT / rec["canonical_text_path"]).read_bytes()) == rec["canonical_text_sha256"], rec["path"]
     assert rec["chunks"] > 0, rec["path"]
     assert rec["extracted_chars"] > 100, rec["path"]
+    if rec["kind"] == "judgment":
+        match = re.fullmatch(r"KI(\d+)-(\d{2})", Path(rec["path"]).stem, re.I)
+        assert match is not None, rec["path"]
+        primary = f"KI{int(match.group(1)):02d}/{match.group(2)}"
+        expected_ids = {primary, "KI185/23"} if rec["path"].endswith("KI184-23.pdf") else {primary}
+        assert set(rec["case_ids"]) == expected_ids, rec["path"]
     if rec["kind"] == "constitution" and rec["origin"] != "adjusted_source":
         assert rec["path"] in before and before[rec["path"]]["source_sha256"] == rec["sha256"]
         assert before[rec["path"]]["null_glyphs"] > 0

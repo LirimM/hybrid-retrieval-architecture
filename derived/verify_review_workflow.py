@@ -16,6 +16,11 @@ tampered = copy.deepcopy(data)
 tampered["records"][0]["source_sha256"] = "0" * 64
 assert any("source SHA-256 changed" in x for x in issues(tampered))
 
+misidentified = copy.deepcopy(data)
+case = next(r for r in misidentified["records"] if r["path"].endswith("KI106-25.pdf"))
+case["case_ids"].append("KI55/21")
+assert any("judgment case IDs differ from cover identity" in x for x in issues(misidentified))
+
 unlinked = copy.deepcopy(data)
 duplicate = next(r for r in unlinked["records"] if r["path"].endswith("KI185-23.pdf"))
 duplicate["duplicate_of"] = None

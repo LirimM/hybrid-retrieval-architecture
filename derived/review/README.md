@@ -27,6 +27,8 @@ derived/.venv/Scripts/python.exe derived/review_workflow.py freeze
 
 `audit_candidate_spans.py` generates `numbering_audit.json` and `numbering_queue.csv` from the current candidate index. The queue lists every nonconsecutive numbered-line transition with original page and text excerpts; run `--check` to confirm it still matches the source and index hashes. The visual sample in [numbering_example.md](numbering_example.md) shows why candidate `numbered_N` labels are structural leads, not Court attribution. Review these leads against the original pages before recording scoped findings or promoting spans to gold evidence.
 
+`audit_graph_leads.py` generates `section_leads.csv`, `case_mention_leads.csv`, and `graph_leads_summary.json` from source-hash-checked candidate texts and SQLite offsets. The section names are location hints only. Case mentions are limited to judgments included in this corpus, with original page, character offset, and supporting chunk; they are **not** reviewed citation edges. Run `audit_graph_leads.py --check` after any candidate rebuild. The KI106/25 cover identifies only KI106/25; an unrelated KI55/21 mention in first-two-page screening was removed from both the durable review and candidate metadata. The final freeze gate now rejects extra case IDs. See [Italy_2020_snapshot_check.md](Italy_2020_snapshot_check.md) for the partial Italy version check.
+
 ## Completing one candidate
 
 The inclusion decisions are recorded under the user's coverage-first policy. Exclusions cite duplicate identity or the defective Italy PDF. To complete an included candidate's final review:

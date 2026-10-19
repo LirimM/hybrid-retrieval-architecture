@@ -1,0 +1,21 @@
+{
+  "method": "candidate-graph-leads-v1",
+  "warning": "Section headings and case mentions are unreviewed leads, not Court attribution or graph edges.",
+  "corpus_hash": "de4c9b5d302ab04dd65416a62b70bf8a051bb16fa3d53743bdf4013bd7c701c5",
+  "collection": "candidate_nomic_de4c9b5d_46d0",
+  "source_manifest_sha256": "77570de5a8537cb4c5f42181de1a97f6249263f5dad395c34432e0f6c7d38c3a",
+  "judgments": 46,
+  "in_corpus_case_ids": 47,
+  "section_leads": 267,
+  "in_corpus_case_mentions": 28,
+  "distinct_source_target_pairs": 15,
+  "section_counts": {
+    "applicant_allegations": 42,
+    "relevant_law": 45,
+    "admissibility": 45,
+    "merits": 46,
+    "operative_reasons": 43,
+    "operative_decides": 46
+  },
+  "mentions_without_chunk": 0
+}

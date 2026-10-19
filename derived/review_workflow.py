@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import date
 from functools import lru_cache
@@ -222,6 +223,13 @@ def issues(review_data: dict) -> list[str]:
         if dates.get("checked") is not True or not has_text(dates.get("evidence")):
             errors.append(prefix + "dates/version need explicit checked evidence")
         if source["kind"] == "judgment":
+            filename_id = re.fullmatch(r"KI(\d+)-(\d{2})", Path(rel).stem, re.I)
+            if filename_id:
+                primary_id = f"KI{int(filename_id.group(1)):02d}/{filename_id.group(2)}"
+                expected_ids = {primary_id, "KI185/23"} if rel.endswith("KI184-23.pdf") else {primary_id}
+                case_ids = row.get("case_ids") if isinstance(row.get("case_ids"), list) else []
+                if set(case_ids) != expected_ids:
+                    errors.append(prefix + "judgment case IDs differ from cover identity; screening may contain cited cases")
             if not valid_date(dates.get("decision_date")):
                 errors.append(prefix + "judgment decision_date needs verified ISO date")
             if not valid_date(dates.get("publication_date")) and not has_text(dates.get("publication_unknown_reason")):
