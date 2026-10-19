@@ -106,6 +106,16 @@ def main() -> None:
               for row in config["records"]]
     if len({row["path"] for row in checks}) != len(checks):
         raise ValueError("Duplicate official-source path")
+    # A repeat verification should not rewrite the date on an unchanged match.
+    if args.report.is_file():
+        previous = {row["path"]: row for row in
+                    json.loads(args.report.read_text(encoding="utf-8")).get("records", [])}
+        for check in checks:
+            prior = previous.get(check["path"], {})
+            if all(prior.get(field) == check[field] for field in
+                   ("official_pdf_url", "source_sha256", "official_sha256", "method")) and \
+               prior.get("checked_on"):
+                check["checked_on"] = prior["checked_on"]
     if args.apply:
         apply_matches(review, checks)
         save_json(args.review, review)

@@ -44,6 +44,18 @@ assert len(set(graph.subjects(RDF.type, builder.HRA.Assessment))) == 8 + len(man
 assert len(set(graph.subjects(RDF.type, builder.HRA.ReviewedAssertion))) == 40 + 5 * len(manual_rows)
 assert len(set(graph.subjects(RDF.type, builder.HRA.ProvisionalCitationAssertion))) == 25
 assert len(list(graph.triples((None, builder.HRA.cites, None)))) == 13
+for assessment_id, primary_chunk, outcome_chunk in (
+    ("ki11325_adversarial", "af59bab9941b5fdc5709bc45", "4fd26b78b7dc6fc8e64e9dc3"),
+    ("ki12122_access", "b8d0a83a1a127450a3d2eafc", "74587005c00cffca2fa8c978"),
+):
+    assessment = builder.HRA[f"assessment/{assessment_id}"]
+    assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
+        builder.HRA[f"span/{primary_chunk}"], builder.HRA[f"span/{outcome_chunk}"]}
+    outcomes = [assertion for assertion in graph.subjects(builder.HRA.subject, assessment)
+                if (assertion, builder.HRA.predicate, builder.HRA.meritsOutcome) in graph]
+    assert len(outcomes) == 1
+    assert list(graph.objects(outcomes[0], builder.HRA.supportSpan)) == [
+        builder.HRA[f"span/{outcome_chunk}"]]
 
 rows = list(csv.DictReader((folder / "semantic_coverage.csv").open(encoding="utf-8", newline="")))
 assert len(rows) == 46 and len({row["case_id"] for row in rows}) == 46

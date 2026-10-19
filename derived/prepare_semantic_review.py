@@ -10,6 +10,7 @@ import csv
 import json
 
 from candidate_pipeline import ART, HERE, ROOT, sha
+import validate_candidate_semantics as manual_semantics
 
 OUT = ART / "semantic_review_packets"
 SECTIONS = HERE / "review" / "section_leads.csv"
@@ -29,6 +30,8 @@ def generate() -> dict[str, bytes]:
             seed["source_manifest_sha256"] != sha(manifest_path.read_bytes())):
         raise RuntimeError("Semantic seed and candidate manifest disagree")
     seed_ids = {row["case_id"] for row in seed["assessments"]}
+    manual_rows, manual_digest = manual_semantics.load()
+    manual_ids = {row["case_id"] for row in manual_rows}
     outputs = {}
     queue = []
     for rec in sorted(manifest, key=lambda row: row["id"]):
@@ -74,7 +77,8 @@ def generate() -> dict[str, bytes]:
                   "original_pdf": rec["path"], "source_sha256": rec["sha256"],
                   "adjusted_text": rec["canonical_text_path"],
                   "adjusted_text_sha256": rec["canonical_text_sha256"],
-                  "semantic_status": ("pilot_development_seed_only" if rec["id"] in seed_ids
+                  "semantic_status": ("assistant_source_checked_development" if rec["id"] in manual_ids
+                                      else "pilot_development_seed_only" if rec["id"] in seed_ids
                                       else "unreviewed"),
                   "section_leads": sections, "case_mention_leads": mentions}
         outputs[f"{rec['id']}.json"] = (json.dumps(packet, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
@@ -84,10 +88,12 @@ def generate() -> dict[str, bytes]:
                       "operative_leads": sum(x["zone_hint"] in {"operative_reasons", "operative_decides"}
                                              for x in sections),
                       "case_mention_leads": len(mentions), "packet": f"{rec['id']}.json"})
-    if len(outputs) != 46 or sum(row["semantic_status"] == "unreviewed" for row in queue) != 40:
+    remaining = 46 - len(seed_ids | manual_ids)
+    if len(outputs) != 46 or sum(row["semantic_status"] == "unreviewed" for row in queue) != remaining:
         raise RuntimeError("Judgment review coverage changed")
     outputs["queue.json"] = (json.dumps({"scope": "candidate_semantic_review_queue_v1",
-        "corpus_hash": build["corpus_hash"], "judgments": 46, "unreviewed": 40,
+        "corpus_hash": build["corpus_hash"], "judgments": 46, "unreviewed": remaining,
+        "manual_semantic_intake_sha256": manual_digest,
         "rows": queue}, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
     return outputs
 
@@ -103,12 +109,14 @@ def main() -> None:
         for name, payload in outputs.items():
             if (OUT / name).read_bytes() != payload:
                 raise RuntimeError(f"Review packet changed: {name}")
-        print("46 judgment packets match current sources and graph leads")
+        print("46 judgment packets match current sources, graph leads, and semantic intake")
     else:
         OUT.mkdir(parents=True, exist_ok=True)
         for name, payload in outputs.items():
             (OUT / name).write_bytes(payload)
-        print(json.dumps({"judgment_packets": 46, "unreviewed": 40, "output": str(OUT)}, indent=2))
+        print(json.dumps({"judgment_packets": 46,
+                          "unreviewed": json.loads(outputs["queue.json"])["unreviewed"],
+                          "output": str(OUT)}, indent=2))
 
 
 if __name__ == "__main__":

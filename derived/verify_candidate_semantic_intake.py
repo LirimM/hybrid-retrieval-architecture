@@ -13,7 +13,8 @@ import build_candidate_graph as graph_builder
 import validate_candidate_semantics as intake
 
 template = json.loads(intake.INTAKE.read_text(encoding="utf-8"))
-assert intake.validate(template) == []
+durable = intake.validate(template)
+assert len(durable) >= 8
 seed = json.loads(intake.SEED.read_text(encoding="utf-8"))["assessments"][0]
 canonical = (ROOT / "derived" / "adjusted_sources" / "candidate_text" /
              f"{seed['case_id']}.txt").read_text(encoding="utf-8")
@@ -28,18 +29,18 @@ fixture = {"id": "synthetic_location_only", "case_id": seed["case_id"],
            "attribution": "court_finding", "review_status": "source_checked",
            "reviewer": "synthetic_test_only", "reviewed_on": "2026-10-20",
            "review_method": "manual_original_pdf_and_adjusted_span",
-           "evidence_role": "court_assessment"}
+           "evidence_role": "court_assessment", "context_supports": []}
 positive = copy.deepcopy(template)
-positive["assessments"] = [fixture]
+positive["assessments"].append(fixture)
 validated = intake.validate(positive)
-assert len(validated) == 1
+assert len(validated) == len(durable) + 1
 with tempfile.TemporaryDirectory(dir=ART) as temporary:
     with patch.object(graph_builder, "OUT", Path(temporary)), \
          patch.object(intake, "load", return_value=(validated, sha(json.dumps(positive).encode("utf-8")))):
         temporary_index = graph_builder.build_graph()
-        assert temporary_index["manual_semantic_assessments"] == 1
-        assert temporary_index["semantic_assessments"] == 9
-        assert temporary_index["semantic_assertions"] == 45
+        assert temporary_index["manual_semantic_assessments"] == len(durable) + 1
+        assert temporary_index["semantic_assessments"] == 8 + len(durable) + 1
+        assert temporary_index["semantic_assertions"] == 5 * (8 + len(durable) + 1)
 
 for field, altered in (("quote_start", fixture["quote_start"] + 1),
                        ("source_sha256", "0" * 64),
@@ -47,7 +48,7 @@ for field, altered in (("quote_start", fixture["quote_start"] + 1),
                        ("support_chunk_id", "wrong-chunk"),
                        ("outcome", "no_separate_examination")):
     negative = copy.deepcopy(positive)
-    negative["assessments"][0][field] = altered
+    negative["assessments"][-1][field] = altered
     try:
         intake.validate(negative)
     except RuntimeError:
@@ -55,7 +56,17 @@ for field, altered in (("quote_start", fixture["quote_start"] + 1),
     else:
         raise AssertionError(f"Invalid semantic intake was admitted: {field}")
 
-print(json.dumps({"durable_intake_assessments": 0, "synthetic_location_verified": True,
-                  "tamper_cases_rejected": 5,
+bad_context = copy.deepcopy(template)
+target = next(row for row in bad_context["assessments"] if row["id"] == "ki11325_adversarial")
+target["context_supports"][0]["quote_start"] += 1
+try:
+    intake.validate(bad_context)
+except RuntimeError:
+    pass
+else:
+    raise AssertionError("Invalid second evidence span was admitted")
+
+print(json.dumps({"durable_intake_assessments": len(durable), "synthetic_location_verified": True,
+                  "tamper_cases_rejected": 6,
                   "temporary_graph_with_valid_intake": True,
                   "legal_interpretation_automatically_verified": False}, indent=2))

@@ -112,16 +112,22 @@ def build_graph() -> dict:
             issue = HRA[f"issue/{row['issue']}"]
             outcome = HRA[f"outcome/{row['outcome']}"]
             span = HRA[f"span/{support['chunk_id']}"]
+            additional_supports = row.get("additional_supports", [])
+            outcome_support = additional_supports[0] if additional_supports else support
+            outcome_span = HRA[f"span/{outcome_support['chunk_id']}"]
             for subject, klass in ((assessment, HRA.Assessment), (article, HRA.Article),
                                    (right, HRA.Right), (issue, HRA.LegalIssue),
-                                   (outcome, HRA.Outcome), (span, HRA.SourceSpan)):
+                                   (outcome, HRA.Outcome)):
                 graph.add((subject, RDF.type, klass))
-            for predicate, obj in ((HRA.documentId, Literal(row["case_id"])),
-                                   (HRA.page, Literal(row["page"], datatype=XSD.integer)),
-                                   (HRA.startOffset, Literal(support["start"], datatype=XSD.integer)),
-                                   (HRA.endOffset, Literal(support["end"], datatype=XSD.integer))):
-                graph.add((span, predicate, obj))
-            graph.add((assessment, HRA.supportSpan, span))
+            for evidence in [support, *additional_supports]:
+                evidence_span = HRA[f"span/{evidence['chunk_id']}"]
+                graph.add((evidence_span, RDF.type, HRA.SourceSpan))
+                for predicate, obj in ((HRA.documentId, Literal(row["case_id"])),
+                                       (HRA.page, Literal(evidence["page"], datatype=XSD.integer)),
+                                       (HRA.startOffset, Literal(evidence["start"], datatype=XSD.integer)),
+                                       (HRA.endOffset, Literal(evidence["end"], datatype=XSD.integer))):
+                    graph.add((evidence_span, predicate, obj))
+                graph.add((assessment, HRA.supportSpan, evidence_span))
             graph.add((assessment, HRA.qualification, Literal(row["qualification"])))
             graph.add((right, SKOS.prefLabel, Literal(row["right"].replace("_", " "), lang="en")))
             graph.add((issue, SKOS.prefLabel, Literal(row["issue"].replace("_", " "), lang="en")))
@@ -134,14 +140,17 @@ def build_graph() -> dict:
                 assertion = HRA[f"assertion/{row['id']}/{assertions}"]
                 assertions += 1
                 graph.add((assertion, RDF.type, HRA.ReviewedAssertion))
+                relation_support = (outcome_span if predicate in
+                    {HRA.concernsRight, HRA.underArticle, HRA.meritsOutcome} else span)
                 for p, o in ((HRA.subject, subject), (HRA.predicate, predicate),
-                             (HRA.object, obj), (HRA.supportSpan, span),
+                             (HRA.object, obj), (HRA.supportSpan, relation_support),
                              (HRA.attribution, Literal(row["attribution"])),
                              (HRA.reviewStatus, Literal(row["review_status"])),
-                             (PROV.wasDerivedFrom, span)):
+                             (PROV.wasDerivedFrom, relation_support)):
                     graph.add((assertion, p, o))
                 projection.add_edge(str(subject), str(obj), relation=str(predicate).removeprefix(str(HRA)),
-                                    support_chunk=support["chunk_id"],
+                                    support_chunk=outcome_support["chunk_id"] if relation_support == outcome_span
+                                                  else support["chunk_id"],
                                     status=("pilot_source_checked_development_seed" if row["id"] in seed_ids
                                             else "manual_source_checked_development"))
             coverage[row["case_id"]]["semantic_assessments"] += 1

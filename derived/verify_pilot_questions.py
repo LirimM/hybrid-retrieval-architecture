@@ -5,6 +5,7 @@ import json
 import sqlite3
 
 import transfer_pilot_semantics as transfer
+import validate_candidate_semantics as manual_semantics
 from candidate_pipeline import ART, HERE
 
 QUESTIONS = HERE / "benchmark" / "pilot_question_drafts.json"
@@ -21,7 +22,9 @@ def validate(data: dict) -> dict:
     seed_payload = transfer.generate()
     if transfer.OUTPUT.read_bytes() != seed_payload:
         raise RuntimeError("Pilot source anchors changed")
-    assessments = {row["id"]: row for row in json.loads(seed_payload)["assessments"]}
+    manual_rows, _ = manual_semantics.load()
+    assessments = {row["id"]: row for row in
+                   [*json.loads(seed_payload)["assessments"], *manual_rows]}
     questions = data.get("questions")
     if not isinstance(questions, list) or len(questions) > 20:
         raise RuntimeError("Pilot draft count is invalid")
@@ -43,20 +46,21 @@ def validate(data: dict) -> dict:
             refs = [assessments.get(assessment_id) for assessment_id in row["source_assessment_ids"]]
             if any(ref is None or ref["case_id"] != row["case_id"] for ref in refs):
                 raise RuntimeError(f"Pilot question references a different assessment: {qid}")
-            allowed = {ref["candidate_support"]["chunk_id"] for ref in refs}
+            supports = {support["chunk_id"]: support for ref in refs
+                        for support in [ref["candidate_support"], *ref.get("additional_supports", [])]}
+            required = set(supports)
             for evidence_set in row["acceptable_evidence_sets"]:
-                if not evidence_set or not isinstance(evidence_set, list) or not set(evidence_set) <= allowed:
+                if (not evidence_set or not isinstance(evidence_set, list) or
+                        len(evidence_set) != len(set(evidence_set)) or
+                        set(evidence_set) != required):
                     raise RuntimeError(f"Pilot evidence set is unsupported: {qid}")
                 for chunk_id in evidence_set:
                     chunk = db.execute("SELECT doc_id,page,start,end,text FROM chunks WHERE id=?",
                                        (chunk_id,)).fetchone()
-                    ref = next((item for item in refs if item["candidate_support"]["chunk_id"] == chunk_id), None)
-                    if ref is None or chunk is None or chunk[:4] != (
-                        ref["case_id"], ref["page"], ref["candidate_support"]["start"],
-                        ref["candidate_support"]["end"]):
+                    support = supports[chunk_id]
+                    if chunk is None or chunk[:4] != (
+                        row["case_id"], support["page"], support["start"], support["end"]):
                         raise RuntimeError(f"Pilot evidence span differs: {qid}")
-            if not allowed <= set().union(*map(set, row["acceptable_evidence_sets"])):
-                raise RuntimeError(f"Pilot question leaves an assessment without evidence: {qid}")
     finally:
         db.close()
     return {"draft_questions": len(questions), "kosovo": sum(row["track"] == "kosovo" for row in questions),

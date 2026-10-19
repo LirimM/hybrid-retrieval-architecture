@@ -56,6 +56,71 @@
       "source_assessment_ids": ["ki11_chosen_counsel"],
       "acceptable_evidence_sets": [["8eacd9f5fa201e4c536912c1"]],
       "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_005",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki111_25",
+      "question": "Did the Court find a procedural violation of Article 25 in KI111/25 because an independent investigation was lacking?",
+      "answerable": true,
+      "expected_atomic_facts": ["No procedural violation of the right to life was found"],
+      "required_qualifications": ["The Court said the cause of death was known and the investigative obligation did not arise on these facts"],
+      "source_assessment_ids": ["ki11125_procedural_life"],
+      "acceptable_evidence_sets": [["c1735daf65d019df71937587"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_006",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki113_25",
+      "question": "In KI113/25, what information was not sent to the applicants, and which two fair-trial principles did the Court say this affected?",
+      "answerable": true,
+      "expected_atomic_facts": ["The Ministry of Health clarification was not sent to the applicants", "Equality of arms", "Adversarial proceedings"],
+      "required_qualifications": ["The Court recorded one Article 31 violation, not two separate operative outcomes"],
+      "source_assessment_ids": ["ki11325_equality_arms", "ki11325_adversarial"],
+      "acceptable_evidence_sets": [["af59bab9941b5fdc5709bc45", "4fd26b78b7dc6fc8e64e9dc3"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_007",
+      "track": "kosovo",
+      "category": "direct_factual",
+      "case_id": "case_ki115_24",
+      "question": "Which three procedural defects did the Court identify as grounds for the Article 31 violation in KI115/24?",
+      "answerable": true,
+      "expected_atomic_facts": ["Lack of reasoning in the judicial decision", "Violation of access to court", "Absence of a hearing"],
+      "required_qualifications": ["These were grounds for one Article 31 finding"],
+      "source_assessment_ids": ["ki11524_reasoning", "ki11524_access", "ki11524_hearing"],
+      "acceptable_evidence_sets": [["f64d3fafe35b9ffc44b8bc38"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_008",
+      "track": "kosovo",
+      "category": "linked_case_provision",
+      "case_id": "case_ki121_22",
+      "question": "What failure by the regular courts denied access to justice in KI121/22, and under which constitutional article did the Court conclude that the challenged decisions violated the applicants' rights?",
+      "answerable": true,
+      "expected_atomic_facts": ["The appeal and its substantive allegations were not reviewed", "Article 31(1)"],
+      "required_qualifications": ["The Court discussed an effective remedy but grounded this outcome in Article 31(1)"],
+      "source_assessment_ids": ["ki12122_access"],
+      "acceptable_evidence_sets": [["b8d0a83a1a127450a3d2eafc", "74587005c00cffca2fa8c978"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_009",
+      "track": "kosovo",
+      "category": "linked_case_provision",
+      "case_id": "case_ki121_23",
+      "question": "Why did the Court say the Supreme Court could not be regarded as a court established by law in KI121/23, and what Article 31 outcome followed?",
+      "answerable": true,
+      "expected_atomic_facts": ["The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure", "The challenged judgment violated Article 31"],
+      "required_qualifications": ["The Court did not prejudge the underlying compensation claim"],
+      "source_assessment_ids": ["ki12123_established_law"],
+      "acceptable_evidence_sets": [["7adeff4714a197793b23e719"]],
+      "review_status": "draft_source_anchor_checked"
     }
   ]
 }

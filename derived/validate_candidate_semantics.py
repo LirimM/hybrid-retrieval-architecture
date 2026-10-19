@@ -20,7 +20,7 @@ FIELDS = {"id", "case_id", "source_path", "source_sha256", "page",
           "support_chunk_id", "quote_start", "quote_end", "quote",
           "article", "right", "issue", "outcome", "qualification",
           "attribution", "review_status", "reviewer", "reviewed_on",
-          "review_method", "evidence_role"}
+          "review_method", "evidence_role", "context_supports"}
 # This intake feeds meritsOutcome in the development graph. Procedural
 # admissibility and no-separate-examination need distinct relations later.
 OUTCOMES = {"violation", "no_violation"}
@@ -75,9 +75,6 @@ def validate(data: dict) -> list[dict]:
                 date.fromisoformat(row["reviewed_on"])
             except (TypeError, ValueError):
                 raise RuntimeError(f"Semantic review date is invalid: {name}") from None
-            page, start, end = row["page"], row["quote_start"], row["quote_end"]
-            if not all(type(value) is int for value in (page, start, end)) or not 0 <= start < end:
-                raise RuntimeError(f"Semantic quote offsets are invalid: {name}")
             source_path = ROOT / rec["path"]
             text_path = ROOT / rec["canonical_text_path"]
             if rec["id"] not in canonical_cache:
@@ -88,22 +85,41 @@ def validate(data: dict) -> list[dict]:
                 pdf_cache[rec["id"]] = PdfReader(str(source_path))
             canonical = canonical_cache[rec["id"]]
             pdf = pdf_cache[rec["id"]]
-            if (page < 1 or page > len(pdf.pages) or end > len(canonical) or
-                    canonical[start:end] != row["quote"] or
-                    canonical.count("\f", 0, start) + 1 != page or
-                    canonical.count("\f", 0, end - 1) + 1 != page):
-                raise RuntimeError(f"Semantic quote location differs: {name}")
-            chunk = db.execute("SELECT doc_id,page,start,end,text FROM chunks WHERE id=?",
-                               (row["support_chunk_id"],)).fetchone()
-            if (chunk is None or chunk[0] != rec["id"] or chunk[1] != page or
-                    not chunk[2] <= start < end <= chunk[3] or
-                    canonical[chunk[2]:chunk[3]] != chunk[4]):
-                raise RuntimeError(f"Semantic support chunk differs: {name}")
-            original_page = pdf.pages[page - 1].extract_text() or ""
-            if compact(row["quote"]) not in compact(original_page):
-                raise RuntimeError(f"Semantic quote absent from original PDF page: {name}")
-            accepted.append({**row, "candidate_support": {"chunk_id": row["support_chunk_id"],
-                "doc_id": rec["id"], "page": page, "start": chunk[2], "end": chunk[3]}})
+            def check_support(item: dict) -> dict:
+                page, start, end = item["page"], item["quote_start"], item["quote_end"]
+                if (not all(type(value) is int for value in (page, start, end)) or
+                        not 0 <= start < end or page < 1 or page > len(pdf.pages) or
+                        end > len(canonical) or canonical[start:end] != item["quote"] or
+                        canonical.count("\f", 0, start) + 1 != page or
+                        canonical.count("\f", 0, end - 1) + 1 != page):
+                    raise RuntimeError(f"Semantic quote location differs: {name}")
+                chunk = db.execute("SELECT doc_id,page,start,end,text FROM chunks WHERE id=?",
+                                   (item["support_chunk_id"],)).fetchone()
+                if (chunk is None or chunk[0] != rec["id"] or chunk[1] != page or
+                        not chunk[2] <= start < end <= chunk[3] or
+                        canonical[chunk[2]:chunk[3]] != chunk[4]):
+                    raise RuntimeError(f"Semantic support chunk differs: {name}")
+                original_page = pdf.pages[page - 1].extract_text() or ""
+                if compact(item["quote"]) not in compact(original_page):
+                    raise RuntimeError(f"Semantic quote absent from original PDF page: {name}")
+                return {"chunk_id": item["support_chunk_id"], "doc_id": rec["id"],
+                        "page": page, "start": chunk[2], "end": chunk[3]}
+
+            primary = check_support(row)
+            contexts = row["context_supports"]
+            if not isinstance(contexts, list) or len(contexts) > 1:
+                raise RuntimeError(f"Semantic context support count is invalid: {name}")
+            additional = []
+            for item in contexts:
+                if (not isinstance(item, dict) or
+                        set(item) != {"role", "page", "support_chunk_id", "quote_start", "quote_end", "quote"} or
+                        item["role"] != "article_and_outcome"):
+                    raise RuntimeError(f"Semantic context support is invalid: {name}")
+                support = check_support(item)
+                if support["chunk_id"] == primary["chunk_id"]:
+                    raise RuntimeError(f"Semantic context duplicates primary chunk: {name}")
+                additional.append({**support, "role": item["role"]})
+            accepted.append({**row, "candidate_support": primary, "additional_supports": additional})
     finally:
         db.close()
     return accepted

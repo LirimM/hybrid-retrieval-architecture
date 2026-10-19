@@ -1147,13 +1147,18 @@
         "decision": "include",
         "reason": "Coverage-first inclusion of every distinct usable local source, including repetitive issues; source and legal-content review remain separate.",
         "decision_evidence": "User instruction on 19 October 2026: include all usable decision and constitution files, keep originals unchanged, and index adjusted copies under derived/.",
-        "identifiers_checked": false,
+        "identifiers_checked": true,
         "source": {
-          "url": null,
-          "checked": false,
-          "matched_identifiers": false,
+          "url": "https://gjk-ks.org/wp-content/uploads/2024/05/ki_121_22_agj_ang.pdf",
+          "checked": true,
+          "matched_identifiers": true,
           "record_url": null,
-          "note": ""
+          "note": "Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched.",
+          "byte_match": {
+            "method": "downloaded_official_pdf_exact_sha256_and_first_page",
+            "sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+            "checked_on": "2026-10-20"
+          }
         },
         "dates": {
           "decision_date": null,
@@ -1168,8 +1173,8 @@
         },
         "translation": {
           "status": "unofficial",
-          "checked": false,
-          "evidence": ""
+          "checked": true,
+          "evidence": "Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.'"
         },
         "text_quality": {
           "checked": false,
