@@ -28,7 +28,9 @@ The original files in `resources/` are read only.
    marked `U+FFFD` and counted, never inferred from context.
 4. Identify numbered judgment paragraphs, constitution articles or sections,
    and separate PART/CHAPTER/TITLE/BOOK headings with the explicit regular
-   expressions in `candidate_pipeline.py`. Retain
+   expressions in `candidate_pipeline.py`. Candidate judgment labels are
+   deliberately `numbered_*`: the same pattern appears in quoted provisions,
+   so it does not establish Court attribution. Retain
    document, page, structural label, and exact character offsets. Group units
    within a page up to a 512 regex-token target; split oversize units at 600
    regex tokens. These counts are **not model-token counts**.
@@ -65,3 +67,6 @@ Constitute PDFs, all chunk offsets, Chroma count, exact vectors, and sampled
 approximate-neighbor integrity. It does not certify legal meaning, judgment
 attribution, translation, or retrieval accuracy on gold questions. Those need
 separate source-page and legal-content review before the final corpus freeze.
+The judgment numbering triage is generated with `audit_candidate_spans.py` and
+verified with `audit_candidate_spans.py --check`; it reports possible quoted
+blocks by page without asserting legal attribution.

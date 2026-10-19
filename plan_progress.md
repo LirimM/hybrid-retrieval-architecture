@@ -11,6 +11,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Final source-review workflow | `██████████` 100% | Durable candidate decisions, source-hash checks, duplicate rules, guarded manifest freeze |
 | Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,450 chunks after extraction repair; Chroma/BM25/exact checks passed |
 | Candidate extraction repair | `██████████` 100% | 4,575 original null glyphs fixed; 95 constitution headings split from article chunks; source PDFs unchanged |
+| Judgment numbering triage | `██████████` 100% | Candidate labels now say `numbered_N`; 461 source-linked resets/skips queued across 46 judgments; visual sample confirms quoted numbered provisions |
 | Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion decisions recorded; source/legal review incomplete; no final manifest |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
@@ -32,12 +33,13 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Applied the user's coverage-first selection: all 66 distinct usable texts included for the candidate corpus; duplicate KI185/23 and defective Italy PDF excluded, with Italy XML/text replacement included. `resources/` remains unchanged.
 - [x] Built a separate full candidate collection from cleaned text under `derived/adjusted_sources/candidate_text/`: 6,450 chunks, 768-dimensional Nomic embeddings, persistent Chroma plus in-memory BM25 and exact vectors. Verified 6,450 offsets and sampled approximate Recall@10 mean/min 1.0 on 20 stored-vector probes. Search smoke checks found KI105/24, Kosovo Article 40 across pages, and Italy Art 3. This is technical integrity, not retrieval accuracy on gold questions.
 - [x] Audited the 19 original Constitute PDF body texts: 4,575 null glyphs came from two Lato `/ToUnicode` ligature mappings. Checked both against rendered Albania pages 7 and 8, repaired the mappings in memory, and rebuilt all 66 adjusted texts. Split 95 PART/CHAPTER/TITLE/BOOK headings into separate chunks; automated check found zero headings absorbed by article chunks. The pinned rules, baseline counts, hashes, and reproduction commands are in `derived/extraction_method.md`.
+- [x] Corrected candidate judgment unit labels from `paragraph_N` to `numbered_N` without changing text, offsets, chunk IDs, vectors, or corpus hash. Rendered original KI02/23 pages 14 and 18 to confirm that quoted numbered provisions can appear among Court paragraphs. Added a reproducible, source-hash-checked audit and queue of 461 numbering transitions across 46 judgments. These are review leads, not 461 confirmed errors or legal findings.
 
 ## Open gates before final experiments
 
 - [ ] Complete source/version, translation, extraction-quality, and scoped legal-finding checks for the 66 included texts; document repeated issues rather than excluding them. Then freeze the **final** corpus.
 - [ ] Build and review the semantic graph for the full cohort, then enable system D on the candidate/final profile. The current full candidate API serves vector, BM25, and hybrid retrieval; D remains available only on the eight-document pilot.
-- [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. The corrected extraction has only automated integrity checks so far.
+- [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. Use `derived/review/numbering_queue.csv` to prioritize the 461 judgment numbering transitions; the queue does not resolve their attribution.
 - [ ] Develop and freeze questions and gold spans after the final corpus freeze; use development questions to compare chunking, embeddings, candidate depth, and reranker quality. The reranker overranked generic constitutional passages in one Article 40 probe.
 - [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.
 - [ ] Freeze system settings and run the planned A–D retrieval, answer-quality, latency, and ablation evaluation. The smoke tests establish execution, not accuracy.

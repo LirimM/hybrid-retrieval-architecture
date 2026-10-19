@@ -26,6 +26,7 @@ from review_workflow import sources
 ART = HERE / "artifacts" / "candidate"
 CANON = HERE / "adjusted_sources" / "candidate_text"
 EXTRACTION = "candidate-body-ranges-lato-cmap-headings-v5"
+LABEL_POLICY = "numbered-lines-are-unverified-structural-leads-v1"
 SKIP = {"resources/constitutional_court_decisions/KI185-23.pdf",
         "resources/constitutions/Italy.pdf"}
 LAYOUT = json.loads((HERE / "candidate_layout.json").read_text(encoding="utf-8"))["body_pages"]
@@ -109,7 +110,8 @@ def extract_pages(rec: dict) -> list[str]:
 def page_units(text: str, kind: str, jurisdiction: str, current: tuple[str, int]) -> tuple[list[tuple[int, int, str, int]], tuple[str, int]]:
     label, sequence = current
     if kind == "judgment":
-        matches = [(m.start(), "paragraph_" + m.group(1)) for m in JUDGMENT_PARA.finditer(text)]
+        # Numbered quoted provisions resemble court paragraphs; attribution needs review.
+        matches = [(m.start(), "numbered_" + m.group(1)) for m in JUDGMENT_PARA.finditer(text)]
     elif jurisdiction == "Denmark":
         matches = [(m.start(), "section_" + m.group(1)) for m in DENMARK_SECTION.finditer(text)]
     else:
@@ -324,6 +326,7 @@ def build(*, resume: bool = False) -> None:
     np.savez_compressed(ART / "exact_vectors.npz", ids=np.asarray(ids), vectors=np.asarray(vectors, dtype=np.float32))
     info = {"collection": name, "corpus_hash": corpus_hash, "model": "nomic-embed-text:latest",
             "model_digest": digest, "extraction": EXTRACTION, "documents": len(selected),
+            "label_policy": LABEL_POLICY,
             "font_map_rules_sha256": sha(RULE_BYTES),
             "judgments": sum(r["kind"] == "judgment" for r in selected),
             "constitutions": sum(r["kind"] == "constitution" for r in selected),

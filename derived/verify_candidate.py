@@ -8,7 +8,7 @@ import sqlite3
 import chromadb
 import numpy as np
 
-from candidate_pipeline import ART, ROOT, TOKEN, sha
+from candidate_pipeline import ART, LABEL_POLICY, ROOT, TOKEN, sha
 from font_map_repair import RULE_BYTES
 
 STRUCTURAL_HEADING = re.compile(r"(?m)^[ \t]*(?:PART|CHAPTER|TITLE|BOOK)\s+[A-Z0-9]")
@@ -18,6 +18,7 @@ records = json.loads((ART / "source_manifest.json").read_text(encoding="utf-8"))
 baseline = json.loads((ROOT / "derived/review/font_map_baseline.json").read_text(encoding="utf-8"))
 before = {entry["path"]: entry for entry in baseline["sources"]}
 assert len(records) == info["documents"] == 66
+assert info["label_policy"] == LABEL_POLICY
 assert info["font_map_rules_sha256"] == sha(RULE_BYTES)
 assert sum(r["kind"] == "judgment" for r in records) == info["judgments"] == 46
 assert sum(r["kind"] == "constitution" for r in records) == info["constitutions"] == 20
@@ -53,6 +54,8 @@ for chunk_id, doc_id, page, start, end, label, text in db.execute(
     assert canonical[doc_id][start:end] == text, chunk_id
     assert "\x00" not in text and "PDF generated:" not in text, chunk_id
     assert "Topic index" not in text and "Table of contents" not in text, chunk_id
+    if rec["kind"] == "judgment":
+        assert label == "unclassified" or label.startswith("numbered_"), (chunk_id, label)
     if rec["kind"] == "constitution" and label.startswith(("article_", "art_", "section_")):
         assert not STRUCTURAL_HEADING.search(text), (chunk_id, label)
     token_length = len(TOKEN.findall(text))

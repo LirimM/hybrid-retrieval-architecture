@@ -25,6 +25,8 @@ derived/.venv/Scripts/python.exe derived/review_workflow.py freeze
 
 `verify_publications.py` checks the curated Official Gazette URLs, act numbers, publication dates, and local operative decision dates. It also uses the ignored cache. `--apply` records the checked dates and Gazette URL without changing selection or legal findings. Extend its curated list only after the Gazette act has been matched to the correct case and document title.
 
+`audit_candidate_spans.py` generates `numbering_audit.json` and `numbering_queue.csv` from the current candidate index. The queue lists every nonconsecutive numbered-line transition with original page and text excerpts; run `--check` to confirm it still matches the source and index hashes. The visual sample in [numbering_example.md](numbering_example.md) shows why candidate `numbered_N` labels are structural leads, not Court attribution. Review these leads against the original pages before recording scoped findings or promoting spans to gold evidence.
+
 ## Completing one candidate
 
 The inclusion decisions are recorded under the user's coverage-first policy. Exclusions cite duplicate identity or the defective Italy PDF. To complete an included candidate's final review:

@@ -3,6 +3,7 @@
 `resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`. A separate full candidate index contains all 46 distinct judgments and 20 constitution texts; the **final thesis corpus is not frozen**.
 
 The extraction rules, pinned PDF libraries, original-font defect, in-memory ligature repair, provenance checks, and remaining review limits are documented in [extraction_method.md](extraction_method.md).
+Judgment `numbered_N` labels are unverified numbering leads: quoted legislation can use the same numbering as Court paragraphs. Generate or verify the source-linked review queue with `derived/.venv/Scripts/python.exe derived/audit_candidate_spans.py` or `derived/.venv/Scripts/python.exe derived/audit_candidate_spans.py --check`. See [review/numbering_example.md](review/numbering_example.md) before treating any candidate judgment span as a Court finding.
 
 ## Full candidate index
 
