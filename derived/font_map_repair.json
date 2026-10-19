@@ -1,0 +1,24 @@
+{
+  "scope": "Constitute PDFs with Lato Type0 fonts whose ToUnicode CMap maps two ligature CIDs to U+0000",
+  "rules": {
+    "00D8": "00660069",
+    "00D9": "0066006C"
+  },
+  "evidence": [
+    {
+      "source": "resources/constitutions/Albania.pdf",
+      "pdf_page": 7,
+      "cid": "00D8",
+      "rendered_word": "influence",
+      "extracted_before": "in\u0000uence"
+    },
+    {
+      "source": "resources/constitutions/Albania.pdf",
+      "pdf_page": 8,
+      "cid": "00D9",
+      "rendered_word": "flag",
+      "extracted_before": "\u0000ag"
+    }
+  ],
+  "method": "Replace only the two documented null ToUnicode mappings in an in-memory PDF copy before pdfplumber extraction. The archived PDF bytes are never changed. Any other null mapping is an error."
+}

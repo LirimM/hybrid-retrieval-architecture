@@ -11,22 +11,26 @@ import json
 import re
 import sqlite3
 import socket
+import time
+import urllib.error
 from pathlib import Path
 
 import numpy as np
 import pdfplumber
 from pypdf import PdfReader
 
+from font_map_repair import RULE_BYTES, repaired_pdf
 from pipeline import HERE, ROOT, TOKEN, embed, model_digest, sha
 from review_workflow import sources
 
 ART = HERE / "artifacts" / "candidate"
 CANON = HERE / "adjusted_sources" / "candidate_text"
-EXTRACTION = "candidate-body-ranges-structure-v2"
+EXTRACTION = "candidate-body-ranges-lato-cmap-headings-v5"
 SKIP = {"resources/constitutional_court_decisions/KI185-23.pdf",
         "resources/constitutions/Italy.pdf"}
 LAYOUT = json.loads((HERE / "candidate_layout.json").read_text(encoding="utf-8"))["body_pages"]
 HEADING = re.compile(r"(?im)^\s*(Article|Art|Section)\s+(\d+[A-Za-z]*|[IVXLC]+)\b")
+STRUCTURAL_HEADING = re.compile(r"(?m)^[ \t]*(PART|CHAPTER|TITLE|BOOK)\s+[A-Z0-9][A-Za-z0-9.-]*\b")
 JUDGMENT_PARA = re.compile(r"(?m)^\s*(\d{1,3})\.\s+(?=\S)")
 DENMARK_SECTION = JUDGMENT_PARA
 
@@ -82,7 +86,9 @@ def extract_pages(rec: dict) -> list[str]:
     if not body:
         raise RuntimeError(f"No checked body-page layout: {rec['path']}")
     pages = []
-    with pdfplumber.open(path) as pdf:
+    repaired, rec["font_map_patches"] = repaired_pdf(path)
+    rec["font_map_rules_sha256"] = sha(RULE_BYTES)
+    with pdfplumber.open(repaired) as pdf:
         if not 1 <= body[0] <= body[1] <= len(pdf.pages):
             raise RuntimeError(f"Body-page range outside PDF: {rec['path']}")
         for number, page in enumerate(pdf.pages, 1):
@@ -90,6 +96,8 @@ def extract_pages(rec: dict) -> list[str]:
                 page_text = page.crop((180, 0, page.width, page.height)).extract_text() or ""
                 page_text = re.sub(r"(?m)^PDF generated:.*\n?", "", page_text)
                 page_text = re.sub(r"(?m)^Page \d+\s*$", "", page_text)
+                if "\x00" in page_text:
+                    raise RuntimeError(f"Unrepaired null glyph: {rec['path']} page {number}")
                 pages.append(cleaned(page_text).strip())
             else:
                 pages.append("")
@@ -106,6 +114,9 @@ def page_units(text: str, kind: str, jurisdiction: str, current: tuple[str, int]
         matches = [(m.start(), "section_" + m.group(1)) for m in DENMARK_SECTION.finditer(text)]
     else:
         matches = [(m.start(), m.group(1).lower() + "_" + m.group(2).lower()) for m in HEADING.finditer(text)]
+    if kind == "constitution":
+        matches.extend((m.start(), "heading_" + m.group(1).lower())
+                       for m in STRUCTURAL_HEADING.finditer(text))
     starts = sorted({0, len(text), *(pos for pos, _ in matches)})
     by_start = dict(matches)
     units = []
@@ -217,7 +228,57 @@ def prepare() -> tuple[list[dict], list[dict]]:
     return selected, chunks
 
 
-def build() -> None:
+def load_prepared() -> tuple[list[dict], list[dict]]:
+    """Resume only when saved canonical text and chunk IDs match current inputs."""
+    selected = json.loads((ART / "source_manifest.json").read_text(encoding="utf-8"))
+    current = {rec["path"]: rec for rec in records()}
+    if len(selected) != len(current) or {rec["path"] for rec in selected} != set(current):
+        raise RuntimeError("Prepared candidate source set differs from current inventory")
+    canonical = {}
+    for rec in selected:
+        if rec["sha256"] != current[rec["path"]]["sha256"]:
+            raise RuntimeError(f"Prepared source hash differs: {rec['path']}")
+        target = ROOT / rec["canonical_text_path"]
+        if target.parent.resolve() != CANON.resolve() or sha(target.read_bytes()) != rec["canonical_text_sha256"]:
+            raise RuntimeError(f"Prepared canonical text differs: {rec['path']}")
+        if rec["kind"] == "constitution" and rec["origin"] != "adjusted_source":
+            if rec.get("font_map_rules_sha256") != sha(RULE_BYTES):
+                raise RuntimeError(f"Prepared font-map rules differ: {rec['path']}")
+        canonical[rec["id"]] = target.read_text(encoding="utf-8")
+    db = sqlite3.connect(ART / "lookup.sqlite3")
+    try:
+        chunks = []
+        for chunk_id, doc_id, page, start, end, label, content in db.execute(
+                "SELECT id,doc_id,page,start,end,label,text FROM chunks ORDER BY rowid"):
+            if doc_id not in canonical or canonical[doc_id][start:end] != content:
+                raise RuntimeError(f"Prepared chunk offset differs: {chunk_id}")
+            expected = sha(f"{doc_id}:{start}:{end}:{EXTRACTION}".encode())[:24]
+            if chunk_id != expected:
+                raise RuntimeError(f"Prepared extraction version differs: {chunk_id}")
+            chunks.append({"id": chunk_id, "doc_id": doc_id, "page": page,
+                           "start": start, "end": end, "label": label, "text": content})
+    finally:
+        db.close()
+    if len(chunks) != sum(rec["chunks"] for rec in selected):
+        raise RuntimeError("Prepared chunk count differs from manifest")
+    return selected, chunks
+
+
+def embed_with_retry(texts: list[str]) -> np.ndarray:
+    for attempt in range(1, 4):
+        try:
+            return embed(texts)
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionResetError) as error:
+            if attempt == 3:
+                raise
+            print(f"Ollama transport retry {attempt}/2: {error}", flush=True)
+            time.sleep(2 * attempt)
+    raise AssertionError("Unreachable retry state")
+
+
+def build(*, resume: bool = False) -> None:
     import chromadb
 
     for port in (8000, 8001):
@@ -226,7 +287,7 @@ def build() -> None:
             if connection.connect_ex(("127.0.0.1", port)) == 0:
                 raise RuntimeError(f"Stop Chroma and search API before building (port {port} is open)")
     digest = model_digest()
-    selected, chunks = prepare()
+    selected, chunks = load_prepared() if resume else prepare()
     corpus_hash = sha(json.dumps([(r["path"], r["sha256"], r["canonical_text_sha256"]) for r in selected], sort_keys=True).encode())
     name = "candidate_nomic_" + corpus_hash[:8] + "_" + sha(EXTRACTION.encode())[:4]
     client = chromadb.PersistentClient(path=str(ART / "chroma"))
@@ -244,7 +305,7 @@ def build() -> None:
     by_id = {r["id"]: r for r in selected}
     for index in range(0, len(remaining), 24):
         batch = remaining[index:index+24]
-        vectors = embed(["search_document: " + c["text"] for c in batch])
+        vectors = embed_with_retry(["search_document: " + c["text"] for c in batch])
         collection.add(ids=[c["id"] for c in batch], embeddings=vectors.tolist(),
             documents=[c["text"] for c in batch],
             metadatas=[{"doc_id": c["doc_id"], "page": c["page"],
@@ -263,6 +324,7 @@ def build() -> None:
     np.savez_compressed(ART / "exact_vectors.npz", ids=np.asarray(ids), vectors=np.asarray(vectors, dtype=np.float32))
     info = {"collection": name, "corpus_hash": corpus_hash, "model": "nomic-embed-text:latest",
             "model_digest": digest, "extraction": EXTRACTION, "documents": len(selected),
+            "font_map_rules_sha256": sha(RULE_BYTES),
             "judgments": sum(r["kind"] == "judgment" for r in selected),
             "constitutions": sum(r["kind"] == "constitution" for r in selected),
             "chunks": len(chunks), "dimension": len(vectors[0]),
@@ -274,9 +336,10 @@ def build() -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["prepare", "build"])
+    parser.add_argument("--resume", action="store_true", help="Verify and reuse prepared text after an interrupted build")
     args = parser.parse_args()
     if args.command == "prepare":
         selected, chunks = prepare()
         print(json.dumps({"documents": len(selected), "chunks": len(chunks)}))
     else:
-        build()
+        build(resume=args.resume)

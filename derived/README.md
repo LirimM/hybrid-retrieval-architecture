@@ -2,9 +2,11 @@
 
 `resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`. A separate full candidate index contains all 46 distinct judgments and 20 constitution texts; the **final thesis corpus is not frozen**.
 
+The extraction rules, pinned PDF libraries, original-font defect, in-memory ligature repair, provenance checks, and remaining review limits are documented in [extraction_method.md](extraction_method.md).
+
 ## Full candidate index
 
-The user selected all distinct usable local files. `candidate_pipeline.py` verifies each source hash, omits the duplicate KI185/23 PDF and defective Italy PDF, and includes the Italy structured replacement. The 66 cleaned canonical texts are under `adjusted_sources/candidate_text/`; the independent Chroma index, SQLite lookup, exact vectors, and build manifest are under ignored `artifacts/candidate/`. `candidate_layout.json` records constitution body-page ranges, so contents and topic indexes are not embedded. Unknown PDF glyphs are marked `�` and counted in the source manifest, not guessed.
+The user selected all distinct usable local files. `candidate_pipeline.py` verifies each source hash, omits the duplicate KI185/23 PDF and defective Italy PDF, and includes the Italy structured replacement. The 66 cleaned canonical texts are under `adjusted_sources/candidate_text/`; the independent Chroma index, SQLite lookup, exact vectors, and build manifest are under ignored `artifacts/candidate/`. `candidate_layout.json` records constitution body-page ranges, so contents and topic indexes are not embedded. The two verified Constitute font-map defects are repaired in memory before extraction; any other null glyph fails, and other unreadable glyphs are marked `�` and counted.
 
 ```powershell
 .\derived\start-local.ps1 -Stop -Corpus candidate
@@ -16,6 +18,7 @@ Invoke-RestMethod http://127.0.0.1:8001/health
 ```
 
 Ollama must be running for a rebuild. Stop the Chroma/API services before rebuilding; the build resumes an interrupted candidate collection. The candidate API supports dense, BM25, hybrid, and exact retrieval and A–C answers. Graph retrieval and system D return 503 for this profile until a graph tied to the full corpus is built. The existing pilot profile still supports A–D; start it with `-Corpus pilot`. Only one profile uses ports 8000/8001 at a time.
+If embedding is interrupted after text preparation, use `candidate_pipeline.py build --resume`; it checks source hashes, adjusted-text hashes, chunk offsets, and extraction-version IDs before adding missing vectors. Transient Ollama transport failures receive two bounded retries.
 
 ## Setup and build
 

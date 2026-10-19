@@ -2,16 +2,23 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 
 import chromadb
 import numpy as np
 
 from candidate_pipeline import ART, ROOT, TOKEN, sha
+from font_map_repair import RULE_BYTES
+
+STRUCTURAL_HEADING = re.compile(r"(?m)^[ \t]*(?:PART|CHAPTER|TITLE|BOOK)\s+[A-Z0-9]")
 
 info = json.loads((ART / "build.json").read_text(encoding="utf-8"))
 records = json.loads((ART / "source_manifest.json").read_text(encoding="utf-8"))
+baseline = json.loads((ROOT / "derived/review/font_map_baseline.json").read_text(encoding="utf-8"))
+before = {entry["path"]: entry for entry in baseline["sources"]}
 assert len(records) == info["documents"] == 66
+assert info["font_map_rules_sha256"] == sha(RULE_BYTES)
 assert sum(r["kind"] == "judgment" for r in records) == info["judgments"] == 46
 assert sum(r["kind"] == "constitution" for r in records) == info["constitutions"] == 20
 paths = {r["path"] for r in records}
@@ -25,10 +32,19 @@ for rec in records:
     assert sha((ROOT / rec["canonical_text_path"]).read_bytes()) == rec["canonical_text_sha256"], rec["path"]
     assert rec["chunks"] > 0, rec["path"]
     assert rec["extracted_chars"] > 100, rec["path"]
+    if rec["kind"] == "constitution" and rec["origin"] != "adjusted_source":
+        assert rec["path"] in before and before[rec["path"]]["source_sha256"] == rec["sha256"]
+        assert before[rec["path"]]["null_glyphs"] > 0
+        assert rec["font_map_rules_sha256"] == sha(RULE_BYTES)
+        assert sum(rec["font_map_patches"].values()) > 0
+        assert rec["replacement_glyphs"] == 0, rec["path"]
 
 db = sqlite3.connect(ART / "lookup.sqlite3")
 documents = {r["id"]: r for r in records}
 canonical = {r["id"]: (ROOT / r["canonical_text_path"]).read_text(encoding="utf-8") for r in records}
+albania_pages = canonical["constitution_albania"].split("\f")
+assert "influence state policies" in albania_pages[6]
+assert "national flag is red" in albania_pages[7]
 lengths = []
 for chunk_id, doc_id, page, start, end, label, text in db.execute(
     "SELECT id,doc_id,page,start,end,label,text FROM chunks"):
@@ -37,6 +53,8 @@ for chunk_id, doc_id, page, start, end, label, text in db.execute(
     assert canonical[doc_id][start:end] == text, chunk_id
     assert "\x00" not in text and "PDF generated:" not in text, chunk_id
     assert "Topic index" not in text and "Table of contents" not in text, chunk_id
+    if rec["kind"] == "constitution" and label.startswith(("article_", "art_", "section_")):
+        assert not STRUCTURAL_HEADING.search(text), (chunk_id, label)
     token_length = len(TOKEN.findall(text))
     assert 0 < token_length <= 768, (chunk_id, token_length)
     lengths.append(token_length)
@@ -44,6 +62,8 @@ count = len(lengths)
 assert count == info["chunks"] == db.execute("SELECT count(*) FROM chunks").fetchone()[0]
 assert db.execute("SELECT count(*) FROM documents").fetchone()[0] == 66
 assert db.execute("SELECT count(*) FROM units").fetchone()[0] > count
+assert baseline["total_null_glyphs"] == sum(entry["null_glyphs"] for entry in before.values())
+assert baseline["total_other_replacement_glyphs"] == 0
 db.close()
 
 client = chromadb.PersistentClient(path=str(ART / "chroma"))
@@ -67,6 +87,7 @@ print(json.dumps({"documents": len(records), "judgments": info["judgments"],
                   "offsets_verified": count,
                   "median_tokens_per_chunk": int(np.median(lengths)),
                   "sources_with_replacement_glyphs": sum(r["replacement_glyphs"] > 0 for r in records),
+                  "original_constitution_null_glyphs": baseline["total_null_glyphs"],
                   "sample_queries": len(sample),
                   "mean_recall_at_10": round(float(np.mean(recalls)), 4),
                   "min_recall_at_10": min(recalls)}, indent=2))

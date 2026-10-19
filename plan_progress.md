@@ -9,7 +9,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Pilot semantic graph | `██████████` 100% | Eight scoped assessments, 40 source-checked assertions, SHACL and offset checks |
 | A–D end-to-end wiring | `██████████` 100% | A abstention, B dense abstention, C sourced answer, D distinct findings observed in smoke tests |
 | Final source-review workflow | `██████████` 100% | Durable candidate decisions, source-hash checks, duplicate rules, guarded manifest freeze |
-| Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,374 chunks; Chroma/BM25/exact checks passed |
+| Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,450 chunks after extraction repair; Chroma/BM25/exact checks passed |
+| Candidate extraction repair | `██████████` 100% | 4,575 original null glyphs fixed; 95 constitution headings split from article chunks; source PDFs unchanged |
 | Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion decisions recorded; source/legal review incomplete; no final manifest |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
@@ -29,7 +30,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Verified operative decision dates and separate Official Gazette publication dates for four pilot judgments (KI02/23, KI04/24, KI108/22, KI11/24), with repeatable Gazette/operative checks and source URLs.
 - [x] Flagged a source-quality inconsistency in KI105/24: its English cover names the Supreme Court, while its own paragraph 2 and operative clause, and the Albanian court PDF cover, identify the Court of Appeals. This remains a review flag, not a silently corrected source.
 - [x] Applied the user's coverage-first selection: all 66 distinct usable texts included for the candidate corpus; duplicate KI185/23 and defective Italy PDF excluded, with Italy XML/text replacement included. `resources/` remains unchanged.
-- [x] Built a separate full candidate collection from cleaned text under `derived/adjusted_sources/candidate_text/`: 6,374 chunks, 768-dimensional Nomic embeddings, persistent Chroma plus BM25 and exact vectors. Verified 6,374 offsets and sampled approximate Recall@10 mean/min 1.0 on 20 stored-vector probes. Search smoke checks found KI105/24, Kosovo Article 40 across pages, and Italy Art 3. This is technical integrity, not retrieval accuracy on gold questions.
+- [x] Built a separate full candidate collection from cleaned text under `derived/adjusted_sources/candidate_text/`: 6,450 chunks, 768-dimensional Nomic embeddings, persistent Chroma plus in-memory BM25 and exact vectors. Verified 6,450 offsets and sampled approximate Recall@10 mean/min 1.0 on 20 stored-vector probes. Search smoke checks found KI105/24, Kosovo Article 40 across pages, and Italy Art 3. This is technical integrity, not retrieval accuracy on gold questions.
+- [x] Audited the 19 original Constitute PDF body texts: 4,575 null glyphs came from two Lato `/ToUnicode` ligature mappings. Checked both against rendered Albania pages 7 and 8, repaired the mappings in memory, and rebuilt all 66 adjusted texts. Split 95 PART/CHAPTER/TITLE/BOOK headings into separate chunks; automated check found zero headings absorbed by article chunks. The pinned rules, baseline counts, hashes, and reproduction commands are in `derived/extraction_method.md`.
 
 ## Open gates before final experiments
 
