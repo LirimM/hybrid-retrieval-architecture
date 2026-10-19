@@ -7,6 +7,7 @@ Judgment `numbered_N` labels are unverified numbering leads: quoted legislation 
 For full-corpus graph review, run `derived/.venv/Scripts/python.exe derived/audit_graph_leads.py --check`; the generated section and in-corpus case-mention queues are under `review/`. They are leads for source review and are not loaded as semantic or citation edges.
 The 28 in-corpus case mentions have a separate provisional visual attribution pass in `review/case_mention_review.json`. Rebuild and check its isolated RDF/GraphML citation layer with `derived/.venv/Scripts/python.exe derived/build_candidate_citations.py` and `derived/.venv/Scripts/python.exe derived/verify_candidate_citations.py`. This layer is not the final semantic graph and is never loaded by candidate system D.
 Run `derived/.venv/Scripts/python.exe derived/transfer_pilot_semantics.py --check` to verify that the eight previously source-checked pilot assessments still resolve to unique spans in the full candidate index. Their mapping is saved in `review/candidate_semantic_seed.json`; it does not cover the remaining judgments.
+Run `derived/.venv/Scripts/python.exe derived/build_candidate_graph.py` followed by `derived/.venv/Scripts/python.exe derived/verify_candidate_graph.py` to build and check the **development-only** combined graph. It includes 66 source-identified documents, the eight pilot assessments (40 semantic assertions), and the 25 provisional Court citation occurrences. RDF, GraphML, a fingerprinted index, and a 46-judgment semantic coverage CSV are written to ignored `artifacts/candidate/development_graph/`. The coverage ledger explicitly marks 40 judgments as semantically unreviewed. Both semantic and citation SHACL shapes must pass; edited seed findings are rejected. This graph is not loaded into candidate system D.
 
 ## Full candidate index
 
@@ -21,7 +22,7 @@ Invoke-RestMethod http://127.0.0.1:8001/health
 .\derived\start-local.ps1 -Stop -Corpus candidate
 ```
 
-Ollama must be running for a rebuild. Stop the Chroma/API services before rebuilding; the build resumes an interrupted candidate collection. The candidate API supports dense, BM25, hybrid, and exact retrieval and A–C answers. Graph retrieval and system D return 503 for this profile until a graph tied to the full corpus is built. The existing pilot profile still supports A–D; start it with `-Corpus pilot`. Only one profile uses ports 8000/8001 at a time.
+Ollama must be running for a rebuild. Stop the Chroma/API services before rebuilding; the build resumes an interrupted candidate collection. The candidate API supports dense, BM25, hybrid, and exact retrieval and A–C answers. Graph retrieval and system D return 503 for this profile until source review and full-cohort semantic annotations are complete and admitted to a production graph. The existing pilot profile still supports A–D; start it with `-Corpus pilot`. Only one profile uses ports 8000/8001 at a time.
 If embedding is interrupted after text preparation, use `candidate_pipeline.py build --resume`; it checks source hashes, adjusted-text hashes, chunk offsets, and extraction-version IDs before adding missing vectors. Transient Ollama transport failures receive two bounded retries.
 
 ## Setup and build
@@ -46,6 +47,8 @@ The first run downloads the reranker into ignored `derived/models/` and builds i
 ## Final corpus review gate
 
 The durable review file is `review/candidates.json`, separate from regenerated audit CSVs. Read [review/README.md](review/README.md) for the evidence fields and commands. All 66 usable texts now have inclusion decisions. Three pilot judgments have exact matches to court PDFs; four have checked Official Gazette publication dates. `review_workflow.py status` checks original source hashes, the Italy replacement text, duplicate treatment, and review completeness. `review_workflow.py freeze` still refuses to write a final manifest because source/version, text-quality, and legal-content checks are incomplete. The candidate index is usable for development; final benchmark claims require the reviewed manifest.
+
+Pilot questions may be authored during source review. Final-test questions and gold evidence follow the frozen corpus and graph annotation stage. Keep questions and answers outside Chroma and graph-construction inputs; see `plan.md` §4 for the 20/20/80 pilot/development/final split and required source-offset evidence.
 
 ## Run and inspect
 

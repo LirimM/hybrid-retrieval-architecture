@@ -33,6 +33,8 @@ derived/.venv/Scripts/python.exe derived/review_workflow.py freeze
 
 `candidate_semantic_seed.json` relocates the eight already source-checked **pilot** assessments to unique support chunks in the full candidate index. `transfer_pilot_semantics.py --check` rechecks both source hashes, the frozen pilot hashes, original PDF page anchors, and candidate offsets. This is a development seed, not semantic coverage of the 46-judgment cohort.
 
+`build_candidate_graph.py` combines that seed with the provisional citation layer in an isolated development graph. Its generated `artifacts/candidate/development_graph/semantic_coverage.csv` lists each of the 46 judgments, semantic assessment count, citation occurrence counts, and explicit review status. Six judgments carry pilot semantic findings; 40 are marked unreviewed. Use this ledger to plan source checking. The combined RDF and GraphML are fingerprinted and SHACL checked, but remain outside candidate system D and the final graph.
+
 ## Completing one candidate
 
 The inclusion decisions are recorded under the user's coverage-first policy. Exclusions cite duplicate identity or the defective Italy PDF. To complete an included candidate's final review:
