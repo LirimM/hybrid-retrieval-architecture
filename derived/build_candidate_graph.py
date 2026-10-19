@@ -17,6 +17,7 @@ from rdflib.namespace import PROV, SKOS
 
 import build_candidate_citations as citations
 import transfer_pilot_semantics as transfer
+import validate_candidate_semantics as manual_semantics
 from candidate_pipeline import ART, HERE, ROOT, sha
 
 HRA = Namespace("https://example.org/hybrid-retrieval/")
@@ -51,6 +52,8 @@ def build_graph() -> dict:
         raise RuntimeError("Candidate document coverage changed")
     seed_bytes = SEED.read_bytes()
     seed = checked_seed(seed_bytes, build, manifest_hash)
+    manual_rows, manual_sha = manual_semantics.load()
+    seed_ids = {row["id"] for row in seed["assessments"]}
 
     # The citation builder independently checks every mention against the
     # current lead queue, both endpoint files, original PDF page, and chunk.
@@ -86,7 +89,7 @@ def build_graph() -> dict:
     db = sqlite3.connect(ART / "lookup.sqlite3")
     assertions = 0
     try:
-        for row in seed["assessments"]:
+        for row in [*seed["assessments"], *manual_rows]:
             rec = by_id.get(row["case_id"])
             support = row["candidate_support"]
             if (rec is None or rec["kind"] != "judgment" or
@@ -138,7 +141,9 @@ def build_graph() -> dict:
                              (PROV.wasDerivedFrom, span)):
                     graph.add((assertion, p, o))
                 projection.add_edge(str(subject), str(obj), relation=str(predicate).removeprefix(str(HRA)),
-                                    support_chunk=support["chunk_id"], status="pilot_source_checked_development_seed")
+                                    support_chunk=support["chunk_id"],
+                                    status=("pilot_source_checked_development_seed" if row["id"] in seed_ids
+                                            else "manual_source_checked_development"))
             coverage[row["case_id"]]["semantic_assessments"] += 1
     finally:
         db.close()
@@ -151,8 +156,10 @@ def build_graph() -> dict:
         projection.add_edge(str(HRA[f"case/{source}"]), str(HRA[f"case/{target}"]),
                             relation="cites", support_chunk=occurrence["support_chunk_id"],
                             status="assistant_visual_check_provisional")
+    manual_case_ids = {row["case_id"] for row in manual_rows}
     for row in coverage.values():
-        row["semantic_status"] = ("pilot_source_checked_development_seed" if row["semantic_assessments"]
+        row["semantic_status"] = ("manual_source_checked_development" if row["case_id"] in manual_case_ids
+                                  else "pilot_source_checked_development_seed" if row["semantic_assessments"]
                                   else "unreviewed_no_semantic_claim")
         row["citation_status"] = "assistant_visual_check_provisional"
 
@@ -165,18 +172,20 @@ def build_graph() -> dict:
         inference="none", abort_on_first=False)
     if not conforms_citations:
         raise RuntimeError(str(report))
-    if assertions != 40 or len(seed["assessments"]) != 8:
-        raise RuntimeError("Pilot semantic seed counts changed")
+    if assertions != 5 * (8 + len(manual_rows)) or len(seed["assessments"]) != 8:
+        raise RuntimeError("Semantic assertion counts changed")
     graph_hash = sha((VERSION + build["corpus_hash"] + manifest_hash +
-                     sha(seed_bytes) + citation_index["graph_hash"] +
+                     sha(seed_bytes) + manual_sha + citation_index["graph_hash"] +
                      sha(SHAPES.read_bytes())).encode("utf-8"))
     index = {"scope": VERSION, "status": "development_only_candidate_system_d_disabled",
              "corpus_hash": build["corpus_hash"], "collection": build["collection"],
              "graph_hash": graph_hash, "source_manifest_sha256": manifest_hash,
              "semantic_seed_sha256": sha(seed_bytes),
+             "manual_semantic_intake_sha256": manual_sha,
              "citation_graph_hash": citation_index["graph_hash"],
              "judgments": len(judgments), "constitutions": len(manifest) - len(judgments),
-             "semantic_assessments": len(seed["assessments"]),
+             "semantic_assessments": len(seed["assessments"]) + len(manual_rows),
+             "manual_semantic_assessments": len(manual_rows),
              "semantic_assertions": assertions,
              "court_citation_occurrences": citation_index["court_citation_occurrences"],
              "court_citation_pairs": citation_index["court_citation_edges"],

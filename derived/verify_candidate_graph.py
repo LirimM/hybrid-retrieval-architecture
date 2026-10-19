@@ -16,8 +16,12 @@ build = json.loads((ART / "build.json").read_text(encoding="utf-8"))
 citations = json.loads((builder.citations.OUT / "citation_index.json").read_text(encoding="utf-8"))
 manifest_hash = sha((ART / "source_manifest.json").read_bytes())
 seed_bytes = builder.SEED.read_bytes()
+manual_rows, manual_sha = builder.manual_semantics.load()
+seed_rows = json.loads(seed_bytes)["assessments"]
+reviewed_cases = {row["case_id"] for row in [*seed_rows, *manual_rows]}
 expected_hash = sha((builder.VERSION + build["corpus_hash"] + manifest_hash +
-                     sha(seed_bytes) + citations["graph_hash"] +
+                     sha(seed_bytes) + manual_sha +
+                     citations["graph_hash"] +
                      sha(builder.SHAPES.read_bytes())).encode("utf-8"))
 assert index["graph_hash"] == expected_hash
 assert index["corpus_hash"] == build["corpus_hash"]
@@ -25,23 +29,27 @@ assert index["collection"] == build["collection"]
 assert index["citation_graph_hash"] == citations["graph_hash"]
 assert index["status"] == "development_only_candidate_system_d_disabled"
 assert index["shacl_conforms"] is True
+assert index["manual_semantic_assessments"] == len(manual_rows)
 assert (index["judgments"], index["constitutions"], index["semantic_assessments"],
         index["semantic_assertions"], index["court_citation_occurrences"],
-        index["court_citation_pairs"]) == (46, 20, 8, 40, 25, 13)
+        index["court_citation_pairs"]) == (46, 20, 8 + len(manual_rows),
+                                            40 + 5 * len(manual_rows), 25, 13)
+assert index["semantic_reviewed_judgments"] == len(reviewed_cases)
+assert index["semantic_unreviewed_judgments"] == 46 - len(reviewed_cases)
 
 graph = Graph().parse(folder / "development_graph.ttl", format="turtle")
 assert len(set(graph.subjects(RDF.type, builder.HRA.Case))) == 46
 assert len(set(graph.subjects(RDF.type, builder.HRA.ConstitutionText))) == 20
-assert len(set(graph.subjects(RDF.type, builder.HRA.Assessment))) == 8
-assert len(set(graph.subjects(RDF.type, builder.HRA.ReviewedAssertion))) == 40
+assert len(set(graph.subjects(RDF.type, builder.HRA.Assessment))) == 8 + len(manual_rows)
+assert len(set(graph.subjects(RDF.type, builder.HRA.ReviewedAssertion))) == 40 + 5 * len(manual_rows)
 assert len(set(graph.subjects(RDF.type, builder.HRA.ProvisionalCitationAssertion))) == 25
 assert len(list(graph.triples((None, builder.HRA.cites, None)))) == 13
 
 rows = list(csv.DictReader((folder / "semantic_coverage.csv").open(encoding="utf-8", newline="")))
 assert len(rows) == 46 and len({row["case_id"] for row in rows}) == 46
-assert sum(int(row["semantic_assessments"]) for row in rows) == 8
-assert sum(row["semantic_status"] == "pilot_source_checked_development_seed" for row in rows) == 6
-assert sum(row["semantic_status"] == "unreviewed_no_semantic_claim" for row in rows) == 40
+assert sum(int(row["semantic_assessments"]) for row in rows) == 8 + len(manual_rows)
+assert sum(row["semantic_status"] == "unreviewed_no_semantic_claim" for row in rows) == 46 - len(reviewed_cases)
+assert sum(row["semantic_status"] == "manual_source_checked_development" for row in rows) == len({r["case_id"] for r in manual_rows})
 assert sum(int(row["citation_occurrences_out"]) for row in rows) == 25
 assert sum(int(row["citation_occurrences_in"]) for row in rows) == 25
 assert all(row["citation_status"] == "assistant_visual_check_provisional" for row in rows)
@@ -49,7 +57,7 @@ assert all(row["citation_status"] == "assistant_visual_check_provisional" for ro
 projection = nx.read_graphml(folder / "development_projection.graphml")
 assert projection.is_directed()
 assert len([1 for _, _, attrs in projection.edges(data=True) if attrs["relation"] == "cites"]) == 25
-assert len([1 for _, _, attrs in projection.edges(data=True) if attrs["relation"] != "cites"]) == 40
+assert len([1 for _, _, attrs in projection.edges(data=True) if attrs["relation"] != "cites"]) == 40 + 5 * len(manual_rows)
 
 altered = json.loads(seed_bytes)
 altered["assessments"][0]["outcome"] = "no_violation"
@@ -60,7 +68,8 @@ except RuntimeError as error:
 else:
     raise AssertionError("Edited semantic outcome was admitted")
 
-print(json.dumps({"documents": 66, "semantic_assessments": 8,
-                  "reviewed_semantic_assertions": 40, "provisional_citation_occurrences": 25,
-                  "unreviewed_judgments": 40, "shacl_conforms": True,
+print(json.dumps({"documents": 66, "semantic_assessments": 8 + len(manual_rows),
+                  "reviewed_semantic_assertions": 40 + 5 * len(manual_rows),
+                  "provisional_citation_occurrences": 25,
+                  "unreviewed_judgments": 46 - len(reviewed_cases), "shacl_conforms": True,
                   "tampered_seed_rejected": True}, indent=2))

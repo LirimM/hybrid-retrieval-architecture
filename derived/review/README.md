@@ -35,6 +35,8 @@ derived/.venv/Scripts/python.exe derived/review_workflow.py freeze
 
 `build_candidate_graph.py` combines that seed with the provisional citation layer in an isolated development graph. Its generated `artifacts/candidate/development_graph/semantic_coverage.csv` lists each of the 46 judgments, semantic assessment count, citation occurrence counts, and explicit review status. Six judgments carry pilot semantic findings; 40 are marked unreviewed. Use this ledger to plan source checking. The combined RDF and GraphML are fingerprinted and SHACL checked, but remain outside candidate system D and the final graph.
 
+`prepare_semantic_review.py` creates a source-hash-checked packet for every judgment under ignored `artifacts/candidate/semantic_review_packets/`; the 40 unreviewed cases can be handled in deterministic case-ID order. The tracked `candidate_semantic_annotations.json` starts empty. Add manually source-checked findings there only after following [semantic_review_method.md](semantic_review_method.md). `validate_candidate_semantics.py` checks the source and quote location before `build_candidate_graph.py` admits a new development assertion; automated validation cannot certify legal interpretation.
+
 ## Completing one candidate
 
 The inclusion decisions are recorded under the user's coverage-first policy. Exclusions cite duplicate identity or the defective Italy PDF. To complete an included candidate's final review:

@@ -1,0 +1,61 @@
+{
+  "scope": "pilot_question_drafts_v1",
+  "status": "development_drafts_not_frozen_gold",
+  "corpus_hash": "de4c9b5d302ab04dd65416a62b70bf8a051bb16fa3d53743bdf4013bd7c701c5",
+  "collection": "candidate_nomic_de4c9b5d_46d0",
+  "planned_pilot": {"kosovo": 16, "comparative": 4, "unanswerable": 4},
+  "questions": [
+    {
+      "id": "pilot_kosovo_001",
+      "track": "kosovo",
+      "category": "direct_factual",
+      "case_id": "case_ki02_23",
+      "question": "In KI02/23, which article of the Kosovo Constitution did the Court find violated in relation to the de facto confiscation of the applicant's property?",
+      "answerable": true,
+      "expected_atomic_facts": ["Article 46", "The finding concerns de facto confiscation of the applicant's property"],
+      "required_qualifications": ["Do not equate the property finding with the separate Article 31 res judicata finding"],
+      "source_assessment_ids": ["ki02_property"],
+      "acceptable_evidence_sets": [["5ec9ce892d655a74d419f772"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_002",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki04_24",
+      "question": "Which two distinct Article 31 principles did the Court find violated in KI04/24?",
+      "answerable": true,
+      "expected_atomic_facts": ["Trial within a reasonable time", "Legal certainty"],
+      "required_qualifications": ["Report two distinct findings within the same judgment"],
+      "source_assessment_ids": ["ki04_reasonable_time", "ki04_legal_certainty"],
+      "acceptable_evidence_sets": [["3d416dbcb497125553dc36f7"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_003",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki106_25",
+      "question": "In KI106/25, what did the Court hold about the Supreme Court judgment under Article 31(2) of the Kosovo Constitution?",
+      "answerable": true,
+      "expected_atomic_facts": ["The challenged Supreme Court judgment was in compliance with Article 31(2)"],
+      "required_qualifications": ["This is not an Article 31 violation finding"],
+      "source_assessment_ids": ["ki106_review_competence"],
+      "acceptable_evidence_sets": [["5dc0ef8d16a25fa44e10eed5"]],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_004",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki11_24",
+      "question": "Did the Court hold that the challenged decision in KI11/24 was contrary to Article 30(5) of the Kosovo Constitution?",
+      "answerable": true,
+      "expected_atomic_facts": ["No; the challenged decision was not contrary to Article 30(5)"],
+      "required_qualifications": ["The separate interim-measure request was rejected"],
+      "source_assessment_ids": ["ki11_chosen_counsel"],
+      "acceptable_evidence_sets": [["8eacd9f5fa201e4c536912c1"]],
+      "review_status": "draft_source_anchor_checked"
+    }
+  ]
+}
