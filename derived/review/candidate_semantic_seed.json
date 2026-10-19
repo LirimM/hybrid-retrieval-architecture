@@ -1,0 +1,187 @@
+{
+  "scope": "candidate_semantic_development_seed_v1",
+  "status": "pilot_review_relocated_not_final_full_cohort_graph",
+  "corpus_hash": "de4c9b5d302ab04dd65416a62b70bf8a051bb16fa3d53743bdf4013bd7c701c5",
+  "collection": "candidate_nomic_de4c9b5d_46d0",
+  "source_manifest_sha256": "77570de5a8537cb4c5f42181de1a97f6249263f5dad395c34432e0f6c7d38c3a",
+  "pilot_freeze_sha256": "ec9a86bcda5b684caf1baad0120b165d82376c5a2d45933493ce6ad754aa4c7a",
+  "pilot_annotations_sha256": "37f49d15f97d3ef4f3e837022584d39db3a6ce7efcfccb5934d73a1f2d4f896e",
+  "assessments": [
+    {
+      "id": "ki02_property",
+      "case_id": "case_ki02_23",
+      "article": "46",
+      "right": "property",
+      "issue": "de_facto_confiscation",
+      "outcome": "violation",
+      "page": 27,
+      "anchor": "it has found a violation of (i ) Article 46",
+      "qualification": "Finding concerns de facto confiscation of the applicant's property; compensation procedure ordered separately.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI02-23.pdf",
+      "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+      "candidate_support": {
+        "chunk_id": "5ec9ce892d655a74d419f772",
+        "doc_id": "case_ki02_23",
+        "page": 27,
+        "start": 91102,
+        "end": 92666
+      }
+    },
+    {
+      "id": "ki02_res_judicata",
+      "case_id": "case_ki02_23",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "res_judicata",
+      "outcome": "violation",
+      "page": 27,
+      "anchor": "Article 31 [Right to Fair and Impartial Trial]",
+      "qualification": "The Article 31 finding is limited to the res judicata principle identified in paragraph 124.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI02-23.pdf",
+      "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+      "candidate_support": {
+        "chunk_id": "5ec9ce892d655a74d419f772",
+        "doc_id": "case_ki02_23",
+        "page": 27,
+        "start": 91102,
+        "end": 92666
+      }
+    },
+    {
+      "id": "ki04_reasonable_time",
+      "case_id": "case_ki04_24",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "reasonable_time",
+      "outcome": "violation",
+      "page": 36,
+      "anchor": "trial within a reasonable time",
+      "qualification": "Operative finding under Article 31(2) and ECHR Article 6(1).",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI04-24.pdf",
+      "source_sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+      "candidate_support": {
+        "chunk_id": "3d416dbcb497125553dc36f7",
+        "doc_id": "case_ki04_24",
+        "page": 36,
+        "start": 120036,
+        "end": 121941
+      }
+    },
+    {
+      "id": "ki04_legal_certainty",
+      "case_id": "case_ki04_24",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "legal_certainty",
+      "outcome": "violation",
+      "page": 36,
+      "anchor": "violation of the principle of legal certainty",
+      "qualification": "Separate operative Article 31 and ECHR Article 6 finding; Special Chamber ordered to decide merits.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI04-24.pdf",
+      "source_sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+      "candidate_support": {
+        "chunk_id": "3d416dbcb497125553dc36f7",
+        "doc_id": "case_ki04_24",
+        "page": 36,
+        "start": 120036,
+        "end": 121941
+      }
+    },
+    {
+      "id": "ki105_adversarial",
+      "case_id": "case_ki105_24",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "adversarial_proceedings",
+      "outcome": "violation",
+      "page": 13,
+      "anchor": "failure to notify the Applicant of the response to the appeal",
+      "qualification": "Finding is declaratory; paragraph 57 says the challenged judgment should not be repealed. Article 46 allegation is unsubstantiated, not a property finding.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI105-24.pdf",
+      "source_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+      "candidate_support": {
+        "chunk_id": "43fa45e29c2aee90c576dde0",
+        "doc_id": "case_ki105_24",
+        "page": 13,
+        "start": 36144,
+        "end": 38672
+      }
+    },
+    {
+      "id": "ki106_review_competence",
+      "case_id": "case_ki106_25",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "supreme_court_review_competence",
+      "outcome": "no_violation",
+      "page": 21,
+      "anchor": "is in compliance with paragraph 2 of Article 31",
+      "qualification": "Court held the Supreme Court judgment compliant with Article 31(2), read with ECHR Article 6(1).",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI106-25.pdf",
+      "source_sha256": "eb57a38b7bf947a7122b86f5909e433485c0c906be33b85cc724bfd4ba03cb7f",
+      "candidate_support": {
+        "chunk_id": "5dc0ef8d16a25fa44e10eed5",
+        "doc_id": "case_ki106_25",
+        "page": 21,
+        "start": 67417,
+        "end": 68675
+      }
+    },
+    {
+      "id": "ki108_hearing",
+      "case_id": "case_ki108_22",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "right_to_hearing",
+      "outcome": "violation",
+      "page": 28,
+      "anchor": "there has been a violation of Article 31",
+      "qualification": "Paragraph 99 limits the finding to procedural hearing guarantees; merits outcome is not prejudged. Challenged judgment invalidated and remanded.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI108-22.pdf",
+      "source_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+      "candidate_support": {
+        "chunk_id": "9a0773f569f50da660486313",
+        "doc_id": "case_ki108_22",
+        "page": 28,
+        "start": 90250,
+        "end": 91629
+      }
+    },
+    {
+      "id": "ki11_chosen_counsel",
+      "case_id": "case_ki11_24",
+      "article": "30",
+      "right": "rights_of_accused",
+      "issue": "counsel_of_choice",
+      "outcome": "no_violation",
+      "page": 16,
+      "anchor": "is not contrary to paragraph 5 of Article 30",
+      "qualification": "Court rejected interim measure separately; no-violation conclusion concerns Article 30(5) and ECHR Article 6(3)(c).",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "source_path": "resources/constitutional_court_decisions/KI11-24.pdf",
+      "source_sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+      "candidate_support": {
+        "chunk_id": "8eacd9f5fa201e4c536912c1",
+        "doc_id": "case_ki11_24",
+        "page": 16,
+        "start": 45155,
+        "end": 46450
+      }
+    }
+  ]
+}

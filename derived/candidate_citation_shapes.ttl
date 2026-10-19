@@ -1,0 +1,15 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix hra: <https://example.org/hybrid-retrieval/> .
+
+hra:ProvisionalCitationShape a sh:NodeShape ;
+  sh:targetClass hra:ProvisionalCitationAssertion ;
+  sh:property [ sh:path hra:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hra:predicate ; sh:hasValue hra:cites ] ;
+  sh:property [ sh:path hra:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hra:supportSpan ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hra:attribution ; sh:hasValue "court_reasoning" ] ;
+  sh:property [ sh:path hra:reviewStatus ; sh:hasValue "assistant_visual_check_provisional" ] ;
+  sh:property [ sh:path hra:page ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:mentionStartOffset ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:mentionEndOffset ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] .

@@ -5,6 +5,8 @@
 The extraction rules, pinned PDF libraries, original-font defect, in-memory ligature repair, provenance checks, and remaining review limits are documented in [extraction_method.md](extraction_method.md).
 Judgment `numbered_N` labels are unverified numbering leads: quoted legislation can use the same numbering as Court paragraphs. Generate or verify the source-linked review queue with `derived/.venv/Scripts/python.exe derived/audit_candidate_spans.py` or `derived/.venv/Scripts/python.exe derived/audit_candidate_spans.py --check`. See [review/numbering_example.md](review/numbering_example.md) before treating any candidate judgment span as a Court finding.
 For full-corpus graph review, run `derived/.venv/Scripts/python.exe derived/audit_graph_leads.py --check`; the generated section and in-corpus case-mention queues are under `review/`. They are leads for source review and are not loaded as semantic or citation edges.
+The 28 in-corpus case mentions have a separate provisional visual attribution pass in `review/case_mention_review.json`. Rebuild and check its isolated RDF/GraphML citation layer with `derived/.venv/Scripts/python.exe derived/build_candidate_citations.py` and `derived/.venv/Scripts/python.exe derived/verify_candidate_citations.py`. This layer is not the final semantic graph and is never loaded by candidate system D.
+Run `derived/.venv/Scripts/python.exe derived/transfer_pilot_semantics.py --check` to verify that the eight previously source-checked pilot assessments still resolve to unique spans in the full candidate index. Their mapping is saved in `review/candidate_semantic_seed.json`; it does not cover the remaining judgments.
 
 ## Full candidate index
 
