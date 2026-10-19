@@ -3,7 +3,11 @@
   "status": "development_drafts_not_frozen_gold",
   "corpus_hash": "de4c9b5d302ab04dd65416a62b70bf8a051bb16fa3d53743bdf4013bd7c701c5",
   "collection": "candidate_nomic_de4c9b5d_46d0",
-  "planned_pilot": {"kosovo": 16, "comparative": 4, "unanswerable": 4},
+  "planned_pilot": {
+    "kosovo": 16,
+    "comparative": 4,
+    "unanswerable": 4
+  },
   "questions": [
     {
       "id": "pilot_kosovo_001",
@@ -12,10 +16,21 @@
       "case_id": "case_ki02_23",
       "question": "In KI02/23, which article of the Kosovo Constitution did the Court find violated in relation to the de facto confiscation of the applicant's property?",
       "answerable": true,
-      "expected_atomic_facts": ["Article 46", "The finding concerns de facto confiscation of the applicant's property"],
-      "required_qualifications": ["Do not equate the property finding with the separate Article 31 res judicata finding"],
-      "source_assessment_ids": ["ki02_property"],
-      "acceptable_evidence_sets": [["5ec9ce892d655a74d419f772"]],
+      "expected_atomic_facts": [
+        "Article 46",
+        "The finding concerns de facto confiscation of the applicant's property"
+      ],
+      "required_qualifications": [
+        "Do not equate the property finding with the separate Article 31 res judicata finding"
+      ],
+      "source_assessment_ids": [
+        "ki02_property"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "5ec9ce892d655a74d419f772"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -25,10 +40,22 @@
       "case_id": "case_ki04_24",
       "question": "Which two distinct Article 31 principles did the Court find violated in KI04/24?",
       "answerable": true,
-      "expected_atomic_facts": ["Trial within a reasonable time", "Legal certainty"],
-      "required_qualifications": ["Report two distinct findings within the same judgment"],
-      "source_assessment_ids": ["ki04_reasonable_time", "ki04_legal_certainty"],
-      "acceptable_evidence_sets": [["3d416dbcb497125553dc36f7"]],
+      "expected_atomic_facts": [
+        "Trial within a reasonable time",
+        "Legal certainty"
+      ],
+      "required_qualifications": [
+        "Report two distinct findings within the same judgment"
+      ],
+      "source_assessment_ids": [
+        "ki04_reasonable_time",
+        "ki04_legal_certainty"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "3d416dbcb497125553dc36f7"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -38,10 +65,20 @@
       "case_id": "case_ki106_25",
       "question": "In KI106/25, what did the Court hold about the Supreme Court judgment under Article 31(2) of the Kosovo Constitution?",
       "answerable": true,
-      "expected_atomic_facts": ["The challenged Supreme Court judgment was in compliance with Article 31(2)"],
-      "required_qualifications": ["This is not an Article 31 violation finding"],
-      "source_assessment_ids": ["ki106_review_competence"],
-      "acceptable_evidence_sets": [["5dc0ef8d16a25fa44e10eed5"]],
+      "expected_atomic_facts": [
+        "The challenged Supreme Court judgment was in compliance with Article 31(2)"
+      ],
+      "required_qualifications": [
+        "This is not an Article 31 violation finding"
+      ],
+      "source_assessment_ids": [
+        "ki106_review_competence"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "5dc0ef8d16a25fa44e10eed5"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -51,10 +88,20 @@
       "case_id": "case_ki11_24",
       "question": "Did the Court hold that the challenged decision in KI11/24 was contrary to Article 30(5) of the Kosovo Constitution?",
       "answerable": true,
-      "expected_atomic_facts": ["No; the challenged decision was not contrary to Article 30(5)"],
-      "required_qualifications": ["The separate interim-measure request was rejected"],
-      "source_assessment_ids": ["ki11_chosen_counsel"],
-      "acceptable_evidence_sets": [["8eacd9f5fa201e4c536912c1"]],
+      "expected_atomic_facts": [
+        "No; the challenged decision was not contrary to Article 30(5)"
+      ],
+      "required_qualifications": [
+        "The separate interim-measure request was rejected"
+      ],
+      "source_assessment_ids": [
+        "ki11_chosen_counsel"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "8eacd9f5fa201e4c536912c1"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -64,10 +111,20 @@
       "case_id": "case_ki111_25",
       "question": "Did the Court find a procedural violation of Article 25 in KI111/25 because an independent investigation was lacking?",
       "answerable": true,
-      "expected_atomic_facts": ["No procedural violation of the right to life was found"],
-      "required_qualifications": ["The Court said the cause of death was known and the investigative obligation did not arise on these facts"],
-      "source_assessment_ids": ["ki11125_procedural_life"],
-      "acceptable_evidence_sets": [["c1735daf65d019df71937587"]],
+      "expected_atomic_facts": [
+        "No procedural violation of the right to life was found"
+      ],
+      "required_qualifications": [
+        "The Court said the cause of death was known and the investigative obligation did not arise on these facts"
+      ],
+      "source_assessment_ids": [
+        "ki11125_procedural_life"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "c1735daf65d019df71937587"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -77,10 +134,24 @@
       "case_id": "case_ki113_25",
       "question": "In KI113/25, what information was not sent to the applicants, and which two fair-trial principles did the Court say this affected?",
       "answerable": true,
-      "expected_atomic_facts": ["The Ministry of Health clarification was not sent to the applicants", "Equality of arms", "Adversarial proceedings"],
-      "required_qualifications": ["The Court recorded one Article 31 violation, not two separate operative outcomes"],
-      "source_assessment_ids": ["ki11325_equality_arms", "ki11325_adversarial"],
-      "acceptable_evidence_sets": [["af59bab9941b5fdc5709bc45", "4fd26b78b7dc6fc8e64e9dc3"]],
+      "expected_atomic_facts": [
+        "The Ministry of Health clarification was not sent to the applicants",
+        "Equality of arms",
+        "Adversarial proceedings"
+      ],
+      "required_qualifications": [
+        "The Court recorded one Article 31 violation, not two separate operative outcomes"
+      ],
+      "source_assessment_ids": [
+        "ki11325_equality_arms",
+        "ki11325_adversarial"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "af59bab9941b5fdc5709bc45",
+          "4fd26b78b7dc6fc8e64e9dc3"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -90,10 +161,24 @@
       "case_id": "case_ki115_24",
       "question": "Which three procedural defects did the Court identify as grounds for the Article 31 violation in KI115/24?",
       "answerable": true,
-      "expected_atomic_facts": ["Lack of reasoning in the judicial decision", "Violation of access to court", "Absence of a hearing"],
-      "required_qualifications": ["These were grounds for one Article 31 finding"],
-      "source_assessment_ids": ["ki11524_reasoning", "ki11524_access", "ki11524_hearing"],
-      "acceptable_evidence_sets": [["f64d3fafe35b9ffc44b8bc38"]],
+      "expected_atomic_facts": [
+        "Lack of reasoning in the judicial decision",
+        "Violation of access to court",
+        "Absence of a hearing"
+      ],
+      "required_qualifications": [
+        "These were grounds for one Article 31 finding"
+      ],
+      "source_assessment_ids": [
+        "ki11524_reasoning",
+        "ki11524_access",
+        "ki11524_hearing"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "f64d3fafe35b9ffc44b8bc38"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -103,10 +188,22 @@
       "case_id": "case_ki121_22",
       "question": "What failure by the regular courts denied access to justice in KI121/22, and under which constitutional article did the Court conclude that the challenged decisions violated the applicants' rights?",
       "answerable": true,
-      "expected_atomic_facts": ["The appeal and its substantive allegations were not reviewed", "Article 31(1)"],
-      "required_qualifications": ["The Court discussed an effective remedy but grounded this outcome in Article 31(1)"],
-      "source_assessment_ids": ["ki12122_access"],
-      "acceptable_evidence_sets": [["b8d0a83a1a127450a3d2eafc", "74587005c00cffca2fa8c978"]],
+      "expected_atomic_facts": [
+        "The appeal and its substantive allegations were not reviewed",
+        "Article 31(1)"
+      ],
+      "required_qualifications": [
+        "The Court discussed an effective remedy but grounded this outcome in Article 31(1)"
+      ],
+      "source_assessment_ids": [
+        "ki12122_access"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "b8d0a83a1a127450a3d2eafc",
+          "74587005c00cffca2fa8c978"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
     },
     {
@@ -116,11 +213,381 @@
       "case_id": "case_ki121_23",
       "question": "Why did the Court say the Supreme Court could not be regarded as a court established by law in KI121/23, and what Article 31 outcome followed?",
       "answerable": true,
-      "expected_atomic_facts": ["The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure", "The challenged judgment violated Article 31"],
-      "required_qualifications": ["The Court did not prejudge the underlying compensation claim"],
-      "source_assessment_ids": ["ki12123_established_law"],
-      "acceptable_evidence_sets": [["7adeff4714a197793b23e719"]],
+      "expected_atomic_facts": [
+        "The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure",
+        "The challenged judgment violated Article 31"
+      ],
+      "required_qualifications": [
+        "The Court did not prejudge the underlying compensation claim"
+      ],
+      "source_assessment_ids": [
+        "ki12123_established_law"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "7adeff4714a197793b23e719"
+        ]
+      ],
       "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_010",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki02_23",
+      "question": "Which separate fair-trial principle did the Court find violated under Article 31 in KI02/23?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Res judicata",
+        "Article 31 violation"
+      ],
+      "required_qualifications": [
+        "Do not merge this with the separate Article 46 property finding."
+      ],
+      "source_assessment_ids": [
+        "ki02_res_judicata"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "5ec9ce892d655a74d419f772"
+        ]
+      ],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_011",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki105_24",
+      "question": "In KI105/24, what was not notified to the applicant, and what Article 31 fair-trial issue did the Court identify?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "The response to the appeal was not notified to the applicant",
+        "Adversarial proceedings",
+        "Article 31 violation"
+      ],
+      "required_qualifications": [
+        "The finding was declaratory; the challenged judgment was not repealed."
+      ],
+      "source_assessment_ids": [
+        "ki105_adversarial"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "43fa45e29c2aee90c576dde0"
+        ]
+      ],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_kosovo_012",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki108_22",
+      "question": "In KI108/22, which procedural guarantee under Article 31 did the Court find violated, and what did it order for the case?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Right to a hearing",
+        "Article 31 violation",
+        "The challenged judgment was invalidated and the case remanded for retrial"
+      ],
+      "required_qualifications": [
+        "The Court did not prejudge the merits after remand."
+      ],
+      "source_assessment_ids": [
+        "ki108_hearing"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "9a0773f569f50da660486313"
+        ]
+      ],
+      "review_status": "draft_source_anchor_checked"
+    },
+    {
+      "id": "pilot_comparative_001",
+      "track": "comparative",
+      "category": "direct_factual",
+      "case_id": null,
+      "question": "In the indexed Albania 1998 (rev. 2016) snapshot, what does Article 18(1) say about equality before the law?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "All are equal before the law."
+      ],
+      "required_qualifications": [
+        "Use only the indexed 2016-revision snapshot; do not imply current consolidated law."
+      ],
+      "source_assessment_ids": [],
+      "source_doc_ids": [
+        "constitution_albania"
+      ],
+      "source_version_labels": {
+        "Albania": "1998 (rev. 2016) PDF snapshot"
+      },
+      "source_evidence": [
+        {
+          "doc_id": "constitution_albania",
+          "chunk_id": "940f17eb473d6070b79d33a3",
+          "page": 9,
+          "quote": "1. All are equal before the law.",
+          "quote_start": 7554,
+          "quote_end": 7586,
+          "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "940f17eb473d6070b79d33a3"
+        ]
+      ],
+      "review_status": "draft_pdf_page_checked"
+    },
+    {
+      "id": "pilot_comparative_002",
+      "track": "comparative",
+      "category": "linked_case_provision",
+      "case_id": null,
+      "question": "In the indexed Germany 1949 (rev. 2014) snapshot, which three kinds of limits does Article 5(2) place on expression rights?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "General laws",
+        "Protection of young persons",
+        "Personal honour"
+      ],
+      "required_qualifications": [
+        "Use the 2014-revision PDF snapshot, not the current official translation."
+      ],
+      "source_assessment_ids": [],
+      "source_doc_ids": [
+        "constitution_germany"
+      ],
+      "source_version_labels": {
+        "Germany": "1949 (rev. 2014) PDF snapshot"
+      },
+      "source_evidence": [
+        {
+          "doc_id": "constitution_germany",
+          "chunk_id": "a5511632fd807be5e3ecdcae",
+          "page": 8,
+          "quote": "2. These rights shall find their limits in the provisions of general laws, in provisions\nfor the protection of young persons, and in the right to personal honour.",
+          "quote_start": 2739,
+          "quote_end": 2901,
+          "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "a5511632fd807be5e3ecdcae"
+        ]
+      ],
+      "review_status": "draft_pdf_page_checked"
+    },
+    {
+      "id": "pilot_comparative_003",
+      "track": "comparative",
+      "category": "cross_document",
+      "case_id": null,
+      "question": "In the indexed Albania and Germany snapshots, what is each constitution's basic equality-before-law rule, and which one expressly gives the state a duty to promote actual equality of women and men?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Albania: all are equal before the law",
+        "Germany: all persons are equal before the law",
+        "Germany expressly assigns the state the promotion duty"
+      ],
+      "required_qualifications": [
+        "Compare only the indexed 2016 Albania and 2014 Germany snapshots."
+      ],
+      "source_assessment_ids": [],
+      "source_doc_ids": [
+        "constitution_albania",
+        "constitution_germany"
+      ],
+      "source_version_labels": {
+        "Albania": "1998 (rev. 2016) PDF snapshot",
+        "Germany": "1949 (rev. 2014) PDF snapshot"
+      },
+      "source_evidence": [
+        {
+          "doc_id": "constitution_albania",
+          "chunk_id": "940f17eb473d6070b79d33a3",
+          "page": 9,
+          "quote": "1. All are equal before the law.",
+          "quote_start": 7554,
+          "quote_end": 7586,
+          "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df"
+        },
+        {
+          "doc_id": "constitution_germany",
+          "chunk_id": "4a5cfd1a8db39e255f1176fe",
+          "page": 7,
+          "quote": "1. All persons shall be equal before the law.\n2. Men and women shall have equal rights. The state shall promote the actual\nimplementation of equal rights for women and men and take steps to eliminate\ndisadvantages that now exist.",
+          "quote_start": 1547,
+          "quote_end": 1776,
+          "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "940f17eb473d6070b79d33a3",
+          "4a5cfd1a8db39e255f1176fe"
+        ]
+      ],
+      "review_status": "draft_pdf_page_checked"
+    },
+    {
+      "id": "pilot_comparative_004",
+      "track": "comparative",
+      "category": "cross_document",
+      "case_id": null,
+      "question": "How do the indexed Albania Article 22 and Germany Article 5 snapshots each address censorship of expression?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Albania prohibits prior censorship of a means of communication",
+        "Germany states that there shall be no censorship"
+      ],
+      "required_qualifications": [
+        "Compare the wording of the indexed snapshots, without treating it as a current-law comparison."
+      ],
+      "source_assessment_ids": [],
+      "source_doc_ids": [
+        "constitution_albania",
+        "constitution_germany"
+      ],
+      "source_version_labels": {
+        "Albania": "1998 (rev. 2016) PDF snapshot",
+        "Germany": "1949 (rev. 2014) PDF snapshot"
+      },
+      "source_evidence": [
+        {
+          "doc_id": "constitution_albania",
+          "chunk_id": "2ca709bc467b5d822f5a851e",
+          "page": 9,
+          "quote": "3. Prior censorship of a means of communication is prohibited.",
+          "quote_start": 8879,
+          "quote_end": 8941,
+          "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df"
+        },
+        {
+          "doc_id": "constitution_germany",
+          "chunk_id": "a5511632fd807be5e3ecdcae",
+          "page": 8,
+          "quote": "There shall be no censorship.",
+          "quote_start": 2709,
+          "quote_end": 2738,
+          "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "2ca709bc467b5d822f5a851e",
+          "a5511632fd807be5e3ecdcae"
+        ]
+      ],
+      "review_status": "draft_pdf_page_checked"
+    },
+    {
+      "id": "pilot_kosovo_013",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki108_22",
+      "question": "After the retrial ordered in KI108/22, what final merits judgment did the SCSC Appellate Panel issue?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+      ],
+      "source_assessment_ids": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "reason": "The cited operative text orders retrial but does not state the later merits result.",
+        "source_anchor_chunks": [
+          "9a0773f569f50da660486313"
+        ],
+        "search_queries": [
+          "KI108/22 SCSC Appellate Panel retrial final merits",
+          "AC-I-19-0213 after remand"
+        ]
+      }
+    },
+    {
+      "id": "pilot_kosovo_014",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki121_23",
+      "question": "After the KI121/23 judgment, what amount of compensation was finally awarded on retrial?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+      ],
+      "source_assessment_ids": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "reason": "The checked judgment says the lower court should reassess after remand and does not prejudge compensation.",
+        "source_anchor_chunks": [
+          "7adeff4714a197793b23e719"
+        ],
+        "search_queries": [
+          "KI121/23 compensation after retrial final award",
+          "Rev. no. 232/2022 subsequent compensation"
+        ]
+      }
+    },
+    {
+      "id": "pilot_kosovo_015",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki115_24",
+      "question": "Following the reconsideration called for in KI115/24, what final amount of unpaid-salary compensation was awarded?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+      ],
+      "source_assessment_ids": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "reason": "The checked passage calls for a further assessment of entitlement, not a final amount.",
+        "source_anchor_chunks": [
+          "f64d3fafe35b9ffc44b8bc38"
+        ],
+        "search_queries": [
+          "KI115/24 unpaid salaries compensation after reconsideration",
+          "KI115/24 final award 1991 1999"
+        ]
+      }
+    },
+    {
+      "id": "pilot_kosovo_016",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "case_id": "case_ki04_24",
+      "question": "What did the Special Chamber finally decide on the merits after the order in KI04/24?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+      ],
+      "source_assessment_ids": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "reason": "The operative clause orders a future merits decision; the later result requires corpus-wide adjudication.",
+        "source_anchor_chunks": [
+          "3d416dbcb497125553dc36f7"
+        ],
+        "search_queries": [
+          "KI04/24 Special Chamber merits decision after order",
+          "KI04/24 1 June 2026 merits outcome"
+        ]
+      }
     }
   ]
 }

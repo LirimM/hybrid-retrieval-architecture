@@ -2,16 +2,20 @@
 from __future__ import annotations
 
 import json
+import argparse
+import re
 import sqlite3
+from hashlib import sha256
 
 import transfer_pilot_semantics as transfer
 import validate_candidate_semantics as manual_semantics
-from candidate_pipeline import ART, HERE
+from candidate_pipeline import ART, HERE, extract_pages
+from pipeline import ROOT
 
 QUESTIONS = HERE / "benchmark" / "pilot_question_drafts.json"
 
 
-def validate(data: dict) -> dict:
+def validate(data: dict, check_original_pdfs: bool = False) -> dict:
     build = json.loads((ART / "build.json").read_text(encoding="utf-8"))
     if (data.get("scope") != "pilot_question_drafts_v1" or
             data.get("status") != "development_drafts_not_frozen_gold" or
@@ -25,6 +29,9 @@ def validate(data: dict) -> dict:
     manual_rows, _ = manual_semantics.load()
     assessments = {row["id"]: row for row in
                    [*json.loads(seed_payload)["assessments"], *manual_rows]}
+    documents = {row["id"]: row for row in json.loads(
+        (ART / "source_manifest.json").read_text(encoding="utf-8"))}
+    original_pages = {}
     questions = data.get("questions")
     if not isinstance(questions, list) or len(questions) > 20:
         raise RuntimeError("Pilot draft count is invalid")
@@ -34,15 +41,78 @@ def validate(data: dict) -> dict:
         for row in questions:
             qid = row.get("id")
             if (not isinstance(qid, str) or qid in ids or
-                    row.get("track") != "kosovo" or row.get("answerable") is not True or
+                    row.get("track") not in {"kosovo", "comparative"} or
                     row.get("category") not in {"direct_factual", "linked_case_provision",
-                                                "cross_case", "attribution_and_outcome"} or
-                    row.get("review_status") != "draft_source_anchor_checked" or
+                                                "cross_case", "cross_document", "attribution_and_outcome"} or
                     not isinstance(row.get("question"), str) or not row["question"].endswith("?") or
-                    not row.get("expected_atomic_facts") or not row.get("required_qualifications") or
-                    not row.get("source_assessment_ids") or not row.get("acceptable_evidence_sets")):
+                    not isinstance(row.get("required_qualifications"), list) or
+                    not row["required_qualifications"]):
                 raise RuntimeError(f"Pilot question metadata incomplete: {qid}")
             ids.add(qid)
+            if row.get("answerable") is False:
+                review = row.get("unanswerability_review", {})
+                if (row["track"] != "kosovo" or
+                        row.get("review_status") != "draft_unanswerability_unconfirmed" or
+                        row.get("expected_atomic_facts") != [] or
+                        row.get("source_assessment_ids") != [] or
+                        row.get("acceptable_evidence_sets") != [] or
+                        review.get("status") != "pending_full_corpus_adjudication" or
+                        not review.get("search_queries") or
+                        not review.get("source_anchor_chunks") or
+                        not review.get("reason")):
+                    raise RuntimeError(f"Unanswerable draft is prematurely certified: {qid}")
+                if row.get("case_id") not in documents or documents[row["case_id"]]["kind"] != "judgment":
+                    raise RuntimeError(f"Unanswerable draft case is absent: {qid}")
+                for chunk_id in review["source_anchor_chunks"]:
+                    found = db.execute("SELECT doc_id FROM chunks WHERE id=?", (chunk_id,)).fetchone()
+                    if found is None or found[0] != row["case_id"]:
+                        raise RuntimeError(f"Unanswerable source anchor differs: {qid}")
+                continue
+            if (row.get("answerable") is not True or not row.get("expected_atomic_facts") or
+                    not row.get("acceptable_evidence_sets")):
+                raise RuntimeError(f"Answerable draft metadata incomplete: {qid}")
+            if row["track"] == "comparative":
+                if (row.get("review_status") != "draft_pdf_page_checked" or
+                        row.get("case_id") is not None or row.get("source_assessment_ids") != [] or
+                        not row.get("source_evidence") or not row.get("source_doc_ids")):
+                    raise RuntimeError(f"Comparative source metadata incomplete: {qid}")
+                evidence_ids = set()
+                evidence_docs = set()
+                for support in row["source_evidence"]:
+                    doc = documents.get(support.get("doc_id"))
+                    if doc is None or doc["kind"] != "constitution":
+                        raise RuntimeError(f"Comparative source is not a constitution: {qid}")
+                    if sha256((ROOT / doc["path"]).read_bytes()).hexdigest() != support.get("source_sha256") or support["source_sha256"] != doc["sha256"]:
+                        raise RuntimeError(f"Comparative source hash differs: {qid}")
+                    canonical = (ROOT / doc["canonical_text_path"]).read_text(encoding="utf-8")
+                    if sha256((ROOT / doc["canonical_text_path"]).read_bytes()).hexdigest() != doc["canonical_text_sha256"]:
+                        raise RuntimeError(f"Comparative adjusted text hash differs: {qid}")
+                    quote = support.get("quote")
+                    start, end = support.get("quote_start"), support.get("quote_end")
+                    chunk = db.execute("SELECT doc_id,page,start,end,text FROM chunks WHERE id=?",
+                                       (support.get("chunk_id"),)).fetchone()
+                    if (not isinstance(quote, str) or not quote or not isinstance(start, int) or
+                            not isinstance(end, int) or canonical[start:end] != quote or
+                            chunk is None or chunk[0] != doc["id"] or chunk[1] != support.get("page") or
+                            not chunk[2] <= start < end <= chunk[3] or quote not in chunk[4]):
+                        raise RuntimeError(f"Comparative source span differs: {qid}")
+                    if check_original_pdfs:
+                        if doc["id"] not in original_pages:
+                            original_pages[doc["id"]] = extract_pages(doc.copy())
+                        page_text = original_pages[doc["id"]][support["page"] - 1]
+                        compact = lambda value: re.sub(r"\s+", " ", value).strip()
+                        if compact(quote) not in compact(page_text):
+                            raise RuntimeError(f"Comparative original PDF page differs: {qid}")
+                    evidence_ids.add(support["chunk_id"])
+                    evidence_docs.add(doc["id"])
+                if set(row["source_doc_ids"]) != evidence_docs:
+                    raise RuntimeError(f"Comparative document scope differs: {qid}")
+                if any(not evidence_set or set(evidence_set) != evidence_ids or
+                       len(evidence_set) != len(set(evidence_set)) for evidence_set in row["acceptable_evidence_sets"]):
+                    raise RuntimeError(f"Comparative evidence set is incomplete: {qid}")
+                continue
+            if row.get("review_status") != "draft_source_anchor_checked" or not row.get("source_assessment_ids"):
+                raise RuntimeError(f"Kosovo source metadata incomplete: {qid}")
             refs = [assessments.get(assessment_id) for assessment_id in row["source_assessment_ids"]]
             if any(ref is None or ref["case_id"] != row["case_id"] for ref in refs):
                 raise RuntimeError(f"Pilot question references a different assessment: {qid}")
@@ -63,9 +133,22 @@ def validate(data: dict) -> dict:
                         raise RuntimeError(f"Pilot evidence span differs: {qid}")
     finally:
         db.close()
-    return {"draft_questions": len(questions), "kosovo": sum(row["track"] == "kosovo" for row in questions),
-            "comparative": 0, "unanswerable": 0, "frozen_gold": False}
+    counts = {"draft_questions": len(questions),
+              "kosovo": sum(row["track"] == "kosovo" for row in questions),
+              "comparative": sum(row["track"] == "comparative" for row in questions),
+              "unanswerable_unconfirmed": sum(row["answerable"] is False for row in questions),
+              "frozen_gold": False}
+    if (counts["kosovo"] > 16 or counts["comparative"] > 4 or
+            counts["unanswerable_unconfirmed"] > 4 or
+            (len(questions) == 20 and (counts["kosovo"], counts["comparative"],
+                                       counts["unanswerable_unconfirmed"]) != (16, 4, 4))):
+        raise RuntimeError("Pilot draft quotas differ from the plan")
+    return counts
 
 
 if __name__ == "__main__":
-    print(json.dumps(validate(json.loads(QUESTIONS.read_text(encoding="utf-8"))), indent=2))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check-original-pdfs", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(validate(json.loads(QUESTIONS.read_text(encoding="utf-8")),
+                              check_original_pdfs=args.check_original_pdfs), indent=2))

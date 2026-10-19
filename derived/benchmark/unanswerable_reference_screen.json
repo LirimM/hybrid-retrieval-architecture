@@ -1,0 +1,131 @@
+{
+  "scope": "pilot_unanswerable_case_reference_screen_v1",
+  "status": "reference_screen_only_not_unanswerability_certification",
+  "corpus_hash": "de4c9b5d302ab04dd65416a62b70bf8a051bb16fa3d53743bdf4013bd7c701c5",
+  "chunks_scanned": 6450,
+  "questions": [
+    {
+      "question_id": "pilot_kosovo_013",
+      "case_id": "case_ki108_22",
+      "reference_hits": [
+        {
+          "doc_id": "case_ki108_22",
+          "page": 1,
+          "chunk_id": "a52f9f36f2c853605e224775"
+        },
+        {
+          "doc_id": "case_ki108_22",
+          "page": 2,
+          "chunk_id": "b92eee6af742f8da3768c5ce"
+        }
+      ],
+      "other_document_hits": [],
+      "adjudication": "pending_full_corpus_human_review"
+    },
+    {
+      "question_id": "pilot_kosovo_014",
+      "case_id": "case_ki121_23",
+      "reference_hits": [
+        {
+          "doc_id": "case_ki106_25",
+          "page": 17,
+          "chunk_id": "ee4c8246b178580fabd1c08f"
+        },
+        {
+          "doc_id": "case_ki121_23",
+          "page": 1,
+          "chunk_id": "9b75d1c5cb9778d696234080"
+        },
+        {
+          "doc_id": "case_ki121_23",
+          "page": 2,
+          "chunk_id": "f9990aebfbf0ff28d6b7a5e7"
+        },
+        {
+          "doc_id": "case_ki121_23",
+          "page": 3,
+          "chunk_id": "986fbca61c536001bf25e8dc"
+        },
+        {
+          "doc_id": "case_ki121_23",
+          "page": 21,
+          "chunk_id": "219ac80aac488e2c3fcd0cfa"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "page": 12,
+          "chunk_id": "c2e5e3fa8fe48a2e6d57543c"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "page": 13,
+          "chunk_id": "1bf3136efaafac9d3a45d557"
+        }
+      ],
+      "other_document_hits": [
+        {
+          "doc_id": "case_ki106_25",
+          "page": 17,
+          "chunk_id": "ee4c8246b178580fabd1c08f"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "page": 12,
+          "chunk_id": "c2e5e3fa8fe48a2e6d57543c"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "page": 13,
+          "chunk_id": "1bf3136efaafac9d3a45d557"
+        }
+      ],
+      "adjudication": "pending_full_corpus_human_review"
+    },
+    {
+      "question_id": "pilot_kosovo_015",
+      "case_id": "case_ki115_24",
+      "reference_hits": [
+        {
+          "doc_id": "case_ki115_24",
+          "page": 1,
+          "chunk_id": "f3557e1cb5095d8cb873fd56"
+        },
+        {
+          "doc_id": "case_ki115_24",
+          "page": 2,
+          "chunk_id": "14c6b087aab29a52394f01f5"
+        },
+        {
+          "doc_id": "case_ki115_24",
+          "page": 3,
+          "chunk_id": "1d5c830cc58c825f35e4fb9d"
+        }
+      ],
+      "other_document_hits": [],
+      "adjudication": "pending_full_corpus_human_review"
+    },
+    {
+      "question_id": "pilot_kosovo_016",
+      "case_id": "case_ki04_24",
+      "reference_hits": [
+        {
+          "doc_id": "case_ki04_24",
+          "page": 1,
+          "chunk_id": "c7dec7b01b0c141ec8e4ed09"
+        },
+        {
+          "doc_id": "case_ki04_24",
+          "page": 2,
+          "chunk_id": "832a6cb8632f003157c86051"
+        },
+        {
+          "doc_id": "case_ki04_24",
+          "page": 3,
+          "chunk_id": "c9e8ce8f63635256d8bd2624"
+        }
+      ],
+      "other_document_hits": [],
+      "adjudication": "pending_full_corpus_human_review"
+    }
+  ]
+}
