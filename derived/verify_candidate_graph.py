@@ -48,6 +48,7 @@ for assessment_id, primary_chunk, outcome_chunk in (
     ("ki11325_adversarial", "af59bab9941b5fdc5709bc45", "4fd26b78b7dc6fc8e64e9dc3"),
     ("ki12122_access", "b8d0a83a1a127450a3d2eafc", "74587005c00cffca2fa8c978"),
     ("ki24123_access", "a29d91508cb2105d1050a2d2", "d520f74ec4f8587dae6d13fd"),
+    ("ki20225_hearing", "0abb404800d5fc07ba823ad7", "87b018ab5a89c5231f852301"),
 ):
     assessment = builder.HRA[f"assessment/{assessment_id}"]
     assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
@@ -65,6 +66,14 @@ for assessment_id, article in (("ki18025_detention_review", "29"),
         builder.HRA[f"article/Kosovo/{article}"]]
     assert list(graph.objects(assessment, builder.HRA.supportSpan)) == [
         builder.HRA["span/429769bbf81456c3f4c4a8be"]]
+
+for assessment_id, article in (("ki13624_language_article5", "5"),
+                               ("ki13624_language_article31", "31")):
+    assessment = builder.HRA[f"assessment/{assessment_id}"]
+    assert list(graph.objects(assessment, builder.HRA.underArticle)) == [
+        builder.HRA[f"article/Kosovo/{article}"]]
+    assert list(graph.objects(assessment, builder.HRA.supportSpan)) == [
+        builder.HRA["span/8edc64ec81e8e3e22b84d31c"]]
 
 rows = list(csv.DictReader((folder / "semantic_coverage.csv").open(encoding="utf-8", newline="")))
 assert len(rows) == 46 and len({row["case_id"] for row in rows}) == 46
