@@ -65,6 +65,16 @@ for assessment_id, primary_chunk, outcome_chunk in (
     ("ki23724_legal_remedies", "5a26ac4f0f47864600381023", "7f4817af99ab4a73323ae11c"),
     ("ki23724_judicial_protection", "5a26ac4f0f47864600381023", "7f4817af99ab4a73323ae11c"),
     ("ki7324_reasonable_time", "49a6777dc9f7b6f436f85e49", "d2ed664cb0e9baa29bb33f53"),
+    ("ki11321_sms_privacy", "7bdbb0f87f24ba8690f74682", "1baea68c4a2134c97479daef"),
+    ("ki11321_sms_fair_trial", "6787fb379fd3b424faffbe32", "c85833a5c01025cf54028dfd"),
+    ("ki15620_lawful_court", "2becdac2e2323b8ff9718f55", "9c29c2c391215521351634b3"),
+    ("ki15620_legal_certainty", "3a74398eeac11e040cefc5d4", "9c29c2c391215521351634b3"),
+    ("ki15620_expert_equality", "3a74398eeac11e040cefc5d4", "9c29c2c391215521351634b3"),
+    ("ki15920_trademark_property", "f6ba3fb548090d5d88efa528", "6cc86ba051152da2de4a789b"),
+    ("ki18521_license_property", "89cc578426c11e74d3abb893", "761335591486c46313f28408"),
+    ("ki18521_reasoned_decision", "d8b9d9a923722ec54e1d144d", "761335591486c46313f28408"),
+    ("ki27823_final_decision_enforcement", "cadb2c5583d85ee357a8a324", "69619c84039e8fb8e42097f2"),
+    ("ki27823_property_possession", "18f8dc63d1e228020a2713c4", "69619c84039e8fb8e42097f2"),
 ):
     assessment = builder.HRA[f"assessment/{assessment_id}"]
     assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
@@ -84,6 +94,21 @@ for assessment_id, expected_outcome in (("ki15925_lawful_court", "no_violation")
     assessment = builder.HRA[f"assessment/{assessment_id}"]
     assert list(graph.objects(assessment, builder.HRA.underArticle)) == [
         builder.HRA["article/Kosovo/31"]]
+    assert list(graph.objects(assessment, builder.HRA.meritsOutcome)) == [
+        builder.HRA[f"outcome/{expected_outcome}"]]
+
+for assessment_id, article, expected_outcome in (
+    ("ki11321_sms_privacy", "36", "violation"),
+    ("ki11321_sms_fair_trial", "31", "no_violation"),
+    ("ki15920_trademark_property", "46", "no_violation"),
+    ("ki15920_judicial_protection", "54", "no_violation"),
+    ("ki27823_final_decision_enforcement", "31", "violation"),
+    ("ki27823_property_possession", "46", "violation"),
+    ("ki27823_equality", "24", "no_violation"),
+):
+    assessment = builder.HRA[f"assessment/{assessment_id}"]
+    assert list(graph.objects(assessment, builder.HRA.underArticle)) == [
+        builder.HRA[f"article/Kosovo/{article}"]]
     assert list(graph.objects(assessment, builder.HRA.meritsOutcome)) == [
         builder.HRA[f"outcome/{expected_outcome}"]]
 
