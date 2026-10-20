@@ -58,6 +58,13 @@ for assessment_id, primary_chunk, outcome_chunk in (
     ("ki4122_hearing", "0da58ab814a861b005fe47ed", "ee81ea5e7b1f4f7de250ebea"),
     ("ki19022_case_law_consistency", "62c3d6056f6cf2b74797fa8a", "6180ea3886aff1c7722e7d58"),
     ("ki26624_arbitration_res_judicata", "fe35d22ee311a83221dd52ce", "efd15c91e16b6a6733833b2d"),
+    ("ki21423_property_restriction", "c8410c9227f407d8cce833ab", "ea78f61e47bd80a3f8960da2"),
+    ("ki17223_revision_access", "3d703b1fbe5abbea1963066b", "8d9742086c21aa2d69c4bff2"),
+    ("ki15925_reasoned_decision", "db1c2e2dd75f98e32cf6b6e0", "27bb5ac3641976f232908c7e"),
+    ("ki23724_defense_consultation", "9a736fa1ce28ea0f39b6a4e1", "7f4817af99ab4a73323ae11c"),
+    ("ki23724_legal_remedies", "5a26ac4f0f47864600381023", "7f4817af99ab4a73323ae11c"),
+    ("ki23724_judicial_protection", "5a26ac4f0f47864600381023", "7f4817af99ab4a73323ae11c"),
+    ("ki7324_reasonable_time", "49a6777dc9f7b6f436f85e49", "d2ed664cb0e9baa29bb33f53"),
 ):
     assessment = builder.HRA[f"assessment/{assessment_id}"]
     assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
@@ -70,6 +77,15 @@ for assessment_id, primary_chunk, outcome_chunk in (
 
 assert list(graph.objects(builder.HRA["assessment/ki1926_medical_death_investigation"],
                           builder.HRA.meritsOutcome)) == [builder.HRA["outcome/no_violation"]]
+
+# KI159/25 contains two different, issue-scoped Article 31 conclusions.
+for assessment_id, expected_outcome in (("ki15925_lawful_court", "no_violation"),
+                                        ("ki15925_reasoned_decision", "violation")):
+    assessment = builder.HRA[f"assessment/{assessment_id}"]
+    assert list(graph.objects(assessment, builder.HRA.underArticle)) == [
+        builder.HRA["article/Kosovo/31"]]
+    assert list(graph.objects(assessment, builder.HRA.meritsOutcome)) == [
+        builder.HRA[f"outcome/{expected_outcome}"]]
 
 for assessment_id, article in (("ki18025_detention_review", "29"),
                                ("ki18025_legal_remedy", "32")):
