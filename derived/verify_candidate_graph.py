@@ -49,6 +49,10 @@ for assessment_id, primary_chunk, outcome_chunk in (
     ("ki12122_access", "b8d0a83a1a127450a3d2eafc", "74587005c00cffca2fa8c978"),
     ("ki24123_access", "a29d91508cb2105d1050a2d2", "d520f74ec4f8587dae6d13fd"),
     ("ki20225_hearing", "0abb404800d5fc07ba823ad7", "87b018ab5a89c5231f852301"),
+    ("ki16822_reasoned_security_measure", "2a1c0e2cc4be98e8fd41569b", "fe52c80947fd3cc90677e75c"),
+    ("ki32225_guidelines_access", "41ac1392c48ce066a601b222", "8bb775c715c7edde0ea5ac96"),
+    ("ki17722_hearing_request", "02a62da546186d4b3be727cb", "f6ad3fb3888301bf14f6a1dd"),
+    ("ki18423_revision_access", "9836d285ad3b4e4400590e1c", "52d8e8923b00ecd936a23d3e"),
 ):
     assessment = builder.HRA[f"assessment/{assessment_id}"]
     assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
@@ -83,6 +87,9 @@ assert sum(row["semantic_status"] == "manual_source_checked_development" for row
 assert sum(int(row["citation_occurrences_out"]) for row in rows) == 25
 assert sum(int(row["citation_occurrences_in"]) for row in rows) == 25
 assert all(row["citation_status"] == "assistant_visual_check_provisional" for row in rows)
+assert next(row for row in rows if row["case_id"] == "case_ki124_24")["semantic_assessments"] == "1"
+assert not any(row["case_id"] == "case_ki124_24" and row["outcome"] == "no_violation"
+               for row in manual_rows)
 
 projection = nx.read_graphml(folder / "development_projection.graphml")
 assert projection.is_directed()

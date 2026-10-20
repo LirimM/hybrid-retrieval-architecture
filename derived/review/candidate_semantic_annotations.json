@@ -623,6 +623,157 @@
       "review_method": "manual_original_pdf_and_adjusted_span",
       "evidence_role": "court_assessment",
       "context_supports": []
+    },
+    {
+      "id": "ki12424_lawful_court",
+      "case_id": "case_ki124_24",
+      "source_path": "resources/constitutional_court_decisions/KI124-24.pdf",
+      "source_sha256": "3fa1474d4169c222e208564f11083b78033d096a8a2e59e66f74a1782d4792a2",
+      "page": 15,
+      "support_chunk_id": "899858b4a7cbbcbdde673cbb",
+      "quote_start": 46998,
+      "quote_end": 47576,
+      "quote": "65. Consequently, the Court concludes that the Court of Appeals, in light of the \ncircumstances of the present case, exceeded its competence, since it decided itself on the \nconflict of jurisdiction between the respective courts, by not referring the matter to t he \nSupreme Court, as required by paragraph 7 of Article 13 (Competences of the \nCommercial Court) of Law No. 08/l -015 on Commercial Court , thereby violating the \nprinciple of “court established by law”, guaranteed through Article 31 of the \nConstitution, in conjunction with paragraph 1 of Article 6 of the ECHR.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "tribunal_established_by_law",
+      "outcome": "violation",
+      "qualification": "Article 31(1) violation concerns the Court of Appeals resolving a jurisdiction conflict instead of referring it to the Supreme Court. The separate reasonable-time claim was declared manifestly ill-founded, not encoded as a merits non-violation.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": []
+    },
+    {
+      "id": "ki16822_reasoned_security_measure",
+      "case_id": "case_ki168_22",
+      "source_path": "resources/constitutional_court_decisions/KI168-22.pdf",
+      "source_sha256": "1fb38b26644ed0cc87b844ca4de6acc44398009043a66feec1ff00a3d13b9593",
+      "page": 16,
+      "support_chunk_id": "2a1c0e2cc4be98e8fd41569b",
+      "quote_start": 53982,
+      "quote_end": 54720,
+      "quote": "89. In this respect, the Court considers that the regular courts, in the circumstances of the \npresent case where the SCSC Appellate Panel decided only on the request for a security \nmeasure and not on the merits of the case, had not dealt with and reasoned the \nApplicant’s allegations , arguing the reason for the rejection of the security measure.  \n \n90. From the reasons presented above, the Court considers that the Appellate Panel, by the \ncontested decision, did not give convincing and sufficient reasons for the rejection of \nthe security measure on the disputed properties, not providing clarifications to the \napplicants in the allegations raised by them in the objection against the appeal of PAK \nand “Petrol Kabashi” l.l.c.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "reasoned_decision_on_security_measure",
+      "outcome": "violation",
+      "qualification": "Failure to answer decisive objections to refusal of an interim property security measure. The Court did not separately examine Article 46 or prejudge the property merits. Paragraph 93 says Article 31(2), while the operative clause says Article 31(1); paragraph scope remains unresolved.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 17,
+          "support_chunk_id": "fe52c80947fd3cc90677e75c",
+          "quote_start": 58362,
+          "quote_end": 58669,
+          "quote": "II.               TO HOLD, with seven (7) votes for and one (1) against,  that there has been a \nviolation of paragraph 1 of Article 31 [Right to Fair and Impartial Trial] of the \nConstitution, in conjunction with paragraph 1 of Article 6 (Right to a fair trial) \nof the European Convention on Human Rights;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki32225_guidelines_access",
+      "case_id": "case_ki322_25",
+      "source_path": "resources/constitutional_court_decisions/KI322-25.pdf",
+      "source_sha256": "3e90d42f6740048aeacc72e68769df173bbc3a1416cde4727bbf429c36fe7f48",
+      "page": 17,
+      "support_chunk_id": "41ac1392c48ce066a601b222",
+      "quote_start": 54801,
+      "quote_end": 55606,
+      "quote": "78. The Court considers that the approach of the Supreme Court, whereby it did not assess \nat all the legality of the contested Guidelines, is incompatible with the right of the  \nApplicant of access to court, because it makes it impossible for the latter to have his case \nexamined on the merits despite the fact that it concerns a genuine and serious dispute. \nIn addition, the Court emphasizes that the ECtHR, in its consolidated case  law, has \nmaintained the position that an excessively strict interpretation (extreme formalism) of \nprocedural provisions may deny applicants the right of access to court (see ECtHR \ncases, Perez de Rada Cavanilles v. Spain , no. 116/1997/900/1112, Judgment of 28 \nOctober 1998, paragraph 49; and Běleš and Others v. the Czech Republic , cited above, \nparagraph 50).",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "access_to_court_extreme_formalism",
+      "outcome": "violation",
+      "qualification": "The Supreme Court had treated electricity-market Guidelines as formally unreviewable without assessing their legal effects. The Constitutional Court ordered reconsideration but did not decide the substantive legality of the Guidelines.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 18,
+          "support_chunk_id": "8bb775c715c7edde0ea5ac96",
+          "quote_start": 58225,
+          "quote_end": 58480,
+          "quote": "II. TO HOLD that there has been a violation of paragraph 2 of Article 31 [Right to Fair \nand Impartial Trial] of the Constitution of the Republic of Kosovo, in conjunction \nwith Article 6 (Right to a fair trial) of the European Convention on Human Rights;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki17722_hearing_request",
+      "case_id": "case_ki177_22",
+      "source_path": "resources/constitutional_court_decisions/KI177-22.pdf",
+      "source_sha256": "c31775d3426a9b97ca21a65f00d68cbc907a5a8e80fe0a5999f1e6201c76cbe5",
+      "page": 18,
+      "support_chunk_id": "02a62da546186d4b3be727cb",
+      "quote_start": 59457,
+      "quote_end": 60602,
+      "quote": "86. The Court following the elaboration of the principles and standards developed t hrough \nthe case law  of the ECtHR, affirmed through the Court ’s own case law  and the \nexamination of the claims of the applicant, in terms of the right to hold a hearing and \nwhich is closely related to the principle of adversariality, finds that in the circumstances \nof the present case the applicant (i) does not contest or question the jurisdiction or \nsubject matter competence of the SCSC to decide in relation to the PAK complaint (ii) \nhowever, in terms of the principle of adversariality, it finds that the ap plicant was \nprevented or denied the right to request a hearing, as a result of the non -notification of \nthe transfer of his case to the Appellate Panel of the SCSC. Therefore, the Court finds that \nthe contested Judgment, namely the Judgment [AC-II-21-0058] of 23 May 2022, of the \nAppellate Panel of the SCSC, was rendered in violation of the principles and guarantees \nembodied in Article 31 of the Constitution, in conjunction with Article 6 of the ECHR, \nwhich resulted in the violation of the applicant’s right to request a hearing.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "opportunity_to_request_hearing",
+      "outcome": "violation",
+      "qualification": "Non-notification of the transfer to the SCSC Appellate Panel prevented the applicant from requesting a hearing and responding effectively. The finding is limited to that procedural opportunity, not the underlying property merits. The operative implementation deadline appears earlier than the judgment session date and needs source reconciliation.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 19,
+          "support_chunk_id": "f6ad3fb3888301bf14f6a1dd",
+          "quote_start": 63116,
+          "quote_end": 63555,
+          "quote": "II. TO HOLD, that Judgment [AC-II-21-0058] of 23 May 2022, of the Appellate \nPanel of the Special Chamber of the Supreme Court of Kosovo on \nPrivatization Agency of Kosovo Related Matters is not in compliance with  \nparagraph 1 of Article 31 [Right to Fair and Impartial Tr ial] of the \nConstitution of the Republic of Kosovo in conjunction with paragraph 1 of \nArticle 6 (Right to a fair trial) of the European Convention on Human Rights;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki18423_revision_access",
+      "case_id": "case_ki184_23",
+      "source_path": "resources/constitutional_court_decisions/KI184-23.pdf",
+      "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+      "page": 18,
+      "support_chunk_id": "9836d285ad3b4e4400590e1c",
+      "quote_start": 61260,
+      "quote_end": 62277,
+      "quote": "83. Under these circumstances, taking into account that two court instances decided in the \nApplicants’ case, the Basic Court and the Court of Appeals, which had full jurisdiction \nin this case  and that the role of the Supreme Court is to review the application of the \napplicable law by the lower courts, the Court concludes that the Supreme Court’s \ndecision in the present case posed a disproportionate obstacle impairing the very \nessence of the Applicants’ right, guaranteed by paragraph 1 of Article 31 of the \nConstitution, in conjunction with paragraph 1 of Article 6 of the ECHR, and that it \nexceeded the margin of appreciation. \n \n84. The Court also emphasizes that the finding of a violation of paragraph 1 of Article 31 of \nthe Constitution, in conjunction with paragraph 1 of Article 6 of the ECHR, applies \nsolely to the specific circumstances of this case and pertains only to the ri ght of access \nto a court, namely the Supreme Court, and in no way prejudges the outcome on the \nmerits of the case.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "access_to_supreme_court_excessive_formalism",
+      "outcome": "violation",
+      "qualification": "Excessive formalism in applying the revision value threshold without addressing lower-court procedural errors impaired access to the Supreme Court. The underlying commercial merits were not prejudged.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 20,
+          "support_chunk_id": "52d8e8923b00ecd936a23d3e",
+          "quote_start": 62980,
+          "quote_end": 63249,
+          "quote": "II. TO HOLD, unanimously, that there has been a violation of paragraph 1 of \nArticle 31 [Right to Fair and Impartial Trial] of the Constitution of the Republic \nof Kosovo in conjunction with Article 6 (Right to a fair trial) of the European \nConvention on Human Rights;",
+          "role": "article_and_outcome"
+        }
+      ]
     }
   ]
 }

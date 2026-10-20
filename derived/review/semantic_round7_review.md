@@ -1,0 +1,13 @@
+# Development semantic review, 21 October 2026 — five further judgments
+
+I visually checked the original English PDF pages below against the adjusted candidate text. Five exact quotations, four separate operative spans, offsets, source hashes, and chunk IDs are in `candidate_semantic_annotations.json`. These are assistant-reviewed **provisional development** findings; thesis-author confirmation and final source/version review remain pending.
+
+| Judgment | Original PDF pages checked | Scoped finding and limit |
+|---|---|---|
+| `KI124-24.pdf` | 15–17 | Article 31(1) tribunal-established-by-law violation: the Court of Appeals resolved a jurisdiction conflict instead of referring it to the Supreme Court. The separate reasonable-time allegation was declared manifestly ill-founded on page 16. It was not encoded as a merits `no_violation` edge. |
+| `KI168-22.pdf` | 16–18 | Article 31 reasoned-decision violation for failure to answer decisive objections to refusal of a property security measure. Article 46 was not separately examined and the property merits were not decided. Paragraph 93 says Article 31(2), while operative clause II says Article 31(1); the [Court-published English PDF](https://gjk-ks.org/wp-content/uploads/2024/03/ki_168_22_agj_ang.pdf) shows the same mismatch. Only the article number is encoded pending original-language reconciliation. |
+| `KI322-25.pdf` | 16–18 | Article 31 access-to-court violation: the Supreme Court's formal treatment of electricity-market Guidelines prevented assessment of their legal effects. The Court ordered reconsideration and did not decide their substantive legality. The page 17 issue and page 18 operative clause are separate support spans. |
+| `KI177-22.pdf` | 17–19 | Article 31(1) violation was limited to non-notification of the transfer to the SCSC Appellate Panel, which prevented a hearing request. The property merits were not decided. Operative clause V gives a 4 March 2024 implementation deadline despite a stated 4 September 2024 session; the [Court-published English PDF](https://gjk-ks.org/wp-content/uploads/2024/09/ki_177_22_agj_ang.pdf) shows the same inconsistency. Original-language reconciliation is pending. |
+| `KI184-23.pdf` | 18–20 | Article 31(1) access-to-Supreme-Court violation from excessive formalism in applying the revision value threshold without addressing lower-court errors. The underlying commercial merits were not prejudged. |
+
+The isolated development graph now contains 38 assessments and 190 semantic assertions across 31 of 46 judgments. Fifteen judgments remain unreviewed. The provisional citation layer is unchanged; candidate system D remains disabled.

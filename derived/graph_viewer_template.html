@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Candidate knowledge graph · development view</title>
+<style>
+:root{color-scheme:dark;--bg:#101b26;--panel:#182837;--line:#31516b;--text:#eef5f7;--muted:#b2c5cf;--accent:#79d4ce}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:18px;margin:0}header p{margin:0;color:var(--muted)}main{display:grid;grid-template-columns:minmax(0,1fr) 340px;height:calc(100vh - 75px);min-height:560px}
+.canvas{position:relative;overflow:hidden}.controls{position:absolute;z-index:2;left:14px;top:14px;max-width:min(600px,calc(100% - 28px));background:#182837ed;border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:0 7px 25px #0005}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.row+.row{margin-top:8px}
+input[type=search]{background:#0d1923;color:var(--text);border:1px solid #52718a;border-radius:6px;padding:8px;min-width:220px}
+button{background:#214052;color:var(--text);border:1px solid #52718a;border-radius:6px;padding:7px 10px;cursor:pointer}button:hover,button:focus-visible{background:#31647a;outline:2px solid var(--accent)}
+label{white-space:nowrap;color:var(--muted);cursor:pointer}input[type=checkbox]{accent-color:var(--accent)}
+svg{width:100%;height:100%;display:block;cursor:grab;touch-action:none}svg.dragging{cursor:grabbing}
+.edge{stroke:#628294;stroke-opacity:.42;stroke-width:1.15;fill:none}.edge.cites{stroke:#f0b568;stroke-width:1.7;stroke-opacity:.75}.edge.dim{opacity:.08}.edge.focus{stroke:#fff;stroke-opacity:1;stroke-width:2.5}
+.edge-hit{stroke:transparent;stroke-width:12;fill:none;cursor:pointer}.node{cursor:pointer}.node circle{stroke:#d7f5f5;stroke-width:1;fill:#7293a9}.node[data-kind=judgment] circle{fill:#61b5c8}.node[data-kind=constitution] circle{fill:#627999}.node[data-kind=assessment] circle{fill:#d59a64}.node[data-kind=article] circle{fill:#c77c9c}.node[data-kind=right] circle{fill:#90bc7b}.node[data-kind=issue] circle{fill:#b19bd4}.node[data-kind=outcome] circle{fill:#d2cc7c}.node.dim{opacity:.16}.node.focus circle{stroke:#fff;stroke-width:2.5}.node text{font-size:11px;fill:#eef5f7;paint-order:stroke;stroke:#10202b;stroke-width:3px;pointer-events:none}
+aside{background:var(--panel);border-left:1px solid var(--line);overflow:auto;padding:18px}aside h2{font-size:17px;margin:0 0 8px}aside p{margin:8px 0;color:var(--muted)}dl{display:grid;grid-template-columns:100px minmax(0,1fr);gap:7px;margin:15px 0}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}a{color:#9de2e0}code{font:12px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.tag{display:inline-block;border:1px solid var(--line);border-radius:30px;padding:2px 8px;margin:3px 3px 3px 0;color:var(--muted)}.note{font-size:12px;color:var(--muted)}
+@media(max-width:850px){main{grid-template-columns:1fr;grid-template-rows:65vh auto;height:auto}aside{border-left:0;border-top:1px solid var(--line);max-height:none}}
+</style>
+</head>
+<body>
+<header><h1>Candidate knowledge graph</h1><p id="summary"></p><span class="tag">Development only · provisional citations</span></header>
+<main>
+<section class="canvas" aria-label="Interactive graph">
+<div class="controls">
+<div class="row"><input id="search" type="search" list="names" placeholder="Find a case, article, right, issue…" aria-label="Find node"><datalist id="names"></datalist><button id="find">Find</button><button id="reset">Reset view</button></div>
+<div class="row" id="filters"><label><input type="checkbox" value="cites" checked> Citations</label><label><input type="checkbox" value="hasAssessment" checked> Assessments</label><label><input type="checkbox" value="underArticle" checked> Articles</label><label><input type="checkbox" value="concernsRight" checked> Rights</label><label><input type="checkbox" value="concernsIssue" checked> Issues</label><label><input type="checkbox" value="meritsOutcome" checked> Outcomes</label></div>
+<div class="row"><label><input id="hide-unreviewed" type="checkbox"> Hide unreviewed cases</label><span class="note">Click a node or edge for provenance. Scroll to zoom; drag to pan.</span></div>
+</div>
+<svg id="graph" viewBox="-510 -430 1020 860" role="img" aria-label="Knowledge graph of cases, assessments, rights, issues, outcomes, and citations"></svg>
+</section>
+<aside id="details"><h2>Inspect the graph</h2><p>Select a node or relation to see its source and review status.</p><p>The layout shows relationships in the development graph. Distance and position do not measure legal similarity.</p></aside>
+</main>
+<script id="graph-data" type="application/json">__GRAPH_DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("graph-data").textContent);
+const svg=document.getElementById("graph"),details=document.getElementById("details");
+const ns="http://www.w3.org/2000/svg", nodes=new Map(data.nodes.map(n=>[n.id,n]));
+let box={x:-510,y:-430,w:1020,h:860},selected=null,drag=null;
+const colorKinds=["judgment","constitution","assessment","article","right","issue","outcome"];
+document.getElementById("summary").textContent=`${data.counts.nodes} nodes · ${data.counts.edges} relations · ${data.counts.reviewed_judgments}/46 judgments covered`;
+const list=document.getElementById("names");
+data.nodes.slice().sort((a,b)=>a.label.localeCompare(b.label)).forEach(n=>{let x=document.createElement("option");x.value=n.label;list.append(x)});
+function el(name,attrs){const x=document.createElementNS(ns,name);Object.entries(attrs).forEach(([k,v])=>x.setAttribute(k,v));return x}
+function label(text){const p=document.createElement("p");p.textContent=text;return p}
+function row(dl,key,value,link){if(value===undefined||value===null||value==="")return;const dt=document.createElement("dt"),dd=document.createElement("dd");dt.textContent=key;if(link){const a=document.createElement("a");a.href=link;a.textContent=String(value);a.target="_blank";a.rel="noopener";dd.append(a)}else dd.textContent=String(value);dl.append(dt,dd)}
+function showNode(n){selected={type:"node",id:n.id};details.replaceChildren();let h=document.createElement("h2");h.textContent=n.label;details.append(h,label(n.kind));let dl=document.createElement("dl");const d=n.detail;
+  row(dl,"ID",n.id.replace("https://example.org/hybrid-retrieval/",""));row(dl,"Status",d.semantic_status);row(dl,"Assessments",d.semantic_assessments);row(dl,"Case",d.case_id);row(dl,"Article",d.article);row(dl,"Right",d.right);row(dl,"Issue",d.issue);row(dl,"Outcome",d.outcome);row(dl,"Review",d.reviewer);row(dl,"Finding",d.qualification);row(dl,"Source",d.source_path,d.source_url);row(dl,"SHA-256",d.source_sha256);
+  if(d.supports)for(const s of d.supports)row(dl,"Evidence",`PDF page ${s.page} · chunk ${s.chunk_id}`,s.source_url);
+  details.append(dl);const count=data.edges.filter(e=>e.source===n.id||e.target===n.id).length;details.append(label(`${count} adjacent relations in this projection.`));draw()}
+function showEdge(e){selected={type:"edge",edge:e};details.replaceChildren();let h=document.createElement("h2");h.textContent=e.relation;details.append(h,label(`${nodes.get(e.source).label} → ${nodes.get(e.target).label}`));let dl=document.createElement("dl");row(dl,"Status",e.detail.status);row(dl,"Evidence chunk",e.detail.support_chunk_id);if(e.detail.pages)row(dl,"PDF pages",e.detail.pages.join(", "),e.detail.source_url);details.append(dl);if(e.relation==="cites")details.append(label("Citation attribution is provisional and is excluded from candidate system D."));draw()}
+function activeRelations(){return new Set([...document.querySelectorAll("#filters input:checked")].map(x=>x.value))}
+function hidden(n){return document.getElementById("hide-unreviewed").checked&&n.kind==="judgment"&&n.detail.semantic_status==="unreviewed_no_semantic_claim"}
+function setBox(){svg.setAttribute("viewBox",`${box.x} ${box.y} ${box.w} ${box.h}`)}
+function draw(){svg.replaceChildren();let relations=activeRelations(),shownEdges=data.edges.filter(e=>relations.has(e.relation)&&!hidden(nodes.get(e.source))&&!hidden(nodes.get(e.target)));let connected=new Set(shownEdges.flatMap(e=>[e.source,e.target]));
+  const focus=selected?.type==="node"?new Set([selected.id,...shownEdges.filter(e=>e.source===selected.id||e.target===selected.id).flatMap(e=>[e.source,e.target])]):null;
+  for(const e of shownEdges){let a=nodes.get(e.source),b=nodes.get(e.target),line=el("line",{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:`edge ${e.relation==="cites"?"cites":""} ${focus&&!focus.has(a.id)&&!focus.has(b.id)?"dim":""} ${selected?.type==="edge"&&selected.edge===e?"focus":""}`});svg.append(line);let hit=el("line",{x1:a.x,y1:a.y,x2:b.x,y2:b.y,class:"edge-hit"});hit.addEventListener("click",ev=>{ev.stopPropagation();showEdge(e)});svg.append(hit)}
+  for(const n of data.nodes){if(hidden(n)||(!connected.has(n.id)&&n.kind!=="judgment"&&n.kind!=="constitution"))continue;let g=el("g",{class:`node ${focus&&!focus.has(n.id)?"dim":""} ${selected?.type==="node"&&selected.id===n.id?"focus":""}`,"data-kind":n.kind,transform:`translate(${n.x},${n.y})`});let radius=n.kind==="judgment"?7:n.kind==="constitution"?5:n.kind==="assessment"?5:4;g.append(el("circle",{r:radius}));if(n.kind==="judgment"||selected?.id===n.id){let t=el("text",{x:radius+4,y:4});t.textContent=n.label;g.append(t)}let title=el("title",{});title.textContent=`${n.label} (${n.kind})`;g.append(title);g.addEventListener("click",ev=>{ev.stopPropagation();showNode(n)});svg.append(g)} }
+document.getElementById("filters").addEventListener("change",draw);document.getElementById("hide-unreviewed").addEventListener("change",draw);
+function find(){let q=document.getElementById("search").value.trim().toLowerCase();if(!q)return;let n=data.nodes.find(n=>n.label.toLowerCase()===q)||data.nodes.find(n=>n.label.toLowerCase().includes(q)||n.id.toLowerCase().includes(q));if(n){showNode(n);box={x:n.x-250,y:n.y-210,w:500,h:420};setBox()}else details.replaceChildren(label(`No node matches “${q}”.`))}
+document.getElementById("find").addEventListener("click",find);document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter")find()});document.getElementById("reset").addEventListener("click",()=>{selected=null;box={x:-510,y:-430,w:1020,h:860};setBox();draw()});
+svg.addEventListener("wheel",e=>{e.preventDefault();const scale=e.deltaY>0?1.12:1/1.12;const r=svg.getBoundingClientRect();const px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;const nw=Math.max(120,Math.min(2400,box.w*scale)),nh=nw*r.height/r.width;box.x+=(box.w-nw)*px;box.y+=(box.h-nh)*py;box.w=nw;box.h=nh;setBox()},{passive:false});
+svg.addEventListener("pointerdown",e=>{if(e.target!==svg)return;drag={x:e.clientX,y:e.clientY,box:{...box}};svg.setPointerCapture(e.pointerId);svg.classList.add("dragging")});svg.addEventListener("pointermove",e=>{if(!drag)return;const r=svg.getBoundingClientRect();box.x=drag.box.x-(e.clientX-drag.x)*box.w/r.width;box.y=drag.box.y-(e.clientY-drag.y)*box.h/r.height;setBox()});svg.addEventListener("pointerup",()=>{drag=null;svg.classList.remove("dragging")});
+svg.addEventListener("click",e=>{if(e.target===svg){selected=null;draw()}});draw();
+</script>
+</body>
+</html>
