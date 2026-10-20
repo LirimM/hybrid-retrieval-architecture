@@ -774,6 +774,166 @@
           "role": "article_and_outcome"
         }
       ]
+    },
+    {
+      "id": "ki1926_medical_death_investigation",
+      "case_id": "case_ki19_26",
+      "source_path": "resources/constitutional_court_decisions/KI19-26.pdf",
+      "source_sha256": "712974e2b3b7d7c76a086242c18cfe448d1a65d949099ec7ccc675a575676152",
+      "page": 18,
+      "support_chunk_id": "2e66035dd88153dd3b671b54",
+      "quote_start": 60496,
+      "quote_end": 61047,
+      "quote": "66. Taking into account the above, the Court assesses that, in the circumstances of the \npresent case, there has been no failure by the respective institutions, namely the Basic \nProsecution Office and the Appellate Prosecution Office, to determine the responsibility \nof the medical staff involved in the treatment of the deceased F.K. \n \n67. Consequently, the Court assesses that the allegations of the Applicant concerning the \nviolation of the right to life, guaranteed by Article 25 of the Constitution and Article 6 \nof the ECHR, are ungrounded.",
+      "article": "25",
+      "right": "life",
+      "issue": "investigation_of_medical_death",
+      "outcome": "no_violation",
+      "qualification": "Article 25 non-violation is limited to the prosecutorial response to the criminal report about F.K. The Court noted no civil proceeding was identified. It did not separately examine Article 31; Article 32 and 54 allegations were not encoded as separate merits outcomes.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 20,
+          "support_chunk_id": "84a7d83455eb28f4d02bc860",
+          "quote_start": 67982,
+          "quote_end": 68193,
+          "quote": "II. TO HOLD that Decision [AKAP.  II. no. 391/25] of 24 September 2025 of the \nAppellate Prosecution Office of Kosovo is not contrary to Article 25 [Right to \nLife] of the Constitution of the Republic of Kosovo;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki19621_objective_impartiality",
+      "case_id": "case_ki196_21",
+      "source_path": "resources/constitutional_court_decisions/KI196-21.pdf",
+      "source_sha256": "831c7f7dd53a0b3043fe98c399addf3e969b90d7a6e098fe24d8c8b99b9ea5fe",
+      "page": 18,
+      "support_chunk_id": "e2d36df7a97d91a9ee381d5e",
+      "quote_start": 55555,
+      "quote_end": 56197,
+      "quote": "69. Consequently and in such circumstances, the Court must find that legitimate \ndoubts as to the impartiality of the court aris ing as a result of the exercise of the \nvarious functions of a judge within a same judicial process are objectively \njustified. The Court must also ascertain that in rendering the Judgment  [PML. \nNo. 310/2021] of 14 September 2021, the Supreme Court was not impartial in the \nsense of the objective test an d that consequently, the Applicant ’s right to a “fair \nand impartial trial ” was violated by an impartial court, as guaranteed by Article \n31 of the Constitution in conjunction with Article 6 of the ECHR.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "objective_impartiality_prior_judge_role",
+      "outcome": "violation",
+      "qualification": "The same judge participated at appellate and Supreme Court stages of the criminal case, making doubts about objective impartiality justified. Only the Supreme Court judgment was invalidated; guilt was not decided and the separate reasoned-decision allegation was not examined.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 21,
+          "support_chunk_id": "af41ec618f5ae41ab1001a6a",
+          "quote_start": 60386,
+          "quote_end": 60691,
+          "quote": "II. TO HOLD that Judgment [PML. No. 310/2021] of 14 September 2021 of \nthe Supreme Court is not in compli ance with Article 31 [Right to Fair and \nImpartial Trial ] of the Constitution , in conjunction with  paragraph 1, of \nArticle 6 ( Right to a fair trial ) of the European Convention on Human \nRights;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki4122_hearing",
+      "case_id": "case_ki41_22",
+      "source_path": "resources/constitutional_court_decisions/KI41-22.pdf",
+      "source_sha256": "fe8ad82f64e9cbb72fec6a736c73f59794e07b7ddb771e0a049f7a8a58f136c8",
+      "page": 22,
+      "support_chunk_id": "0da58ab814a861b005fe47ed",
+      "quote_start": 74393,
+      "quote_end": 75720,
+      "quote": "85. In the circumstances of the present case, the Court concluded that (i) the fact that the \nApplicant did not request a hearing before the Specialized Panel of the SCSC, but raised \nsuch a thing indirectly, does not imply that he waived his right; (ii) the Applicant has \nexpressly requested that, if deemed necessary for further clarifications, a public hearing \nshould be held before the Appellate Pane of the SCSC, thus entailing an obligation for \nthis Panel to address the necessity of holding a hearing; (iii) the Applicant was denied \nthe right to a hearing at both instances of the SCSC panels; (iv) the Appellate Panel of \nSCSC did not address “exclusively legal or highly technical matters” , based on which \nmatters “the exceptional circumstances that would justify the lack of a hearing” could \nhave existed; (v) the Appellate Panel of SCSC did not give reasons why it waived the \nrequest to hold the hearing even thoug h this was the Applicant’s request. Taking into \naccount all these circumstances and the other reasons given in this Judgment, the Court \nfound that the challenged Judgment, namely Judgment [AC -I-21-0867-A001] of 10 \nMarch 2022, was issued in violation of the  guarantees embodied in Article 31 of the \nConstitution in conjunction with Article 6 of the ECHR, regarding the right to a hearing.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "right_to_hearing",
+      "outcome": "violation",
+      "qualification": "The applicant had no hearing at either SCSC instance; an indirect and conditional hearing request was not a waiver, and the Appellate Panel gave no exceptional justification. The underlying property merits were not prejudged.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 23,
+          "support_chunk_id": "ee81ea5e7b1f4f7de250ebea",
+          "quote_start": 76896,
+          "quote_end": 77138,
+          "quote": "II. TO H OLD that there has been a violation of Article 31 [Right to Fair and \nImpartial Trial] of the Constitution of the Republic of Kosovo, in conjunction \nwith Article 6 (Right to a fair trial) of the European Convention on Human \nRights;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki19022_case_law_consistency",
+      "case_id": "case_ki190_22",
+      "source_path": "resources/constitutional_court_decisions/KI190-22.pdf",
+      "source_sha256": "e4778ce69603ff0a40c800106727635b4b3ed76183f1503dcde93fc5c9f8092e",
+      "page": 24,
+      "support_chunk_id": "62c3d6056f6cf2b74797fa8a",
+      "quote_start": 81448,
+      "quote_end": 82528,
+      "quote": "95. As a result, the Court should find that in the context of the Applicant's allegations, the \n“profound and long-standing differences”  in the Supreme Court's case law related to \nthe non-use of the mechanisms established by law and designe d to ensure the proper \nconsistency within the case law of the highest court in the country have resulted in \nviolation of the principle of legal certainty and in violation of the right to a fair and \nimpartial trial of the applicant, as guaranteed by Articl e 31 of the Constitution in \nconjunction with Article 6 of the ECHR. \n \n96. With regard to the latter, the Court notes that the finding of violation of Article 31 of \nthe Constitution in conjunction with Article 6 of the ECHR, in the circumstances of the \npresent case, is related only to the non -use of the mechanisms established by law and \ndesigned to ensure the proper consistency within the case law of the Supreme Court, \nand in no way prejudices the outcome of the merits of the case or the legal position that \nthe Supreme Court decides and applies in the present case.",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "case_law_divergence_legal_certainty",
+      "outcome": "violation",
+      "qualification": "Longstanding divergent SCSC appellate case law and failure to use available harmonization mechanisms violated Article 31 legal certainty. The Court did not decide salary entitlement or prescribe the ultimate interpretation of the labor rule.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 25,
+          "support_chunk_id": "6180ea3886aff1c7722e7d58",
+          "quote_start": 83436,
+          "quote_end": 83794,
+          "quote": "II. TO HOLD that Judgment [AC -I-21-0642] of 31 August 2022 of the Appellate \nPanel of the Special Chamber of the Supreme Court, is not in compliance with \nparagraph 1 of the article 31 [ Right to Fair and Impartial Trial] of the \nConstitution, in conjunction with paragraph 1 of article 6 (Right to a fair trial) \nof the European Convention on Human Rights;",
+          "role": "article_and_outcome"
+        }
+      ]
+    },
+    {
+      "id": "ki26624_arbitration_res_judicata",
+      "case_id": "case_ki266_24",
+      "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+      "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+      "page": 24,
+      "support_chunk_id": "fe35d22ee311a83221dd52ce",
+      "quote_start": 82296,
+      "quote_end": 83024,
+      "quote": "105. The Court assesses that from the content of Decision [K.Dh.Shk II.  no. 1170/24] of \n26 September 2024 of the Second Instance Chamber, as well as Decision [KPPP. no. \n1033/22] of 27 November 2023 of the First Instance Chamber, it does not result that \nthe same found “ substantial” and “ compelling” circumstances justifying departure \nfrom the binding res judicata Decision of the Arbitration Tribunal of AmCham. The \nCourt reiterates that it would be inconceivable that the right to a fair trial offers \nprocedural guarantees that are public and swift, without providing protection in the \nenforcement of court decisions, as also occurred in the present case (see ECtHR case \nRyabykh v. Russia, cited above, para. 51-55).",
+      "article": "31",
+      "right": "fair_trial",
+      "issue": "res_judicata",
+      "outcome": "violation",
+      "qualification": "Reopening the binding AmCham arbitration decision without substantial and compelling reasons violated Article 31 finality. The arbitration decision remained in force; contrary enforcement and court decisions were invalidated, without remand.",
+      "attribution": "court_finding",
+      "review_status": "source_checked",
+      "reviewer": "assistant_visual_source_check_provisional",
+      "reviewed_on": "2026-10-21",
+      "review_method": "manual_original_pdf_and_adjusted_span",
+      "evidence_role": "court_assessment",
+      "context_supports": [
+        {
+          "page": 25,
+          "support_chunk_id": "efd15c91e16b6a6733833b2d",
+          "quote_start": 84218,
+          "quote_end": 84457,
+          "quote": "II. TO HOLD that there has been a violation of Article 31 [Right to Fair and Impartial \nTrial] of the Constitution of the Republic of Kosovo in conjunction with Article 6 \n[Right to a fair trial] of the European Convention on Human Rights;",
+          "role": "article_and_outcome"
+        }
+      ]
     }
   ]
 }

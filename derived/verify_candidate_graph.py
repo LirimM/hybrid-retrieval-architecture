@@ -53,6 +53,11 @@ for assessment_id, primary_chunk, outcome_chunk in (
     ("ki32225_guidelines_access", "41ac1392c48ce066a601b222", "8bb775c715c7edde0ea5ac96"),
     ("ki17722_hearing_request", "02a62da546186d4b3be727cb", "f6ad3fb3888301bf14f6a1dd"),
     ("ki18423_revision_access", "9836d285ad3b4e4400590e1c", "52d8e8923b00ecd936a23d3e"),
+    ("ki1926_medical_death_investigation", "2e66035dd88153dd3b671b54", "84a7d83455eb28f4d02bc860"),
+    ("ki19621_objective_impartiality", "e2d36df7a97d91a9ee381d5e", "af41ec618f5ae41ab1001a6a"),
+    ("ki4122_hearing", "0da58ab814a861b005fe47ed", "ee81ea5e7b1f4f7de250ebea"),
+    ("ki19022_case_law_consistency", "62c3d6056f6cf2b74797fa8a", "6180ea3886aff1c7722e7d58"),
+    ("ki26624_arbitration_res_judicata", "fe35d22ee311a83221dd52ce", "efd15c91e16b6a6733833b2d"),
 ):
     assessment = builder.HRA[f"assessment/{assessment_id}"]
     assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
@@ -62,6 +67,9 @@ for assessment_id, primary_chunk, outcome_chunk in (
     assert len(outcomes) == 1
     assert list(graph.objects(outcomes[0], builder.HRA.supportSpan)) == [
         builder.HRA[f"span/{outcome_chunk}"]]
+
+assert list(graph.objects(builder.HRA["assessment/ki1926_medical_death_investigation"],
+                          builder.HRA.meritsOutcome)) == [builder.HRA["outcome/no_violation"]]
 
 for assessment_id, article in (("ki18025_detention_review", "29"),
                                ("ki18025_legal_remedy", "32")):
