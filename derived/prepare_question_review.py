@@ -1,0 +1,79 @@
+"""Build a readable, reproducible human review sheet from draft question files."""
+from __future__ import annotations
+
+import argparse
+import json
+
+from candidate_pipeline import HERE
+
+PILOT = HERE / "benchmark" / "pilot_question_drafts.json"
+DEVELOPMENT = HERE / "benchmark" / "development_question_drafts.json"
+SEED = HERE / "review" / "candidate_semantic_seed.json"
+MANUAL = HERE / "review" / "candidate_semantic_annotations.json"
+OUTPUT = HERE / "benchmark" / "question_review_sheet.md"
+
+
+def cell(value: str) -> str:
+    return value.replace("|", "\\|").replace("\n", " ")
+
+
+def source_pages(row: dict, assessments: dict) -> str:
+    if row.get("source_evidence"):
+        pairs = {(item["doc_id"], item["page"]) for item in row["source_evidence"]}
+    else:
+        pairs = set()
+        for rid in row.get("source_assessment_ids", []):
+            ref = assessments[rid]
+            pairs.add((ref["case_id"], ref["page"]))
+            pairs.update((ref["case_id"], item["page"])
+                         for item in ref.get("context_supports", []))
+    if not pairs:
+        case = row.get("case_id") or ", ".join(row.get("source_case_ids", []))
+        return f"{case}: corpus-wide adjudication needed"
+    return ", ".join(f"{doc} p.{page}" for doc, page in sorted(pairs))
+
+
+def generate() -> bytes:
+    pilot = json.loads(PILOT.read_text(encoding="utf-8"))["questions"]
+    development = json.loads(DEVELOPMENT.read_text(encoding="utf-8"))["questions"]
+    refs = [*json.loads(SEED.read_text(encoding="utf-8"))["assessments"],
+            *json.loads(MANUAL.read_text(encoding="utf-8"))["assessments"]]
+    assessments = {row["id"]: row for row in refs}
+    if len(pilot) != 20 or len(development) != 20:
+        raise RuntimeError("Question review sheet requires both complete draft splits")
+    lines = [
+        "# Question review sheet — pilot and development drafts",
+        "",
+        "These 40 drafts are **not frozen gold**. For each question, inspect its cited original source page and decide whether the wording, expected facts, scope, and evidence are complete. A checked source span proves location, not answer correctness. The four negative drafts in each split need full-corpus adjudication; a missing case reference does not prove unanswerability.",
+        "",
+        "Record `accept`, `revise`, or `reject` and comments in the separate `question_review_decisions.csv`. Keep this generated sheet unchanged so `--check` can confirm it matches the draft files. Do not change the `answerable` flag of a negative draft until the corpus-wide review is complete.",
+        "",
+    ]
+    for heading, questions in (("Pilot", pilot), ("Development", development)):
+        lines += [f"## {heading} — {len(questions)} drafts", "",
+                  "| ID | Question | Expected facts or review task | Scope / qualifications | Source pages |",
+                  "|---|---|---|---|---|"]
+        for row in questions:
+            expected = ("; ".join(row["expected_atomic_facts"]) if row["answerable"]
+                        else "Unanswerability unconfirmed — search and adjudicate the frozen corpus")
+            lines.append("| " + " | ".join(cell(part) for part in (
+                row["id"], row["question"], expected,
+                "; ".join(row["required_qualifications"]),
+                source_pages(row, assessments))) + " |")
+        lines += ["", ""]
+    lines += ["Decisions and review dates belong in `question_review_decisions.csv`. The second annotation pass occurs at least seven days after the first pass.", ""]
+    return ("\n".join(lines)).encode("utf-8")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    payload = generate()
+    if args.check:
+        if not OUTPUT.exists() or OUTPUT.read_bytes() != payload:
+            raise SystemExit("Question review sheet differs; regenerate before review")
+    else:
+        OUTPUT.write_bytes(payload)
+    print(json.dumps({"question_rows": 40, "checked": args.check,
+                      "path": str(OUTPUT)}))

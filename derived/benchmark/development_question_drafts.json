@@ -1,0 +1,969 @@
+{
+  "scope": "development_question_drafts_v1",
+  "status": "drafts_not_frozen_gold",
+  "corpus_hash": "de4c9b5d302ab04dd65416a62b70bf8a051bb16fa3d53743bdf4013bd7c701c5",
+  "collection": "candidate_nomic_de4c9b5d_46d0",
+  "planned_development": {
+    "kosovo": 16,
+    "comparative": 4,
+    "unanswerable": 4
+  },
+  "questions": [
+    {
+      "id": "dev_kosovo_001",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "question": "In KI113/21, how did the Court distinguish the Article 36 privacy finding from the Article 31 fair-trial outcome concerning retroactively obtained SMS messages?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Article 36 privacy violation from retroactive SMS access",
+        "No Article 31 fair-trial violation from use of those messages"
+      ],
+      "required_qualifications": [
+        "The SMS evidence could be challenged and was not sole or decisive for conviction",
+        "The English operative clause mislabels Article 36 as fair trial; paragraph 97 identifies privacy"
+      ],
+      "source_case_ids": [
+        "case_ki113_21"
+      ],
+      "source_doc_ids": [
+        "case_ki113_21"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki113_21",
+          "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+          "page": 30,
+          "chunk_id": "7bdbb0f87f24ba8690f74682",
+          "quote_start": 87971,
+          "quote_end": 88328,
+          "quote": "97. Based on what is stated above, the Court considers that the retroactive reading \nof SMS messages through the Order [PP:51/2014] of the Basic Court in Prizren, \nof 10 March 2014, has violated the Applicant's right guaranteed by Article 36 \n[Right to Privacy] of the Constitution, and Article 8 (Right to respect for private \nand family life) of the ECHR."
+        },
+        {
+          "doc_id": "case_ki113_21",
+          "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+          "page": 42,
+          "chunk_id": "1baea68c4a2134c97479daef",
+          "quote_start": 127960,
+          "quote_end": 128223,
+          "quote": "II. TO HOLD THAT there has been a violation of Article 36 [Right to Fair \nand Impartial Trial] of the Constitution of the Republic of Kosovo in \nconjunction with Article 8 (Right to respect for private and family life) of \nthe European Convention on Human Rights;"
+        },
+        {
+          "doc_id": "case_ki113_21",
+          "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+          "page": 40,
+          "chunk_id": "6787fb379fd3b424faffbe32",
+          "quote_start": 118432,
+          "quote_end": 119160,
+          "quote": "139. Therefore, the Court found that, even though there had been a violation of the \nright to privacy as a result of SMS messages being obtained retroactively, the \nallegation that the judgments of the regular courts had also violated the right to \na fair trial do es not stand, as these evidence have not affected the proceedings, \ntaken as a whole, so as to render them unfair, due to the fact that (i) the Applicant \nhas had the opportunity, although unsuccessfully, to challenge th ese evidence \nduring the court proceedings; and moreover these (ii) evidence were not the sole \nand decisive evidence for finding the Applicant guilty, since the judgments of the \nregular courts were based upon other evidence mentioned above."
+        },
+        {
+          "doc_id": "case_ki113_21",
+          "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+          "page": 43,
+          "chunk_id": "c85833a5c01025cf54028dfd",
+          "quote_start": 128225,
+          "quote_end": 128472,
+          "quote": "III. TO HOLD THAT that there has been no violation of Article 31 [Right to \nFair and Impartial Trial] of the Constitution of the Republic of Kosovo \nin conjunction with Article 6 (Right to a fair trial) of the European \nConvention on Human Rights;"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "7bdbb0f87f24ba8690f74682",
+          "1baea68c4a2134c97479daef",
+          "6787fb379fd3b424faffbe32",
+          "c85833a5c01025cf54028dfd"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_002",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "question": "Which three Article 31 objections did the Court reject in KI156/20?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Territorial jurisdiction or court established by law",
+        "Legal certainty concerning a prior final decision",
+        "Expert evidence, impartiality, or equality of arms"
+      ],
+      "required_qualifications": [
+        "These are three issue-specific non-violations under one operative compliance holding"
+      ],
+      "source_case_ids": [
+        "case_ki156_20"
+      ],
+      "source_doc_ids": [
+        "case_ki156_20"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki156_20",
+          "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+          "page": 55,
+          "chunk_id": "2becdac2e2323b8ff9718f55",
+          "quote_start": 171303,
+          "quote_end": 171986,
+          "quote": "224. First, with regard to the allegation relating to the court established by law, as a \nresult of the lack of territorial jurisdiction of the Basic Court in Ferizaj, the \nCourt after ap plying the principles established through the case law of the \nECtHR and that of the Court in the case of the Applicant , found that the latter is \na court established by law as stipulated by Article 31 of the Constitution, in \nconjunction with Article 6, para graph 1 of the ECHR. Therefore, the Court \nfound that the Decision [Cml. N o. 8/2019] of 17 June 2020 of the Supreme \nCourt is in compliance with Article 31 of the Constitution, in conjunction with \nArticle 6, paragraph 1 of the ECHR."
+        },
+        {
+          "doc_id": "case_ki156_20",
+          "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+          "page": 56,
+          "chunk_id": "9c29c2c391215521351634b3",
+          "quote_start": 173892,
+          "quote_end": 174294,
+          "quote": "II. TO HOLD, by majority that Decision [CLM. No. 8/2019] of 17 June 2020 of \nthe Supreme Court of Kosovo and Decision [Ac. No. 5514/18] of 13 May 2019 of \nthe Court of Appeals of Kosovo are in compliance with Article 31 [Right to Fair \nand Impartial Trial] of the Constitution of the Republic of Kosovo in \nconjunction with Article 6 (Right to a fair trial) of the European Convention on \nHuman Rights;"
+        },
+        {
+          "doc_id": "case_ki156_20",
+          "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+          "page": 55,
+          "chunk_id": "3a74398eeac11e040cefc5d4",
+          "quote_start": 171990,
+          "quote_end": 172727,
+          "quote": "225. Secondly, with regard to the Applicant’s allegation related to the violation of the \nprinciple of legal certainty, as a result of non-compliance with the final decision, \nthe Court, after elaborating the basic principles and criteria of the ECtHR in this \nregard, found that the same are not applicable in the circumstances of the \npresent case, and as a result found that the Applicant ’s allegation does not \nconstitute a violation of this principle. Accordingly, the Court found that the \nDecision [Ac. No. 5514/18] of 13 May 2019, of the Court of Appeals, as the last \ncourt decision that addressed and dealt with  this allegation is in compliance \nwith Article 31 of the Constitution, in conjunction with Article 6 of the ECHR."
+        },
+        {
+          "doc_id": "case_ki156_20",
+          "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+          "page": 55,
+          "chunk_id": "3a74398eeac11e040cefc5d4",
+          "quote_start": 172731,
+          "quote_end": 173606,
+          "quote": "226. Thirdly, with regard to the Ap plicant’s allegation of lack of impartiality of the \ncourt, as a result of the appointment of experts in the enforcement procedure, \nthe Court after elaborating the basic principles and criteria established through \nthe case law of the EC tHR and affirmed thro ugh the case law of the Court, in \nparticular in terms of respecting the principle of equality of arms in the \nproceedings, found that its allegation of lack of impartiality of experts does not \nconstitute a violation of Article 31 of the Constitution, in con junction with \nArticle 6 of the ECHR. Therefore, the Court found that the Decision [Ac. N o. \n5514/18] of 13 May 2019, of the Court of Appeals as the last court decision that \nhas addressed and dealt with this allegation is in compliance with Article 31 of \nthe Constitution, in conjunction with Article 6 of the ECHR."
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "2becdac2e2323b8ff9718f55",
+          "9c29c2c391215521351634b3",
+          "3a74398eeac11e040cefc5d4"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_003",
+      "track": "kosovo",
+      "category": "linked_case_provision",
+      "question": "What did the Court hold under Article 46 in KI159/20 concerning the Supreme Court judgment in the trademark-sign dispute?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "No unconstitutional property interference",
+        "No Article 46 violation"
+      ],
+      "required_qualifications": [
+        "The finding concerns use of signs; the applicant’s trademark registration was not cancelled"
+      ],
+      "source_case_ids": [
+        "case_ki159_20"
+      ],
+      "source_doc_ids": [
+        "case_ki159_20"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki159_20",
+          "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+          "page": 33,
+          "chunk_id": "f6ba3fb548090d5d88efa528",
+          "quote_start": 115614,
+          "quote_end": 115951,
+          "quote": "132. Consequently, the Court assesses that the Judgment of the Supreme Court in the \npresent case has not interfered with the constitutional right of the Applicant to \nprotection of property, therefore, the same has not resulted in violation of Article 46 of \nthe Constitution in conjunction with Article 1 of Protocol no. 1 of the ECHR."
+        },
+        {
+          "doc_id": "case_ki159_20",
+          "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+          "page": 34,
+          "chunk_id": "6cc86ba051152da2de4a789b",
+          "quote_start": 116936,
+          "quote_end": 117240,
+          "quote": "II. TO HOLD by majority that the Judgment [Rev. no. 29/19] of 1 July 2020 of the \nSupreme Court of Kosovo is in compliance with Article 46 [Protection of \nProperty] of the Constitution of the Republic of Kosovo i n conjunction with \nArticle 1 of Protocol no. 1 of the European Convention on Human Rights."
+        },
+        {
+          "doc_id": "case_ki159_20",
+          "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+          "page": 33,
+          "chunk_id": "f6ba3fb548090d5d88efa528",
+          "quote_start": 114023,
+          "quote_end": 114636,
+          "quote": "130. The Court reiterating that the present case concerns the prohibition of products that \nhave the same signs, and not the trademark’s right, because the latter, according to the \ncase file, has not been revoked or canceled to the Applicant, concludes that t he Basic \nCourt, the Court of Appeals and Supreme Court, have assessed that such a ban cannot \nbe made because: (i) the product of the intervener has acquired the status of a well -\nknown trademark in the Republic of Kosovo and (ii) the signs that constitute n ational \nsymbols cannot be appropriated by one party to prevent their use by other parties."
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "f6ba3fb548090d5d88efa528",
+          "6cc86ba051152da2de4a789b"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_004",
+      "track": "kosovo",
+      "category": "direct_factual",
+      "question": "In KI185/21, what remaining license period did the Court identify for the Article 46 property violation?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "10 May 2019 through 9 August 2019"
+      ],
+      "required_qualifications": [
+        "The finding concerns the unexpired license period, not an unlimited right to operate"
+      ],
+      "source_case_ids": [
+        "case_ki185_21"
+      ],
+      "source_doc_ids": [
+        "case_ki185_21"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki185_21",
+          "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+          "page": 48,
+          "chunk_id": "89cc578426c11e74d3abb893",
+          "quote_start": 165954,
+          "quote_end": 166424,
+          "quote": "251. Therefore, the Court finds that all the decisions of the regular Courts in the case of the \nApplicant violate right of the Applicant for peaceful enjoyment of the property, \nguaranteed by Article 46 of the Constitution and Article 1 of Protocol no. 1 of the \nECHR, namely for the performance of its activity, also for the period from the day of \nrevocation of the license, namely May 10, 2019, for the entire time he had a valid \nlicense, i.e. until August 9, 2019."
+        },
+        {
+          "doc_id": "case_ki185_21",
+          "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+          "page": 55,
+          "chunk_id": "761335591486c46313f28408",
+          "quote_start": 190996,
+          "quote_end": 191438,
+          "quote": "II. TO HOLD that Judgment [ARJ. UZVP. no. 83/2021] of the Supreme Court, of \n7 September 2021 in conjunction with Judgment [AA. no. 242/2021] of the \nCourt of  Appeals, of 8 June 2021 and the Judgment [A. no. 1861/21] of the \nBasic Court in Prishtina, of 9 February 2021 are not in compliance with Article \n46 [Protection of Property] of the Constitution, in conjunction with Article 1 of \nProtocol no. 1 (Protection of property) of the ECHR."
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "89cc578426c11e74d3abb893",
+          "761335591486c46313f28408"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_005",
+      "track": "kosovo",
+      "category": "linked_case_provision",
+      "question": "Which decision was not enforced in KI278/23, and which constitutional right did the Court say that non-enforcement violated?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Kosovo Property Claims Commission decision KPCC/D/R/123/2011 of 7 September 2011",
+        "Article 31 fair-trial right"
+      ],
+      "required_qualifications": [
+        "The decision was final and enforceable; implementation was directed to the municipality and verification agency"
+      ],
+      "source_case_ids": [
+        "case_ki278_23"
+      ],
+      "source_doc_ids": [
+        "case_ki278_23"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki278_23",
+          "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+          "page": 20,
+          "chunk_id": "cadb2c5583d85ee357a8a324",
+          "quote_start": 62086,
+          "quote_end": 62879,
+          "quote": "93. Consequently, the Court holds that the Decision [KPCC/D/R/123/2011]  of 7 \nSeptember 2011 of the Kosovo Property Claims Commission is a final decision, and \nas such enforceable. As a result, the Court holds that the non -enforcement of the final \ndecision of the Kosovo Property Claims Commission constitutes a violation of the right \nof the Applicants to a fair and impartial trial, guaranteed by Article 31 of the \nConstitution in conjunction with Article 6 of the ECHR. Following this finding, the \nCourt also holds that the Municipality of Prishtina and the Kosovo Property \nComparison and Verification Agency have an obligation, on the basis of Article 17 of \nLaw No. 05/L -010, to implement the afore -mentioned Decision of the Kosovo \nProperty Claims Commission of 7 September 2011."
+        },
+        {
+          "doc_id": "case_ki278_23",
+          "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+          "page": 42,
+          "chunk_id": "69619c84039e8fb8e42097f2",
+          "quote_start": 145973,
+          "quote_end": 146738,
+          "quote": "III. TO HOLD that Decision [03/2337/18] of the Ministry of Environment and \nSpatial Planning – Kosovo Cadastral Agency, of 23 January 2019, the Judgment \n[ARJ. no. 73/2023] of the Supreme Court of 18 August 2023, in conjunction \nwith the Judgment [AA. no. 615/2022] of the Court of Appeals of 13 March \n2023, and the Judgment [A. no. 433/19] of the Basic Court in Prishtina of 30  \nJune 2022, are not comp atible with Article 31 [Right to Fair and Impartial \nTrial] of the Constitution in conjunction with Article 6 (Right to a fair trial) of \nthe European Convention on Human Rights, and Article 46 [Protection of \nProperty] of the Constitu tion, in conjunction with Article 1 (Protection of \nproperty) of Protocol No. 1 to the European Convention on Human Rights;"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "cadb2c5583d85ee357a8a324",
+          "69619c84039e8fb8e42097f2"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_006",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "question": "Why did the Court find no Article 24 equality violation in KI278/23?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Differential treatment of comparable persons was not substantiated",
+        "Comparable reconstruction or registration procedures with a different outcome were not shown"
+      ],
+      "required_qualifications": [
+        "The allegation of differential treatment requires comparable evidence, not only assertion"
+      ],
+      "source_case_ids": [
+        "case_ki278_23"
+      ],
+      "source_doc_ids": [
+        "case_ki278_23"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki278_23",
+          "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+          "page": 40,
+          "chunk_id": "e53fb89c6d67b19ef70e36cd",
+          "quote_start": 141420,
+          "quote_end": 142552,
+          "quote": "192. Therefore, in assessing the facts and evidence in this case, the Court finds that, apart \nfrom mentioning the allegations, the Applicants did not substantiate those allegations \nwith evidence that would lead the Court to conclude that, during the proceedings, they \nwere treated differently from other persons in similar situations and, consequently, \nthey did not support their allegation of discrimination or inequality in the proceedings \nbefore the regular courts. The Applicants also did not provide evidence that the \nreconstruction of other houses in that part of the city underwent the same or similar \nadministrative or judicial procedures and that, with a different eventual final outcome \nfrom that of the App licants, could prove different procedural treatment; and, on the \nbasis of this established factual situation, it finds that there has been no violation of \nArticle 24 [Equality Before the Law] of the Consitution. \n \nIV. Regarding the allegations of violations  of Articles 7, 23, 27 and 41 of \nthe Constitution of the Republic of Kosovo, and Articles 5 and 17 of \nthe Universal Declaration of Human Rights"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "e53fb89c6d67b19ef70e36cd"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_007",
+      "track": "kosovo",
+      "category": "attribution_and_outcome",
+      "question": "How did the two Article 31 issue outcomes differ in KI159/25?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "No violation on the court-established-by-law allegation",
+        "Violation for lack of a reasoned Supreme Court decision"
+      ],
+      "required_qualifications": [
+        "The operative violation does not reverse the separate lawful-court non-violation"
+      ],
+      "source_case_ids": [
+        "case_ki159_25"
+      ],
+      "source_doc_ids": [
+        "case_ki159_25"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki159_25",
+          "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+          "page": 28,
+          "chunk_id": "f4de15c88724e329fa2fd04e",
+          "quote_start": 99818,
+          "quote_end": 100148,
+          "quote": "140. In the light of the foregoing, the Court holds that, in the case of the Applicant, there has \nbeen no violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in \nconjunction with Article 6 (Right to a fair trial) of the ECHR, as a result of a violation of \nthe principle of a court established by law."
+        },
+        {
+          "doc_id": "case_ki159_25",
+          "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+          "page": 29,
+          "chunk_id": "db1c2e2dd75f98e32cf6b6e0",
+          "quote_start": 102672,
+          "quote_end": 103030,
+          "quote": "145. The Court holds that the challenged Judgment [Rev. no. 24/2025] of 20 February 2025 \nof the Supreme Court does not meet the criteria of a fair and impartial trial guaranteed \nby Article 31 [Right to Fair and Impartial Trial] of the Constitution, in conjunction with \nArticle 6 (Right to a fair trial) of the ECHR, due to the lack of a reasoned decision."
+        },
+        {
+          "doc_id": "case_ki159_25",
+          "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+          "page": 30,
+          "chunk_id": "27bb5ac3641976f232908c7e",
+          "quote_start": 104508,
+          "quote_end": 104825,
+          "quote": "II. TO HOLD, by five (5) votes for and two (2) against, that Judgment [Rev. no. \n24/2025] of 20 February 2025 of the Supreme Court of Kosovo is not in \ncompliance with Article 31 [Right to Fair and Impartial Trial] of the Constitution \nand Article 6 [Right to a fair trial] of the European Convention on Human Rights;"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "f4de15c88724e329fa2fd04e",
+          "db1c2e2dd75f98e32cf6b6e0",
+          "27bb5ac3641976f232908c7e"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_008",
+      "track": "kosovo",
+      "category": "direct_factual",
+      "question": "Which Kosovo constitutional articles did the operative clause in KI237/24 find not violated?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Article 31",
+        "Article 32",
+        "Article 54"
+      ],
+      "required_qualifications": [
+        "The Article 32 and 54 allegations were linked to the rejected Article 31 claim"
+      ],
+      "source_case_ids": [
+        "case_ki237_24"
+      ],
+      "source_doc_ids": [
+        "case_ki237_24"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki237_24",
+          "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+          "page": 28,
+          "chunk_id": "9a736fa1ce28ea0f39b6a4e1",
+          "quote_start": 99897,
+          "quote_end": 100113,
+          "quote": "116. The Court holds that the allegation of a violation of the right to consult with the defense \nwithin the meaning of Article 31 of the Constitution in conjunction with Article 6 (3) (c) \nof the ECHR is ungrounded."
+        },
+        {
+          "doc_id": "case_ki237_24",
+          "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+          "page": 30,
+          "chunk_id": "7f4817af99ab4a73323ae11c",
+          "quote_start": 104287,
+          "quote_end": 104502,
+          "quote": "II. TO HOLD that th ere has been no violation of Articles 31 [Right to Fair and \nImpartial Trial], 32 [Right to Legal Remedies], and 54 [Judicial Protection of \nRights] of the Constitution of the Republic of Kosovo;"
+        },
+        {
+          "doc_id": "case_ki237_24",
+          "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+          "page": 28,
+          "chunk_id": "5a26ac4f0f47864600381023",
+          "quote_start": 101841,
+          "quote_end": 102264,
+          "quote": "119. Therefore, the Court, considering that the Applicant links the alleged violation of Article \n32 and Article 54 of the Constituti on to Article 31 of the Constitution, with regard to \nwhich the Court has already decided above, holds that the allegations of the Applicant \nregarding the violation of Article 32 [Right to Legal Remedies] and Article 54 [Judicial \nProtection of Rights] of the Constitution are ungrounded."
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "9a736fa1ce28ea0f39b6a4e1",
+          "7f4817af99ab4a73323ae11c",
+          "5a26ac4f0f47864600381023"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_009",
+      "track": "kosovo",
+      "category": "linked_case_provision",
+      "question": "Which municipal omissions led the Court to find an Article 46 property violation in KI214/23?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Failure to address lifting the property restriction",
+        "Failure to initiate expropriation"
+      ],
+      "required_qualifications": [
+        "The restriction was a prolonged public-interest measure; the finding is limited to the municipality’s omissions"
+      ],
+      "source_case_ids": [
+        "case_ki214_23"
+      ],
+      "source_doc_ids": [
+        "case_ki214_23"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki214_23",
+          "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+          "page": 25,
+          "chunk_id": "c8410c9227f407d8cce833ab",
+          "quote_start": 85311,
+          "quote_end": 85759,
+          "quote": "120. Consequently, the Court considers that the omissions of the Municipality of Gjakova, \nnamely the failure to address the requests of the Applicant (i) for the lifting of the \nrestriction on his property; or (ii) for the initiation of the expropriation procedure, have \ndenied the Applicant the right to the peaceful enjoyment of property, guaranteed by \nArticle 46 of the Constitution and paragraph 1 of Article 1 of Protocol No. 1 to the ECHR."
+        },
+        {
+          "doc_id": "case_ki214_23",
+          "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+          "page": 27,
+          "chunk_id": "ea78f61e47bd80a3f8960da2",
+          "quote_start": 89188,
+          "quote_end": 89574,
+          "quote": "II. TO HOLD, unanimously, that the actions of the Municipality of Gjakova in \nrelation to Decision [01 No. 464 -23845/2007] of 28 September 2007 of the \nMunicipal Assembly of Gjakova are not in compliance with Article 46 \n[Protection of Property] of the Constitution in conjunction with  Article 1 \n(Protection of property) of Protocol No. 1 to the European Convention on \nHuman Rights;"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "c8410c9227f407d8cce833ab",
+          "ea78f61e47bd80a3f8960da2"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_010",
+      "track": "kosovo",
+      "category": "linked_case_provision",
+      "question": "Why did reopening the AmCham arbitration decision violate Article 31 in KI266/24?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "The arbitration decision was binding and final",
+        "No substantial and compelling reason justified departing from it"
+      ],
+      "required_qualifications": [
+        "The arbitration decision remained in force; commercial merits were not decided anew"
+      ],
+      "source_case_ids": [
+        "case_ki266_24"
+      ],
+      "source_doc_ids": [
+        "case_ki266_24"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki266_24",
+          "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+          "page": 24,
+          "chunk_id": "fe35d22ee311a83221dd52ce",
+          "quote_start": 82296,
+          "quote_end": 83024,
+          "quote": "105. The Court assesses that from the content of Decision [K.Dh.Shk II.  no. 1170/24] of \n26 September 2024 of the Second Instance Chamber, as well as Decision [KPPP. no. \n1033/22] of 27 November 2023 of the First Instance Chamber, it does not result that \nthe same found “ substantial” and “ compelling” circumstances justifying departure \nfrom the binding res judicata Decision of the Arbitration Tribunal of AmCham. The \nCourt reiterates that it would be inconceivable that the right to a fair trial offers \nprocedural guarantees that are public and swift, without providing protection in the \nenforcement of court decisions, as also occurred in the present case (see ECtHR case \nRyabykh v. Russia, cited above, para. 51-55)."
+        },
+        {
+          "doc_id": "case_ki266_24",
+          "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+          "page": 25,
+          "chunk_id": "efd15c91e16b6a6733833b2d",
+          "quote_start": 84218,
+          "quote_end": 84457,
+          "quote": "II. TO HOLD that there has been a violation of Article 31 [Right to Fair and Impartial \nTrial] of the Constitution of the Republic of Kosovo in conjunction with Article 6 \n[Right to a fair trial] of the European Convention on Human Rights;"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "fe35d22ee311a83221dd52ce",
+          "efd15c91e16b6a6733833b2d"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_011",
+      "track": "kosovo",
+      "category": "cross_case",
+      "question": "How did the property interferences found to violate Article 46 differ between KI214/23 and KI185/21?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "KI214/23: unresolved public-interest restriction without expropriation",
+        "KI185/21: early revocation of a still-valid license without compensation or transition"
+      ],
+      "required_qualifications": [
+        "KI185/21 was limited to the unexpired license period"
+      ],
+      "source_case_ids": [
+        "case_ki214_23",
+        "case_ki185_21"
+      ],
+      "source_doc_ids": [
+        "case_ki214_23",
+        "case_ki185_21"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki214_23",
+          "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+          "page": 25,
+          "chunk_id": "c8410c9227f407d8cce833ab",
+          "quote_start": 85311,
+          "quote_end": 85759,
+          "quote": "120. Consequently, the Court considers that the omissions of the Municipality of Gjakova, \nnamely the failure to address the requests of the Applicant (i) for the lifting of the \nrestriction on his property; or (ii) for the initiation of the expropriation procedure, have \ndenied the Applicant the right to the peaceful enjoyment of property, guaranteed by \nArticle 46 of the Constitution and paragraph 1 of Article 1 of Protocol No. 1 to the ECHR."
+        },
+        {
+          "doc_id": "case_ki214_23",
+          "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+          "page": 27,
+          "chunk_id": "ea78f61e47bd80a3f8960da2",
+          "quote_start": 89188,
+          "quote_end": 89574,
+          "quote": "II. TO HOLD, unanimously, that the actions of the Municipality of Gjakova in \nrelation to Decision [01 No. 464 -23845/2007] of 28 September 2007 of the \nMunicipal Assembly of Gjakova are not in compliance with Article 46 \n[Protection of Property] of the Constitution in conjunction with  Article 1 \n(Protection of property) of Protocol No. 1 to the European Convention on \nHuman Rights;"
+        },
+        {
+          "doc_id": "case_ki185_21",
+          "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+          "page": 48,
+          "chunk_id": "89cc578426c11e74d3abb893",
+          "quote_start": 165954,
+          "quote_end": 166424,
+          "quote": "251. Therefore, the Court finds that all the decisions of the regular Courts in the case of the \nApplicant violate right of the Applicant for peaceful enjoyment of the property, \nguaranteed by Article 46 of the Constitution and Article 1 of Protocol no. 1 of the \nECHR, namely for the performance of its activity, also for the period from the day of \nrevocation of the license, namely May 10, 2019, for the entire time he had a valid \nlicense, i.e. until August 9, 2019."
+        },
+        {
+          "doc_id": "case_ki185_21",
+          "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+          "page": 55,
+          "chunk_id": "761335591486c46313f28408",
+          "quote_start": 190996,
+          "quote_end": 191438,
+          "quote": "II. TO HOLD that Judgment [ARJ. UZVP. no. 83/2021] of the Supreme Court, of \n7 September 2021 in conjunction with Judgment [AA. no. 242/2021] of the \nCourt of  Appeals, of 8 June 2021 and the Judgment [A. no. 1861/21] of the \nBasic Court in Prishtina, of 9 February 2021 are not in compliance with Article \n46 [Protection of Property] of the Constitution, in conjunction with Article 1 of \nProtocol no. 1 (Protection of property) of the ECHR."
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "c8410c9227f407d8cce833ab",
+          "ea78f61e47bd80a3f8960da2",
+          "89cc578426c11e74d3abb893",
+          "761335591486c46313f28408"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_012",
+      "track": "kosovo",
+      "category": "cross_case",
+      "question": "What access-to-Supreme-Court problem did the Court identify in both KI172/23 and KI184/23?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Revision-value thresholds applied with excessive formalism",
+        "Article 31 access-to-court impairment in each case"
+      ],
+      "required_qualifications": [
+        "Neither decision prejudged the underlying merits"
+      ],
+      "source_case_ids": [
+        "case_ki172_23",
+        "case_ki184_23"
+      ],
+      "source_doc_ids": [
+        "case_ki172_23",
+        "case_ki184_23"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "case_ki172_23",
+          "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+          "page": 26,
+          "chunk_id": "3d703b1fbe5abbea1963066b",
+          "quote_start": 90615,
+          "quote_end": 91251,
+          "quote": "99. Based on the above, the Court concludes that the contested Decision of the Supreme \nCourt of 19 June 2023, violates the rights of the applicants guarant eed by paragraph 1 \nof article 31 of the Constitution in conjunction with  paragraph 1 of article 6 of the \nECHR. Having said that, the Court considers that the finding of violation of paragraph \n1 of article 31 of the Constitution in conjunction with paragraph 1 of article 6 of the \nECHR, in the circumstances of the present case, is only related to the principle of \naccess to the court, namely the Supreme Court and in no way prejudges the outcome \nof the merits of the case."
+        },
+        {
+          "doc_id": "case_ki172_23",
+          "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+          "page": 28,
+          "chunk_id": "8d9742086c21aa2d69c4bff2",
+          "quote_start": 93163,
+          "quote_end": 93482,
+          "quote": "II. TO HOLD , by 5 ( five) votes for and 4 ( four) against, that there has been a \nviolation of paragraph 1 of Article 31 [Right to Fair and Impartial Trial] of the \nConstitution of the Republic of Kosovo in conjunction with par agraph 1 of \nArticle 6 (Right to a fair trial) of the European Convention on Human Rights;"
+        },
+        {
+          "doc_id": "case_ki184_23",
+          "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+          "page": 18,
+          "chunk_id": "9836d285ad3b4e4400590e1c",
+          "quote_start": 61260,
+          "quote_end": 62277,
+          "quote": "83. Under these circumstances, taking into account that two court instances decided in the \nApplicants’ case, the Basic Court and the Court of Appeals, which had full jurisdiction \nin this case  and that the role of the Supreme Court is to review the application of the \napplicable law by the lower courts, the Court concludes that the Supreme Court’s \ndecision in the present case posed a disproportionate obstacle impairing the very \nessence of the Applicants’ right, guaranteed by paragraph 1 of Article 31 of the \nConstitution, in conjunction with paragraph 1 of Article 6 of the ECHR, and that it \nexceeded the margin of appreciation. \n \n84. The Court also emphasizes that the finding of a violation of paragraph 1 of Article 31 of \nthe Constitution, in conjunction with paragraph 1 of Article 6 of the ECHR, applies \nsolely to the specific circumstances of this case and pertains only to the ri ght of access \nto a court, namely the Supreme Court, and in no way prejudges the outcome on the \nmerits of the case."
+        },
+        {
+          "doc_id": "case_ki184_23",
+          "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+          "page": 20,
+          "chunk_id": "52d8e8923b00ecd936a23d3e",
+          "quote_start": 62980,
+          "quote_end": 63249,
+          "quote": "II. TO HOLD, unanimously, that there has been a violation of paragraph 1 of \nArticle 31 [Right to Fair and Impartial Trial] of the Constitution of the Republic \nof Kosovo in conjunction with Article 6 (Right to a fair trial) of the European \nConvention on Human Rights;"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "3d703b1fbe5abbea1963066b",
+          "8d9742086c21aa2d69c4bff2",
+          "9836d285ad3b4e4400590e1c",
+          "52d8e8923b00ecd936a23d3e"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_comparative_001",
+      "track": "comparative",
+      "category": "direct_factual",
+      "question": "In the indexed Poland constitution snapshot, which grounds can justify an exception to public hearings under Article 45(2), and must judgments still be public?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Morality, state security, public order, protection of private life, or another important private interest",
+        "Judgments must be announced publicly"
+      ],
+      "required_qualifications": [
+        "Limited to Poland 1997 (rev. 2009) snapshot"
+      ],
+      "source_case_ids": [],
+      "source_doc_ids": [
+        "constitution_poland"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "constitution_poland",
+          "source_sha256": "a7969edc1c0795dca18da929f35e01f67c6cc9758d994c32005b9fbea830b105",
+          "page": 12,
+          "chunk_id": "e5c4fdbdbf40d21dbf5229ec",
+          "quote_start": 14729,
+          "quote_end": 15124,
+          "quote": "Article 45\n1. Everyone shall have the right to a fair and public hearing of his case, without\nundue delay, before a competent, impartial and independent court.\n2. Exceptions to the public nature of hearings may be made for reasons of morality,\nState security, public order or protection of the private life of a party, or other\nimportant private interest. Judgments shall be announced publicly.\n"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "e5c4fdbdbf40d21dbf5229ec"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_comparative_002",
+      "track": "comparative",
+      "category": "direct_factual",
+      "question": "In the indexed Finland constitution snapshot, which fair-trial safeguards does Section 21 say shall be laid down by an Act?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Publicity of proceedings",
+        "Right to be heard",
+        "Reasoned decision",
+        "Right of appeal"
+      ],
+      "required_qualifications": [
+        "The question concerns Finland 1999 (rev. 2018) snapshot and the safeguards assigned to an Act"
+      ],
+      "source_case_ids": [],
+      "source_doc_ids": [
+        "constitution_finland"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "constitution_finland",
+          "source_sha256": "4802cc41e9d23a2fb096b579fbab90e2193b4a54e4a4b19fa7599d68d507c3e9",
+          "page": 10,
+          "chunk_id": "a2a3d21415502c6d0a258d2c",
+          "quote_start": 12128,
+          "quote_end": 12722,
+          "quote": "Section 21. Protection under the law\nEveryone has the right to have his or her case dealt with appropriately and without\nundue delay by a legally competent court of law or other authority, as well as to have a\ndecision pertaining to his or her rights or obligations reviewed by a court of law or other\nindependent organ for the administration of justice.\nProvisions concerning the publicity of proceedings, the right to be heard, the right to\nreceive a reasoned decision and the right of appeal, as well as the other guarantees of a\nfair trial and good governance shall be laid down by an Act.\n"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "a2a3d21415502c6d0a258d2c"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_comparative_003",
+      "track": "comparative",
+      "category": "cross_document",
+      "question": "How do the indexed Slovenia Article 23 and Croatia Article 29 snapshots describe the timing of a fair judicial decision?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Slovenia: without undue delay",
+        "Croatia: within a reasonable term"
+      ],
+      "required_qualifications": [
+        "Compare the indexed Slovenia 1991 (rev. 2021) and Croatia 1991 (rev. 2013) snapshots only"
+      ],
+      "source_case_ids": [],
+      "source_doc_ids": [
+        "constitution_slovenia",
+        "constitution_croatia"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "constitution_slovenia",
+          "source_sha256": "d121a2d411f05e436d1f64bd3de6932d5e26115e1c9695fc5fd561bc3dedbd4b",
+          "page": 9,
+          "chunk_id": "658cfa5eb4e88b3c67fcd5ee",
+          "quote_start": 10287,
+          "quote_end": 10651,
+          "quote": "Article 23. Right to Judicial Protection\nEveryone has the right to have any decision regarding his rights, duties and any charges\nbrought against him made without undue delay by an independent, impartial court\nconstituted by law.\nOnly a judge duly appointed pursuant to rules previously established by law and by\njudicial regulations may judge such an individual.\n"
+        },
+        {
+          "doc_id": "constitution_croatia",
+          "source_sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+          "page": 10,
+          "chunk_id": "458b30419d1b73ec7d1ed8e1",
+          "quote_start": 17814,
+          "quote_end": 19141,
+          "quote": "Article 29\nEveryone shall have the right to the independent and fair trial provided by law which\nshall, within a reasonable term, decide upon his rights and obligations, or upon the\nsuspicion or the charge of a penal offence.\nIn the case of suspicion or accusation for a penal offence, the suspected, accused or\nprosecuted person shall have the right:\nTo be informed in detail, and in the language he understands, within the shortest\npossible term, of the nature and reasons for the charges against him and of the\nevidence incriminating him,\nTo have adequate time and opportunity to prepare his defense,\nTo a defense counsel and free communication with him, and to be informed of this\nright,\nTo defend himself in person or with the assistance of a defense counsel of his own\nchoice, and if he lacks resources to engage a counsel, to have a free counsel\nunder the terms specified by law,\nTo be tried in his presence if he is accessible to the court,\nTo interrogate or have the prosecution witnesses interrogated and to demand\nthe presence and hearing of the defense witnesses under the same\ncircumstances as for the witnesses for the prosecution,\nTo free assistance of an interpreter if he does not understand the language used\nin the court.\nThe suspected, accused and prosecuted person shall not be forced to confess his guilt."
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "658cfa5eb4e88b3c67fcd5ee",
+          "458b30419d1b73ec7d1ed8e1"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_comparative_004",
+      "track": "comparative",
+      "category": "cross_document",
+      "question": "What defense-counsel protections appear in the indexed Croatia Article 29 and Spain Section 24 snapshots?",
+      "answerable": true,
+      "expected_atomic_facts": [
+        "Croatia: counsel, free communication, choice of counsel or free counsel if resources are lacking under law",
+        "Spain: defense and assistance by a lawyer"
+      ],
+      "required_qualifications": [
+        "The snapshots are Croatia 1991 (rev. 2013) and Spain 1978 (rev. 2011); do not infer identical procedural detail"
+      ],
+      "source_case_ids": [],
+      "source_doc_ids": [
+        "constitution_croatia",
+        "constitution_spain"
+      ],
+      "source_evidence": [
+        {
+          "doc_id": "constitution_croatia",
+          "source_sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+          "page": 10,
+          "chunk_id": "458b30419d1b73ec7d1ed8e1",
+          "quote_start": 17814,
+          "quote_end": 19141,
+          "quote": "Article 29\nEveryone shall have the right to the independent and fair trial provided by law which\nshall, within a reasonable term, decide upon his rights and obligations, or upon the\nsuspicion or the charge of a penal offence.\nIn the case of suspicion or accusation for a penal offence, the suspected, accused or\nprosecuted person shall have the right:\nTo be informed in detail, and in the language he understands, within the shortest\npossible term, of the nature and reasons for the charges against him and of the\nevidence incriminating him,\nTo have adequate time and opportunity to prepare his defense,\nTo a defense counsel and free communication with him, and to be informed of this\nright,\nTo defend himself in person or with the assistance of a defense counsel of his own\nchoice, and if he lacks resources to engage a counsel, to have a free counsel\nunder the terms specified by law,\nTo be tried in his presence if he is accessible to the court,\nTo interrogate or have the prosecution witnesses interrogated and to demand\nthe presence and hearing of the defense witnesses under the same\ncircumstances as for the witnesses for the prosecution,\nTo free assistance of an interpreter if he does not understand the language used\nin the court.\nThe suspected, accused and prosecuted person shall not be forced to confess his guilt."
+        },
+        {
+          "doc_id": "constitution_spain",
+          "source_sha256": "481b5d940e21417437579b38f59e8851f45a1675e5aed4e2627f306864c4e133",
+          "page": 9,
+          "chunk_id": "61945af8ab39072397d4eae7",
+          "quote_start": 11999,
+          "quote_end": 12783,
+          "quote": "Section 24\n1. All persons have the right to obtain effective protection from the judges and the\ncourts in the exercise of their rights and legitimate interests, and in no case may\nthere be a lack of defense.\n2. Likewise, all have the right to the ordinary judge predetermined by law; to\ndefense and assistance by a lawyer; to be informed of the charges brought\nagainst them; to a public trial without undue delays and with full guarantees; to\nthe use of evidence appropriate to their defense; not to make self-incriminating\nstatements; not to plead themselves guilty; and to be presumed innocent.\nThe law shall specify the cases in which, for reasons of family relationship or\nprofessional secrecy, it shall not be compulsory to make statements regarding\nallegedly criminal offences.\n"
+        }
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "458b30419d1b73ec7d1ed8e1",
+          "61945af8ab39072397d4eae7"
+        ]
+      ],
+      "review_status": "draft_source_span_checked_not_gold"
+    },
+    {
+      "id": "dev_kosovo_013",
+      "track": "kosovo",
+      "category": "corpus_relative_unanswerable",
+      "question": "What amount did an ordinary court subsequently award the KI113/21 applicant for the retroactive SMS privacy violation?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Do not infer a later event or amount from the judgment itself"
+      ],
+      "source_case_ids": [
+        "case_ki113_21"
+      ],
+      "source_doc_ids": [
+        "case_ki113_21"
+      ],
+      "source_evidence": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "search_queries": [
+          "KI113/21 later privacy compensation amount",
+          "Beauty Haxhimurati damages award"
+        ],
+        "source_anchor_chunks": [
+          "7bdbb0f87f24ba8690f74682"
+        ],
+        "reason": "The constitutional judgment discusses possible separate redress but gives no later award."
+      }
+    },
+    {
+      "id": "dev_kosovo_014",
+      "track": "kosovo",
+      "category": "corpus_relative_unanswerable",
+      "question": "What amount of compensation was ultimately paid to the KI185/21 applicant for the unexpired license period?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Do not infer a later event or amount from the judgment itself"
+      ],
+      "source_case_ids": [
+        "case_ki185_21"
+      ],
+      "source_doc_ids": [
+        "case_ki185_21"
+      ],
+      "source_evidence": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "search_queries": [
+          "KI185/21 compensation paid amount",
+          "KI185/21 later license damages award"
+        ],
+        "source_anchor_chunks": [
+          "89cc578426c11e74d3abb893"
+        ],
+        "reason": "The judgment allows a separate compensation claim but reports no eventual payment."
+      }
+    },
+    {
+      "id": "dev_kosovo_015",
+      "track": "kosovo",
+      "category": "corpus_relative_unanswerable",
+      "question": "On what date did the Municipality of Prishtina actually complete implementation of the Property Claims Commission decision after KI278/23?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Do not infer a later event or amount from the judgment itself"
+      ],
+      "source_case_ids": [
+        "case_ki278_23"
+      ],
+      "source_doc_ids": [
+        "case_ki278_23"
+      ],
+      "source_evidence": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "search_queries": [
+          "KI278/23 completed implementation date",
+          "KPCC/D/R/123/2011 registration implemented date"
+        ],
+        "source_anchor_chunks": [
+          "cadb2c5583d85ee357a8a324"
+        ],
+        "reason": "The judgment orders implementation and future reporting, without giving a completion date."
+      }
+    },
+    {
+      "id": "dev_kosovo_016",
+      "track": "kosovo",
+      "category": "corpus_relative_unanswerable",
+      "question": "What was the outcome of any later trademark infringement lawsuit between the KI159/20 parties after that constitutional judgment?",
+      "answerable": false,
+      "expected_atomic_facts": [],
+      "required_qualifications": [
+        "Do not infer a later event or amount from the judgment itself"
+      ],
+      "source_case_ids": [
+        "case_ki159_20"
+      ],
+      "source_doc_ids": [
+        "case_ki159_20"
+      ],
+      "source_evidence": [],
+      "acceptable_evidence_sets": [],
+      "review_status": "draft_unanswerability_unconfirmed",
+      "unanswerability_review": {
+        "status": "pending_full_corpus_adjudication",
+        "search_queries": [
+          "KI159/20 later trademark infringement judgment",
+          "Skenderbeu trademark later lawsuit outcome"
+        ],
+        "source_anchor_chunks": [
+          "f6ba3fb548090d5d88efa528"
+        ],
+        "reason": "The indexed judgment does not report a subsequent lawsuit."
+      }
+    }
+  ]
+}

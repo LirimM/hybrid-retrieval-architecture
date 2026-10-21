@@ -1,0 +1,67 @@
+priority,path,kind,question_splits,identifiers_checked,official_source_checked,dates_or_version_checked,translation_checked,text_quality_checked,legal_content_checked,existing_review_notes
+question_source,resources/constitutions/Albania.pdf,constitution,pilot,false,false,false,false,false,false,Constitute labels text subsequently amended; do not treat as current law.
+question_source,resources/constitutions/Croatia.pdf,constitution,development,false,false,false,false,false,false,
+question_source,resources/constitutions/Finland.pdf,constitution,development,false,false,false,false,false,false,
+question_source,resources/constitutions/Germany.pdf,constitution,pilot,false,false,false,false,false,false,
+question_source,resources/constitutions/Poland.pdf,constitution,development,false,false,false,false,false,false,
+question_source,resources/constitutions/Slovenia.pdf,constitution,development,false,false,false,false,false,false,
+question_source,resources/constitutions/Spain.pdf,constitution,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI02-23.pdf,judgment,pilot,true,false,true,false,false,false,Decision date: local PDF p.28 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113336 | Operative and paragraph 124 text extractable; legal effect separate from findings.
+question_source,resources/constitutional_court_decisions/KI04-24.pdf,judgment,pilot,true,false,true,false,false,false,Decision date: local PDF p.36 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113061 | Page 37 is visually blank; operative text on page 36 is extractable. First-page date field is blank.
+question_source,resources/constitutional_court_decisions/KI105-24.pdf,judgment,pilot,true,true,false,true,false,false,"Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched. | Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.' | Operative and conclusion extractable; source has replacement characters in names and quotations. Source-quality flag: English cover calls Ac. no. 2125/22 a Supreme Court judgment, while English paragraph 2 and operative II identify the Court of Appeals; the court's Albanian PDF cover also identifies the Court of Appeals. Check this discrepancy before using the title as gold evidence."
+question_source,resources/constitutional_court_decisions/KI106-25.pdf,judgment,pilot,false,false,false,false,false,false,Operative text extractable.
+question_source,resources/constitutional_court_decisions/KI108-22.pdf,judgment,pilot,true,true,true,true,false,false,Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched. | Decision date: local PDF p.28 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=71695 | Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.' | Operative text extractable; source has replacement characters.
+question_source,resources/constitutional_court_decisions/KI11-24.pdf,judgment,pilot,true,true,true,true,false,false,Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched. | Decision date: local PDF p.16 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=100041 | Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.' | Operative text extractable; source has replacement characters.
+question_source,resources/constitutional_court_decisions/KI111-25.pdf,judgment,pilot,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI113-21.pdf,judgment,development,false,false,false,false,false,false,"English operative clause II labels Article 36 as Right to Fair and Impartial Trial, while paragraph 97, the same clause's ECHR Article 8 reference, and Kosovo Article 36 identify the privacy right. Preserve the source wording; reconcile against an authoritative original-language version before final legal-content approval."
+question_source,resources/constitutional_court_decisions/KI113-25.pdf,judgment,pilot,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI115-24.pdf,judgment,pilot,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI121-22.pdf,judgment,pilot,true,true,false,true,false,false,Official Constitutional Court PDF is byte-identical to the immutable local PDF; first-page case identifier matched. | Byte-identical official court PDF first page says: 'This translation is unofficial and serves for informational purposes only.'
+question_source,resources/constitutional_court_decisions/KI121-23.pdf,judgment,pilot,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI156-20.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI159-20.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI159-25.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI172-23.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI184-23.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI185-21.pdf,judgment,development,false,false,false,false,false,false,The English PDF citation on page 54 names KI113/21's applicant differently from the KI113/21 target cover. The case-number citation remains provisional pending original-language and official-record reconciliation.
+question_source,resources/constitutional_court_decisions/KI214-23.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI237-24.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI266-24.pdf,judgment,development,false,false,false,false,false,false,
+question_source,resources/constitutional_court_decisions/KI278-23.pdf,judgment,development,false,false,false,false,false,false,
+remaining_source,derived/adjusted_sources/Italy_2020_constitute.xml,constitution,,false,false,true,false,false,false,"On 2026-10-20, the English Constitute record displayed the matching Italy 1947 (rev. 2020) title and Art 1, Art 3, and Art 139 wording. The XML URL could not be independently byte-matched in this environment; source identity remains unchecked. | Constitute English record https://www.constituteproject.org/constitution/Italy_2020?lang=en, checked 2026-10-20: title 'Italy 1947 (rev. 2020)' and 'Subsequently amended' flag. This verifies the snapshot label only, not current law or individual amendment effective dates."
+remaining_source,resources/constitutions/Austria.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Belgium.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Bulgaria.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Czech.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Denmark.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/France.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Greece.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Hungary.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Kosovo.pdf,constitution,,false,false,false,false,false,false,Body pages indexed; PDF generation date is not an effective date.
+remaining_source,resources/constitutions/Luxembourg.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Netherlands.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutions/Sweden.pdf,constitution,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI12-26.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI121-24.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI124-24.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI129-22.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI136-24.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI161-25.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI168-22.pdf,judgment,,false,false,false,false,false,false,"English PDF paragraph 93 describes the reasoned-decision finding under Article 31(2), while operative clause II names Article 31(1). The Court-published English PDF at https://gjk-ks.org/wp-content/uploads/2024/03/ki_168_22_agj_ang.pdf shows the same mismatch. Exact paragraph scope requires original-language reconciliation; official byte match and full text-quality review remain pending."
+remaining_source,resources/constitutional_court_decisions/KI171-24.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI177-22.pdf,judgment,,false,false,false,false,false,false,"English PDF operative clause V sets implementation notification by 4 March 2024, before the stated judgment session on 4 September 2024. The Court-published English PDF at https://gjk-ks.org/wp-content/uploads/2024/09/ki_177_22_agj_ang.pdf shows the same inconsistency. Date requires original-language reconciliation; official byte match and full text-quality review remain pending."
+remaining_source,resources/constitutional_court_decisions/KI18-24.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI18-25.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI180-25.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI19-26.pdf,judgment,,false,false,false,false,false,false,"English PDF paragraph 67 describes the Article 25 right-to-life conclusion in conjunction with ECHR Article 6, while the same judgment repeatedly frames that right under ECHR Article 2, including paragraph 69. Article 25 alone is encoded in the development graph; the ECHR cross-reference requires original-language/source reconciliation. Full text-quality review remains pending."
+remaining_source,resources/constitutional_court_decisions/KI190-22.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI196-21.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI202-25.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI220-23.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI241-23.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI272-23.pdf,judgment,,false,false,false,false,false,false,English PDF cover and paragraph 41 identify challenged decision as AKPA. II. No. 163/23; the operative clause names AKAP. II. No. 136/23. Same internal mismatch appears in the Court-published English PDF at https://gjk-ks.org/wp-content/uploads/2024/08/ki_272_23_agj_ang.pdf. Docket identity requires original-language/source reconciliation; official byte match and full text-quality review remain pending.
+remaining_source,resources/constitutional_court_decisions/KI322-25.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI41-22.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI49-20.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI64-23.pdf,judgment,,false,false,false,false,false,false,
+remaining_source,resources/constitutional_court_decisions/KI73-24.pdf,judgment,,false,false,false,false,false,false,
