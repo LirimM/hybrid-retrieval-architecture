@@ -13,7 +13,7 @@
       "id": "dev_kosovo_001",
       "track": "kosovo",
       "category": "attribution_and_outcome",
-      "question": "In KI113/21, how did the Court distinguish the Article 36 privacy finding from the Article 31 fair-trial outcome concerning retroactively obtained SMS messages?",
+      "question": "In a Kosovo Constitutional Court judgment concerning retroactively obtained SMS messages, how did the Court distinguish the privacy finding from the fair-trial outcome?",
       "answerable": true,
       "expected_atomic_facts": [
         "Article 36 privacy violation from retroactive SMS access",
@@ -75,7 +75,9 @@
           "c85833a5c01025cf54028dfd"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "In KI113/21, how did the Court distinguish the Article 36 privacy finding from the Article 31 fair-trial outcome concerning retroactively obtained SMS messages?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_002",
@@ -142,13 +144,14 @@
           "3a74398eeac11e040cefc5d4"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "dev_kosovo_003",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "What did the Court hold under Article 46 in KI159/20 concerning the Supreme Court judgment in the trademark-sign dispute?",
+      "question": "In a Kosovo Constitutional Court judgment about a trademark-sign dispute, what did the Court hold about the challenged Supreme Court judgment under Article 46?",
       "answerable": true,
       "expected_atomic_facts": [
         "No unconstitutional property interference",
@@ -198,13 +201,15 @@
           "6cc86ba051152da2de4a789b"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "What did the Court hold under Article 46 in KI159/20 concerning the Supreme Court judgment in the trademark-sign dispute?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_004",
       "track": "kosovo",
       "category": "direct_factual",
-      "question": "In KI185/21, what remaining license period did the Court identify for the Article 46 property violation?",
+      "question": "For a Kosovo license revoked before its expiry, what remaining license period did the Constitutional Court identify when finding an Article 46 property violation?",
       "answerable": true,
       "expected_atomic_facts": [
         "10 May 2019 through 9 August 2019"
@@ -244,13 +249,15 @@
           "761335591486c46313f28408"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "In KI185/21, what remaining license period did the Court identify for the Article 46 property violation?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_005",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "Which decision was not enforced in KI278/23, and which constitutional right did the Court say that non-enforcement violated?",
+      "question": "In the Kosovo dispute over an unenforced Property Claims Commission decision, which decision was not enforced, and which constitutional right did the Court say that non-enforcement violated?",
       "answerable": true,
       "expected_atomic_facts": [
         "Kosovo Property Claims Commission decision KPCC/D/R/123/2011 of 7 September 2011",
@@ -291,13 +298,15 @@
           "69619c84039e8fb8e42097f2"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "Which decision was not enforced in KI278/23, and which constitutional right did the Court say that non-enforcement violated?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_006",
       "track": "kosovo",
       "category": "attribution_and_outcome",
-      "question": "Why did the Court find no Article 24 equality violation in KI278/23?",
+      "question": "In the Kosovo dispute over an unenforced Property Claims Commission decision, why did the Constitutional Court reject the applicants' separate Article 24 equality claim?",
       "answerable": true,
       "expected_atomic_facts": [
         "Differential treatment of comparable persons was not substantiated",
@@ -328,7 +337,9 @@
           "e53fb89c6d67b19ef70e36cd"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "Why did the Court find no Article 24 equality violation in KI278/23?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_007",
@@ -385,13 +396,14 @@
           "27bb5ac3641976f232908c7e"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "dev_kosovo_008",
       "track": "kosovo",
       "category": "direct_factual",
-      "question": "Which Kosovo constitutional articles did the operative clause in KI237/24 find not violated?",
+      "question": "In a Kosovo Constitutional Court judgment concerning consultation with defense counsel, which constitutional articles did the operative clause find not violated?",
       "answerable": true,
       "expected_atomic_facts": [
         "Article 31",
@@ -443,13 +455,15 @@
           "5a26ac4f0f47864600381023"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "Which Kosovo constitutional articles did the operative clause in KI237/24 find not violated?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_009",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "Which municipal omissions led the Court to find an Article 46 property violation in KI214/23?",
+      "question": "In a Kosovo property dispute involving a long-standing restriction imposed by the Municipality of Gjakova, which municipal omissions led the Court to find an Article 46 violation?",
       "answerable": true,
       "expected_atomic_facts": [
         "Failure to address lifting the property restriction",
@@ -490,13 +504,15 @@
           "ea78f61e47bd80a3f8960da2"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "Which municipal omissions led the Court to find an Article 46 property violation in KI214/23?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_010",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "Why did reopening the AmCham arbitration decision violate Article 31 in KI266/24?",
+      "question": "In a Kosovo judgment concerning the reopening of a final AmCham arbitration decision, why did the Court find an Article 31 violation?",
       "answerable": true,
       "expected_atomic_facts": [
         "The arbitration decision was binding and final",
@@ -537,13 +553,15 @@
           "efd15c91e16b6a6733833b2d"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "Why did reopening the AmCham arbitration decision violate Article 31 in KI266/24?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_011",
       "track": "kosovo",
       "category": "cross_case",
-      "question": "How did the property interferences found to violate Article 46 differ between KI214/23 and KI185/21?",
+      "question": "How did the Article 46 property violations differ between the Kosovo case involving a municipal land-use restriction in Gjakova and the case involving a license revoked before its expiry?",
       "answerable": true,
       "expected_atomic_facts": [
         "KI214/23: unresolved public-interest restriction without expropriation",
@@ -606,7 +624,9 @@
           "761335591486c46313f28408"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "explicit_case_query_variant": "How did the property interferences found to violate Article 46 differ between KI214/23 and KI185/21?",
+      "query_style": "fact_described"
     },
     {
       "id": "dev_kosovo_012",
@@ -675,7 +695,8 @@
           "52d8e8923b00ecd936a23d3e"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "dev_comparative_001",
@@ -710,7 +731,8 @@
           "e5c4fdbdbf40d21dbf5229ec"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "dev_comparative_002",
@@ -747,7 +769,8 @@
           "a2a3d21415502c6d0a258d2c"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "dev_comparative_003",
@@ -793,7 +816,8 @@
           "458b30419d1b73ec7d1ed8e1"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "dev_comparative_004",
@@ -839,7 +863,8 @@
           "61945af8ab39072397d4eae7"
         ]
       ],
-      "review_status": "draft_source_span_checked_not_gold"
+      "review_status": "draft_source_span_checked_not_gold",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "dev_kosovo_013",
@@ -870,7 +895,8 @@
           "7bdbb0f87f24ba8690f74682"
         ],
         "reason": "The constitutional judgment discusses possible separate redress but gives no later award."
-      }
+      },
+      "query_style": "explicit_case_id"
     },
     {
       "id": "dev_kosovo_014",
@@ -901,7 +927,8 @@
           "89cc578426c11e74d3abb893"
         ],
         "reason": "The judgment allows a separate compensation claim but reports no eventual payment."
-      }
+      },
+      "query_style": "explicit_case_id"
     },
     {
       "id": "dev_kosovo_015",
@@ -932,7 +959,8 @@
           "cadb2c5583d85ee357a8a324"
         ],
         "reason": "The judgment orders implementation and future reporting, without giving a completion date."
-      }
+      },
+      "query_style": "explicit_case_id"
     },
     {
       "id": "dev_kosovo_016",
@@ -963,7 +991,8 @@
           "f6ba3fb548090d5d88efa528"
         ],
         "reason": "The indexed judgment does not report a subsequent lawsuit."
-      }
+      },
+      "query_style": "explicit_case_id"
     }
   ]
 }

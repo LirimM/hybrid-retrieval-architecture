@@ -46,18 +46,20 @@ def generate() -> bytes:
         "",
         "These 40 drafts are **not frozen gold**. For each question, inspect its cited original source page and decide whether the wording, expected facts, scope, and evidence are complete. A checked source span proves location, not answer correctness. The four negative drafts in each split need full-corpus adjudication; a missing case reference does not prove unanswerability.",
         "",
+        "The `fact_described` Kosovo prompts omit case numbers so retrieval must discover the source from the described facts. Their prior case-number wording is retained in each draft as `explicit_case_query_variant` for paired diagnostic use; do not count both wordings as independent questions. Check that each fact description identifies its intended case without giving away the answer. `explicit_case_id` prompts measure known-case lookup. Comparative prompts identify the jurisdiction and indexed snapshot.",
+        "",
         "Record `accept`, `revise`, or `reject` and comments in the separate `question_review_decisions.csv`. Keep this generated sheet unchanged so `--check` can confirm it matches the draft files. Do not change the `answerable` flag of a negative draft until the corpus-wide review is complete.",
         "",
     ]
     for heading, questions in (("Pilot", pilot), ("Development", development)):
         lines += [f"## {heading} — {len(questions)} drafts", "",
-                  "| ID | Question | Expected facts or review task | Scope / qualifications | Source pages |",
-                  "|---|---|---|---|---|"]
+                  "| ID | Query style | Question | Expected facts or review task | Scope / qualifications | Source pages |",
+                  "|---|---|---|---|---|---|"]
         for row in questions:
             expected = ("; ".join(row["expected_atomic_facts"]) if row["answerable"]
                         else "Unanswerability unconfirmed — search and adjudicate the frozen corpus")
             lines.append("| " + " | ".join(cell(part) for part in (
-                row["id"], row["question"], expected,
+                row["id"], row["query_style"], row["question"], expected,
                 "; ".join(row["required_qualifications"]),
                 source_pages(row, assessments))) + " |")
         lines += ["", ""]

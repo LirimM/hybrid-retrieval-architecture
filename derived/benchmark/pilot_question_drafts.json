@@ -14,7 +14,7 @@
       "track": "kosovo",
       "category": "direct_factual",
       "case_id": "case_ki02_23",
-      "question": "In KI02/23, which article of the Kosovo Constitution did the Court find violated in relation to the de facto confiscation of the applicant's property?",
+      "question": "In a Kosovo Constitutional Court judgment concerning de facto confiscation of an applicant's property, which constitutional article did the Court find violated?",
       "answerable": true,
       "expected_atomic_facts": [
         "Article 46",
@@ -31,7 +31,9 @@
           "5ec9ce892d655a74d419f772"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "explicit_case_query_variant": "In KI02/23, which article of the Kosovo Constitution did the Court find violated in relation to the de facto confiscation of the applicant's property?",
+      "query_style": "fact_described"
     },
     {
       "id": "pilot_kosovo_002",
@@ -56,7 +58,8 @@
           "3d416dbcb497125553dc36f7"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_003",
@@ -79,7 +82,8 @@
           "5dc0ef8d16a25fa44e10eed5"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_004",
@@ -102,7 +106,8 @@
           "8eacd9f5fa201e4c536912c1"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_005",
@@ -125,14 +130,15 @@
           "c1735daf65d019df71937587"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_006",
       "track": "kosovo",
       "category": "attribution_and_outcome",
       "case_id": "case_ki113_25",
-      "question": "In KI113/25, what information was not sent to the applicants, and which two fair-trial principles did the Court say this affected?",
+      "question": "In a Kosovo Constitutional Court judgment where a Ministry of Health clarification was used in proceedings, what information was not sent to the applicants, and which two fair-trial principles did the Court say this affected?",
       "answerable": true,
       "expected_atomic_facts": [
         "The Ministry of Health clarification was not sent to the applicants",
@@ -152,7 +158,9 @@
           "4fd26b78b7dc6fc8e64e9dc3"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "explicit_case_query_variant": "In KI113/25, what information was not sent to the applicants, and which two fair-trial principles did the Court say this affected?",
+      "query_style": "fact_described"
     },
     {
       "id": "pilot_kosovo_007",
@@ -179,7 +187,8 @@
           "f64d3fafe35b9ffc44b8bc38"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_008",
@@ -204,7 +213,8 @@
           "74587005c00cffca2fa8c978"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_009",
@@ -228,7 +238,8 @@
           "7adeff4714a197793b23e719"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_010",
@@ -252,7 +263,8 @@
           "5ec9ce892d655a74d419f772"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_011",
@@ -277,7 +289,8 @@
           "43fa45e29c2aee90c576dde0"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_012",
@@ -302,7 +315,8 @@
           "9a0773f569f50da660486313"
         ]
       ],
-      "review_status": "draft_source_anchor_checked"
+      "review_status": "draft_source_anchor_checked",
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_comparative_001",
@@ -340,7 +354,8 @@
           "940f17eb473d6070b79d33a3"
         ]
       ],
-      "review_status": "draft_pdf_page_checked"
+      "review_status": "draft_pdf_page_checked",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "pilot_comparative_002",
@@ -380,7 +395,8 @@
           "a5511632fd807be5e3ecdcae"
         ]
       ],
-      "review_status": "draft_pdf_page_checked"
+      "review_status": "draft_pdf_page_checked",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "pilot_comparative_003",
@@ -432,7 +448,8 @@
           "4a5cfd1a8db39e255f1176fe"
         ]
       ],
-      "review_status": "draft_pdf_page_checked"
+      "review_status": "draft_pdf_page_checked",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "pilot_comparative_004",
@@ -483,7 +500,8 @@
           "a5511632fd807be5e3ecdcae"
         ]
       ],
-      "review_status": "draft_pdf_page_checked"
+      "review_status": "draft_pdf_page_checked",
+      "query_style": "jurisdiction_named"
     },
     {
       "id": "pilot_kosovo_013",
@@ -509,7 +527,8 @@
           "KI108/22 SCSC Appellate Panel retrial final merits",
           "AC-I-19-0213 after remand"
         ]
-      }
+      },
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_014",
@@ -535,7 +554,8 @@
           "KI121/23 compensation after retrial final award",
           "Rev. no. 232/2022 subsequent compensation"
         ]
-      }
+      },
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_015",
@@ -561,7 +581,8 @@
           "KI115/24 unpaid salaries compensation after reconsideration",
           "KI115/24 final award 1991 1999"
         ]
-      }
+      },
+      "query_style": "explicit_case_id"
     },
     {
       "id": "pilot_kosovo_016",
@@ -587,7 +608,8 @@
           "KI04/24 Special Chamber merits decision after order",
           "KI04/24 1 June 2026 merits outcome"
         ]
-      }
+      },
+      "query_style": "explicit_case_id"
     }
   ]
 }

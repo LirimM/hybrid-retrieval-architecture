@@ -335,6 +335,8 @@ Include naturally occurring non-citing case pairs within cross-case questions. I
 
 The comparative test contains six single-country and six two-country answerable questions.
 
+Track query cues separately from question category. A case-number prompt tests retrieval and interpretation of a known judgment; a fact-described prompt tests discovery of the relevant judgment from the facts. Target 26 of the 52 answerable Kosovo final-test questions in each style, spread across the four categories. Include fact-described cross-case questions where their descriptions distinguish the intended judgments without supplying the requested outcome. Identify jurisdiction and indexed version in metadata or the prompt so the applicable corpus scope remains clear. At evaluation time, pass only the question and common jurisdiction/version filters to each system; source-case IDs, gold evidence, and diagnostic variants remain evaluator-only. Check ambiguous fact descriptions against the full corpus before freezing gold. Retain case-number rewrites only as paired diagnostic variants within the same question family; never count variants as independent test items. Report D versus C separately for both styles and their interaction with the four categories, alongside the pooled primary result. Do not select or revise final-test questions after viewing system performance.
+
 Use source passages and the predefined rubric to construct questions. Do not generate the main benchmark by sampling convenient paths from the experimental graph.
 
 ### 4.3 Gold evidence and annotation
