@@ -1,0 +1,39 @@
+@prefix hra: <https://example.org/hybrid-retrieval/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+hra:KosovoJudgmentOntology a owl:Ontology ;
+  rdfs:comment "Small, development-stage vocabulary for source-backed Kosovo Constitutional Court findings. A shared issue is a retrieval link, not a claim that two judgments have equivalent holdings."@en .
+
+hra:Case a owl:Class ; rdfs:label "Judgment"@en .
+hra:Assessment a owl:Class ; rdfs:label "Issue-scoped merits assessment"@en ;
+  rdfs:comment "One court finding under one article, legal issue, and merits outcome. Separate findings in one judgment remain separate assessments."@en .
+hra:Article a owl:Class ; rdfs:label "Kosovo constitutional article"@en .
+hra:Right a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "Right concept"@en .
+hra:LegalIssue a owl:Class ; rdfs:subClassOf skos:Concept ; rdfs:label "Legal issue concept"@en .
+hra:Outcome a owl:Class ; rdfs:label "Merits outcome"@en .
+hra:SourceSpan a owl:Class ; rdfs:label "Indexed source span"@en .
+hra:ReviewedAssertion a owl:Class ; rdfs:label "Source-checked development assertion"@en ;
+  rdfs:comment "Source checked by the assistant; final thesis-author confirmation remains separate."@en .
+hra:ProvisionalCitationAssertion a owl:Class ; rdfs:label "Provisional Court citation occurrence"@en .
+
+hra:hasAssessment a owl:ObjectProperty ; rdfs:domain hra:Case ; rdfs:range hra:Assessment .
+hra:hasRight a owl:ObjectProperty ; rdfs:domain hra:Assessment ; rdfs:range hra:Right .
+hra:hasIssue a owl:ObjectProperty ; rdfs:domain hra:Assessment ; rdfs:range hra:LegalIssue .
+hra:underArticle a owl:ObjectProperty ; rdfs:domain hra:Assessment ; rdfs:range hra:Article .
+hra:meritsOutcome a owl:ObjectProperty ; rdfs:domain hra:Assessment ; rdfs:range hra:Outcome .
+hra:cites a owl:ObjectProperty ; rdfs:domain hra:Case ; rdfs:range hra:Case ;
+  rdfs:comment "A Court-reasoning citation; this does not imply approval or shared outcome."@en .
+hra:supportSpan a owl:ObjectProperty ; rdfs:range hra:SourceSpan .
+hra:qualification a owl:DatatypeProperty ; rdfs:domain hra:Assessment .
+hra:reviewStatus a owl:DatatypeProperty .
+hra:attribution a owl:DatatypeProperty .
+hra:documentId a owl:DatatypeProperty .
+hra:page a owl:DatatypeProperty .
+hra:startOffset a owl:DatatypeProperty .
+hra:endOffset a owl:DatatypeProperty .
+
+<https://example.org/hybrid-retrieval/outcome/violation> a hra:Outcome ; skos:prefLabel "violation"@en .
+<https://example.org/hybrid-retrieval/outcome/no_violation> a hra:Outcome ; skos:prefLabel "no violation"@en .

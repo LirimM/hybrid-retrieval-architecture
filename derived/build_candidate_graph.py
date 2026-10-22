@@ -1,8 +1,8 @@
-"""Build an isolated development graph from candidate citations and pilot findings.
+"""Build a Kosovo-judgment development graph from checked findings and citations.
 
-All 46 judgments receive a coverage record. Only the eight relocated pilot
-assessments become semantic edges; other judgments remain explicitly unreviewed.
-The output is never admitted to candidate System D or the final thesis graph.
+All 66 indexed source hashes remain checked, but comparative constitutions stay
+in the vector corpus rather than becoming isolated graph nodes. The output is
+not admitted to the default candidate System D or the final thesis graph.
 """
 from __future__ import annotations
 
@@ -22,9 +22,10 @@ from candidate_pipeline import ART, HERE, ROOT, sha
 
 HRA = Namespace("https://example.org/hybrid-retrieval/")
 SEED = HERE / "review" / "candidate_semantic_seed.json"
-SHAPES = HERE / "graph_shapes.ttl"
+SHAPES = HERE / "candidate_semantic_shapes.ttl"
+ONTOLOGY = HERE / "kosovo_graph_ontology.ttl"
 OUT = ART / "development_graph"
-VERSION = "candidate-development-graph-v1"
+VERSION = "candidate-development-graph-v3-assessment-scoped"
 
 
 def checked_seed(payload: bytes, build: dict, manifest_hash: str) -> dict:
@@ -70,6 +71,7 @@ def build_graph() -> dict:
     graph.bind("prov", PROV)
     graph.bind("skos", SKOS)
     graph += citation_rdf
+    graph += Graph().parse(ONTOLOGY, format="turtle")
     projection = nx.MultiDiGraph()
     by_id = {row["id"]: row for row in manifest}
     coverage = {case_id: {"case_id": case_id, "case_identifiers": row["case_ids"],
@@ -80,11 +82,13 @@ def build_graph() -> dict:
     for row in manifest:
         if sha((ROOT / row["path"]).read_bytes()) != row["sha256"]:
             raise RuntimeError(f"Candidate source bytes changed: {row['path']}")
-        node = HRA[f"case/{row['id']}"] if row["kind"] == "judgment" else HRA[f"constitution/{row['id']}"]
-        graph.add((node, RDF.type, HRA.Case if row["kind"] == "judgment" else HRA.ConstitutionText))
+        if row["kind"] != "judgment":
+            continue
+        node = HRA[f"case/{row['id']}"]
+        graph.add((node, RDF.type, HRA.Case))
         graph.add((node, HRA.sourceSha256, Literal(row["sha256"])))
         graph.add((node, HRA.documentId, Literal(row["id"])))
-        projection.add_node(str(node), kind=row["kind"], document_id=row["id"])
+        projection.add_node(str(node), kind="judgment", document_id=row["id"])
 
     db = sqlite3.connect(ART / "lookup.sqlite3")
     assertions = 0
@@ -131,9 +135,9 @@ def build_graph() -> dict:
             graph.add((assessment, HRA.qualification, Literal(row["qualification"])))
             graph.add((right, SKOS.prefLabel, Literal(row["right"].replace("_", " "), lang="en")))
             graph.add((issue, SKOS.prefLabel, Literal(row["issue"].replace("_", " "), lang="en")))
-            for subject, predicate, obj in ((case, HRA.concernsRight, right),
-                                            (case, HRA.concernsIssue, issue),
-                                            (case, HRA.hasAssessment, assessment),
+            for subject, predicate, obj in ((case, HRA.hasAssessment, assessment),
+                                            (assessment, HRA.hasRight, right),
+                                            (assessment, HRA.hasIssue, issue),
                                             (assessment, HRA.underArticle, article),
                                             (assessment, HRA.meritsOutcome, outcome)):
                 graph.add((subject, predicate, obj))
@@ -141,7 +145,7 @@ def build_graph() -> dict:
                 assertions += 1
                 graph.add((assertion, RDF.type, HRA.ReviewedAssertion))
                 relation_support = (outcome_span if predicate in
-                    {HRA.concernsRight, HRA.underArticle, HRA.meritsOutcome} else span)
+                    {HRA.hasRight, HRA.underArticle, HRA.meritsOutcome} else span)
                 for p, o in ((HRA.subject, subject), (HRA.predicate, predicate),
                              (HRA.object, obj), (HRA.supportSpan, relation_support),
                              (HRA.attribution, Literal(row["attribution"])),
@@ -185,14 +189,18 @@ def build_graph() -> dict:
         raise RuntimeError("Semantic assertion counts changed")
     graph_hash = sha((VERSION + build["corpus_hash"] + manifest_hash +
                      sha(seed_bytes) + manual_sha + citation_index["graph_hash"] +
-                     sha(SHAPES.read_bytes())).encode("utf-8"))
+                     sha(SHAPES.read_bytes()) + sha(ONTOLOGY.read_bytes())).encode("utf-8"))
     index = {"scope": VERSION, "status": "development_only_candidate_system_d_disabled",
              "corpus_hash": build["corpus_hash"], "collection": build["collection"],
              "graph_hash": graph_hash, "source_manifest_sha256": manifest_hash,
              "semantic_seed_sha256": sha(seed_bytes),
              "manual_semantic_intake_sha256": manual_sha,
              "citation_graph_hash": citation_index["graph_hash"],
-             "judgments": len(judgments), "constitutions": len(manifest) - len(judgments),
+             "ontology_sha256": sha(ONTOLOGY.read_bytes()),
+             "semantic_shapes_sha256": sha(SHAPES.read_bytes()),
+             "source_manifest_documents": len(manifest),
+             "judgments": len(judgments), "constitutions": 0,
+             "indexed_constitutions": len(manifest) - len(judgments),
              "semantic_assessments": len(seed["assessments"]) + len(manual_rows),
              "manual_semantic_assessments": len(manual_rows),
              "semantic_assertions": assertions,

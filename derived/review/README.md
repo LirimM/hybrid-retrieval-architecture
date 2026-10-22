@@ -35,6 +35,8 @@ derived/.venv/Scripts/python.exe derived/review_workflow.py freeze
 
 `build_candidate_graph.py` combines that seed, 55 additional assistant-checked development assessments, and the provisional citation layer in an isolated development graph. Its generated `artifacts/candidate/development_graph/semantic_coverage.csv` lists each of the 46 judgments, semantic assessment count, citation occurrence counts, and explicit review status. All 46 judgments have at least one scoped provisional finding. The combined RDF and GraphML are fingerprinted and SHACL checked, but remain outside candidate system D and the final graph. Coverage does not imply exhaustive issue annotation or thesis-author approval.
 
+[graph_connection_examples.md](graph_connection_examples.md) lists 20 concrete connections with the finding IDs and citation references needed to trace each one back to the provisional review records.
+
 `prepare_semantic_review.py` creates a source-hash-checked packet for every judgment under ignored `artifacts/candidate/semantic_review_packets/`; none remains without a development finding. The tracked `candidate_semantic_annotations.json` contains 55 provisional assistant visual checks from 40 cases. Add or revise findings only after following [semantic_review_method.md](semantic_review_method.md); see the numbered round notes through [semantic_round10_review.md](semantic_round10_review.md). `validate_candidate_semantics.py` checks the source and quote location before `build_candidate_graph.py` admits a new development assertion; automated validation cannot certify legal interpretation. [author_review_handoff.md](author_review_handoff.md) and generated `author_metadata_queue.csv` specify the pending author pass.
 
 ## Completing one candidate

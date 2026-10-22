@@ -89,6 +89,7 @@ def health():
     return {"status": "ready", "corpus_hash": state["info"]["corpus_hash"],
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
+            "graph_retrieval_policy": getattr(state["graph"], "retrieval_policy", "pilot-two-hop-v1") if state["graph"] else None,
             "graph_status": state["graph_status"],
             "reranker_available": state["reranker"].available,
             "chunks": state["info"]["chunks"], "chroma_heartbeat": state["client"].heartbeat()}
@@ -141,6 +142,7 @@ def search(req: SearchRequest):
         ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
         return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
                 "graph_hash": expanded["graph_hash"], "graph_paths": expanded["paths"],
+                "graph_retrieval_policy": expanded.get("retrieval_policy", "pilot-two-hop-v1"),
                 "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
     dense = []
     lexical = []
@@ -213,14 +215,23 @@ def answer(req: AnswerRequest):
         evidence.append(item)
     parts = [f'[E{i}] {x["path"]} {x["source_location"]} span={x["id"]}\n{x["text"]}'
              for i, x in enumerate(evidence, 1)]
-    prompt = ("Answer the factual research question. Preserve attribution, qualifications, and distinct outcomes. "
-              "When the question names an exact article, answer from that article's text first; "
-              "do not replace its specific conditions with a general limitation rule from another article. "
-              "State each explicit condition or exception needed to answer the question. "
-              "Return JSON with keys answer (string), abstained (boolean), claims (array of strings), "
-              "citations (array of E identifiers). Cite only evidence supplied below. "
-              "When evidence is insufficient, say so and set abstained to true.\n\n"
-              f"Question: {req.question}\n\nEvidence:\n" + ("\n\n".join(parts) or "None"))
+    if req.system == "A":
+        prompt = ("Answer the factual research question using only your existing knowledge. "
+                  "No documents are supplied. Preserve attribution, qualifications, and distinct outcomes. "
+                  "If you cannot answer reliably, say you do not know and set abstained to true; "
+                  "do not invent a specific judgment or finding. "
+                  "Return JSON with keys answer (string), abstained (boolean), claims (array of strings), "
+                  "citations (array of E identifiers). Citations must be an empty array.\n\n"
+                  f"Question: {req.question}")
+    else:
+        prompt = ("Answer the factual research question. Preserve attribution, qualifications, and distinct outcomes. "
+                  "When the question names an exact article, answer from that article's text first; "
+                  "do not replace its specific conditions with a general limitation rule from another article. "
+                  "State each explicit condition or exception needed to answer the question. "
+                  "Return JSON with keys answer (string), abstained (boolean), claims (array of strings), "
+                  "citations (array of E identifiers). Cite only evidence supplied below. "
+                  "When evidence is insufficient, say so and set abstained to true.\n\n"
+                  f"Question: {req.question}\n\nEvidence:\n" + ("\n\n".join(parts) or "None"))
     models = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
     model = state["lock"]["generator"]["name"]
     if models.get(model) != state["lock"]["generator"]["digest"]:
@@ -253,6 +264,7 @@ def answer(req: AnswerRequest):
            "collection": state["info"]["collection"], "extraction": state["info"]["extraction"],
            "corpus_hash": state["info"]["corpus_hash"],
            "graph_hash": state["graph"].index["graph_hash"] if req.system == "D" and state["graph"] else None,
+           "graph_retrieval_policy": retrieved.get("graph_retrieval_policy") if req.system == "D" and retrieved else None,
            "graph_status": state["graph_status"] if req.system == "D" else None,
            "evidence_token_estimate": used, "latency_seconds": round(time.perf_counter() - started, 3)}
     folder = ART / "runs"; folder.mkdir(exist_ok=True)

@@ -1,0 +1,32 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix hra: <https://example.org/hybrid-retrieval/> .
+
+hra:CandidateCaseShape a sh:NodeShape ;
+  sh:targetClass hra:Case ;
+  sh:property [ sh:path hra:hasAssessment ; sh:minCount 1 ; sh:class hra:Assessment ] .
+
+hra:CandidateAssessmentShape a sh:NodeShape ;
+  sh:targetClass hra:Assessment ;
+  sh:property [ sh:path hra:hasRight ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hra:Right ] ;
+  sh:property [ sh:path hra:hasIssue ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hra:LegalIssue ] ;
+  sh:property [ sh:path hra:underArticle ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hra:Article ] ;
+  sh:property [ sh:path hra:meritsOutcome ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hra:Outcome ] ;
+  sh:property [ sh:path hra:supportSpan ; sh:minCount 1 ; sh:class hra:SourceSpan ] ;
+  sh:property [ sh:path hra:qualification ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+hra:CandidateAssertionShape a sh:NodeShape ;
+  sh:targetClass hra:ReviewedAssertion ;
+  sh:property [ sh:path hra:subject ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hra:predicate ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hra:object ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hra:supportSpan ; sh:minCount 1 ; sh:maxCount 1 ; sh:class hra:SourceSpan ] ;
+  sh:property [ sh:path hra:attribution ; sh:hasValue "court_finding" ] ;
+  sh:property [ sh:path hra:reviewStatus ; sh:hasValue "source_checked" ] .
+
+hra:CandidateSpanShape a sh:NodeShape ;
+  sh:targetClass hra:SourceSpan ;
+  sh:property [ sh:path hra:documentId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:page ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:startOffset ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:endOffset ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] .

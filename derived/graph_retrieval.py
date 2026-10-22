@@ -71,7 +71,9 @@ class PilotGraph:
 
 
 class CandidateDevelopmentGraph(PilotGraph):
-    """Opt-in retrieval over the provisional candidate graph for smoke tests only."""
+    """Opt-in, assessment-scoped retrieval over the provisional candidate graph."""
+
+    retrieval_policy = "candidate-assessment-issue-v1"
 
     def __init__(self, corpus_hash: str):
         folder = ART / "candidate" / "development_graph"
@@ -81,20 +83,122 @@ class CandidateDevelopmentGraph(PilotGraph):
                 self.index.get("shacl_conforms") is not True):
             raise RuntimeError("Candidate development graph is incompatible or unvalidated")
         directed = nx.read_graphml(folder / "development_projection.graphml")
-        self.graph = nx.Graph(directed.to_undirected())
-        assessment_cases = {target: source.removeprefix(BASE + "case/")
-                            for source, target, data in directed.edges(data=True)
-                            if data.get("relation") == "hasAssessment" and
-                            source.startswith(BASE + "case/")}
-        support_rows = {}
+        cases = {}
+        assessments = {}
         for source, target, data in directed.edges(data=True):
-            if data.get("relation") == "cites":
+            if data.get("relation") == "hasAssessment":
+                case_id = source.removeprefix(BASE + "case/")
+                assessment_id = target.removeprefix(BASE + "assessment/")
+                if not source.startswith(BASE + "case/") or not target.startswith(BASE + "assessment/"):
+                    raise RuntimeError("Malformed case-assessment relation")
+                row = assessments.setdefault(assessment_id, {"id": assessment_id,
+                    "case_id": case_id, "support_chunks": []})
+                if row["case_id"] != case_id:
+                    raise RuntimeError("Assessment belongs to multiple cases")
+                cases.setdefault(case_id, []).append(row)
+                if data.get("support_chunk"):
+                    row["support_chunks"].append(data["support_chunk"])
+        relations = {"hasRight": "right", "hasIssue": "issue",
+                     "underArticle": "article", "meritsOutcome": "outcome"}
+        for source, target, data in directed.edges(data=True):
+            field = relations.get(data.get("relation"))
+            if field is None:
+                continue  # Citations are provisional and do not drive retrieval.
+            assessment_id = source.removeprefix(BASE + "assessment/")
+            if not source.startswith(BASE + "assessment/") or assessment_id not in assessments:
+                raise RuntimeError("Concept relation has no assessment")
+            row = assessments[assessment_id]
+            if field in row and row[field] != target.rsplit("/", 1)[-1]:
+                raise RuntimeError("Assessment has multiple values for one relation")
+            row[field] = target.rsplit("/", 1)[-1]
+            if data.get("support_chunk"):
+                row["support_chunks"].append(data["support_chunk"])
+        for row in assessments.values():
+            if not all(row.get(key) for key in (*relations.values(), "support_chunks")):
+                raise RuntimeError(f"Incomplete assessment projection: {row['id']}")
+            row["support_chunks"] = list(dict.fromkeys(row["support_chunks"]))
+        self.cases = cases
+        self.by_issue = {}
+        for row in assessments.values():
+            self.by_issue.setdefault((row["right"], row["issue"], row["article"]), []).append(row)
+
+    @staticmethod
+    def _terms(value: str) -> set[str]:
+        stop = {"a", "an", "and", "article", "both", "case", "cases", "court", "did",
+                "do", "does", "for", "from", "how", "in", "is", "its", "judgment",
+                "kosovo", "of", "on", "or", "the", "their", "to", "under", "was",
+                "were", "what", "which", "with", "violation", "violated"}
+        aliases = {"licence": "license", "lawful": "law"}
+        return {aliases.get(word, word)
+                for word in re.findall(r"[a-z0-9]+", value.lower()) if word not in stop}
+
+    def expand(self, question: str, seed_doc_ids: list[str], eligible_ids: set[str],
+               by_id: dict, limit: int = 20) -> dict:
+        if limit < 1:
+            return {"candidates": [], "paths": [], "seed_nodes": [],
+                    "graph_hash": self.index["graph_hash"],
+                    "retrieval_policy": self.retrieval_policy}
+        explicit = [f"case_ki{int(n):02d}_{year}" for n, year in CASE.findall(question)]
+        seeds = list(dict.fromkeys([*explicit, *seed_doc_ids]))
+        seeds = [case_id for case_id in seeds if case_id in self.cases][:4]
+        terms = self._terms(question)
+        articles = {number.lower() for number in ARTICLE.findall(question)}
+        ranked = []
+        for seed_rank, case_id in enumerate(seeds):
+            local = []
+            for row in self.cases[case_id]:
+                issue_overlap = len(terms & self._terms(row["issue"]))
+                right_overlap = len(terms & self._terms(row["right"]))
+                score = (4.0 / (1 + seed_rank) + 3.0 * issue_overlap + right_overlap +
+                         (2.0 if row["article"].lower() in articles else 0.0))
+                local.append((score, row, "seed"))
+            local.sort(key=lambda item: (-item[0], item[1]["id"]))
+            ranked.extend(local[:3])
+        # Cross-case expansion requires the same right, issue, and article.
+        # Shared Article 31 or a citation alone never expands the candidate set.
+        linked = {}
+        comparison = bool(re.search(r"\b(compare|comparison|versus|vs\.?|between|similar|different|other cases|which cases)\b", question, re.I))
+        if comparison and len(set(explicit)) < 2:
+            for score, row, _ in ranked:
+                if not terms & self._terms(row["issue"]):
+                    continue
+                for other in self.by_issue[(row["right"], row["issue"], row["article"])]:
+                    if other["case_id"] in seeds:
+                        continue
+                    link_score = 0.45 * score
+                    prior = linked.get(other["id"])
+                    if prior is None or link_score > prior[0]:
+                        linked[other["id"]] = (link_score, other, row)
+        ranked.extend((score, row, origin) for score, row, origin in linked.values())
+        ranked.sort(key=lambda item: (-item[0], item[1]["case_id"], item[1]["id"]))
+        candidates = {}
+        paths = []
+        for score, row, origin in ranked:
+            usable = [chunk for chunk in row["support_chunks"]
+                      if chunk in eligible_ids and chunk in by_id]
+            if not usable or len(candidates) >= limit and not all(c in candidates for c in usable):
                 continue
-            case_id = (source.removeprefix(BASE + "case/")
-                       if source.startswith(BASE + "case/") else assessment_cases.get(source))
-            chunk_id = data.get("support_chunk")
-            if case_id and chunk_id:
-                support_rows[(case_id, chunk_id)] = {
-                    "id": f"{case_id}:{chunk_id}", "case_id": case_id,
-                    "support": {"chunk_id": chunk_id}}
-        self.index["assessments"] = list(support_rows.values())
+            new_chunks = [chunk for chunk in usable if chunk not in candidates]
+            if len(candidates) + len(new_chunks) > limit:
+                continue  # Keep an assessment's issue and outcome evidence together.
+            for chunk in usable:
+                item = candidates.setdefault(chunk, {"id": chunk, "score": score,
+                    "assessments": [], "case_id": row["case_id"]})
+                item["score"] = max(item["score"], score)
+                if row["id"] not in item["assessments"]:
+                    item["assessments"].append(row["id"])
+                route = ([BASE + "case/" + row["case_id"], BASE + "assessment/" + row["id"]]
+                         if origin == "seed" else
+                         [BASE + "case/" + origin["case_id"],
+                          BASE + "assessment/" + origin["id"],
+                          BASE + "issue/" + row["issue"],
+                          BASE + "assessment/" + row["id"],
+                          BASE + "case/" + row["case_id"]])
+                paths.append({"assessment": row["id"], "nodes": route,
+                              "support_chunk": chunk,
+                              "match_type": "seed" if origin == "seed" else "same_scoped_issue"})
+        ordered = sorted(candidates.values(), key=lambda item: (-item["score"], item["id"]))
+        return {"candidates": ordered, "paths": paths,
+                "seed_nodes": [BASE + "case/" + case_id for case_id in seeds],
+                "graph_hash": self.index["graph_hash"],
+                "retrieval_policy": self.retrieval_policy}

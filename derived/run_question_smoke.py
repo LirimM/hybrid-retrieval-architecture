@@ -48,11 +48,17 @@ def write(data: dict) -> None:
 
 
 def main() -> None:
+    global OUTPUT
     parser = argparse.ArgumentParser()
     parser.add_argument("--retrieval-only", action="store_true")
+    parser.add_argument("--output", type=Path, default=OUTPUT,
+                        help="Separate result file for a new graph or retrieval policy")
     parser.add_argument("--generation-ids", nargs="*", default=None,
                         help="Question IDs to send through A-D answer generation (default: all eleven)")
+    parser.add_argument("--systems", nargs="*", choices=list("ABCD"), default=list("ABCD"),
+                        help="Systems to generate for selected questions (default: A B C D)")
     args = parser.parse_args()
+    OUTPUT = args.output
     health = call("/health")
     if health.get("profile") != "candidate" or health.get("graph_status") != "provisional_development":
         raise RuntimeError("Start the candidate API with -DevelopmentGraph for this smoke run")
@@ -67,10 +73,13 @@ def main() -> None:
         raise ValueError(f"Unknown question IDs: {sorted(unknown_ids)}")
     result = {"status": "development_smoke_not_gold", "started_utc": datetime.now(timezone.utc).isoformat(),
               "corpus_hash": corpus_hash, "graph_hash": health["graph_hash"],
+              "graph_retrieval_policy": health.get("graph_retrieval_policy"),
               "query_count": len(rows), "results": {}}
     if OUTPUT.exists():
         previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
-        if previous.get("corpus_hash") == corpus_hash and previous.get("graph_hash") == health["graph_hash"]:
+        if (previous.get("corpus_hash") == corpus_hash and
+                previous.get("graph_hash") == health["graph_hash"] and
+                previous.get("graph_retrieval_policy") == health.get("graph_retrieval_policy")):
             result["results"] = previous.get("results", {})
     for row in rows:
         qid = row["id"]
@@ -104,7 +113,7 @@ def main() -> None:
             print(f"{qid} {system}: target_docs={entry['retrieval'][system]['all_target_docs_at_20']} "
                   f"gold@20={entry['retrieval'][system]['all_gold_chunks_at_20']}", flush=True)
         if not args.retrieval_only and qid in generation_ids:
-            for system in "ABCD":
+            for system in args.systems:
                 if system in entry["answers"]:
                     continue
                 answer = call("/answer", {"question": row["question"], "system": system,

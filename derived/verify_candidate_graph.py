@@ -22,8 +22,11 @@ reviewed_cases = {row["case_id"] for row in [*seed_rows, *manual_rows]}
 expected_hash = sha((builder.VERSION + build["corpus_hash"] + manifest_hash +
                      sha(seed_bytes) + manual_sha +
                      citations["graph_hash"] +
-                     sha(builder.SHAPES.read_bytes())).encode("utf-8"))
+                     sha(builder.SHAPES.read_bytes()) +
+                     sha(builder.ONTOLOGY.read_bytes())).encode("utf-8"))
 assert index["graph_hash"] == expected_hash
+assert index["ontology_sha256"] == sha(builder.ONTOLOGY.read_bytes())
+assert index["semantic_shapes_sha256"] == sha(builder.SHAPES.read_bytes())
 assert index["corpus_hash"] == build["corpus_hash"]
 assert index["collection"] == build["collection"]
 assert index["citation_graph_hash"] == citations["graph_hash"]
@@ -32,18 +35,24 @@ assert index["shacl_conforms"] is True
 assert index["manual_semantic_assessments"] == len(manual_rows)
 assert (index["judgments"], index["constitutions"], index["semantic_assessments"],
         index["semantic_assertions"], index["court_citation_occurrences"],
-        index["court_citation_pairs"]) == (46, 20, 8 + len(manual_rows),
+        index["court_citation_pairs"]) == (46, 0, 8 + len(manual_rows),
                                             40 + 5 * len(manual_rows), 25, 13)
+assert index["source_manifest_documents"] == 66
+assert index["indexed_constitutions"] == 20
 assert index["semantic_reviewed_judgments"] == len(reviewed_cases)
 assert index["semantic_unreviewed_judgments"] == 46 - len(reviewed_cases)
 
 graph = Graph().parse(folder / "development_graph.ttl", format="turtle")
 assert len(set(graph.subjects(RDF.type, builder.HRA.Case))) == 46
-assert len(set(graph.subjects(RDF.type, builder.HRA.ConstitutionText))) == 20
+assert len(set(graph.subjects(RDF.type, builder.HRA.ConstitutionText))) == 0
 assert len(set(graph.subjects(RDF.type, builder.HRA.Assessment))) == 8 + len(manual_rows)
 assert len(set(graph.subjects(RDF.type, builder.HRA.ReviewedAssertion))) == 40 + 5 * len(manual_rows)
 assert len(set(graph.subjects(RDF.type, builder.HRA.ProvisionalCitationAssertion))) == 25
 assert len(list(graph.triples((None, builder.HRA.cites, None)))) == 13
+assert not list(graph.triples((None, builder.HRA.concernsRight, None)))
+assert not list(graph.triples((None, builder.HRA.concernsIssue, None)))
+assert len(list(graph.triples((None, builder.HRA.hasRight, None)))) == 8 + len(manual_rows)
+assert len(list(graph.triples((None, builder.HRA.hasIssue, None)))) == 8 + len(manual_rows)
 for assessment_id, primary_chunk, outcome_chunk in (
     ("ki11325_adversarial", "af59bab9941b5fdc5709bc45", "4fd26b78b7dc6fc8e64e9dc3"),
     ("ki12122_access", "b8d0a83a1a127450a3d2eafc", "74587005c00cffca2fa8c978"),
@@ -142,6 +151,8 @@ assert not any(row["case_id"] == "case_ki124_24" and row["outcome"] == "no_viola
 
 projection = nx.read_graphml(folder / "development_projection.graphml")
 assert projection.is_directed()
+assert len([1 for _, attrs in projection.nodes(data=True) if attrs.get("kind") == "judgment"]) == 46
+assert not any(attrs.get("kind") == "constitution" for _, attrs in projection.nodes(data=True))
 assert len([1 for _, _, attrs in projection.edges(data=True) if attrs["relation"] == "cites"]) == 25
 assert len([1 for _, _, attrs in projection.edges(data=True) if attrs["relation"] != "cites"]) == 40 + 5 * len(manual_rows)
 
@@ -154,7 +165,8 @@ except RuntimeError as error:
 else:
     raise AssertionError("Edited semantic outcome was admitted")
 
-print(json.dumps({"documents": 66, "semantic_assessments": 8 + len(manual_rows),
+print(json.dumps({"indexed_documents": 66, "graph_judgments": 46, "graph_constitutions": 0,
+                  "semantic_assessments": 8 + len(manual_rows),
                   "reviewed_semantic_assertions": 40 + 5 * len(manual_rows),
                   "provisional_citation_occurrences": 25,
                   "unreviewed_judgments": 46 - len(reviewed_cases), "shacl_conforms": True,
