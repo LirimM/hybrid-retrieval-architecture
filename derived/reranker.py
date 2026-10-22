@@ -13,6 +13,7 @@ class Reranker:
     def __init__(self):
         self.model = None
         self.tokenizer = None
+        self.score_cache = {}
 
     @property
     def available(self) -> bool:
@@ -37,7 +38,17 @@ class Reranker:
             self.model = AutoModelForCausalLM.from_pretrained(str(MODEL_DIR),
                 dtype=torch.float32).to("cpu").eval()
         head = items[:limit]
-        scores = self.score(query, [x["text"] for x in head])
+        missing = {}
+        for item in head:
+            key = (query, item["id"])
+            if key not in self.score_cache:
+                missing[key] = item["text"]
+        if missing:
+            new_scores = self.score(query, list(missing.values()))
+            self.score_cache.update(zip(missing, new_scores))
+        scores = [self.score_cache[(query, item["id"])] for item in head]
+        if len(self.score_cache) > 2000:
+            self.score_cache = {(query, item["id"]): score for item, score in zip(head, scores)}
         reranked = sorted(zip(head, scores), key=lambda pair: -float(pair[1]))
         return [{**item, "rerank_score": float(score)} for item, score in reranked] + items[limit:], \
             "Qwen3-Reranker-0.6B@52857768_top20_cpu"

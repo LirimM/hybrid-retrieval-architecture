@@ -16,7 +16,7 @@ import numpy as np
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from graph_retrieval import PilotGraph
+from graph_retrieval import CandidateDevelopmentGraph, PilotGraph
 from pipeline import HERE, TOKEN, api, embed, model_digest
 from reranker import Reranker
 
@@ -73,10 +73,14 @@ def startup():
     retriever = bm25s.BM25()
     retriever.index(bm25s.tokenize([x["text"] for x in items], show_progress=False))
     vectors = np.load(ART / "exact_vectors.npz")
+    candidate_graph_dev = PROFILE == "candidate" and os.environ.get("ENABLE_CANDIDATE_GRAPH_DEV") == "1"
+    graph = (CandidateDevelopmentGraph(info["corpus_hash"]) if candidate_graph_dev else
+             PilotGraph(info["corpus_hash"]) if PROFILE == "pilot" else None)
     state.update(info=info, lock=lock, client=client, collection=collection, db=db,
                  items=items, by_id={x["id"]: x for x in items}, bm25=retriever,
                  exact_ids=vectors["ids"], exact_vectors=vectors["vectors"],
-                 graph=PilotGraph(info["corpus_hash"]) if PROFILE == "pilot" else None,
+                 graph=graph, graph_status="provisional_development" if candidate_graph_dev else
+                 "pilot_verified" if PROFILE == "pilot" else "disabled",
                  reranker=Reranker())
 
 
@@ -85,6 +89,7 @@ def health():
     return {"status": "ready", "corpus_hash": state["info"]["corpus_hash"],
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
+            "graph_status": state["graph_status"],
             "reranker_available": state["reranker"].available,
             "chunks": state["info"]["chunks"], "chroma_heartbeat": state["client"].heartbeat()}
 
@@ -191,7 +196,8 @@ def answer(req: AnswerRequest):
     named_articles = {m.group(1).lower() for m in re.finditer(r"\b(?:Article|Art\.?|Section)\s+(\d+[A-Za-z]?)\b", req.question, re.I)}
     case_named = bool(re.search(r"\bKI\s*\d{1,3}\s*[/\-]\s*\d{2}\b", req.question, re.I))
     comparative = bool(re.search(r"\b(compare|versus|vs\.?|between|alongside|relation to)\b", req.question, re.I))
-    if req.system in "CD" and len(named_articles) == 1 and not case_named and not comparative:
+    judgment_query = bool(re.search(r"\b(?:court|judgment|case|dispute|applicant|municipality|proceedings|claim|licen[cs]e)\b", req.question, re.I))
+    if req.system in "CD" and len(named_articles) == 1 and not case_named and not comparative and not judgment_query:
         targeted = [x for x in candidates if x["kind"] == "constitution" and
                     x["label"] in {prefix + next(iter(named_articles))
                                    for prefix in ("article_", "art_", "section_")}]
@@ -247,6 +253,7 @@ def answer(req: AnswerRequest):
            "collection": state["info"]["collection"], "extraction": state["info"]["extraction"],
            "corpus_hash": state["info"]["corpus_hash"],
            "graph_hash": state["graph"].index["graph_hash"] if req.system == "D" and state["graph"] else None,
+           "graph_status": state["graph_status"] if req.system == "D" else None,
            "evidence_token_estimate": used, "latency_seconds": round(time.perf_counter() - started, 3)}
     folder = ART / "runs"; folder.mkdir(exist_ok=True)
     (folder / (run["run_id"] + ".json")).write_text(json.dumps(run, indent=2), encoding="utf-8")

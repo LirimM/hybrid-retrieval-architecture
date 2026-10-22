@@ -6,6 +6,8 @@ The candidate Chroma index and provisional graph are available for development. 
 
 Read `../benchmark/question_review_sheet.md` alongside the original PDF pages listed there. It covers 20 pilot and 20 development drafts. Enter `accept`, `revise`, or `reject`, a reviewer name, and an ISO date in `../benchmark/question_review_decisions.csv`; add corrections in its comment field or send them in chat. Leave a row `pending` until it has been checked. Run `derived/.venv/Scripts/python.exe derived/verify_question_review_decisions.py` to count the decisions.
 
+The submitted eleven-row review is retained in `../benchmark/review_inputs/`. Its nine requested wording changes were incorporated into the draft questions; the two `accept` notes did not change wording. It has no reviewer/date fields, so the formal 40-row ledger remains pending. The KI185/21 7-versus-9 August licence-expiry discrepancy needs source reconciliation before its date question can be accepted as gold.
+
 Check that each question is clear, answerable from the cited pages, and paired with complete facts and qualifications. For the eleven `fact_described` Kosovo prompts, check that the facts identify the intended judgment across the full corpus without giving away the answer; their original KI-number prompts remain in the draft JSON as paired diagnostics. Case-number prompts instead test known-case lookup. The eight proposed corpus-relative unanswerable drafts require a search of **all 6,450 chunks** and independent judgment of possible answers; the case-reference screens are only leads. A second annotation pass is due at least seven days after the first pass. None of these 40 drafts is frozen gold.
 
 ## 2. Document metadata — ready now, prioritized by question use

@@ -151,7 +151,7 @@
       "id": "dev_kosovo_003",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "In a Kosovo Constitutional Court judgment about a trademark-sign dispute, what did the Court hold about the challenged Supreme Court judgment under Article 46?",
+      "question": "In the Kosovo dispute over Skënderbeu brandy product signs linked to the applicant's registered trademark, what Article 46 outcome did the Constitutional Court reach?",
       "answerable": true,
       "expected_atomic_facts": [
         "No unconstitutional property interference",
@@ -209,13 +209,14 @@
       "id": "dev_kosovo_004",
       "track": "kosovo",
       "category": "direct_factual",
-      "question": "For a Kosovo license revoked before its expiry, what remaining license period did the Constitutional Court identify when finding an Article 46 property violation?",
+      "question": "In the Kosovo case of a games-of-chance operating licence terminated before expiry, what remaining validity period did the Constitutional Court identify in its later Article 46 assessment?",
       "answerable": true,
       "expected_atomic_facts": [
         "10 May 2019 through 9 August 2019"
       ],
       "required_qualifications": [
-        "The finding concerns the unexpired license period, not an unlimited right to operate"
+        "The finding concerns the unexpired license period, not an unlimited right to operate",
+        "The same judgment earlier states expiry on 7 August 2019, but its later Article 46 discussion gives 9 August 2019; date discrepancy remains unresolved for gold review"
       ],
       "source_case_ids": [
         "case_ki185_21"
@@ -251,13 +252,14 @@
       ],
       "review_status": "draft_source_span_checked_not_gold",
       "explicit_case_query_variant": "In KI185/21, what remaining license period did the Court identify for the Article 46 property violation?",
-      "query_style": "fact_described"
+      "query_style": "fact_described",
+      "source_internal_discrepancy": "Earlier factual passages say 7 August 2019; later Article 46 and remedy passages say 9 August 2019"
     },
     {
       "id": "dev_kosovo_005",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "In the Kosovo dispute over an unenforced Property Claims Commission decision, which decision was not enforced, and which constitutional right did the Court say that non-enforcement violated?",
+      "question": "In the Kosovo property-claims dispute brought by Afërdita Nura-Lama and co-applicants, which 2011 Property Claims Commission decision remained unenforced, and which constitutional right did the Court find infringed?",
       "answerable": true,
       "expected_atomic_facts": [
         "Kosovo Property Claims Commission decision KPCC/D/R/123/2011 of 7 September 2011",
@@ -306,7 +308,7 @@
       "id": "dev_kosovo_006",
       "track": "kosovo",
       "category": "attribution_and_outcome",
-      "question": "In the Kosovo dispute over an unenforced Property Claims Commission decision, why did the Constitutional Court reject the applicants' separate Article 24 equality claim?",
+      "question": "In Afërdita Nura-Lama and co-applicants' Kosovo property-claims dispute, why did the Constitutional Court reject their separate Article 24 unequal-treatment claim?",
       "answerable": true,
       "expected_atomic_facts": [
         "Differential treatment of comparable persons was not substantiated",
@@ -403,7 +405,7 @@
       "id": "dev_kosovo_008",
       "track": "kosovo",
       "category": "direct_factual",
-      "question": "In a Kosovo Constitutional Court judgment concerning consultation with defense counsel, which constitutional articles did the operative clause find not violated?",
+      "question": "In the Kosovo complaint about a prosecutor's restriction on when the accused could consult defense counsel during pretrial questioning, which constitutional articles did the Court's operative clause find not violated?",
       "answerable": true,
       "expected_atomic_facts": [
         "Article 31",
@@ -463,7 +465,7 @@
       "id": "dev_kosovo_009",
       "track": "kosovo",
       "category": "linked_case_provision",
-      "question": "In a Kosovo property dispute involving a long-standing restriction imposed by the Municipality of Gjakova, which municipal omissions led the Court to find an Article 46 violation?",
+      "question": "In the Kosovo dispute over Gjakova municipal restrictions on private land designated for an educational facility, which municipal omissions led to an Article 46 violation?",
       "answerable": true,
       "expected_atomic_facts": [
         "Failure to address lifting the property restriction",
@@ -561,7 +563,7 @@
       "id": "dev_kosovo_011",
       "track": "kosovo",
       "category": "cross_case",
-      "question": "How did the Article 46 property violations differ between the Kosovo case involving a municipal land-use restriction in Gjakova and the case involving a license revoked before its expiry?",
+      "question": "How did the Article 46 findings differ between the Kosovo case of Gjakova municipal planning restrictions on private land set aside for an educational facility and the case of a games-of-chance operating licence terminated before expiry?",
       "answerable": true,
       "expected_atomic_facts": [
         "KI214/23: unresolved public-interest restriction without expropriation",

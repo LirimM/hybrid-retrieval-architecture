@@ -1,4 +1,4 @@
-param([switch]$Stop, [ValidateSet('pilot','candidate')][string]$Corpus = 'pilot')
+param([switch]$Stop, [ValidateSet('pilot','candidate')][string]$Corpus = 'pilot', [switch]$DevelopmentGraph)
 $ErrorActionPreference = 'Stop'
 $base = $PSScriptRoot
 $python = Join-Path $base '.venv\Scripts\python.exe'
@@ -33,6 +33,7 @@ if ($Stop) {
   }
   return
 }
+if ($DevelopmentGraph -and $Corpus -ne 'candidate') { throw '-DevelopmentGraph requires -Corpus candidate' }
 if (-not (Test-Path (Join-Path $art 'build.json'))) { throw "Build the $Corpus index first" }
 if (-not (Test-Path $python) -or -not (Test-Path $chroma)) { throw 'Install derived/requirements.txt in derived/.venv first' }
 try { Invoke-RestMethod 'http://127.0.0.1:11434/api/tags' -TimeoutSec 3 | Out-Null }
@@ -41,6 +42,7 @@ if (Test-LocalPort 8001) {
   $running = Invoke-RestMethod 'http://127.0.0.1:8001/health' -TimeoutSec 5
   $runningProfile = if ($running.profile) { $running.profile } else { 'pilot' }
   if ($runningProfile -ne $Corpus) { throw "Search API is serving $runningProfile; stop it before starting $Corpus" }
+  if ($DevelopmentGraph -and $running.graph_status -ne 'provisional_development') { throw 'Candidate API is running without the development graph; stop it before restarting with -DevelopmentGraph' }
 }
 if ((Test-LocalPort 8000) -and -not (Test-LocalPort 8001)) {
   throw 'Chroma is already running without a search API; stop it before selecting a corpus profile'
@@ -54,10 +56,17 @@ if (-not (Test-LocalPort 8000)) {
 }
 if (-not (Test-LocalPort 8001)) {
   $previousProfile = $env:RETRIEVAL_PROFILE
+  $previousDevelopmentGraph = $env:ENABLE_CANDIDATE_GRAPH_DEV
   $env:RETRIEVAL_PROFILE = $Corpus
+  if ($DevelopmentGraph) { $env:ENABLE_CANDIDATE_GRAPH_DEV = '1' }
+  else { Remove-Item Env:ENABLE_CANDIDATE_GRAPH_DEV -ErrorAction SilentlyContinue }
   try {
   $proc = Start-Process -FilePath $python -ArgumentList @('-m','uvicorn','search_api:app','--host','127.0.0.1','--port','8001') -WorkingDirectory $base -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $art 'search.out.log') -RedirectStandardError (Join-Path $art 'search.err.log')
-  } finally { $env:RETRIEVAL_PROFILE = $previousProfile }
+  } finally {
+    $env:RETRIEVAL_PROFILE = $previousProfile
+    if ($null -eq $previousDevelopmentGraph) { Remove-Item Env:ENABLE_CANDIDATE_GRAPH_DEV -ErrorAction SilentlyContinue }
+    else { $env:ENABLE_CANDIDATE_GRAPH_DEV = $previousDevelopmentGraph }
+  }
   $startedSearch = $true
 }
 for ($attempt = 0; $attempt -lt 30; $attempt++) {

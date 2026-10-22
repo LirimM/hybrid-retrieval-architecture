@@ -68,3 +68,33 @@ class PilotGraph:
         candidates = sorted(by_chunk.values(), key=lambda x: (-x["score"], x["id"]))
         return {"candidates": candidates[:limit], "paths": paths,
                 "seed_nodes": sorted(seeds), "graph_hash": self.index["graph_hash"]}
+
+
+class CandidateDevelopmentGraph(PilotGraph):
+    """Opt-in retrieval over the provisional candidate graph for smoke tests only."""
+
+    def __init__(self, corpus_hash: str):
+        folder = ART / "candidate" / "development_graph"
+        self.index = json.loads((folder / "graph_index.json").read_text(encoding="utf-8"))
+        if (self.index.get("corpus_hash") != corpus_hash or
+                self.index.get("status") != "development_only_candidate_system_d_disabled" or
+                self.index.get("shacl_conforms") is not True):
+            raise RuntimeError("Candidate development graph is incompatible or unvalidated")
+        directed = nx.read_graphml(folder / "development_projection.graphml")
+        self.graph = nx.Graph(directed.to_undirected())
+        assessment_cases = {target: source.removeprefix(BASE + "case/")
+                            for source, target, data in directed.edges(data=True)
+                            if data.get("relation") == "hasAssessment" and
+                            source.startswith(BASE + "case/")}
+        support_rows = {}
+        for source, target, data in directed.edges(data=True):
+            if data.get("relation") == "cites":
+                continue
+            case_id = (source.removeprefix(BASE + "case/")
+                       if source.startswith(BASE + "case/") else assessment_cases.get(source))
+            chunk_id = data.get("support_chunk")
+            if case_id and chunk_id:
+                support_rows[(case_id, chunk_id)] = {
+                    "id": f"{case_id}:{chunk_id}", "case_id": case_id,
+                    "support": {"chunk_id": chunk_id}}
+        self.index["assessments"] = list(support_rows.values())

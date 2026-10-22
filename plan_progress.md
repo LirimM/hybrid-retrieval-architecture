@@ -1,4 +1,4 @@
-# Plan progress — 21 October 2026
+# Plan progress — 22 October 2026
 
 Bars mark completed implementation gates, not a thesis-completion estimate. The full candidate index is available for development; final corpus review and evaluation remain separate.
 
@@ -25,6 +25,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Planned benchmark question drafts | `███▎░░░░░░` 33% | 40 pilot/development drafts of 120 planned questions; 80 final-test questions await corpus and graph freeze |
 | Author review handoff preparation | `██████████` 100% | 40-question review sheet and decision ledger; 66-source metadata queue prioritizes 29 question sources; legal decisions remain pending |
 | Draft query-cue audit and stratification | `██████████` 100% | 11/24 answerable Kosovo prompts now fact-described; 13 retain case IDs; cue validator and paired explicit variants added; uniqueness awaits author review |
+| Initial fact-described question smoke | `██████████` 100% | 11 B/C/D retrieval screens and all 44 A–D answers saved; provisional graph anchors overlap draft evidence, so no benchmark claim |
 | Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion decisions recorded; source/legal review incomplete; no final manifest |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
@@ -71,6 +72,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Visually checked the final five judgment PDFs and recorded 12 provisional, issue-scoped assessments. Preserved distinct privacy/fair-trial outcomes in KI113/21, three Article 31 scopes in KI156/20, and the Article 31/46 violations plus Article 24 non-violation in KI278/23. Rebuilt the graph, viewer, and packets: 63 assessments, 315 assertions, all 46 judgments have development coverage, zero unreviewed. This does not establish exhaustive legal annotation or admit candidate system D.
 - [x] Drafted the complete 20-question development split from eleven non-pilot Kosovo cases and five non-pilot constitution snapshots. Checked 40 evidence quotations against original PDF pages, adjusted offsets, source hashes, and chunks; screened four proposed negative drafts over all 6,450 chunks without certifying absence. Prepared a 40-question human review sheet and separate decision ledger, plus a 66-source metadata queue prioritizing the 29 documents used by questions. Flagged the KI113/21 and KI185/21 source inconsistencies in the durable candidate register without changing originals.
 - [x] Audited question cues after author feedback: all 32 Kosovo drafts had named KI cases. Reworded 11 answerable prompts to describe distinguishing facts without case numbers, preserved their former prompts as paired diagnostics, and added style labels and validation. The reviewed expected facts, evidence spans, and source PDFs did not change. Fact-description uniqueness remains a human review item.
+- [x] Incorporated the submitted eleven-row prompt review: checked nine requested revisions against indexed source text and retained two accepted wordings. Flagged KI185/21's conflicting licence-expiry dates. Ran an eleven-question unreranked B/C/D retrieval screen and full A–D answers on all eleven with an opt-in provisional candidate graph. Preserved exact answers and evidence checks in `derived/benchmark/initial_11_answer_review.md`; documented provisional scoring rules and failure types in `derived/benchmark/development_scoring_notes.md`. Corrected judgment-versus-article routing exposed by the run. These are not frozen gold or comparative accuracy estimates.
 
 ## Open gates before final experiments
 
