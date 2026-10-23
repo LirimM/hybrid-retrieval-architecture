@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 from collections import Counter
+from pathlib import Path
 
 from candidate_pipeline import ART, HERE
 
@@ -15,8 +16,8 @@ def cell(value: object) -> str:
     return str(value).replace("|", "\\|").replace("\n", "<br>")
 
 
-def generate() -> bytes:
-    raw = json.loads(RAW.read_text(encoding="utf-8"))
+def generate(raw_path: Path = RAW, title: str = "Eleven fact-described development questions — A–D answer review") -> bytes:
+    raw = json.loads(raw_path.read_text(encoding="utf-8"))
     drafts = {}
     for name in ("pilot_question_drafts.json", "development_question_drafts.json"):
         drafts.update({row["id"]: row for row in json.loads(
@@ -24,9 +25,17 @@ def generate() -> bytes:
     rows = raw["results"]
     if len(rows) != 11 or any(set(row["answers"]) != set("ABCD") for row in rows.values()):
         raise RuntimeError("All eleven A-D answers must be saved before rendering")
+    for row in rows.values():
+        for system, answer in row["answers"].items():
+            if answer["corpus_hash"] != raw["corpus_hash"] or (system == "D" and
+                    (answer["graph_hash"] != raw["graph_hash"] or
+                     answer.get("graph_retrieval_policy") != raw.get("graph_retrieval_policy"))):
+                raise RuntimeError("Answer run does not match saved corpus or graph policy")
     counts = {system: Counter() for system in "ABCD"}
-    lines = ["# Eleven fact-described development questions — A–D answer review", "",
+    lines = [f"# {title}", "",
              "These are exact local model outputs from a development smoke run, not confirmed gold or automatic accuracy scores. Draft expected facts help a reader review the output. `Complete evidence` means the packed context contains one full draft evidence set; it does not establish that the answer used or cited that evidence correctly. The raw JSON contains exact chunk IDs, cited passages, model settings, and run IDs.", ""]
+    if raw_path != RAW:
+        lines += [f"**Run file:** `{raw_path.name}`; **graph hash:** `{raw['graph_hash']}`; **retrieval policy:** `{raw.get('graph_retrieval_policy')}`.", ""]
     for qid, saved in rows.items():
         draft = drafts[qid]
         target_docs = set(saved["source_case_ids"])
@@ -63,12 +72,15 @@ def generate() -> bytes:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--input", type=Path, default=RAW)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    parser.add_argument("--title", default="Eleven fact-described development questions — A–D answer review")
     args = parser.parse_args()
-    payload = generate()
+    payload = generate(args.input, args.title)
     if args.check:
-        if not OUTPUT.exists() or OUTPUT.read_bytes() != payload:
+        if not args.output.exists() or args.output.read_bytes() != payload:
             raise SystemExit("Answer review differs from raw runs or drafts")
     else:
-        OUTPUT.write_bytes(payload)
+        args.output.write_bytes(payload)
     print(json.dumps({"questions": 11, "systems": list("ABCD"), "checked": args.check,
-                      "path": str(OUTPUT)}))
+                      "path": str(args.output)}))
