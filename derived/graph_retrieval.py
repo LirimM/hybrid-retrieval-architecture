@@ -6,6 +6,7 @@ import re
 from pathlib import Path
 
 import networkx as nx
+from rdflib import Graph, URIRef
 
 from pipeline import ART
 
@@ -73,7 +74,7 @@ class PilotGraph:
 class CandidateDevelopmentGraph(PilotGraph):
     """Opt-in, assessment-scoped retrieval over the provisional candidate graph."""
 
-    retrieval_policy = "candidate-assessment-issue-v1"
+    retrieval_policy = "candidate-assessment-issue-v2"
 
     def __init__(self, corpus_hash: str):
         folder = ART / "candidate" / "development_graph"
@@ -113,7 +114,16 @@ class CandidateDevelopmentGraph(PilotGraph):
             row[field] = target.rsplit("/", 1)[-1]
             if data.get("support_chunk"):
                 row["support_chunks"].append(data["support_chunk"])
+        rdf = Graph().parse(folder / "development_graph.ttl", format="turtle")
         for row in assessments.values():
+            support_uris = list(rdf.objects(URIRef(BASE + "assessment/" + row["id"]),
+                                            URIRef(BASE + "supportSpan")))
+            if any(not str(span).startswith(BASE + "span/") for span in support_uris):
+                raise RuntimeError(f"Malformed RDF support span: {row['id']}")
+            linked = sorted(str(span).removeprefix(BASE + "span/") for span in support_uris)
+            if not linked or not set(row["support_chunks"]) <= set(linked):
+                raise RuntimeError(f"Projection and RDF supports differ: {row['id']}")
+            row["support_chunks"].extend(linked)
             if not all(row.get(key) for key in (*relations.values(), "support_chunks")):
                 raise RuntimeError(f"Incomplete assessment projection: {row['id']}")
             row["support_chunks"] = list(dict.fromkeys(row["support_chunks"]))

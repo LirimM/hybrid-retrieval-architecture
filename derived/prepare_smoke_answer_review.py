@@ -16,22 +16,23 @@ def cell(value: object) -> str:
     return str(value).replace("|", "\\|").replace("\n", "<br>")
 
 
-def generate(raw_path: Path = RAW, title: str = "Eleven fact-described development questions — A–D answer review") -> bytes:
+def generate(raw_path: Path = RAW, title: str = "Eleven fact-described development questions — A–D answer review",
+             systems: str = "ABCD") -> bytes:
     raw = json.loads(raw_path.read_text(encoding="utf-8"))
     drafts = {}
     for name in ("pilot_question_drafts.json", "development_question_drafts.json"):
         drafts.update({row["id"]: row for row in json.loads(
             (HERE / "benchmark" / name).read_text(encoding="utf-8"))["questions"]})
     rows = raw["results"]
-    if len(rows) != 11 or any(set(row["answers"]) != set("ABCD") for row in rows.values()):
-        raise RuntimeError("All eleven A-D answers must be saved before rendering")
+    if len(rows) != 11 or any(not set(systems) <= set(row["answers"]) for row in rows.values()):
+        raise RuntimeError("Requested answers must be saved for all eleven questions")
     for row in rows.values():
         for system, answer in row["answers"].items():
             if answer["corpus_hash"] != raw["corpus_hash"] or (system == "D" and
                     (answer["graph_hash"] != raw["graph_hash"] or
                      answer.get("graph_retrieval_policy") != raw.get("graph_retrieval_policy"))):
                 raise RuntimeError("Answer run does not match saved corpus or graph policy")
-    counts = {system: Counter() for system in "ABCD"}
+    counts = {system: Counter() for system in systems}
     lines = [f"# {title}", "",
              "These are exact local model outputs from a development smoke run, not confirmed gold or automatic accuracy scores. Draft expected facts help a reader review the output. `Complete evidence` means the packed context contains one full draft evidence set; it does not establish that the answer used or cited that evidence correctly. The raw JSON contains exact chunk IDs, cited passages, model settings, and run IDs.", ""]
     if raw_path != RAW:
@@ -45,7 +46,7 @@ def generate(raw_path: Path = RAW, title: str = "Eleven fact-described developme
                   "**Required qualifications:** " + "; ".join(draft["required_qualifications"]), "",
                   "| System | Exact answer | Abstained | Target documents in context | Complete evidence in context | Citations |",
                   "|---|---|---:|---:|---:|---|"]
-        for system in "ABCD":
+        for system in systems:
             answer = saved["answers"][system]
             evidence = answer["evidence"]
             chunk_ids = {item["id"] for item in evidence}
@@ -62,7 +63,7 @@ def generate(raw_path: Path = RAW, title: str = "Eleven fact-described developme
     lines += ["## Mechanical summary", "",
               "| System | Abstentions | All target documents in packed context | Complete draft evidence in packed context |",
               "|---|---:|---:|---:|"]
-    for system in "ABCD":
+    for system in systems:
         count = counts[system]
         lines.append(f"| {system} | {count['abstained']}/11 | {count['target_docs']}/11 | {count['complete_evidence']}/11 |")
     lines += ["", "The graph used here is provisional and already includes all eleven draft evidence sets as provenance anchors. This document is for manual answer and citation review; no system-level quality winner follows from this selected development set.", ""]
@@ -75,12 +76,13 @@ if __name__ == "__main__":
     parser.add_argument("--input", type=Path, default=RAW)
     parser.add_argument("--output", type=Path, default=OUTPUT)
     parser.add_argument("--title", default="Eleven fact-described development questions — A–D answer review")
+    parser.add_argument("--systems", choices=("ABCD", "D"), default="ABCD")
     args = parser.parse_args()
-    payload = generate(args.input, args.title)
+    payload = generate(args.input, args.title, args.systems)
     if args.check:
         if not args.output.exists() or args.output.read_bytes() != payload:
             raise SystemExit("Answer review differs from raw runs or drafts")
     else:
         args.output.write_bytes(payload)
-    print(json.dumps({"questions": 11, "systems": list("ABCD"), "checked": args.check,
+    print(json.dumps({"questions": 11, "systems": list(args.systems), "checked": args.check,
                       "path": str(args.output)}))

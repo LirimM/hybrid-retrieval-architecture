@@ -86,8 +86,11 @@ for assessment_id, primary_chunk, outcome_chunk in (
     ("ki27823_property_possession", "18f8dc63d1e228020a2713c4", "69619c84039e8fb8e42097f2"),
 ):
     assessment = builder.HRA[f"assessment/{assessment_id}"]
-    assert set(graph.objects(assessment, builder.HRA.supportSpan)) == {
-        builder.HRA[f"span/{primary_chunk}"], builder.HRA[f"span/{outcome_chunk}"]}
+    expected_supports = {builder.HRA[f"span/{primary_chunk}"],
+                         builder.HRA[f"span/{outcome_chunk}"]}
+    if assessment_id == "ki18521_license_property":
+        expected_supports.add(builder.HRA["span/50251e76828df2732c91a722"])
+    assert set(graph.objects(assessment, builder.HRA.supportSpan)) == expected_supports
     outcomes = [assertion for assertion in graph.subjects(builder.HRA.subject, assessment)
                 if (assertion, builder.HRA.predicate, builder.HRA.meritsOutcome) in graph]
     assert len(outcomes) == 1

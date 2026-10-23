@@ -107,17 +107,18 @@ def validate(data: dict) -> list[dict]:
 
             primary = check_support(row)
             contexts = row["context_supports"]
-            if not isinstance(contexts, list) or len(contexts) > 1:
+            if not isinstance(contexts, list) or len(contexts) > 2:
                 raise RuntimeError(f"Semantic context support count is invalid: {name}")
             additional = []
-            for item in contexts:
+            for index, item in enumerate(contexts):
                 if (not isinstance(item, dict) or
                         set(item) != {"role", "page", "support_chunk_id", "quote_start", "quote_end", "quote"} or
-                        item["role"] != "article_and_outcome"):
+                        item["role"] != ("article_and_outcome" if index == 0 else "proportionality_reason")):
                     raise RuntimeError(f"Semantic context support is invalid: {name}")
                 support = check_support(item)
-                if support["chunk_id"] == primary["chunk_id"]:
-                    raise RuntimeError(f"Semantic context duplicates primary chunk: {name}")
+                if (support["chunk_id"] == primary["chunk_id"] or
+                        any(support["chunk_id"] == prior["chunk_id"] for prior in additional)):
+                    raise RuntimeError(f"Semantic context duplicates another support: {name}")
                 additional.append({**support, "role": item["role"]})
             accepted.append({**row, "candidate_support": primary, "additional_supports": additional})
     finally:

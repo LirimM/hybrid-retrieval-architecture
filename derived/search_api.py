@@ -8,6 +8,7 @@ import re
 import sqlite3
 import time
 import uuid
+from functools import lru_cache
 from pathlib import Path
 
 import bm25s
@@ -109,6 +110,12 @@ def maybe_rerank(result: dict, query: str, enabled: bool) -> dict:
     return result
 
 
+@lru_cache(maxsize=512)
+def query_embedding(query: str) -> np.ndarray:
+    """Reuse the pinned model's vector for repeated B/C/D development queries."""
+    return embed(["search_query: " + query])[0]
+
+
 @app.post("/expand")
 def expand(req: SearchRequest):
     if state["graph"] is None:
@@ -150,7 +157,7 @@ def search(req: SearchRequest):
     dense = []
     lexical = []
     if req.mode in ("dense", "hybrid", "exact"):
-        vector = embed(["search_query: " + req.query])[0]
+        vector = query_embedding(req.query)
         if req.mode == "exact":
             matrix = state["exact_vectors"]
             score = matrix @ vector / (np.linalg.norm(matrix, axis=1) * np.linalg.norm(vector) + 1e-12)
@@ -187,6 +194,7 @@ def search(req: SearchRequest):
 
 @app.post("/answer")
 def answer(req: AnswerRequest):
+    total_started = time.perf_counter()
     if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
         raise HTTPException(409, "Corpus fingerprint mismatch")
     modes = {"A": None, "B": "dense", "C": "hybrid", "D": "graph"}
@@ -271,7 +279,9 @@ def answer(req: AnswerRequest):
            "graph_hash": state["graph"].index["graph_hash"] if req.system == "D" and state["graph"] else None,
            "graph_retrieval_policy": retrieved.get("graph_retrieval_policy") if req.system == "D" and retrieved else None,
            "graph_status": state["graph_status"] if req.system == "D" else None,
-           "evidence_token_estimate": used, "latency_seconds": round(time.perf_counter() - started, 3)}
+           "evidence_token_estimate": used,
+           "latency_seconds": round(time.perf_counter() - started, 3),
+           "total_latency_seconds": round(time.perf_counter() - total_started, 3)}
     folder = ART / "runs"; folder.mkdir(exist_ok=True)
     (folder / (run["run_id"] + ".json")).write_text(json.dumps(run, indent=2), encoding="utf-8")
     return run
