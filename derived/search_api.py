@@ -20,6 +20,7 @@ from pydantic import BaseModel, Field
 from graph_retrieval import CandidateDevelopmentGraph, PilotGraph
 from evidence_packing import POLICY as ASSESSMENT_PACKING_POLICY, pack_assessment_bundles, pack_ranked
 from pipeline import HERE, api, embed, model_digest
+from local_http import enable_local_tcp_fallback
 from reranker import Reranker
 
 PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
@@ -28,6 +29,8 @@ if PROFILE not in {"pilot", "candidate"}:
 ART = HERE / "artifacts" / ("candidate" if PROFILE == "candidate" else "")
 app = FastAPI(title=f"{PROFILE.capitalize()} hybrid retrieval", version="0.2")
 state = {}
+if os.environ.get("LOCAL_TCP_LOW_PORTS") == "1":
+    enable_local_tcp_fallback()
 
 
 class SearchRequest(BaseModel):

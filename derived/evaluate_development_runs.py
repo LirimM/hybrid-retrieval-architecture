@@ -118,10 +118,15 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--baseline", type=Path, default=BASELINE)
     parser.add_argument("--bundled", type=Path, default=BUNDLED)
+    parser.add_argument("--run", type=Path,
+                        help="Score A-D mechanical diagnostics from one complete fresh run")
     parser.add_argument("--output", type=Path, default=OUTPUT)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    rows = evaluate(load_run(args.baseline), load_run(args.bundled))
+    baseline = bundled = load_run(args.run) if args.run else None
+    if args.run is None:
+        baseline, bundled = load_run(args.baseline), load_run(args.bundled)
+    rows = evaluate(baseline, bundled)
     payload = render(rows)
     if args.check:
         if not args.output.exists() or args.output.read_bytes() != payload:

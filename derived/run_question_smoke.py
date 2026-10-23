@@ -8,11 +8,11 @@ import argparse
 import json
 import time
 import urllib.error
-import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
 from candidate_pipeline import ART, HERE
+from local_http import json_request
 
 BASE = "http://127.0.0.1:8001"
 OUTPUT = ART / "qa" / "fact_described_smoke_11.json"
@@ -20,12 +20,9 @@ OUTPUT = ART / "qa" / "fact_described_smoke_11.json"
 
 def call(path: str, payload: dict | None = None) -> dict:
     body = None if payload is None else json.dumps(payload).encode("utf-8")
-    request = urllib.request.Request(BASE + path, data=body,
-        headers={"Content-Type": "application/json"} if body else {})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(request, timeout=900) as response:
-                return json.load(response)
+            return json_request(BASE + path, body, timeout=900)
         except urllib.error.HTTPError as error:
             if error.code not in {500, 502, 503, 504} or attempt == 2:
                 raise
@@ -83,6 +80,9 @@ def main() -> None:
                 previous.get("graph_retrieval_policy") == health.get("graph_retrieval_policy") and
                 previous.get("graph_answer_evidence_policy") == health.get("graph_answer_evidence_policy")):
             result["results"] = previous.get("results", {})
+            result["started_utc"] = previous.get("started_utc", result["started_utc"])
+            if not previous.get("completed_utc"):
+                result["last_resumed_utc"] = datetime.now(timezone.utc).isoformat()
     for row in rows:
         qid = row["id"]
         if qid in result["results"] and result["results"][qid]["question"] != row["question"]:

@@ -10,12 +10,12 @@ import json
 import re
 import sqlite3
 import socket
-import urllib.request
 from pathlib import Path
 
 import numpy as np
 from pypdf import PdfReader
 import pdfplumber
+from local_http import json_request
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
@@ -34,9 +34,7 @@ def sha(data: bytes) -> str:
 
 def api(path: str, data: dict | None = None) -> dict:
     body = None if data is None else json.dumps(data).encode()
-    req = urllib.request.Request(OLLAMA + path, data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as response:
-        return json.load(response)
+    return json_request(OLLAMA + path, body, timeout=180)
 
 
 def model_digest() -> str:
