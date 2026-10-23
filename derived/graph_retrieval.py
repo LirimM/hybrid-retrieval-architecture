@@ -173,6 +173,7 @@ class CandidateDevelopmentGraph(PilotGraph):
         ranked.sort(key=lambda item: (-item[0], item[1]["case_id"], item[1]["id"]))
         candidates = {}
         paths = []
+        bundles = []
         for score, row, origin in ranked:
             usable = [chunk for chunk in row["support_chunks"]
                       if chunk in eligible_ids and chunk in by_id]
@@ -181,6 +182,8 @@ class CandidateDevelopmentGraph(PilotGraph):
             new_chunks = [chunk for chunk in usable if chunk not in candidates]
             if len(candidates) + len(new_chunks) > limit:
                 continue  # Keep an assessment's issue and outcome evidence together.
+            bundles.append({"assessment": row["id"], "case_id": row["case_id"],
+                            "score": score, "support_chunks": usable})
             for chunk in usable:
                 item = candidates.setdefault(chunk, {"id": chunk, "score": score,
                     "assessments": [], "case_id": row["case_id"]})
@@ -198,7 +201,7 @@ class CandidateDevelopmentGraph(PilotGraph):
                               "support_chunk": chunk,
                               "match_type": "seed" if origin == "seed" else "same_scoped_issue"})
         ordered = sorted(candidates.values(), key=lambda item: (-item["score"], item["id"]))
-        return {"candidates": ordered, "paths": paths,
+        return {"candidates": ordered, "paths": paths, "assessment_bundles": bundles,
                 "seed_nodes": [BASE + "case/" + case_id for case_id in seeds],
                 "graph_hash": self.index["graph_hash"],
                 "retrieval_policy": self.retrieval_policy}

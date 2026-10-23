@@ -17,7 +17,8 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from graph_retrieval import CandidateDevelopmentGraph, PilotGraph
-from pipeline import HERE, TOKEN, api, embed, model_digest
+from evidence_packing import POLICY as ASSESSMENT_PACKING_POLICY, pack_assessment_bundles, pack_ranked
+from pipeline import HERE, api, embed, model_digest
 from reranker import Reranker
 
 PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
@@ -90,6 +91,7 @@ def health():
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
             "graph_retrieval_policy": getattr(state["graph"], "retrieval_policy", "pilot-two-hop-v1") if state["graph"] else None,
+            "graph_answer_evidence_policy": ASSESSMENT_PACKING_POLICY if isinstance(state["graph"], CandidateDevelopmentGraph) else None,
             "graph_status": state["graph_status"],
             "reranker_available": state["reranker"].available,
             "chunks": state["info"]["chunks"], "chroma_heartbeat": state["client"].heartbeat()}
@@ -142,6 +144,7 @@ def search(req: SearchRequest):
         ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
         return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
                 "graph_hash": expanded["graph_hash"], "graph_paths": expanded["paths"],
+                "assessment_bundles": expanded.get("assessment_bundles", []),
                 "graph_retrieval_policy": expanded.get("retrieval_policy", "pilot-two-hop-v1"),
                 "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
     dense = []
@@ -206,13 +209,14 @@ def answer(req: AnswerRequest):
         if targeted:
             candidates = sorted(targeted, key=lambda x: (x["doc_id"], x["page"], x["start"]))
             evidence_policy = "single_named_article"
-    evidence, used = [], 0
-    for item in candidates:
-        tokens = len(TOKEN.findall(item["text"]))
-        if len(evidence) >= 8: break
-        if used + tokens > 3000: continue
-        used += tokens
-        evidence.append(item)
+    selected_assessments = []
+    if (req.system == "D" and isinstance(state["graph"], CandidateDevelopmentGraph)
+            and evidence_policy == "ranked"):
+        evidence, used, selected_assessments = pack_assessment_bundles(
+            candidates, retrieved.get("assessment_bundles", []), state["by_id"], comparative)
+        evidence_policy = ASSESSMENT_PACKING_POLICY if selected_assessments else "ranked"
+    else:
+        evidence, used = pack_ranked(candidates)
     parts = [f'[E{i}] {x["path"]} {x["source_location"]} span={x["id"]}\n{x["text"]}'
              for i, x in enumerate(evidence, 1)]
     if req.system == "A":
@@ -259,6 +263,7 @@ def answer(req: AnswerRequest):
            "evidence": [{"id": x["id"], "doc_id": x["doc_id"], "page": x["page"]} for x in evidence],
            "retrieval_mode": mode, "reranker": retrieved.get("reranker_status") if retrieved else None,
            "evidence_policy": evidence_policy,
+           "selected_assessments": selected_assessments,
            "model": model, "model_digest": models[model],
            "generator_options": options, "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
            "collection": state["info"]["collection"], "extraction": state["info"]["extraction"],

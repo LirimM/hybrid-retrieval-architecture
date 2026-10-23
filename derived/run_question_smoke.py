@@ -74,12 +74,14 @@ def main() -> None:
     result = {"status": "development_smoke_not_gold", "started_utc": datetime.now(timezone.utc).isoformat(),
               "corpus_hash": corpus_hash, "graph_hash": health["graph_hash"],
               "graph_retrieval_policy": health.get("graph_retrieval_policy"),
+              "graph_answer_evidence_policy": health.get("graph_answer_evidence_policy"),
               "query_count": len(rows), "results": {}}
     if OUTPUT.exists():
         previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
         if (previous.get("corpus_hash") == corpus_hash and
                 previous.get("graph_hash") == health["graph_hash"] and
-                previous.get("graph_retrieval_policy") == health.get("graph_retrieval_policy")):
+                previous.get("graph_retrieval_policy") == health.get("graph_retrieval_policy") and
+                previous.get("graph_answer_evidence_policy") == health.get("graph_answer_evidence_policy")):
             result["results"] = previous.get("results", {})
     for row in rows:
         qid = row["id"]
