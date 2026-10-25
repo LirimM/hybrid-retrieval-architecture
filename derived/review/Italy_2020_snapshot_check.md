@@ -1,4 +1,6 @@
-# Italy 2020 snapshot check — 20 October 2026
+# Italy 2020 snapshot check — historical, retired source
+
+This note describes the former provisional Constitute XML candidate. On 25 October 2026 the thesis author supplied a complete Italian Constitutional Court PDF, now indexed instead; see [italy_source_replacement_2026-10-25.md](italy_source_replacement_2026-10-25.md). The XML files were retired and the old nine-page PDF was replaced by the author.
 
 The [English Constitute record](https://www.constituteproject.org/constitution/Italy_2020?lang=en)
 identifies the text as *Italy 1947 (rev. 2020)* and explicitly flags it as

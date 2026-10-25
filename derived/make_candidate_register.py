@@ -21,14 +21,10 @@ with (HERE / "audit" / "candidate_register.csv").open("w", newline="", encoding=
         if path.endswith("KI185-23.pdf"):
             selection = "exclude_duplicate"
             reason = "Byte-identical joined judgment to KI184-23.pdf; retain both identifiers on one case record"
-        elif path.endswith("Italy.pdf"):
-            selection = "exclude_defective_pdf"
-            reason = "Nine-page malformed PDF; complete Constitute XML stored under derived/adjusted_sources"
-            quality = "visually_defective"
         elif path in pilot:
             selection = "development_pilot"
             reason = "Pilot coverage only; final-corpus inclusion pending rubric review"
-        if r["empty_pages"] and selection != "exclude_defective_pdf":
+        if r["empty_pages"]:
             quality = "blank_pages_visually_checked" if path.endswith(("KI04-24.pdf", "KI49-20.pdf")) else "blank_pages_review_needed"
         w.writerow({"path": path, "kind": r["kind"], "sha256": r["sha256"],
             "case_ids": ";".join(r["case_ids_on_first_two_pages"]),

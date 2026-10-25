@@ -9,8 +9,11 @@ from pathlib import Path
 from review_workflow import HERE, REVIEW, issues
 
 data = json.loads(REVIEW.read_text(encoding="utf-8"))
-assert len(data["records"]) == 68
-assert any("included source needs verified HTTPS URL" in x for x in issues(data))
+assert len(data["records"]) == 67
+unverified = copy.deepcopy(data)
+unverified_case = next(r for r in unverified["records"] if r["path"].endswith("KI106-25.pdf"))
+unverified_case["review"]["source"]["checked"] = False
+assert any("included source needs checked provenance" in x for x in issues(unverified))
 
 tampered = copy.deepcopy(data)
 tampered["records"][0]["source_sha256"] = "0" * 64
@@ -39,7 +42,8 @@ for row in complete["records"]:
                   decision_evidence="Synthetic gate test record", identifiers_checked=True)
     review["source"].update(url="https://example.test/source",
                             record_url=review["source"].get("record_url") or "https://example.test/record",
-                            checked=True, matched_identifiers=True, note="Synthetic gate test")
+                            checked=True, matched_identifiers=True, note="Synthetic gate test",
+                            provenance_method="verified_source_record")
     review["dates"].update(checked=True, evidence="Synthetic gate test",
                            publication_unknown_reason="Unavailable in synthetic test",
                            effective_unknown_reason="Unavailable in synthetic test")
@@ -82,4 +86,4 @@ with tempfile.TemporaryDirectory() as folder:
     changed = subprocess.run(command, text=True, capture_output=True)
     assert changed.returncode != 0
     assert json.loads(synthetic_manifest.read_text(encoding="utf-8"))["freeze_hash"] == frozen_hash
-print("Review gate: incomplete source checks, hashes, duplicates, official evidence consistency, synthetic freeze, and immutable manifest verified")
+print("Review gate: provenance methods, hashes, duplicates, official evidence consistency, synthetic freeze, and immutable manifest verified")

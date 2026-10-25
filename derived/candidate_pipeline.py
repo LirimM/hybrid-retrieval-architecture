@@ -26,11 +26,12 @@ from review_workflow import sources
 ART = HERE / "artifacts" / "candidate"
 CANON = HERE / "adjusted_sources" / "candidate_text"
 EXTRACTION = "candidate-body-ranges-lato-cmap-headings-v5"
+TEXT_CLEANUP_POLICY = "reviewed-constitution-fragments-austria-footers-italy-trailing-space-v2"
 LABEL_POLICY = "numbered-lines-are-unverified-structural-leads-v1"
-SKIP = {"resources/constitutional_court_decisions/KI185-23.pdf",
-        "resources/constitutions/Italy.pdf"}
+SKIP = {"resources/constitutional_court_decisions/KI185-23.pdf"}
 LAYOUT = json.loads((HERE / "candidate_layout.json").read_text(encoding="utf-8"))["body_pages"]
 HEADING = re.compile(r"(?im)^\s*(Article|Art|Section)\s+(\d+[A-Za-z]*|[IVXLC]+)\b")
+ITALY_HEADING = re.compile(r"(?im)^[ \t]*(Art)\.[ \t]+(\d+[A-Za-z]*)[ \t]*$")
 STRUCTURAL_HEADING = re.compile(r"(?m)^[ \t]*(PART|CHAPTER|TITLE|BOOK)\s+[A-Z0-9][A-Za-z0-9.-]*\b")
 JUDGMENT_PARA = re.compile(r"(?m)^\s*(\d{1,3})\.\s+(?=\S)")
 DENMARK_SECTION = JUDGMENT_PARA
@@ -48,7 +49,7 @@ def records() -> list[dict]:
         if sha(raw) != source["sha256"]:
             raise RuntimeError(f"Source hash differs from audit: {rel}")
         kind = source["kind"]
-        name = "Italy" if rel.endswith("Italy_2020_constitute.xml") else Path(rel).stem
+        name = Path(rel).stem
         doc_id = ("case_" if kind == "judgment" else "constitution_") + name.lower().replace("-", "_")
         case_ids = []
         if kind == "judgment":
@@ -76,15 +77,33 @@ def cleaned(text: str) -> str:
     return text.replace("\r\n", "\n").replace("\x00", "\ufffd")
 
 
+def clean_constitution_page(text: str, jurisdiction: str, page: int) -> str:
+    """Apply only page-specific defects in the author's 2026-10-25 PDF/TXT audit."""
+    replacements = {
+        ("Albania", 17): ("\nre\n", "\n"),
+        ("Belgium", 15): ("\nre Article 50", "\nArticle 50"),
+        ("France", 11): ("\nre ARTICLE 23", "\nARTICLE 23"),
+        ("Kosovo", 29): ("\nre people", "\npeople"),
+    }
+    rule = replacements.get((jurisdiction, page))
+    if rule:
+        before, after = rule
+        if text.count(before) != 1:
+            raise RuntimeError(f"Reviewed stray-fragment rule no longer matches {jurisdiction} p.{page}")
+        text = text.replace(before, after, 1)
+    if (jurisdiction, page) in {("Bulgaria", 17), ("Kosovo", 21)}:
+        if not text.endswith("\nre"):
+            raise RuntimeError(f"Reviewed end-fragment rule no longer matches {jurisdiction} p.{page}")
+        text = text[:-3]
+    if jurisdiction == "Austria":
+        footer = f") Page {page}"
+        if text.count(footer) != 1 or not text.rstrip().endswith(footer):
+            raise RuntimeError(f"Reviewed footer rule no longer matches Austria p.{page}")
+        text = text.rstrip()[:-len(footer)].rstrip()
+    return text
+
+
 def extract_pages(rec: dict) -> list[str]:
-    if rec["origin"] == "adjusted_source":
-        italy_text = HERE / "adjusted_sources" / "Italy_2020.en.txt"
-        text = italy_text.read_text(encoding="utf-8")
-        if sha(italy_text.read_bytes()) != sources()[rec["path"]]["canonical_text_sha256"]:
-            raise RuntimeError("Italy adjusted text hash differs from provenance")
-        rec["indexed_pages"] = [1, 1]
-        rec["page_kind"] = "structured_text_virtual_page"
-        return [cleaned(text)]
     path = ROOT / rec["path"]
     if rec["kind"] == "judgment":
         pages = [cleaned(page.extract_text() or "") for page in PdfReader(str(path)).pages]
@@ -97,6 +116,16 @@ def extract_pages(rec: dict) -> list[str]:
     body = LAYOUT.get(rec["jurisdiction"])
     if not body:
         raise RuntimeError(f"No checked body-page layout: {rec['path']}")
+    if rec["jurisdiction"] == "Italy":
+        all_pages = ["\n".join(line.rstrip() for line in cleaned(page.extract_text() or "").split("\n")).strip()
+                     for page in PdfReader(str(path)).pages]
+        if len(all_pages) != 51 or not all("Art." in all_pages[i] for i in (4, 20, 40)):
+            raise RuntimeError("Italy court PDF layout differs from reviewed 51-page version")
+        pages = [page if body[0] <= i <= body[1] else "" for i, page in enumerate(all_pages, 1)]
+        rec["indexed_pages"] = body
+        rec["page_kind"] = "pdf_page"
+        rec["extraction_method"] = "pypdf_official_court_pdf_v1"
+        return pages
     pages = []
     repaired, rec["font_map_patches"] = repaired_pdf(path)
     rec["font_map_rules_sha256"] = sha(RULE_BYTES)
@@ -110,7 +139,7 @@ def extract_pages(rec: dict) -> list[str]:
                 page_text = re.sub(r"(?m)^Page \d+\s*$", "", page_text)
                 if "\x00" in page_text:
                     raise RuntimeError(f"Unrepaired null glyph: {rec['path']} page {number}")
-                pages.append(cleaned(page_text).strip())
+                pages.append(clean_constitution_page(cleaned(page_text).strip(), rec["jurisdiction"], number))
             else:
                 pages.append("")
     rec["indexed_pages"] = body
@@ -126,7 +155,9 @@ def page_units(text: str, kind: str, jurisdiction: str, current: tuple[str, int]
     elif jurisdiction == "Denmark":
         matches = [(m.start(), "section_" + m.group(1)) for m in DENMARK_SECTION.finditer(text)]
     else:
-        matches = [(m.start(), m.group(1).lower() + "_" + m.group(2).lower()) for m in HEADING.finditer(text)]
+        heading_rule = ITALY_HEADING if jurisdiction == "Italy" else HEADING
+        matches = [(m.start(), m.group(1).lower() + "_" + m.group(2).lower())
+                   for m in heading_rule.finditer(text)]
     if kind == "constitution":
         matches.extend((m.start(), "heading_" + m.group(1).lower())
                        for m in STRUCTURAL_HEADING.finditer(text))
@@ -254,7 +285,7 @@ def load_prepared() -> tuple[list[dict], list[dict]]:
         target = ROOT / rec["canonical_text_path"]
         if target.parent.resolve() != CANON.resolve() or sha(target.read_bytes()) != rec["canonical_text_sha256"]:
             raise RuntimeError(f"Prepared canonical text differs: {rec['path']}")
-        if rec["kind"] == "constitution" and rec["origin"] != "adjusted_source":
+        if rec["kind"] == "constitution" and rec["jurisdiction"] != "Italy":
             if rec.get("font_map_rules_sha256") != sha(RULE_BYTES):
                 raise RuntimeError(f"Prepared font-map rules differ: {rec['path']}")
         canonical[rec["id"]] = target.read_text(encoding="utf-8")
@@ -300,6 +331,8 @@ def build(*, resume: bool = False) -> None:
             if connection.connect_ex(("127.0.0.1", port)) == 0:
                 raise RuntimeError(f"Stop Chroma and search API before building (port {port} is open)")
     digest = model_digest()
+    prior_build = ART / "build.json"
+    prior_info = json.loads(prior_build.read_text(encoding="utf-8")) if prior_build.exists() else None
     selected, chunks = load_prepared() if resume else prepare()
     corpus_hash = sha(json.dumps([(r["path"], r["sha256"], r["canonical_text_sha256"]) for r in selected], sort_keys=True).encode())
     name = "candidate_nomic_" + corpus_hash[:8] + "_" + sha(EXTRACTION.encode())[:4]
@@ -314,17 +347,46 @@ def build(*, resume: bool = False) -> None:
             configuration={"hnsw": {"space": "cosine", "max_neighbors": 16,
                                     "ef_construction": 200, "ef_search": 100}})
     existing = set(collection.get(include=[], limit=collection.count())["ids"]) if collection.count() else set()
-    remaining = [c for c in chunks if c["id"] not in existing]
     by_id = {r["id"]: r for r in selected}
+    def metadata(chunk: dict) -> dict:
+        return {"doc_id": chunk["doc_id"], "page": chunk["page"],
+                "jurisdiction": by_id[chunk["doc_id"]]["jurisdiction"],
+                "version": by_id[chunk["doc_id"]]["version"],
+                "start": chunk["start"], "end": chunk["end"]}
+
+    reused = 0
+    if (prior_info and prior_info["collection"] != name and
+            prior_info.get("model_digest") == digest and prior_info.get("extraction") == EXTRACTION):
+        try:
+            prior = client.get_collection(prior_info["collection"])
+        except chromadb.errors.NotFoundError:
+            prior = None
+        if prior is not None and prior.metadata.get("model_digest") != digest:
+            raise RuntimeError("Prior collection model fingerprint differs")
+        prior_batches = range(0, len(chunks), 300) if prior is not None else ()
+        for start in prior_batches:
+            batch = [c for c in chunks[start:start + 300] if c["id"] not in existing]
+            if not batch:
+                continue
+            old = prior.get(ids=[c["id"] for c in batch], include=["documents", "embeddings"])
+            by_old = {chunk_id: (document, vector) for chunk_id, document, vector in
+                      zip(old["ids"], old["documents"], old["embeddings"])}
+            same = [c for c in batch if c["id"] in by_old and by_old[c["id"]][0] == c["text"]]
+            if same:
+                collection.add(ids=[c["id"] for c in same],
+                    embeddings=[by_old[c["id"]][1].tolist() for c in same],
+                    documents=[c["text"] for c in same],
+                    metadatas=[metadata(c) for c in same])
+                existing.update(c["id"] for c in same)
+                reused += len(same)
+        print(f"reused {reused} unchanged embeddings from {prior_info['collection']}", flush=True)
+    remaining = [c for c in chunks if c["id"] not in existing]
     for index in range(0, len(remaining), 24):
         batch = remaining[index:index+24]
         vectors = embed_with_retry(["search_document: " + c["text"] for c in batch])
         collection.add(ids=[c["id"] for c in batch], embeddings=vectors.tolist(),
             documents=[c["text"] for c in batch],
-            metadatas=[{"doc_id": c["doc_id"], "page": c["page"],
-                        "jurisdiction": by_id[c["doc_id"]]["jurisdiction"],
-                        "version": by_id[c["doc_id"]]["version"],
-                        "start": c["start"], "end": c["end"]} for c in batch])
+            metadatas=[metadata(c) for c in batch])
         if index % 240 == 0 or index + 24 >= len(remaining):
             print(f"embedded {min(index+24,len(remaining))}/{len(remaining)}", flush=True)
     if collection.count() != len(chunks):
@@ -337,6 +399,9 @@ def build(*, resume: bool = False) -> None:
     np.savez_compressed(ART / "exact_vectors.npz", ids=np.asarray(ids), vectors=np.asarray(vectors, dtype=np.float32))
     info = {"collection": name, "corpus_hash": corpus_hash, "model": "nomic-embed-text:latest",
             "model_digest": digest, "extraction": EXTRACTION, "documents": len(selected),
+            "text_cleanup_policy": TEXT_CLEANUP_POLICY,
+            "reused_embeddings": reused,
+            "new_embeddings": len(remaining),
             "label_policy": LABEL_POLICY,
             "font_map_rules_sha256": sha(RULE_BYTES),
             "judgments": sum(r["kind"] == "judgment" for r in selected),

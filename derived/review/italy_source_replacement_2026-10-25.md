@@ -1,0 +1,9 @@
+# Italy source replacement — 25 October 2026
+
+The thesis author supplied a new English Constitution PDF from the [Italian Constitutional Court](https://www.cortecostituzionale.it/documenti/download/pdf/Costituzione_italiana_english_version_ott2023.pdf) and replaced `resources/constitutions/Italy.pdf`. The current local file has **51 pages** and SHA-256 `ccff9bad266beeee658e2197143aa97cf79d4e931bccfc798f71f9a89a4b601b`. The remote URL resolves to a 51-page PDF with the same court/title cover; a remote/local byte match was not established.
+
+The previous Constitute PDF at this path (SHA-256 `c880e10030a0085093381a3634d9630b46f4fb71e0c1970281a79205cf659268`) had only nine malformed contents/topic-index pages and no constitutional article body. The author's earlier Italy CSV failure applies to **that former file only**. The provisional Constitute XML replacement, previously indexed as one virtual page, has been retired from the current corpus. Historical experiments retain their old corpus fingerprints.
+
+The new PDF's pages 4–51 contain the promulgation and constitutional text. All 48 indexed pages extract nonempty text with `pypdf`; no NUL characters occur in that body. Rendered pages 5 and 13 were compared with their extracted text, including Articles 1–5 and the Article 33 amendment footnote. Page 13 cites Constitutional Law No. 1 of 26 September 2023 and Official Gazette No. 235 of 7 October 2023. The filename indicates October 2023; the review records this visible snapshot, not a claim of current-law completeness. Exact article-level legal review remains open.
+
+The PDF is extracted directly into `derived/adjusted_sources/candidate_text/constitution_italy.txt`; trailing line spaces are removed in that derived copy. The original source PDF is not edited by the pipeline. The retired XML-derived text is not used in the new index.

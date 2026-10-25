@@ -31,8 +31,6 @@ def packet(row: dict) -> dict:
         flags.append("empty p." + ",".join(map(str, row["screening"]["empty_pages"])))
     if row["screening"]["subsequently_amended_label"]:
         flags.append("subsequently amended label")
-    if rel.endswith("Italy.pdf"):
-        flags.append("defective PDF; use XML candidate")
     result["quality_flags"] = "; ".join(flags)
     if row["kind"] != "judgment":
         return result

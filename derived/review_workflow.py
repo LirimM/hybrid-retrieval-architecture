@@ -20,7 +20,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 REVIEW = HERE / "review" / "candidates.json"
 FREEZE = HERE / "review" / "final_corpus_manifest.json"
-ITALY_XML = "derived/adjusted_sources/Italy_2020_constitute.xml"
 VERSION = 1
 
 
@@ -36,15 +35,6 @@ def sources() -> dict[str, dict]:
     inventory = json.loads((HERE / "audit" / "inventory.json").read_text(encoding="utf-8"))["records"]
     result = {row["path"]: {"sha256": row["sha256"], "kind": row["kind"],
                             "origin": "resources_pdf", "screening": row} for row in inventory}
-    provenance = json.loads((HERE / "adjusted_sources" / "Italy_2020.provenance.json").read_text(encoding="utf-8"))
-    text = "derived/adjusted_sources/Italy_2020.en.txt"
-    result[ITALY_XML] = {"sha256": provenance["source_sha256"], "kind": "constitution",
-                   "origin": "adjusted_source", "canonical_text_path": text,
-                   "canonical_text_sha256": provenance["output_sha256"],
-                   "screening": {"revision_label": provenance["revision_label"],
-                                 "subsequently_amended": provenance["subsequently_amended"],
-                                 "article_count": provenance["article_count"],
-                                 "source_url": provenance["source_url"]}}
     return result
 
 
@@ -94,11 +84,6 @@ def seed() -> dict:
             record["duplicate_of"] = "resources/constitutional_court_decisions/KI184-23.pdf"
             review.update(decision="exclude", reason="Byte-identical joined KI184/23–KI185/23 judgment; retain both identifiers on one selected record if included.",
                           decision_evidence="SHA-256 equals resources/constitutional_court_decisions/KI184-23.pdf in audit/inventory.json")
-        elif path == "resources/constitutions/Italy.pdf":
-            review.update(decision="exclude", reason="Defective nine-page PDF; use the separately sourced complete Italy XML candidate if selected.",
-                          decision_evidence="Visual page check recorded in audit/summary.json; adjusted_sources/Italy_2020.provenance.json")
-        elif path == ITALY_XML:
-            record["replaces"] = "resources/constitutions/Italy.pdf"
         records.append(record)
     return {"schema_version": VERSION, "scope": "final_corpus_candidate_review",
             "instructions": "Screening fields are unverified suggestions. Edit review fields; never infer a checked status from the pilot index.",
@@ -192,8 +177,6 @@ def issues(review_data: dict) -> list[str]:
         if rel.endswith("KI185-23.pdf") and row.get("duplicate_of") != \
            "resources/constitutional_court_decisions/KI184-23.pdf":
             errors.append(prefix + "joined-judgment duplicate link is required")
-        if rel == "resources/constitutions/Italy.pdf" and decision != "exclude":
-            errors.append(prefix + "defective PDF must be excluded in favor of a reviewed replacement")
         if decision == "exclude":
             continue
         included_by_hash[source["sha256"]].append(rel)
@@ -204,13 +187,31 @@ def issues(review_data: dict) -> list[str]:
                            not valid_date(byte_match.get("checked_on")) or
                            not str(metadata.get("url", "")).startswith("https://gjk-ks.org/")):
             errors.append(prefix + "official PDF byte-match evidence is inconsistent")
-        if metadata.get("checked") is not True or metadata.get("matched_identifiers") is not True or \
-           not has_text(metadata.get("url")) or \
-           not str(metadata.get("url")).startswith("https://") or \
-           not has_text(metadata.get("record_url")) or \
-           not str(metadata.get("record_url")).startswith("https://") or \
-           not has_text(metadata.get("note")):
-            errors.append(prefix + "included source needs verified HTTPS URL, record URL, and check note")
+        method = metadata.get("provenance_method")
+        source_ok = metadata.get("checked") is True and metadata.get("matched_identifiers") is True and \
+            has_text(metadata.get("note"))
+        if method == "thesis_author_collection_download_and_filename_check":
+            expected_site = "https://gjk-ks.org/decisions" if source["kind"] == "judgment" else \
+                "https://www.constituteproject.org/constitutions?lang=en&status=in_force"
+            source_ok = source_ok and source["origin"] == "resources_pdf" and \
+                review.get("identifiers_checked") is True and \
+                metadata.get("collection_url") == expected_site and \
+                has_text(metadata.get("acquisition_attestation"))
+        elif method == "downloaded_official_pdf_exact_sha256_and_first_page":
+            source_ok = source_ok and bool(byte_match) and \
+                str(metadata.get("url", "")).startswith("https://gjk-ks.org/")
+        elif method == "verified_source_record":
+            source_ok = source_ok and str(metadata.get("url", "")).startswith("https://") and \
+                str(metadata.get("record_url", "")).startswith("https://")
+        elif method == "author_named_direct_pdf_and_document_match":
+            source_ok = source_ok and source["origin"] == "resources_pdf" and \
+                review.get("identifiers_checked") is True and \
+                str(metadata.get("url", "")).startswith("https://www.cortecostituzionale.it/") and \
+                has_text(metadata.get("acquisition_attestation"))
+        else:
+            source_ok = False
+        if not source_ok:
+            errors.append(prefix + "included source needs checked provenance by an accepted method")
         dates = as_dict(review.get("dates"))
         gazette_check = as_dict(dates.get("gazette_check"))
         if gazette_check and (gazette_check.get("method") != "gazette_act_number_and_date_plus_local_operative_clause" or

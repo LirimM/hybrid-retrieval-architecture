@@ -15,17 +15,26 @@ The original files in `resources/` are read only.
 ## Deterministic steps
 
 1. Check the archived source SHA-256 against the audited inventory. Exclude the
-   byte-identical KI185/23 copy and the defective Italy PDF; use the separately
-   sourced, hashed Italy XML-derived text.
-2. Read judgment pages with `pypdf`. For each of the 19 Constitute PDFs, clone
+   byte-identical KI185/23 copy. The author replaced the defective nine-page
+   Italy PDF with a complete 51-page official-court PDF; its current hash is
+   pinned in the inventory. The former XML candidate is retired.
+2. Read judgment pages with `pypdf`. Read the Italian Constitutional Court
+   PDF directly with `pypdf` on body pages 4–51, including the promulgation and
+   article text; strip only trailing line whitespace in its derived text.
+   Match its `Art. N` headings only when they occupy a standalone line so
+   amendment footnotes do not create false article units. For each of the 19 Constitute PDFs, clone
    the PDF **in memory** and repair only Lato font `/ToUnicode` entries
    `CID 00D8: U+0000 -> "fi"` and `CID 00D9: U+0000 -> "fl"`. An unknown null
    mapping fails the build. The source PDF bytes are never saved or changed.
-3. Extract the constitution's main column with `pdfplumber` at `x >= 180 PDF
+3. Extract each Constitute constitution's main column with `pdfplumber` at `x >= 180 PDF
    points`, limited to its recorded body pages. Drop the generated page stamp
    and footer. Preserve original one-based PDF page references. Normalize CRLF
    line endings. Any remaining NUL fails; any other unreadable character is
    marked `U+FFFD` and counted, never inferred from context.
+   Apply the six page-specific stray-fragment removals and 80 Austria footer
+   removals confirmed in the author's [25 October PDF/TXT audit](review/text_fidelity_review_2026-10-25.md).
+   Each rule fails if its expected source-page pattern changes. These edits affect
+   only derived constitution text; judgment text and original PDFs are unchanged.
 4. Identify numbered judgment paragraphs, constitution articles or sections,
    and separate PART/CHAPTER/TITLE/BOOK headings with the explicit regular
    expressions in `candidate_pipeline.py`. Candidate judgment labels are
@@ -67,6 +76,11 @@ Constitute PDFs, all chunk offsets, Chroma count, exact vectors, and sampled
 approximate-neighbor integrity. It does not certify legal meaning, judgment
 attribution, translation, or retrieval accuracy on gold questions. Those need
 separate source-page and legal-content review before the final corpus freeze.
+The author PDF/TXT audit documents remaining judgment spacing and transferred
+page-number artifacts. They are retained in the source-linked adjusted text so
+existing evidence offsets and graph anchors remain valid; they are not evidence
+of missing non-whitespace legal content. Evaluate any retrieval-only normalization
+on development questions before changing the final corpus representation.
 The judgment numbering triage is generated with `audit_candidate_spans.py` and
 verified with `audit_candidate_spans.py --check`; it reports possible quoted
 blocks by page without asserting legal attribution.

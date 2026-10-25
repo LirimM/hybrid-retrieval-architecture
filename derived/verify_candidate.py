@@ -9,7 +9,7 @@ from pathlib import Path
 import chromadb
 import numpy as np
 
-from candidate_pipeline import ART, LABEL_POLICY, ROOT, TOKEN, sha
+from candidate_pipeline import ART, LABEL_POLICY, ROOT, TEXT_CLEANUP_POLICY, TOKEN, sha
 from font_map_repair import RULE_BYTES
 
 STRUCTURAL_HEADING = re.compile(r"(?m)^[ \t]*(?:PART|CHAPTER|TITLE|BOOK)\s+[A-Z0-9]")
@@ -20,13 +20,14 @@ baseline = json.loads((ROOT / "derived/review/font_map_baseline.json").read_text
 before = {entry["path"]: entry for entry in baseline["sources"]}
 assert len(records) == info["documents"] == 66
 assert info["label_policy"] == LABEL_POLICY
+assert info["text_cleanup_policy"] == TEXT_CLEANUP_POLICY
 assert info["font_map_rules_sha256"] == sha(RULE_BYTES)
 assert sum(r["kind"] == "judgment" for r in records) == info["judgments"] == 46
 assert sum(r["kind"] == "constitution" for r in records) == info["constitutions"] == 20
 paths = {r["path"] for r in records}
 assert "resources/constitutional_court_decisions/KI185-23.pdf" not in paths
-assert "resources/constitutions/Italy.pdf" not in paths
-assert "derived/adjusted_sources/Italy_2020_constitute.xml" in paths
+assert "resources/constitutions/Italy.pdf" in paths
+assert "derived/adjusted_sources/Italy_2020_constitute.xml" not in paths
 joined = next(r for r in records if r["path"].endswith("KI184-23.pdf"))
 assert {"KI184/23", "KI185/23"}.issubset(set(joined["case_ids"]))
 for rec in records:
@@ -40,12 +41,15 @@ for rec in records:
         primary = f"KI{int(match.group(1)):02d}/{match.group(2)}"
         expected_ids = {primary, "KI185/23"} if rec["path"].endswith("KI184-23.pdf") else {primary}
         assert set(rec["case_ids"]) == expected_ids, rec["path"]
-    if rec["kind"] == "constitution" and rec["origin"] != "adjusted_source":
+    if rec["kind"] == "constitution" and rec["jurisdiction"] != "Italy":
         assert rec["path"] in before and before[rec["path"]]["source_sha256"] == rec["sha256"]
         assert before[rec["path"]]["null_glyphs"] > 0
         assert rec["font_map_rules_sha256"] == sha(RULE_BYTES)
         assert sum(rec["font_map_patches"].values()) > 0
         assert rec["replacement_glyphs"] == 0, rec["path"]
+    if rec["jurisdiction"] == "Italy":
+        assert rec["indexed_pages"] == [4, 51] and rec["pages"] == 51
+        assert rec["extraction_method"] == "pypdf_official_court_pdf_v1"
 
 db = sqlite3.connect(ART / "lookup.sqlite3")
 documents = {r["id"]: r for r in records}
@@ -53,6 +57,14 @@ canonical = {r["id"]: (ROOT / r["canonical_text_path"]).read_text(encoding="utf-
 albania_pages = canonical["constitution_albania"].split("\f")
 assert "influence state policies" in albania_pages[6]
 assert "national flag is red" in albania_pages[7]
+assert "\nre\n" not in albania_pages[16]
+assert all(f") Page {p}" not in canonical["constitution_austria"].split("\f")[p - 1]
+           for p in range(4, 84))
+assert "\nre Article 50" not in canonical["constitution_belgium"].split("\f")[14]
+assert not canonical["constitution_bulgaria"].split("\f")[16].endswith("\nre")
+assert "\nre ARTICLE 23" not in canonical["constitution_france"].split("\f")[10]
+assert not canonical["constitution_kosovo"].split("\f")[20].endswith("\nre")
+assert "\nre people" not in canonical["constitution_kosovo"].split("\f")[28]
 lengths = []
 for chunk_id, doc_id, page, start, end, label, text in db.execute(
     "SELECT id,doc_id,page,start,end,label,text FROM chunks"):
