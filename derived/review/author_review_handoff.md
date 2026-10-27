@@ -1,6 +1,6 @@
 # Thesis-author review handoff — updated 27 October 2026
 
-The candidate Chroma index and provisional graph are available for development. **Do not freeze the corpus, gold questions, or graph yet.** Automated checks establish source identity and quote location; they cannot approve legal meaning, source authority, translation quality, or answer completeness.
+The 66-document vector corpus content is now pinned in `vector_corpus_content_manifest.json`, and its Chroma index is available for development. **The final thesis source metadata, gold questions, and graph are not frozen.** Automated checks establish source identity and quote location; they cannot approve legal meaning, source authority, translation quality, or answer completeness.
 
 ## 1. Question review — ready now
 

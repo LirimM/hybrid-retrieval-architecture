@@ -10,6 +10,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | A–D end-to-end wiring | `██████████` 100% | A abstention, B dense abstention, C sourced answer, D distinct findings observed in smoke tests |
 | Final source-review workflow | `██████████` 100% | Durable candidate decisions, source-hash checks, duplicate rules, guarded manifest freeze |
 | Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,473 current chunks including the new Italy court PDF; Chroma/BM25/exact checks passed |
+| Vector corpus content freeze | `██████████` 100% | Immutable manifest pins 66 selected source/text hashes, build fingerprint, and 6,473-vector Chroma collection; legal metadata remains separate |
 | Author PDF/TXT fidelity review | `██████████` 100% | 64 original CSV-covered PDFs plus supplemental KI105/24 audit and new Italy PDF visual/extraction check; formatting artifacts documented |
 | Judgment date evidence extraction | `██████████` 100% | 46/46 decision dates recorded from original PDFs; 45 operative clauses, one printed header; publication checks remain separate |
 | Constitution front-matter version extraction | `██████████` 100% | 19/19 Constitute founding years and 18/19 explicit amendment-through years source-pinned; Denmark lacks that label; Italy separate |
@@ -94,6 +95,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Extracted and source-hash-pinned original-PDF first-page headers separately from operative dates. Forty-one headers have clean dates, one has an extra repeated year, and four are blank or malformed. Recorded decision dates for all 46 judgments, with 45 supported by operative clauses and KI121/24 by its checked printed header. The index does not change when review metadata changes. Publication dates and full date/version review remain separate.
 - [x] Extracted all 19 Constitute first-page constitution years and 18 explicit amendment-through years, keeping PDF generation timestamps separate. Populated missing candidate version labels without inferring effective dates or later legal currency; Denmark has no amendment-through label on its first page and Italy uses its separately reviewed court PDF.
 - [x] Checked 28 additional exact judgment acts on Official Gazette pages and matched their publication dates to original-PDF operative dates. With five earlier checks, 33/46 judgments now have verified publication dates. Dissenting opinions and wrong-case search hits were excluded; 13 publication records remain unresolved. The corpus text and Chroma collection were unchanged.
+- [x] Frozen the vector corpus content separately from later legal and graph review: `derived/review/vector_corpus_content_manifest.json` pins the 66 selected PDFs, 66 adjusted texts, extraction policy, embedding model digest, collection, and 6,473 chunks. `verify_candidate.py` passed every chunk offset and sampled vector Recall@10 (mean/min 1.0); re-embedding identical content is unnecessary. The full legal/benchmark freeze remains open.
 
 ## Open gates before final experiments
 
