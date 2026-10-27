@@ -53,6 +53,8 @@ derived/.venv/Scripts/python.exe derived/review_workflow.py freeze
 
 [graph_connection_examples.md](graph_connection_examples.md) lists 20 concrete connections with the finding IDs and citation references needed to trace each one back to the provisional review records.
 
+For thesis-author review, [graph_review_sheet.md](graph_review_sheet.md) presents all 63 proposed findings and 28 case mentions grouped by original PDF and page. Its linked quotations come from the provisional annotation/mention records. The separate [graph_review_decisions.csv](graph_review_decisions.csv) starts with 91 pending entries; keep `accept`/`revise`/`reject` decisions and comments there. `prepare_graph_review.py --check` verifies the generated sheet and ledger identities without overwriting reviewer decisions. The viewer is useful for browsing connections; the sheet and original PDF pages are the review evidence.
+
 `prepare_semantic_review.py` creates a source-hash-checked packet for every judgment under ignored `artifacts/candidate/semantic_review_packets/`; none remains without a development finding. The tracked `candidate_semantic_annotations.json` contains 55 provisional assistant visual checks from 40 cases. Add or revise findings only after following [semantic_review_method.md](semantic_review_method.md); see the numbered round notes through [semantic_round10_review.md](semantic_round10_review.md). `validate_candidate_semantics.py` checks the source and quote location before `build_candidate_graph.py` admits a new development assertion; automated validation cannot certify legal interpretation. [author_review_handoff.md](author_review_handoff.md) and generated `author_metadata_queue.csv` specify the pending author pass.
 
 ## Completing one candidate
