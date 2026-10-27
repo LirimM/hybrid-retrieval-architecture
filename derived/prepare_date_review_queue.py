@@ -1,4 +1,4 @@
-"""Separate judgment cover dates from operative decision-date leads."""
+"""Separate printed judgment headers, first-page screening dates, and operative dates."""
 from __future__ import annotations
 
 import argparse
@@ -22,9 +22,13 @@ def generate() -> bytes:
             continue
         lead = leads[rec["path"]]
         dates = rec["review"]["dates"]
+        evidence = dates.get("source_date_evidence") or {}
         rows.append({
             "path": rec["path"], "source_sha256": rec["source_sha256"],
-            "cover_date_mention_not_decision_date": rec["screening"]["first_pages_date_mention_unverified"] or "",
+            "first_page_header_as_printed": evidence.get("header_line") or "",
+            "first_page_header_date": evidence.get("header_date") or "",
+            "first_page_header_status": evidence.get("header_status") or "not_scanned",
+            "first_page_any_date_screening_lead": rec["screening"]["first_pages_date_mention_unverified"] or "",
             "operative_page": lead["source_page"],
             "operative_decision_date_lead": lead["date_mention_near_lead_unverified"],
             "decision_date_recorded": dates["decision_date"] or "",
@@ -33,7 +37,7 @@ def generate() -> bytes:
             "review_instruction": (
                 "Date evidence recorded in candidates.json; no further date review queued."
                 if dates["checked"] else
-                "Confirm decision date in operative clause; find publication date in a publication record. Cover date may be issuance/date of challenged act."
+                "Decision date source-extracted from the operative clause; verify it and find Gazette publication. A blank or malformed header needs separate checking."
             ),
         })
     if len(rows) != 46:

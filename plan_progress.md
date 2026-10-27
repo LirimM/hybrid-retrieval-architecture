@@ -1,4 +1,4 @@
-# Plan progress — 25 October 2026
+# Plan progress — 27 October 2026
 
 Bars mark completed implementation gates, not a thesis-completion estimate. The full candidate index is available for development; final corpus review and evaluation remain separate.
 
@@ -11,6 +11,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Final source-review workflow | `██████████` 100% | Durable candidate decisions, source-hash checks, duplicate rules, guarded manifest freeze |
 | Full candidate vector and hybrid index | `██████████` 100% | 46 distinct judgments, 20 constitutions, 6,473 current chunks including the new Italy court PDF; Chroma/BM25/exact checks passed |
 | Author PDF/TXT fidelity review | `██████████` 100% | 64 original CSV-covered PDFs plus supplemental KI105/24 audit and new Italy PDF visual/extraction check; formatting artifacts documented |
+| Judgment date evidence extraction | `██████████` 100% | 46/46 decision dates recorded from original PDFs; 45 operative clauses, one printed header; publication checks remain separate |
+| Constitution front-matter version extraction | `██████████` 100% | 19/19 Constitute founding years and 18/19 explicit amendment-through years source-pinned; Denmark lacks that label; Italy separate |
 | Candidate extraction repair | `██████████` 100% | 4,575 Constitute null glyphs fixed; reviewed fragments removed; new Italy PDF has 139 standalone article headings; pipeline leaves source PDFs untouched |
 | Judgment numbering triage | `██████████` 100% | Candidate labels now say `numbered_N`; 461 source-linked resets/skips queued across 46 judgments; visual sample confirms quoted numbered provisions |
 | Full-cohort graph review leads | `██████████` 100% | 267 section leads and 28 in-corpus case mentions with source pages and offsets; section attribution remains unreviewed |
@@ -32,7 +34,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Development D assessment-bundle packing | `██████████` 100% | Same eight-span/3,000-token budget; corrected five-span `_011` set now fits; full D context coverage 11/11, answer still omits its time limit |
 | Development context diagnostic | `██████████` 100% | Reproducible 44-row mechanical A–D CSV, exact corrected D answers, source-complete graph verification, and separate API/generator timing |
 | Fresh common-configuration A–D development rerun | `██████████` 100% | 44 fresh answers saved from the same corpus, graph and model configuration; draft complete-context coverage A 0/11, B 2/11, C 2/11, D 11/11; provisional core facts A 0/10, B 5/10, C 7/10, D 9/10 with the disputed date excluded |
-| Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion, provenance, translation-policy, and text-quality checks logged; four extra Court byte matches; date/version 6/66, legal content 0/66; no final manifest |
+| Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion, provenance, translation-policy, and text-quality checks logged; four extra Court byte matches; 46/46 judgment decision dates source-extracted but date/version review 6/66, legal content 0/66; no final manifest |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
 ## Completed in this milestone
@@ -88,6 +90,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Recorded the author's 25 October filename-identity attestation for the 65 included PDFs and conservative unofficial-English research-use policy for all 66 indexed texts. Exact source URLs, translation authority, version scope, extracted-text fidelity, and legal content remain separate review fields.
 - [x] Archived the author's 65-row summary and 8,872-row detail audits with SHA-256 provenance. Corrected six stray constitution fragments and 80 Austria footer labels only in `derived/` adjusted text, then rebuilt Chroma at 6,451 chunks. Reused 5,354 exact-text embeddings and generated 1,097 new ones; all offsets, sampled vector recall, 63 graph assessments, 25 provisional citation occurrences, and 40 draft question anchors validated under the new corpus hash. Recorded 64 PDF fidelity checks plus the Italy XML-to-text technical check; KI105/24 is missing from the submitted audit. Judgment spacing/page-number artifacts remain documented without shifting source-linked offsets; final corpus review is still open.
 - [x] Recorded the author's supplemental KI105/24 14-page fidelity pass and collection-download attestations. Replaced the retired Italy XML candidate with the author's 51-page Italian Constitutional Court PDF, visually checked pages 4, 5, 13, and 51, and indexed all 139 standalone article headings. Cleaned trailing whitespace only in derived Italy text and rebuilt the 66-document Chroma corpus at 6,473 chunks and hash `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`; reused 6,297 exact-text embeddings and generated 176. All chunk offsets and sampled vector recall checks passed. Prepared 46 judgment date leads and separately checked KI121/24's printed 10 July 2025 judgment date against its 14 July 2025 Gazette publication. Legal finding and attribution review still block final freeze.
+- [x] Extracted and source-hash-pinned original-PDF first-page headers separately from operative dates. Forty-one headers have clean dates, one has an extra repeated year, and four are blank or malformed. Recorded decision dates for all 46 judgments, with 45 supported by operative clauses and KI121/24 by its checked printed header. The index does not change when review metadata changes. Publication dates and full date/version review remain separate.
+- [x] Extracted all 19 Constitute first-page constitution years and 18 explicit amendment-through years, keeping PDF generation timestamps separate. Populated missing candidate version labels without inferring effective dates or later legal currency; Denmark has no amendment-through label on its first page and Italy uses its separately reviewed court PDF.
 
 ## Open gates before final experiments
 
