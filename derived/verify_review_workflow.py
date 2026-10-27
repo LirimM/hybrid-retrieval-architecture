@@ -58,6 +58,8 @@ for row in complete["records"]:
             "quote": "it has found a violation of (i ) Article 46"}]
 
 assert not issues(complete), issues(complete)
+assert len(issues(data)) == 0
+assert len(issues(data, include_annotations=True)) == 158
 bad_gazette = copy.deepcopy(complete)
 gazette_row = next(r for r in bad_gazette["records"] if r["path"].endswith("KI02-23.pdf"))
 gazette_row["review"]["dates"]["publication_date"] = "2025-12-11"
@@ -81,6 +83,11 @@ with tempfile.TemporaryDirectory() as folder:
     frozen_hash = json.loads(synthetic_manifest.read_text(encoding="utf-8"))["freeze_hash"]
     repeat = subprocess.run(command, text=True, capture_output=True)
     assert repeat.returncode == 0 and "already frozen" in repeat.stdout
+    legal_row = next(r for r in complete["records"] if r["path"].endswith("KI02-23.pdf"))
+    legal_row["review"]["legal_content"]["note"] = "Later annotation review does not alter source freeze"
+    synthetic_review.write_text(json.dumps(complete), encoding="utf-8")
+    annotation_changed = subprocess.run(command, text=True, capture_output=True)
+    assert annotation_changed.returncode == 0 and "already frozen" in annotation_changed.stdout
     complete["records"][0]["review"]["reason"] = "Changed synthetic reason"
     synthetic_review.write_text(json.dumps(complete), encoding="utf-8")
     changed = subprocess.run(command, text=True, capture_output=True)

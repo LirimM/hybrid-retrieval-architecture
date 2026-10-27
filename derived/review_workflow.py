@@ -1,4 +1,4 @@
-"""Durable candidate review and guarded final-corpus freeze.
+"""Durable candidate review and guarded source-corpus freeze.
 
 The audit CSV is reproducible screening output. Human/source-checked decisions
 live separately in derived/review/candidates.json and are never overwritten.
@@ -120,7 +120,7 @@ def normalized_page(rel: str, page: int) -> str:
     return " ".join(content.split()).casefold()
 
 
-def issues(review_data: dict) -> list[str]:
+def issues(review_data: dict, *, include_annotations: bool = False) -> list[str]:
     errors = []
     expected = sources()
     records = review_data.get("records")
@@ -255,7 +255,7 @@ def issues(review_data: dict) -> list[str]:
         if quality.get("checked") is not True or not quality.get("sample_pages") or \
            not has_text(quality.get("note")):
             errors.append(prefix + "text quality needs page samples and note")
-        if source["kind"] == "judgment" and quality.get("attribution_checked") is not True:
+        if include_annotations and source["kind"] == "judgment" and quality.get("attribution_checked") is not True:
             errors.append(prefix + "judgment attribution boundaries need review")
         if quality.get("sample_pages") and not isinstance(quality["sample_pages"], list):
             errors.append(prefix + "text-quality samples must be a list")
@@ -264,11 +264,11 @@ def issues(review_data: dict) -> list[str]:
             if any(not isinstance(page, int) or not 1 <= page <= pages for page in quality["sample_pages"]):
                 errors.append(prefix + "text-quality page sample is outside source PDF")
         content = as_dict(review.get("legal_content"))
-        if content.get("checked") is not True or not content.get("articles"):
+        if include_annotations and (content.get("checked") is not True or not content.get("articles")):
             errors.append(prefix + "legal content needs checked articles")
-        if source["kind"] == "judgment" and not content.get("findings"):
+        if include_annotations and source["kind"] == "judgment" and not content.get("findings"):
             errors.append(prefix + "judgment needs reviewed scoped findings")
-        if source["kind"] == "judgment":
+        if include_annotations and source["kind"] == "judgment":
             findings = content.get("findings") if isinstance(content.get("findings"), list) else []
             for finding in findings:
                 if not isinstance(finding, dict) or not all(has_text(finding.get(k)) for k in
@@ -301,16 +301,49 @@ def issues(review_data: dict) -> list[str]:
     return errors
 
 
-def status(review_data: dict, blockers: list[str]) -> dict:
+def status(review_data: dict, blockers: list[str], annotation_blockers: list[str]) -> dict:
     decisions = Counter(as_dict(r.get("review")).get("decision", "invalid") for r in review_data.get("records", [])
                         if isinstance(r, dict))
     official_matches = sum(bool(as_dict(as_dict(as_dict(r.get("review")).get("source")).get("byte_match")))
                            for r in review_data.get("records", []) if isinstance(r, dict))
     gazette_checks = sum(bool(as_dict(as_dict(as_dict(r.get("review")).get("dates")).get("gazette_check")))
                          for r in review_data.get("records", []) if isinstance(r, dict))
+    gazette_dates = sum(bool(as_dict(as_dict(r.get("review")).get("dates")).get("publication_date"))
+                        for r in review_data.get("records", []) if isinstance(r, dict) and
+                        r.get("kind") == "judgment" and as_dict(r.get("review")).get("decision") == "include")
     return {"candidates": len(review_data.get("records", [])), "decisions": dict(decisions),
-            "official_pdf_byte_matches": official_matches, "gazette_publication_checks": gazette_checks,
-            "freeze_ready": not blockers, "blockers": blockers}
+            "official_pdf_byte_matches": official_matches,
+            "gazette_structured_checks": gazette_checks, "gazette_publication_dates": gazette_dates,
+            "freeze_ready": not blockers, "blockers": blockers,
+            "annotation_review_ready": not annotation_blockers,
+            "annotation_blockers": annotation_blockers}
+
+
+def prerequisite_issues() -> tuple[list[str], str | None, str | None]:
+    """Check that frozen vectors and chronology still match current local inputs."""
+    from freeze_source_chronology import OUT as CHRONOLOGY, snapshot as chronology_snapshot
+    from freeze_vector_corpus import OUT as CONTENT, snapshot as content_snapshot
+
+    problems = []
+    content_hash = chronology_hash = None
+    try:
+        content, content_errors = content_snapshot()
+        if content_errors or content is None or not CONTENT.exists() or \
+           json.loads(CONTENT.read_text(encoding="utf-8")) != content:
+            problems.append("Vector corpus content freeze differs from current source/index")
+        else:
+            content_hash = content["freeze_hash"]
+    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+        problems.append(f"Vector corpus content freeze cannot be checked: {exc}")
+    try:
+        chronology = chronology_snapshot()
+        if not CHRONOLOGY.exists() or json.loads(CHRONOLOGY.read_text(encoding="utf-8")) != chronology:
+            problems.append("Source chronology freeze differs from current review")
+        else:
+            chronology_hash = chronology["freeze_hash"]
+    except (OSError, ValueError, KeyError, RuntimeError) as exc:
+        problems.append(f"Source chronology freeze cannot be checked: {exc}")
+    return problems, content_hash, chronology_hash
 
 
 def main() -> None:
@@ -328,9 +361,14 @@ def main() -> None:
         return
     data = json.loads(args.review.read_text(encoding="utf-8"))
     blockers = issues(data)
+    prerequisite_blockers, content_hash, chronology_hash = prerequisite_issues() if args.review == REVIEW else ([], None, None)
+    blockers.extend(prerequisite_blockers)
     if args.command == "status":
-        report = status(data, blockers)
-        print(json.dumps({**report, "blockers": blockers[:12], "more_blockers": max(0, len(blockers) - 12)},
+        annotation_blockers = issues(data, include_annotations=True)
+        report = status(data, blockers, annotation_blockers)
+        print(json.dumps({**report, "blockers": blockers[:12], "more_blockers": max(0, len(blockers) - 12),
+                          "annotation_blockers": annotation_blockers[:12],
+                          "more_annotation_blockers": max(0, len(annotation_blockers) - 12)},
                          indent=2, ensure_ascii=False))
         return
     if blockers:
@@ -338,10 +376,19 @@ def main() -> None:
     selected = []
     for row in data["records"]:
         if row["review"]["decision"] == "include":
-            selected.append({k: row[k] for k in ("path", "kind", "origin", "source_sha256", "canonical_text_path",
-                                                  "canonical_text_sha256", "case_ids", "replaces", "review")})
+            review = row["review"]
+            selected.append({**{k: row[k] for k in ("path", "kind", "origin", "source_sha256", "case_ids")},
+                             "decision": review["decision"], "reason": review["reason"],
+                             "decision_evidence": review["decision_evidence"],
+                             "source": review["source"], "dates": review["dates"],
+                             "translation": review["translation"],
+                             "text_quality": {k: review["text_quality"][k] for k in
+                                              ("checked", "sample_pages", "note")}})
+    selected.sort(key=lambda row: row["path"])
     manifest = {"scope": "final_thesis_corpus", "schema_version": VERSION,
-                "review_sha256": hashlib.sha256(canonical(data)).hexdigest(),
+                "review_scope": "source_selection_provenance_chronology_translation_text_quality",
+                "vector_content_freeze_hash": content_hash,
+                "source_chronology_freeze_hash": chronology_hash,
                 "rubric_sha256": digest(HERE / "selection_rubric.md"),
                 "inventory_sha256": digest(HERE / "audit" / "inventory.json"),
                 "selected": selected, "excluded": [{"path": r["path"], "reason": r["review"]["reason"]}

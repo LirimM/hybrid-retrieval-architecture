@@ -75,7 +75,8 @@ and adjusted hashes, repair-rule hash, zero remaining replacement glyphs in
 Constitute PDFs, all chunk offsets, Chroma count, exact vectors, and sampled
 approximate-neighbor integrity. It does not certify legal meaning, judgment
 attribution, translation, or retrieval accuracy on gold questions. Those need
-separate source-page and legal-content review before the final corpus freeze.
+separate source-page and legal-content review before graph or gold admission;
+they are not prerequisites for the frozen source corpus.
 The author PDF/TXT audit documents remaining judgment spacing and transferred
 page-number artifacts. They are retained in the source-linked adjusted text so
 existing evidence offsets and graph anchors remain valid; they are not evidence
