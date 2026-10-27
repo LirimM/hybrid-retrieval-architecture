@@ -33,9 +33,12 @@ def generate() -> bytes:
             "operative_decision_date_lead": lead["date_mention_near_lead_unverified"],
             "decision_date_recorded": dates["decision_date"] or "",
             "publication_date_recorded": dates["publication_date"] or "",
+            "publication_unknown_reason": dates.get("publication_unknown_reason") or "",
             "dates_checked": str(bool(dates["checked"])).lower(),
             "review_instruction": (
-                "Date evidence recorded in candidates.json; no further date review queued."
+                "Decision date checked; exact Gazette AKGJ publication date remains unresolved."
+                if not dates["publication_date"] else
+                "Decision and Gazette publication dates recorded in candidates.json."
                 if dates["checked"] else
                 "Decision date source-extracted from the operative clause; verify it and find Gazette publication. A blank or malformed header needs separate checking."
             ),

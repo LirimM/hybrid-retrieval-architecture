@@ -241,8 +241,10 @@ def issues(review_data: dict) -> list[str]:
                not {"KI184/23", "KI185/23"}.issubset(set(row.get("case_ids", []))):
                 errors.append(prefix + "joined judgment must retain both case identifiers")
         else:
-            if not has_text(dates.get("revision_label")) or not has_text(dates.get("amendments_through")):
-                errors.append(prefix + "constitution revision and amendment coverage required")
+            if not has_text(dates.get("revision_label")) or not (
+                    has_text(dates.get("amendments_through")) or
+                    has_text(dates.get("amendments_unknown_reason"))):
+                errors.append(prefix + "constitution revision and amendment coverage or documented unknown required")
             if not valid_date(dates.get("effective_date")) and not has_text(dates.get("effective_unknown_reason")):
                 errors.append(prefix + "effective_date or documented unknown reason required")
         translation = as_dict(review.get("translation"))

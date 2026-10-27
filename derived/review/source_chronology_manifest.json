@@ -1,0 +1,2054 @@
+{
+  "scope": "source_printed_chronology_v1",
+  "status": "source_chronology_frozen_with_explicit_unknowns_legal_currency_unverified",
+  "vector_content_freeze_hash": "a10260990f0f9dc402daefc55f3b779d45ce7e5a75a5d1056e263684a59694c0",
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "counts": {
+    "judgments": 46,
+    "judgment_publication_verified": 33,
+    "judgment_publication_unknown": 13,
+    "constitutions": 20,
+    "constitution_effective_unknown": 20,
+    "constitution_amendment_scope_unknown": 1
+  },
+  "records": [
+    {
+      "path": "resources/constitutional_court_decisions/KI02-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+      "dates": {
+        "decision_date": "2025-11-05",
+        "publication_date": "2025-12-12",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: local PDF p.28 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113336",
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113336",
+          "decision_date": "2025-11-05",
+          "publication_date": "2025-12-12",
+          "operative_page": 28,
+          "checked_on": "2026-10-18"
+        },
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+          "header_page": 1,
+          "header_line": "Prishtina, on 19 November 2025",
+          "header_date": "2025-11-19",
+          "header_status": "parsed",
+          "operative_page": 28,
+          "operative_date": "2025-11-05",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Article 113.7 of the Constitution, Article 20 of the Law and pursuant to Rule 59 (1) of the Rules of Procedure, on 5 November 2025, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that Decision [A-188/18] of 21 June 2018, of the Ministry of Environment and Spatial Plann"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI04-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+      "dates": {
+        "decision_date": "2025-11-05",
+        "publication_date": "2025-12-03",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: local PDF p.36 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113061",
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113061",
+          "decision_date": "2025-11-05",
+          "publication_date": "2025-12-03",
+          "operative_page": 36,
+          "checked_on": "2026-10-18"
+        },
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+          "header_page": 1,
+          "header_line": "Prishtina, on",
+          "header_date": null,
+          "header_status": "malformed",
+          "operative_page": 36,
+          "operative_date": "2025-11-05",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with articles 113.1 and 113.7 and 21.4 of the Constitution, article 47 of the Law and rule 48 (1) (a) of the Rules of Procedure, on 5 November 2025: DECIDES I. TO DECLARE, unanimously, the referral admissible; II. TO HOLD, unanimously, that there has been a violation of paragraph 2 of Articl"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI105-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+      "dates": {
+        "decision_date": "2024-11-26",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.14 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+          "header_page": 1,
+          "header_line": "Prishtina, 23 December 2024",
+          "header_date": "2024-12-23",
+          "header_status": "parsed",
+          "operative_page": 14,
+          "operative_date": "2024-11-26",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Article 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 26 November 2024, by majority DECIDES I. TO DECLARE, by six (6) votes for and three (3) against, the Referral admissible; II. TO HOLD, by 6 (six) votes for and 3 (thre e) votes ag"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI106-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "eb57a38b7bf947a7122b86f5909e433485c0c906be33b85cc724bfd4ba03cb7f",
+      "dates": {
+        "decision_date": "2026-04-02",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.21 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "eb57a38b7bf947a7122b86f5909e433485c0c906be33b85cc724bfd4ba03cb7f",
+          "header_page": 1,
+          "header_line": "Prishtina, 28 April 2026",
+          "header_date": "2026-04-28",
+          "header_status": "parsed",
+          "operative_page": 21,
+          "operative_date": "2026-04-02",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 and paragraph 1 of Article 116 of the Constitution, Articles 20 and 47 of the Law, as well as item (a) of paragraph (1) of Rule 48 of the Rules of Procedure, on 2 April 2026, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that J"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI108-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+      "dates": {
+        "decision_date": "2023-01-25",
+        "publication_date": "2023-03-30",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: local PDF p.28 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=71695",
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=71695",
+          "decision_date": "2023-01-25",
+          "publication_date": "2023-03-30",
+          "operative_page": 28,
+          "checked_on": "2026-10-18"
+        },
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+          "header_page": 1,
+          "header_line": "Prishtina, on 23 March 2023",
+          "header_date": "2023-03-23",
+          "header_status": "parsed",
+          "operative_page": 28,
+          "operative_date": "2023-01-25",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Articles 113.1 and 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 59 (1) (a) of the Rules of Procedure, in its session held on 25 January 2023, by a majority of votes: DECIDES I. TO DECLARE the referral admissible; II. TO HOLD that there has been a violation of Article 31 [R"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI11-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+      "dates": {
+        "decision_date": "2024-10-30",
+        "publication_date": "2024-12-27",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: local PDF p.16 immediately before DECIDES. Publication date and case ID: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=100041",
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=100041",
+          "decision_date": "2024-10-30",
+          "publication_date": "2024-12-27",
+          "operative_page": 16,
+          "checked_on": "2026-10-18"
+        },
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+          "header_page": 1,
+          "header_line": "Prishtina, on 23 December 2024",
+          "header_date": "2024-12-23",
+          "header_status": "parsed",
+          "operative_page": 16,
+          "operative_date": "2024-10-30",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 27 and 47 of the Law and Rules 44, 45 and 48 (1) (a) of the Rules of Procedure, on 30 October 2024, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOL D that the Decision [PN. no. 1420/23] of the Court of Appeals of 15 Novem"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI111-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+      "dates": {
+        "decision_date": "2026-04-28",
+        "publication_date": "2026-07-02",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.32 immediately before DECIDES. Publication date and judgment act GJK-KI111/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=121403",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+          "header_page": 1,
+          "header_line": "Prishtina, on 25 June 2026",
+          "header_date": "2026-06-25",
+          "header_status": "parsed",
+          "operative_page": 32,
+          "operative_date": "2026-04-28",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Articles 113 (1) and (7) and 116 (1) of the Constitution, Articles 20 and 47 of the Law and Rules 48 (1) (a) and 60 of the Rules of Procedure, in the session held on 28 April 2026, unanimously DECIDES I. TO DECLARE, unanimously, the Referral admissible; II. TO HOLD, by five (5) votes for and t"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=121403",
+          "act_number": "GJK-KI111/25-AKGJ",
+          "decision_date": "2026-04-28",
+          "publication_date": "2026-07-02",
+          "operative_page": 32,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI113-21.pdf",
+      "kind": "judgment",
+      "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+      "dates": {
+        "decision_date": "2021-12-20",
+        "publication_date": "2022-01-14",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.42 immediately before DECIDES. Publication date and judgment act GJK-KI113/21-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=53009",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+          "header_page": 1,
+          "header_line": "Prishtina, 5 January 2022",
+          "header_date": "2022-01-05",
+          "header_status": "parsed",
+          "operative_page": 42,
+          "operative_date": "2021-12-20",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Article 113.7 of the Constitution, Articles 20, 27 of the Law and in accordance with Rule 59 (1) of the Rules of Procedure , on 20 December 2021, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD THAT there has been a violation of Article 36 [Right to Fair and Impartial Tr"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=53009",
+          "act_number": "GJK-KI113/21-AKGJ",
+          "decision_date": "2021-12-20",
+          "publication_date": "2022-01-14",
+          "operative_page": 42,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI113-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+      "dates": {
+        "decision_date": "2026-07-08",
+        "publication_date": "2026-07-24",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.12 immediately before DECIDES. Publication date and judgment act GJK-KI113/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=122206",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+          "header_page": 1,
+          "header_line": "Prishtina, --------",
+          "header_date": null,
+          "header_status": "blank",
+          "operative_page": 12,
+          "operative_date": "2026-07-08",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law, and pursuant to Rule 48 (1) (a) of the Rules of Procedure, in its session held on 8 July 2026, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=122206",
+          "act_number": "GJK-KI113/25-AKGJ",
+          "decision_date": "2026-07-08",
+          "publication_date": "2026-07-24",
+          "operative_page": 12,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI115-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "592dface823e1afde6dd39668a5cc7e94169bb3eb6cb24b312da47a24a6caedd",
+      "dates": {
+        "decision_date": "2025-01-22",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.27 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "592dface823e1afde6dd39668a5cc7e94169bb3eb6cb24b312da47a24a6caedd",
+          "header_page": 1,
+          "header_line": "Prishtina, on 24 February 2025",
+          "header_date": "2025-02-24",
+          "header_status": "parsed",
+          "operative_page": 27,
+          "operative_date": "2025-01-22",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 22 January 2025, unanimously DECIDES I. TO DECLARE the referral admissible; II. TO HOLD that there has been a violation of Article 31 [Right to Fair and Impartial Trial] of"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI12-26.pdf",
+      "kind": "judgment",
+      "source_sha256": "109342863571f62fdcff1508f0b057e4910bf8930d2b27619664d73904bc2b58",
+      "dates": {
+        "decision_date": "2026-07-08",
+        "publication_date": "2026-07-24",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.14 immediately before DECIDES. Publication date and judgment act GJK-KI12/26-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=122189",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "109342863571f62fdcff1508f0b057e4910bf8930d2b27619664d73904bc2b58",
+          "header_page": 1,
+          "header_line": "Prishtina, on 21 July 2026",
+          "header_date": "2026-07-21",
+          "header_status": "parsed",
+          "operative_page": 14,
+          "operative_date": "2026-07-08",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law, and pursuant to Rule 48 (1) (a) of the Rules of Procedure, in its session held on 8 July 2026, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that Judgment [CA. no. 5342/2024] "
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=122189",
+          "act_number": "GJK-KI12/26-AKGJ",
+          "decision_date": "2026-07-08",
+          "publication_date": "2026-07-24",
+          "operative_page": 14,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI121-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+      "dates": {
+        "decision_date": "2024-03-21",
+        "publication_date": "2024-05-29",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.19 immediately before DECIDES. Publication date and judgment act GJK-KI121/22-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=91738",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+          "header_page": 1,
+          "header_line": "Prishtina, on 16 May 2024",
+          "header_date": "2024-05-16",
+          "header_status": "parsed",
+          "operative_page": 19,
+          "operative_date": "2024-03-21",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, in accordance with Articles 20 and 47 of the Law, as well as Rule 48 (1) (a) of the Rules of Procedure, on 21 March 2024: DECIDES I. TO DECLARE, by five (5 ) votes for and four (4) against, the Referral admissible; II. TO HOLD, by f"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=91738",
+          "act_number": "GJK-KI121/22-AKGJ",
+          "decision_date": "2024-03-21",
+          "publication_date": "2024-05-29",
+          "operative_page": 19,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI121-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+      "dates": {
+        "decision_date": "2025-09-03",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.23 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+          "header_page": 1,
+          "header_line": "Prishtina, 1 October 2025",
+          "header_date": "2025-10-01",
+          "header_status": "parsed",
+          "operative_page": 23,
+          "operative_date": "2025-09-03",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 and paragraph 1 of Article 116 of the Constitution, with Articles 20 and 47 of the Law and with Rule 48 (1) (a) of the Rules of Procedure, on 3 September 2025: DECIDES I. TO DECLARE, unanimously, the Referral admissible; II. TO HOLD, unanimously, that t"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI121-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "910f438a2ccd0cd49bad44b09d9b8b744e57392cf220e32a37370da7315fc1c7",
+      "dates": {
+        "decision_date": "2025-07-10",
+        "publication_date": "2025-07-14",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Court English PDF p.1 dates the judgment Prishtina, on 10 July 2025; p.14 operative clause contains no separate decision date. Official Gazette act GJK-KI121/24-AKGJ, https://gzk.rks-gov.net/ActDetail.aspx?ActID=107647, lists publication 14.07.2025. Checked 2026-10-25; 10 July is the printed judgment date, not the Gazette publication date.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "910f438a2ccd0cd49bad44b09d9b8b744e57392cf220e32a37370da7315fc1c7",
+          "header_page": 1,
+          "header_line": "Prishtina, on 10 July 2025",
+          "header_date": "2025-07-10",
+          "header_status": "parsed",
+          "operative_page": 14,
+          "operative_date": null,
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to paragraphs 1 and 2 of Article 113, and paragraph 1 of Article 116 of the Constitution, and Articles 20 and 47 of the Law, and Rule 48 (1) a) of the Rules of Procedure, unanimously: DECIDES I. TO DECLARE the referral admissible; II. TO HOLD that there has been a violation of paragraph 1 of Arti"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI124-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "3fa1474d4169c222e208564f11083b78033d096a8a2e59e66f74a1782d4792a2",
+      "dates": {
+        "decision_date": "2025-06-09",
+        "publication_date": "2026-07-02",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.17 immediately before DECIDES. Publication date and judgment act GJK-KI124/24-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=121407",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "3fa1474d4169c222e208564f11083b78033d096a8a2e59e66f74a1782d4792a2",
+          "header_page": 1,
+          "header_line": "Prishtina, on 29 June 2026",
+          "header_date": "2026-06-29",
+          "header_status": "parsed",
+          "operative_page": 17,
+          "operative_date": "2025-06-09",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court of the Republic of Kosovo, in compliance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law, and based on Rule 48 (1) (a) of the Rules of Procedure, in its session held on 9 June 2025, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there "
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=121407",
+          "act_number": "GJK-KI124/24-AKGJ",
+          "decision_date": "2025-06-09",
+          "publication_date": "2026-07-02",
+          "operative_page": 17,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI129-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "a9434bb81910dfc85f095bdd429ea2b0547fb0ff5342d5929000b72119ff35f9",
+      "dates": {
+        "decision_date": "2023-07-28",
+        "publication_date": "2023-08-17",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.25 immediately before DECIDES. Publication date and judgment act GJK-KI129/22-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=80443",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "a9434bb81910dfc85f095bdd429ea2b0547fb0ff5342d5929000b72119ff35f9",
+          "header_page": 1,
+          "header_line": "Prishtina, on 15 August 2023",
+          "header_date": "2023-08-15",
+          "header_status": "parsed",
+          "operative_page": 25,
+          "operative_date": "2023-07-28",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 20 and 47 of the Law and in accordance with Rules 45 (4) and 48 (1) of the Rules of Procedure, in its session held on 28 July 2023: DECIDES I. TO DECLARE, unanimously, the Referral admissible; II. TO HOLD , unanimously, that Decision PN1. no. "
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=80443",
+          "act_number": "GJK-KI129/22-AKGJ",
+          "decision_date": "2023-07-28",
+          "publication_date": "2023-08-17",
+          "operative_page": 25,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI136-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "7300b5fc9f9502e89c6cb30bc9778d41b15489f8bda35b0c94fbfefa13cdf6fc",
+      "dates": {
+        "decision_date": "2025-12-17",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.25 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "7300b5fc9f9502e89c6cb30bc9778d41b15489f8bda35b0c94fbfefa13cdf6fc",
+          "header_page": 1,
+          "header_line": "Prishtina, on 30. January 2026",
+          "header_date": "2026-01-30",
+          "header_status": "parsed",
+          "operative_page": 25,
+          "operative_date": "2025-12-17",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Article 113.7 of the Constitution, Articles 20, 27 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 17 December 2025, DECIDES I. TO DECLARE, by six (6) votes for and one (1) against, the Referral admissible; II. TO HOLD, by six (6) votes for and one (1) against, that in the "
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI156-20.pdf",
+      "kind": "judgment",
+      "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+      "dates": {
+        "decision_date": "2022-03-03",
+        "publication_date": "2022-04-13",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.56 immediately before DECIDES. Publication date and judgment act GJK-KI156/20-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=57224",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+          "header_page": 1,
+          "header_line": "Prishtina, on 1 April 2022",
+          "header_date": "2022-04-01",
+          "header_status": "parsed",
+          "operative_page": 56,
+          "operative_date": "2022-03-03",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court , in accordance with Articles 113.7 and 21.4 of the Constitution, Articles 20 and 47 of the Law and Rule 59 (1) of the Rules of Procedure, on 3 March 2022: DECIDES I. TO DECLARE, unanimously, the Referral admissible; II. TO HOLD, by majority that Decision [CLM. No. 8/2019] of 17 June 2020 of the Supreme Co"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=57224",
+          "act_number": "GJK-KI156/20-AKGJ",
+          "decision_date": "2022-03-03",
+          "publication_date": "2022-04-13",
+          "operative_page": 56,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI159-20.pdf",
+      "kind": "judgment",
+      "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+      "dates": {
+        "decision_date": "2022-10-13",
+        "publication_date": "2022-12-23",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.34 immediately before DECIDES. Publication date and judgment act GJK-KI159/20-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=68477",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+          "header_page": 1,
+          "header_line": "Prishtina, on 5 December 2022",
+          "header_date": "2022-12-05",
+          "header_status": "parsed",
+          "operative_page": 34,
+          "operative_date": "2022-10-13",
+          "operative_excerpt": "FOR THESE REASONS In accordance with Articles 21.4 and 113.7 of the Constitution, Article 20 of the Law, and Rule 59 (1) of the Rules of Procedure, in the session held on 13 October 2022: DECIDES I. TO DECLARE unanimously the Referral admissible; II. TO HOLD by majority that the Judgment [Rev. no. 29/19] of 1 July 2020 of the Supreme Court of Kosov"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=68477",
+          "act_number": "GJK-KI159/20-AKGJ",
+          "decision_date": "2022-10-13",
+          "publication_date": "2022-12-23",
+          "operative_page": 34,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI159-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+      "dates": {
+        "decision_date": "2026-05-25",
+        "publication_date": "2026-07-09",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.30 immediately before DECIDES. Publication date and judgment act GJK-KI159/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=121619",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+          "header_page": 1,
+          "header_line": "Prishtina, on 30 June 2026",
+          "header_date": "2026-06-30",
+          "header_status": "parsed",
+          "operative_page": 30,
+          "operative_date": "2026-05-25",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law and in accordance with Rule 48 (1) (a) of the Rules of Procedure, on 25 May 2026: DECIDES I. TO DECLARE, by five (5) votes for and two (2) against, the Referral admissible; II. TO HOLD, by five (5) vote"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=121619",
+          "act_number": "GJK-KI159/25-AKGJ",
+          "decision_date": "2026-05-25",
+          "publication_date": "2026-07-09",
+          "operative_page": 30,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI161-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "f73f28ce6979c81b8ad752c1787e5a3f5557e4c22343061042c3fb2ffa29578b",
+      "dates": {
+        "decision_date": "2026-06-24",
+        "publication_date": "2026-07-24",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.14 immediately before DECIDES. Publication date and judgment act GJK-KI161/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=122198",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "f73f28ce6979c81b8ad752c1787e5a3f5557e4c22343061042c3fb2ffa29578b",
+          "header_page": 1,
+          "header_line": "Prishtina, on 16 July 2026",
+          "header_date": "2026-07-16",
+          "header_status": "parsed",
+          "operative_page": 14,
+          "operative_date": "2026-06-24",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court of the Republic of Kosovo, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law, and pursuant to Rule 48 (1) (a) of the Rules of Procedure, in its session held on 24 June 2026, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that th"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=122198",
+          "act_number": "GJK-KI161/25-AKGJ",
+          "decision_date": "2026-06-24",
+          "publication_date": "2026-07-24",
+          "operative_page": 14,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI168-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "1fb38b26644ed0cc87b844ca4de6acc44398009043a66feec1ff00a3d13b9593",
+      "dates": {
+        "decision_date": "2024-01-30",
+        "publication_date": "2024-03-13",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.17 immediately before DECIDES. Publication date and judgment act GJK-KI168/22-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=87823",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "1fb38b26644ed0cc87b844ca4de6acc44398009043a66feec1ff00a3d13b9593",
+          "header_page": 1,
+          "header_line": "Prishtina, on 6 March 2024 2024",
+          "header_date": "2024-03-06",
+          "header_status": "extra_year",
+          "operative_page": 17,
+          "operative_date": "2024-01-30",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Articles 113 (1) and (7) and 116 (2) of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, in its session held on 30 January 2024, by majority DECIDES I. TO DECLARE, with seven (7) votes for and one (1) against, the Referral admissible; II. TO"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=87823",
+          "act_number": "GJK-KI168/22-AKGJ",
+          "decision_date": "2024-01-30",
+          "publication_date": "2024-03-13",
+          "operative_page": 17,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI171-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "695cc2a91873ea9a4cd72008a0fe6261fc755bd6c7c301ef3b458d5e1f0bf63a",
+      "dates": {
+        "decision_date": "2025-03-12",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.18 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "695cc2a91873ea9a4cd72008a0fe6261fc755bd6c7c301ef3b458d5e1f0bf63a",
+          "header_page": 1,
+          "header_line": "Prishtina, 1 April 2025",
+          "header_date": "2025-04-01",
+          "header_status": "parsed",
+          "operative_page": 18,
+          "operative_date": "2025-03-12",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court of the Republic of Kosovo, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law, and based on Rule 48 (1) (a) of the Rules of Procedure, in its session held on 12 March 2025, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that ther"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI172-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+      "dates": {
+        "decision_date": "2024-05-30",
+        "publication_date": "2024-07-31",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.28 immediately before DECIDES. Publication date and judgment act GJK-KI172/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=95450",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+          "header_page": 1,
+          "header_line": "Prishtina, 24 July 2024",
+          "header_date": "2024-07-24",
+          "header_status": "parsed",
+          "operative_page": 28,
+          "operative_date": "2024-05-30",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 of articles 113 and 116 of the Constitution, article 20 of the Law and rule 48 (1) (a) of the Rules of Procedure, on 30 May 2024: DECIDES I. TO DECLARE , by 8 ( eight) vot es for and 1 ( one) against, the Referral admissible; II. TO HOLD , by 5 ( five) votes for and 4 ( fou"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=95450",
+          "act_number": "GJK-KI172/23-AKGJ",
+          "decision_date": "2024-05-30",
+          "publication_date": "2024-07-31",
+          "operative_page": 28,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI177-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "c31775d3426a9b97ca21a65f00d68cbc907a5a8e80fe0a5999f1e6201c76cbe5",
+      "dates": {
+        "decision_date": "2024-09-04",
+        "publication_date": "2024-09-25",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.19 immediately before DECIDES. Publication date and judgment act GJK-KI177/22-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=97511",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "c31775d3426a9b97ca21a65f00d68cbc907a5a8e80fe0a5999f1e6201c76cbe5",
+          "header_page": 1,
+          "header_line": "Prishtina, on 20 September 2024",
+          "header_date": "2024-09-20",
+          "header_status": "parsed",
+          "operative_page": 19,
+          "operative_date": "2024-09-04",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraph 7 of Article 113 of the Constitution, articles 20 and 47 of the Law and in accordance with rule 48 (1) (a) of the Rules of Procedure, in the session held on 4 September 2024, unanimously DECIDES I. TO DECLARE, the Referral admissible; II. TO HOLD, that Judgment [AC-II-21-0058]"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=97511",
+          "act_number": "GJK-KI177/22-AKGJ",
+          "decision_date": "2024-09-04",
+          "publication_date": "2024-09-25",
+          "operative_page": 19,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI18-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "ca05efb2024df748e62d319608b843bfdc7b78dbe7954293c6de86572974b20c",
+      "dates": {
+        "decision_date": "2025-03-05",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.16 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "ca05efb2024df748e62d319608b843bfdc7b78dbe7954293c6de86572974b20c",
+          "header_page": 1,
+          "header_line": "Prishtina, 18 March 2025",
+          "header_date": "2025-03-18",
+          "header_status": "parsed",
+          "operative_page": 16,
+          "operative_date": "2025-03-05",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 5 March 2025, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that the Judgment [AC -I-21-0845-A0001] of 18 October 2023 of the A"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI18-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "5a6d14adee3b803528282600d5f3f707a175f82c31150ca9290b4f417c2fcd7a",
+      "dates": {
+        "decision_date": "2025-07-03",
+        "publication_date": "2025-08-08",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.22 immediately before DECIDES. Publication date and judgment act GJK-KI18/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=108733",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "5a6d14adee3b803528282600d5f3f707a175f82c31150ca9290b4f417c2fcd7a",
+          "header_page": 1,
+          "header_line": "Prishtina,",
+          "header_date": null,
+          "header_status": "blank",
+          "operative_page": 22,
+          "operative_date": "2025-07-03",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 3 July 2025, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that the Judgment [Pml. no. 703/2023] of 17 July 2024 of the Supreme Court is not in com"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=108733",
+          "act_number": "GJK-KI18/25-AKGJ",
+          "decision_date": "2025-07-03",
+          "publication_date": "2025-08-08",
+          "operative_page": 22,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI180-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "1473aff30f30bde7fa73a4a07dc19e5386aeda094df63276987f1c6f022618f9",
+      "dates": {
+        "decision_date": "2025-11-05",
+        "publication_date": "2025-11-19",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.13 immediately before DECIDES. Publication date and judgment act GJK-KI180/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=112689",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "1473aff30f30bde7fa73a4a07dc19e5386aeda094df63276987f1c6f022618f9",
+          "header_page": 1,
+          "header_line": "Prishtina, 14 November 2025",
+          "header_date": "2025-11-14",
+          "header_status": "parsed",
+          "operative_page": 13,
+          "operative_date": "2025-11-05",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in compliance with Articles 113.1 and 113.7 of the Constitution, Articles 20, 47 and 48 of the Law and with Rule 48 (1) (a) of the Rules of Procedure, on 5 November 2025, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that the Decision [ Pml. no. 323/2025] of the Supreme Court of K"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=112689",
+          "act_number": "GJK-KI180/25-AKGJ",
+          "decision_date": "2025-11-05",
+          "publication_date": "2025-11-19",
+          "operative_page": 13,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI184-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+      "dates": {
+        "decision_date": "2025-02-05",
+        "publication_date": "2025-03-11",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.20 immediately before DECIDES. Publication date and judgment act GJK-KI184/23 dhe KI185/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=101751",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+          "header_page": 1,
+          "header_line": "Prishtina, 3  March 2025",
+          "header_date": "2025-03-03",
+          "header_status": "parsed",
+          "operative_page": 20,
+          "operative_date": "2025-02-05",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 5 February 2025: DECIDES I. TO DECLARE, unanimously, the referrals admissible; II. TO HOLD, unanimously, that there has been a violation of paragraph 1 "
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=101751",
+          "act_number": "GJK-KI184/23 dhe KI185/23-AKGJ",
+          "decision_date": "2025-02-05",
+          "publication_date": "2025-03-11",
+          "operative_page": 20,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI185-21.pdf",
+      "kind": "judgment",
+      "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+      "dates": {
+        "decision_date": "2023-02-08",
+        "publication_date": "2023-03-30",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.55 immediately before DECIDES. Publication date and judgment act GJK-KI185/21-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=71694",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+          "header_page": 1,
+          "header_line": "Prishtina, on 13 March 2023",
+          "header_date": "2023-03-13",
+          "header_status": "parsed",
+          "operative_page": 55,
+          "operative_date": "2023-02-08",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 21.4 and 113.7 of the Constitution, Articles 20, 27 and 47 of the Law, and in accordance with Rule 59 (1) of the Rules of Procedure, on 8 February 2023, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that Judgment [ARJ. UZVP. no. 83/2021] of the Supreme C"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=71694",
+          "act_number": "GJK-KI185/21-AKGJ",
+          "decision_date": "2023-02-08",
+          "publication_date": "2023-03-30",
+          "operative_page": 55,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI19-26.pdf",
+      "kind": "judgment",
+      "source_sha256": "712974e2b3b7d7c76a086242c18cfe448d1a65d949099ec7ccc675a575676152",
+      "dates": {
+        "decision_date": "2026-06-25",
+        "publication_date": "2026-07-15",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.20 immediately before DECIDES. Publication date and judgment act GJK-KI19/26-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=121839",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "712974e2b3b7d7c76a086242c18cfe448d1a65d949099ec7ccc675a575676152",
+          "header_page": 1,
+          "header_line": "Prishtina, on 13 July 2026",
+          "header_date": "2026-07-13",
+          "header_status": "parsed",
+          "operative_page": 20,
+          "operative_date": "2026-06-25",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 25 June 2026, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that Decision [AKAP. II. no. 391/25] of 24 September 2025 of the A"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=121839",
+          "act_number": "GJK-KI19/26-AKGJ",
+          "decision_date": "2026-06-25",
+          "publication_date": "2026-07-15",
+          "operative_page": 20,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI190-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "e4778ce69603ff0a40c800106727635b4b3ed76183f1503dcde93fc5c9f8092e",
+      "dates": {
+        "decision_date": "2024-07-17",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.25 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "e4778ce69603ff0a40c800106727635b4b3ed76183f1503dcde93fc5c9f8092e",
+          "header_page": 1,
+          "header_line": "Prishtina, on 17 September 2024",
+          "header_date": "2024-09-17",
+          "header_status": "parsed",
+          "operative_page": 25,
+          "operative_date": "2024-07-17",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Articles 21.4 and 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, in its session held on 17 July 2024 unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that Judgment [AC -I-21-0642] of 31 August 2022 of the App"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI196-21.pdf",
+      "kind": "judgment",
+      "source_sha256": "831c7f7dd53a0b3043fe98c399addf3e969b90d7a6e098fe24d8c8b99b9ea5fe",
+      "dates": {
+        "decision_date": "2022-05-26",
+        "publication_date": "2022-06-24",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.21 immediately before DECIDES. Publication date and judgment act GJK-KI196/21-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=59951",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "831c7f7dd53a0b3043fe98c399addf3e969b90d7a6e098fe24d8c8b99b9ea5fe",
+          "header_page": 1,
+          "header_line": "Prishtina, on 13 June 2022",
+          "header_date": "2022-06-13",
+          "header_status": "parsed",
+          "operative_page": 21,
+          "operative_date": "2022-05-26",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Articles 113.7 and 116.2 of the Constitution, Articles 20, 27 an d 47 of the Law and Rule 59 (a) of the Rules of Procedure, in the session held on 26 May 2022, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that Judgment [PML. No. 310/2021] of 14 September 2021 "
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=59951",
+          "act_number": "GJK-KI196/21-AKGJ",
+          "decision_date": "2022-05-26",
+          "publication_date": "2022-06-24",
+          "operative_page": 21,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI202-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "dfddfba0ad8cee206990abebd23d619f0512b41c95de1a935e2c8c22027102cd",
+      "dates": {
+        "decision_date": "2026-04-23",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.16 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "dfddfba0ad8cee206990abebd23d619f0512b41c95de1a935e2c8c22027102cd",
+          "header_page": 1,
+          "header_line": "Prishtina, on 14 May 2026",
+          "header_date": "2026-05-14",
+          "header_status": "parsed",
+          "operative_page": 16,
+          "operative_date": "2026-04-23",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 23 April 2026, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of paragraph 2 of Article 31 [Right to Fair and Impart"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI214-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+      "dates": {
+        "decision_date": "2025-11-04",
+        "publication_date": "2025-12-12",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.27 immediately before DECIDES. Publication date and judgment act GJK-KI214/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=113338",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+          "header_page": 1,
+          "header_line": "Prishtina,  1 December 2025",
+          "header_date": "2025-12-01",
+          "header_status": "parsed",
+          "operative_page": 27,
+          "operative_date": "2025-11-04",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 59 (1) of the Rules of Procedure, on 4 November 2025 DECIDES I. TO DECLARE, unanimously, the referral admissible; II. TO HOLD, unanimously, that the actions of the Municipality of Gjakova in relation to Decision ["
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=113338",
+          "act_number": "GJK-KI214/23-AKGJ",
+          "decision_date": "2025-11-04",
+          "publication_date": "2025-12-12",
+          "operative_page": 27,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI220-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "4c64de1c5709cc8bca06091ed95bc0e69f3e3dcec2749ffdeede1793c7eab798",
+      "dates": {
+        "decision_date": "2025-02-12",
+        "publication_date": "2025-03-03",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.15 immediately before DECIDES. Publication date and judgment act GJK-KI220/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=101543",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "4c64de1c5709cc8bca06091ed95bc0e69f3e3dcec2749ffdeede1793c7eab798",
+          "header_page": 1,
+          "header_line": "Prishtina, 25 February 2025",
+          "header_date": "2025-02-25",
+          "header_status": "parsed",
+          "operative_page": 15,
+          "operative_date": "2025-02-12",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 12 February 2025, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of paragraph 1 of Article 31 [R"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=101543",
+          "act_number": "GJK-KI220/23-AKGJ",
+          "decision_date": "2025-02-12",
+          "publication_date": "2025-03-03",
+          "operative_page": 15,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI237-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+      "dates": {
+        "decision_date": "2025-07-02",
+        "publication_date": "2025-07-24",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.30 immediately before DECIDES. Publication date and judgment act GJK-KI237/24-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=108040",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+          "header_page": 1,
+          "header_line": "Prishtina, 16 July 2025",
+          "header_date": "2025-07-16",
+          "header_status": "parsed",
+          "operative_page": 30,
+          "operative_date": "2025-07-02",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Articles 113 (1) and (7) and 116 (1) of the Constitution, Articles 20, 27, and 47 of the Law, and Rules 39, 44, and 48 (1) (a) of the Rules of Procedure, in the session held on 2 July 2025, unanimously: DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that th ere has been no violatio"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=108040",
+          "act_number": "GJK-KI237/24-AKGJ",
+          "decision_date": "2025-07-02",
+          "publication_date": "2025-07-24",
+          "operative_page": 30,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI241-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "b043b2bf8cdad8a0c1860899ec71d83ef545fc354fa8670183b7b3523414d147",
+      "dates": {
+        "decision_date": "2025-05-15",
+        "publication_date": "2025-06-18",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.18 immediately before DECIDES. Publication date and judgment act GJK-KI241/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=106736",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "b043b2bf8cdad8a0c1860899ec71d83ef545fc354fa8670183b7b3523414d147",
+          "header_page": 1,
+          "header_line": "Prishtina, 10 June 2025",
+          "header_date": "2025-06-10",
+          "header_status": "parsed",
+          "operative_page": 18,
+          "operative_date": "2025-05-15",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 15 May 2025: DECIDES I. TO DECLARE, unanimously, the referral admissible; II. TO HOLD, unanimously, that there has been a violation of paragraph 1 of Ar"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=106736",
+          "act_number": "GJK-KI241/23-AKGJ",
+          "decision_date": "2025-05-15",
+          "publication_date": "2025-06-18",
+          "operative_page": 18,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI266-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+      "dates": {
+        "decision_date": "2026-04-22",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.25 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+          "header_page": 1,
+          "header_line": "Prishtina, 21 May 2026",
+          "header_date": "2026-05-21",
+          "header_status": "parsed",
+          "operative_page": 25,
+          "operative_date": "2026-04-22",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Articles 113 (1) and (7) and 116 (1) of the Constitution, Articles 20 and 47 of the Law and Rules 48 (1) (a) and 60 of the Rules of Procedure, in the session held on 22 April 2026, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of Article"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI272-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "87af710e5315ddf5cc893b7786f9f2daf88bd9164832c142c0b081041fe710a2",
+      "dates": {
+        "decision_date": "2024-07-16",
+        "publication_date": "2024-08-28",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.10 immediately before DECIDES. Publication date and judgment act GJK-KI272/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=96520",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "87af710e5315ddf5cc893b7786f9f2daf88bd9164832c142c0b081041fe710a2",
+          "header_page": 1,
+          "header_line": "Prishtina, 26 August 2024",
+          "header_date": "2024-08-26",
+          "header_status": "parsed",
+          "operative_page": 10,
+          "operative_date": "2024-07-16",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with paragraphs 1 and 7 of Article 113 of the Constitution, Articles 20 and 47 of th e Law and Rule 48 (1) (a) of the Rules of Procedure, on 16 July 2024, unanimously DECIDES I. TO DECLARE the referral admissible; II. TO HOLD that the Decision [AKAP. II. No.136/23] of the Appellate Prosecuti"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=96520",
+          "act_number": "GJK-KI272/23-AKGJ",
+          "decision_date": "2024-07-16",
+          "publication_date": "2024-08-28",
+          "operative_page": 10,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI278-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+      "dates": {
+        "decision_date": "2025-10-21",
+        "publication_date": "2026-01-16",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.42 immediately before DECIDES. Publication date and judgment act GJK-KI278/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=115360",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+          "header_page": 1,
+          "header_line": "Prishtina, 14 January 2026",
+          "header_date": "2026-01-14",
+          "header_status": "parsed",
+          "operative_page": 42,
+          "operative_date": "2025-10-21",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Articles 21.4 and 113.7 of the Constitution, Articles 20, 27 and 47 of the L aw, and pursuant to Rule 58 (1) of the Rules of Procedure, on 21 October 2025, unanimously: DECIDES I. TO DECLARE the referral admissible; II. TO HOLD that Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Co"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=115360",
+          "act_number": "GJK-KI278/23-AKGJ",
+          "decision_date": "2025-10-21",
+          "publication_date": "2026-01-16",
+          "operative_page": 42,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI322-25.pdf",
+      "kind": "judgment",
+      "source_sha256": "3e90d42f6740048aeacc72e68769df173bbc3a1416cde4727bbf429c36fe7f48",
+      "dates": {
+        "decision_date": "2026-04-28",
+        "publication_date": "2026-05-29",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.18 immediately before DECIDES. Publication date and judgment act GJK-KI322/25-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=120372",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "3e90d42f6740048aeacc72e68769df173bbc3a1416cde4727bbf429c36fe7f48",
+          "header_page": 1,
+          "header_line": "Prishtina, 18 May 2026",
+          "header_date": "2026-05-18",
+          "header_status": "parsed",
+          "operative_page": 18,
+          "operative_date": "2026-04-28",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Articles 113. 1 and 7 and 116. 1 of the Constitution, Articles 20 and 47 of the Law and Rules 48 (1) (a) and 60 (5) of the Rules of Procedure, in the session held on 28 April 2026, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of paragra"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=120372",
+          "act_number": "GJK-KI322/25-AKGJ",
+          "decision_date": "2026-04-28",
+          "publication_date": "2026-05-29",
+          "operative_page": 18,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI41-22.pdf",
+      "kind": "judgment",
+      "source_sha256": "fe8ad82f64e9cbb72fec6a736c73f59794e07b7ddb771e0a049f7a8a58f136c8",
+      "dates": {
+        "decision_date": "2023-02-04",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.23 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "fe8ad82f64e9cbb72fec6a736c73f59794e07b7ddb771e0a049f7a8a58f136c8",
+          "header_page": 1,
+          "header_line": "Prishtina, on 12 May 2023",
+          "header_date": "2023-05-12",
+          "header_status": "parsed",
+          "operative_page": 23,
+          "operative_date": "2023-02-04",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Articles 113 and 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 59 (1) (a) of the Rules of Procedure, in the session held on 4 February 2023, with a majority of votes DECIDES I. TO DECLARE the Referral admissible; II. TO H OLD that there has been a violation of Articl"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI49-20.pdf",
+      "kind": "judgment",
+      "source_sha256": "5f26f5e977260ca2689937ab5a6328b1d8e9d4c824edc4a318c23812e8a5e83c",
+      "dates": {
+        "decision_date": "2022-01-20",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.20 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "5f26f5e977260ca2689937ab5a6328b1d8e9d4c824edc4a318c23812e8a5e83c",
+          "header_page": 1,
+          "header_line": "Prishtina, on 17 March 202",
+          "header_date": null,
+          "header_status": "malformed",
+          "operative_page": 20,
+          "operative_date": "2022-01-20",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, pursuant to Article 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 59 (1) of the Rules of Procedure, on 20 January 2022, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of Article 31 [ Right to fair and Impartial Trial] of the Const"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI64-23.pdf",
+      "kind": "judgment",
+      "source_sha256": "4d39b5f593baddc6b90ae3e32c4aba8563ddbc09f432242e10085ba2794829cb",
+      "dates": {
+        "decision_date": "2023-08-31",
+        "publication_date": "2023-09-27",
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.22 immediately before DECIDES. Publication date and judgment act GJK-KI64/23-AKGJ: Official Gazette https://gzk.rks-gov.net/ActDetail.aspx?ActID=82697",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "4d39b5f593baddc6b90ae3e32c4aba8563ddbc09f432242e10085ba2794829cb",
+          "header_page": 1,
+          "header_line": "Prishtina, on 26 September  2023",
+          "header_date": "2023-09-26",
+          "header_status": "parsed",
+          "operative_page": 22,
+          "operative_date": "2023-08-31",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Article 113.7 of the Constitution, Articles 27 and 49 of the Law and in accordance with Rule 48 (1) (a) of the Rules of Procedure, on 31 August 2023, unanimously DECIDES I. TO DECLARE the Referral admissible; II. TO HOLD that there has been a violation of paragraph 2 of Article 31 [Righ"
+        },
+        "gazette_check": {
+          "method": "gazette_act_number_and_date_plus_local_operative_clause",
+          "record_url": "https://gzk.rks-gov.net/ActDetail.aspx?ActID=82697",
+          "act_number": "GJK-KI64/23-AKGJ",
+          "decision_date": "2023-08-31",
+          "publication_date": "2023-09-27",
+          "operative_page": 22,
+          "checked_on": "2026-10-27"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutional_court_decisions/KI73-24.pdf",
+      "kind": "judgment",
+      "source_sha256": "a01c5213a24a8eb376c981208410433cac39fda1bdd6adb9a4109edda7577483",
+      "dates": {
+        "decision_date": "2025-06-26",
+        "publication_date": null,
+        "publication_unknown_reason": "Exact judgment AKGJ ActDetail publication date was not verified in the Official Gazette lookup through 2026-10-27; no date is inferred from the PDF header, search results, or dissenting opinions.",
+        "effective_date": null,
+        "effective_unknown_reason": "",
+        "amendments_through": null,
+        "revision_label": null,
+        "checked": true,
+        "evidence": "Decision date: original PDF p.30 (source_date_evidence). Publication remains unresolved; see gazette_publication_lookup_2026-10-27.md.",
+        "source_date_evidence": {
+          "method": "original_pdf_header_and_operative_clause_v1",
+          "source_sha256": "a01c5213a24a8eb376c981208410433cac39fda1bdd6adb9a4109edda7577483",
+          "header_page": 1,
+          "header_line": "Prishtina, on 29 July 2025",
+          "header_date": "2025-07-29",
+          "header_status": "parsed",
+          "operative_page": 30,
+          "operative_date": "2025-06-26",
+          "operative_excerpt": "FOR THESE REASONS The Constitutional Court, in accordance with Articles 21.4 and 113.7 of the Constitution, Articles 20 and 47 of the Law and Rule 48 (1) (a) of the Rules of Procedure, on 26 June 2025, unanimously DECIDES I. TO DECLARE the referral admissible; II. TO HOLD that there has been no violation of Article 31 [Right to Fair and Impartial T"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Albania.pdf",
+      "kind": "constitution",
+      "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2016",
+        "revision_label": "1998 rev. 2016",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df",
+          "page": 1,
+          "founding_year": "1998",
+          "reinstated_year": null,
+          "amendments_through_year": "2016",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "17 Oct 2025, 15:23"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Austria.pdf",
+      "kind": "constitution",
+      "source_sha256": "bd8a9869d510456f1f07af2eb76ebbb9a78cd9f74ccc49604ec9e17c42f3f05b",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2013",
+        "revision_label": "Constitute front matter: constitution of 1920, reinstated in 1945, amendments through 2013",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "bd8a9869d510456f1f07af2eb76ebbb9a78cd9f74ccc49604ec9e17c42f3f05b",
+          "page": 1,
+          "founding_year": "1920",
+          "reinstated_year": "1945",
+          "amendments_through_year": "2013",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "27 Apr 2022, 15:01"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Belgium.pdf",
+      "kind": "constitution",
+      "source_sha256": "a30bb8789b05f693f4b2ca0c757ceaf62e8fcb933ff82117d8a48252bf404a6a",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2025",
+        "revision_label": "Constitute front matter: constitution of 1831, amendments through 2025",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "a30bb8789b05f693f4b2ca0c757ceaf62e8fcb933ff82117d8a48252bf404a6a",
+          "page": 1,
+          "founding_year": "1831",
+          "reinstated_year": null,
+          "amendments_through_year": "2025",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "16 Jul 2026, 04:56"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Bulgaria.pdf",
+      "kind": "constitution",
+      "source_sha256": "617974d1fe7157a853ca5ebf90f4f910a6018fd160d1d3c35475a7a3d9bd07f1",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2015",
+        "revision_label": "Constitute front matter: constitution of 1991, amendments through 2015",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "617974d1fe7157a853ca5ebf90f4f910a6018fd160d1d3c35475a7a3d9bd07f1",
+          "page": 1,
+          "founding_year": "1991",
+          "reinstated_year": null,
+          "amendments_through_year": "2015",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "02 Jun 2026, 13:28"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Croatia.pdf",
+      "kind": "constitution",
+      "source_sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2013",
+        "revision_label": "Constitute front matter: constitution of 1991, amendments through 2013",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+          "page": 1,
+          "founding_year": "1991",
+          "reinstated_year": null,
+          "amendments_through_year": "2013",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "27 Apr 2022, 10:42"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Czech.pdf",
+      "kind": "constitution",
+      "source_sha256": "b7b77ed63508fd1131f4e9d0e99d66fb325d0ac5f4b7c5de80bad9b1dfad26c1",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2013",
+        "revision_label": "Constitute front matter: constitution of 1993, amendments through 2013",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "b7b77ed63508fd1131f4e9d0e99d66fb325d0ac5f4b7c5de80bad9b1dfad26c1",
+          "page": 1,
+          "founding_year": "1993",
+          "reinstated_year": null,
+          "amendments_through_year": "2013",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "27 Apr 2022, 11:58"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Denmark.pdf",
+      "kind": "constitution",
+      "source_sha256": "871e57c0e2b89d24e8853b12eaa2aa75d25777fa29fa6af859b9a96147f0e5e2",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": null,
+        "revision_label": "Constitute front matter: constitution of 1953",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "871e57c0e2b89d24e8853b12eaa2aa75d25777fa29fa6af859b9a96147f0e5e2",
+          "page": 1,
+          "founding_year": "1953",
+          "reinstated_year": null,
+          "amendments_through_year": null,
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "14 Apr 2022, 10:31"
+        },
+        "amendments_unknown_reason": "The Constitute PDF first page says Constitution of 1953 but gives no amendments-through year; amendment coverage is not inferred."
+      }
+    },
+    {
+      "path": "resources/constitutions/Finland.pdf",
+      "kind": "constitution",
+      "source_sha256": "4802cc41e9d23a2fb096b579fbab90e2193b4a54e4a4b19fa7599d68d507c3e9",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2018",
+        "revision_label": "Constitute front matter: constitution of 1999, amendments through 2018",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "4802cc41e9d23a2fb096b579fbab90e2193b4a54e4a4b19fa7599d68d507c3e9",
+          "page": 1,
+          "founding_year": "1999",
+          "reinstated_year": null,
+          "amendments_through_year": "2018",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "09 Jun 2026, 15:00"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/France.pdf",
+      "kind": "constitution",
+      "source_sha256": "1cac8305c8de0cb65b37523b3a47f4ebacf38fed96207e494a16a125fb9ed1bc",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2024",
+        "revision_label": "Constitute front matter: constitution of 1958, amendments through 2024",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "1cac8305c8de0cb65b37523b3a47f4ebacf38fed96207e494a16a125fb9ed1bc",
+          "page": 1,
+          "founding_year": "1958",
+          "reinstated_year": null,
+          "amendments_through_year": "2024",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "01 Sept 2026, 02:33"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Germany.pdf",
+      "kind": "constitution",
+      "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2014",
+        "revision_label": "Constitute front matter: constitution of 1949, amendments through 2014",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f",
+          "page": 1,
+          "founding_year": "1949",
+          "reinstated_year": null,
+          "amendments_through_year": "2014",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "12 Jun 2025, 19:02"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Greece.pdf",
+      "kind": "constitution",
+      "source_sha256": "eb37059896ec2ccb8a0c5a0b019a45578edde8990c49dfac3d3e0622a7c5c382",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2019",
+        "revision_label": "Constitute front matter: constitution of 1975, amendments through 2019",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "eb37059896ec2ccb8a0c5a0b019a45578edde8990c49dfac3d3e0622a7c5c382",
+          "page": 1,
+          "founding_year": "1975",
+          "reinstated_year": null,
+          "amendments_through_year": "2019",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "17 Jul 2026, 06:02"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Hungary.pdf",
+      "kind": "constitution",
+      "source_sha256": "a269e0fa5a5aae00fe5a40f52f7cf800f9a2476ea527685549d794a7a310a8a3",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2016",
+        "revision_label": "Constitute front matter: constitution of 2011, amendments through 2016",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "a269e0fa5a5aae00fe5a40f52f7cf800f9a2476ea527685549d794a7a310a8a3",
+          "page": 1,
+          "founding_year": "2011",
+          "reinstated_year": null,
+          "amendments_through_year": "2016",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "06 Jul 2023, 08:23"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Italy.pdf",
+      "kind": "constitution",
+      "source_sha256": "ccff9bad266beeee658e2197143aa97cf79d4e931bccfc798f71f9a89a4b601b",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "This consolidated English PDF does not state one effective date for all provisions.",
+        "amendments_through": "At least Constitutional Law No. 1 of 26 September 2023, noted at Article 33 on PDF page 13; later amendment coverage not asserted.",
+        "revision_label": "Italian Constitutional Court English PDF, October 2023 filename",
+        "checked": true,
+        "evidence": "Official-court PDF filename ends ott2023; PDF page 13 footnote cites Constitutional Law No. 1 of 26 September 2023 and Official Gazette of 7 October 2023. This records the visible snapshot, not current-law completeness."
+      }
+    },
+    {
+      "path": "resources/constitutions/Kosovo.pdf",
+      "kind": "constitution",
+      "source_sha256": "220090cf33a3b59256d08210fcbfcd29fada182591ec11b634a91df76657739a",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2020",
+        "revision_label": "2008 rev. 2020",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "220090cf33a3b59256d08210fcbfcd29fada182591ec11b634a91df76657739a",
+          "page": 1,
+          "founding_year": "2008",
+          "reinstated_year": null,
+          "amendments_through_year": "2020",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "09 Jun 2026, 15:01"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Luxembourg.pdf",
+      "kind": "constitution",
+      "source_sha256": "a8103607e6d8e960851ebed91a343d2b624ef8d8026e04d5efbdc12eef7261c9",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2009",
+        "revision_label": "Constitute front matter: constitution of 1868, amendments through 2009",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "a8103607e6d8e960851ebed91a343d2b624ef8d8026e04d5efbdc12eef7261c9",
+          "page": 1,
+          "founding_year": "1868",
+          "reinstated_year": null,
+          "amendments_through_year": "2009",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "26 Jul 2023, 14:33"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Netherlands.pdf",
+      "kind": "constitution",
+      "source_sha256": "83f593e4b107e3a378e713675508f4e5479d5467d31d4065531e3484c37d5f3f",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2008",
+        "revision_label": "Constitute front matter: constitution of 1814, amendments through 2008",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "83f593e4b107e3a378e713675508f4e5479d5467d31d4065531e3484c37d5f3f",
+          "page": 1,
+          "founding_year": "1814",
+          "reinstated_year": null,
+          "amendments_through_year": "2008",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "27 Apr 2022, 12:28"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Poland.pdf",
+      "kind": "constitution",
+      "source_sha256": "a7969edc1c0795dca18da929f35e01f67c6cc9758d994c32005b9fbea830b105",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2009",
+        "revision_label": "Constitute front matter: constitution of 1997, amendments through 2009",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "a7969edc1c0795dca18da929f35e01f67c6cc9758d994c32005b9fbea830b105",
+          "page": 1,
+          "founding_year": "1997",
+          "reinstated_year": null,
+          "amendments_through_year": "2009",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "12 Jun 2025, 20:35"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Slovenia.pdf",
+      "kind": "constitution",
+      "source_sha256": "d121a2d411f05e436d1f64bd3de6932d5e26115e1c9695fc5fd561bc3dedbd4b",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2021",
+        "revision_label": "Constitute front matter: constitution of 1991, amendments through 2021",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "d121a2d411f05e436d1f64bd3de6932d5e26115e1c9695fc5fd561bc3dedbd4b",
+          "page": 1,
+          "founding_year": "1991",
+          "reinstated_year": null,
+          "amendments_through_year": "2021",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "09 Jun 2026, 15:02"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Spain.pdf",
+      "kind": "constitution",
+      "source_sha256": "481b5d940e21417437579b38f59e8851f45a1675e5aed4e2627f306864c4e133",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2011",
+        "revision_label": "Constitute front matter: constitution of 1978, amendments through 2011",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "481b5d940e21417437579b38f59e8851f45a1675e5aed4e2627f306864c4e133",
+          "page": 1,
+          "founding_year": "1978",
+          "reinstated_year": null,
+          "amendments_through_year": "2011",
+          "subsequently_amended_label": false,
+          "pdf_generated_as_printed": "27 Apr 2022, 12:11"
+        }
+      }
+    },
+    {
+      "path": "resources/constitutions/Sweden.pdf",
+      "kind": "constitution",
+      "source_sha256": "74642653cc3ec4726bd4c411f89820bd3c2d754c8385b1a9b80815bdd0d07e22",
+      "dates": {
+        "decision_date": null,
+        "publication_date": null,
+        "publication_unknown_reason": "",
+        "effective_date": null,
+        "effective_unknown_reason": "The first-page constitution and amendment-year labels identify this PDF snapshot but do not establish a single exact effective date for its full text.",
+        "amendments_through": "2012",
+        "revision_label": "Constitute front matter: constitution of 1974, amendments through 2012",
+        "checked": true,
+        "evidence": "Original PDF p.1 first-page version label, pinned in front_matter_evidence; this is snapshot coverage only. Later amendments and current-law status are not asserted.",
+        "front_matter_evidence": {
+          "method": "original_pdf_first_page_constitute_label_v1",
+          "source_sha256": "74642653cc3ec4726bd4c411f89820bd3c2d754c8385b1a9b80815bdd0d07e22",
+          "page": 1,
+          "founding_year": "1974",
+          "reinstated_year": null,
+          "amendments_through_year": "2012",
+          "subsequently_amended_label": true,
+          "pdf_generated_as_printed": "27 Apr 2022, 12:18"
+        }
+      }
+    }
+  ],
+  "freeze_hash": "f59cc6ab2f7c3495cdf01b3c2d0e23da5f67f0a6ca4213c47f369d9ab7d514c5"
+}

@@ -15,6 +15,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Judgment date evidence extraction | `██████████` 100% | 46/46 decision dates recorded from original PDFs; 45 operative clauses, one printed header; publication checks remain separate |
 | Constitution front-matter version extraction | `██████████` 100% | 19/19 Constitute founding years and 18/19 explicit amendment-through years source-pinned; Denmark lacks that label; Italy separate |
 | Judgment Gazette publication review | `███████▏░░` 72% | 33/46 judgment publication dates linked to exact Gazette acts and operative dates; 13 unresolved |
+| Source chronology snapshot freeze | `██████████` 100% | 66 source-pinned date/version records; 13 Gazette dates and 20 constitution effective dates explicitly unknown; this does not assert legal currency |
 | Candidate extraction repair | `██████████` 100% | 4,575 Constitute null glyphs fixed; reviewed fragments removed; new Italy PDF has 139 standalone article headings; pipeline leaves source PDFs untouched |
 | Judgment numbering triage | `██████████` 100% | Candidate labels now say `numbered_N`; 461 source-linked resets/skips queued across 46 judgments; visual sample confirms quoted numbered provisions |
 | Full-cohort graph review leads | `██████████` 100% | 267 section leads and 28 in-corpus case mentions with source pages and offsets; section attribution remains unreviewed |
@@ -96,10 +97,11 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Extracted all 19 Constitute first-page constitution years and 18 explicit amendment-through years, keeping PDF generation timestamps separate. Populated missing candidate version labels without inferring effective dates or later legal currency; Denmark has no amendment-through label on its first page and Italy uses its separately reviewed court PDF.
 - [x] Checked 28 additional exact judgment acts on Official Gazette pages and matched their publication dates to original-PDF operative dates. With five earlier checks, 33/46 judgments now have verified publication dates. Dissenting opinions and wrong-case search hits were excluded; 13 publication records remain unresolved. The corpus text and Chroma collection were unchanged.
 - [x] Frozen the vector corpus content separately from later legal and graph review: `derived/review/vector_corpus_content_manifest.json` pins the 66 selected PDFs, 66 adjusted texts, extraction policy, embedding model digest, collection, and 6,473 chunks. `verify_candidate.py` passed every chunk offset and sampled vector Recall@10 (mean/min 1.0); re-embedding identical content is unnecessary. The full legal/benchmark freeze remains open.
+- [x] Frozen source-printed chronology against the vector content manifest in `derived/review/source_chronology_manifest.json`: all 46 PDF-supported judgment decision dates, 33 verified Gazette publication dates, 13 explicitly unresolved Gazette dates, and 20 constitution version snapshots. All 20 exact constitution effective dates remain unknown; Denmark's amendment-through year is absent from its source label. Regenerated the metadata/date queues so unresolved records stay visible. No PDF, adjusted text, chunk, or vector changed. The final legal-content corpus gate remains open.
 
 ## Open gates before final experiments
 
-- [ ] Complete source/version, translation, extraction-quality, and scoped legal-finding checks for the 66 included texts; document repeated issues rather than excluding them. Then freeze the **final** corpus.
+- [ ] Complete scoped legal-finding and attribution checks for the 66 included texts; reconcile documented chronology unknowns only if exact official evidence becomes available. Then freeze the **final** corpus.
 - [ ] Obtain thesis-author confirmation of the 55 manual development assessments and provisional citations, check issue completeness and source/version concerns, then admit a full-cohort graph and enable system D on the candidate/final profile. The current full candidate API serves vector, BM25, and hybrid retrieval; D remains available only on the eight-document pilot.
 - [ ] Thesis author to confirm the provisional citation annotations and reconcile the KI113/21 applicant-name inconsistency; admit only confirmed, attributed citations to the final graph. The section leads help separate allegations, relevant law, merits, and operative text; they do not establish attribution on their own.
 - [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. Use `derived/review/numbering_queue.csv` to prioritize the 461 judgment numbering transitions; the queue does not resolve their attribution.
@@ -111,7 +113,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 
 ## Remaining implementation sequence
 
-1. Complete the 66-source metadata and legal-content review, reconcile flagged source inconsistencies, and freeze the final corpus manifest and Chroma build.
+1. Complete the 66-source legal-content and attribution review, reconcile flagged source inconsistencies, and freeze the final corpus manifest. The Chroma content build is already pinned and needs rebuilding only if indexed text changes.
 2. Have the thesis author confirm the provisional issue-scoped graph findings and citations, check issue completeness, then freeze a validated graph and enable final System D.
 3. Resolve the 40 draft-question review and eight negative-question adjudications; create and independently annotate the 80 final-test questions only after the corpus and graph are frozen.
 4. Use independently reviewed development questions to validate D packing and resolve answer-synthesis misses, then implement the frozen evaluator and controls: complete evidence sets, answer facts and citation support, latency, flattened semantic-metadata control, and graph ablations.
