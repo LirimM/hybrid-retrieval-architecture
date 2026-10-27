@@ -18,7 +18,7 @@ From the repository root on Windows, run:
 .\derived\view-graph.cmd
 ```
 
-The command rebuilds and validates the development graph, writes a self-contained offline HTML file at `derived/artifacts/candidate/development_graph/view.html`, and opens it in your default browser. Search for a case or concept, toggle relation types, hide unreviewed cases, and click nodes or edges to inspect review status and original PDF-page links. No Ollama, Chroma, or API service is needed. The viewer is read-only and does not enable candidate system D. To regenerate without opening the browser, run `derived/.venv/Scripts/python.exe derived/visualize_candidate_graph.py`; `--check` verifies that the saved viewer matches current graph inputs.
+The command rebuilds and validates the development graph, writes a self-contained offline HTML file at `derived/artifacts/candidate/development_graph/view.html`, and opens it in your default browser. The focused viewer lists cases on the left; selecting one shows only its proposed findings, direct case citations, and other cases with the same recorded issue. Select a finding or citation to read its source quotation or context and open the original PDF page. No Ollama, Chroma, or API service is needed. The viewer is read-only and does not enable candidate system D. To regenerate without opening the browser, run `derived/.venv/Scripts/python.exe derived/visualize_candidate_graph.py`; `--check` verifies that the saved viewer matches current graph inputs.
 
 ## Full candidate index
 

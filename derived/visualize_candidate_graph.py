@@ -5,8 +5,6 @@ import argparse
 from collections import defaultdict
 import csv
 import json
-from pathlib import Path
-import sqlite3
 import webbrowser
 
 import networkx as nx
@@ -31,6 +29,11 @@ def graph_payload(index: dict) -> dict:
         (builder.OUT / "semantic_coverage.csv").open(encoding="utf-8", newline=""))}
     citation_index = json.loads((builder.citations.OUT / "citation_index.json").read_text(encoding="utf-8"))
     citations = defaultdict(list)
+    with builder.citations.LEADS.open(encoding="utf-8", newline="") as stream:
+        citation_contexts = {
+            (row["path"], int(row["page"]), int(row["start"]), row["target_case_id"]): row["context"]
+            for row in csv.DictReader(stream)
+        }
     for occurrence in citation_index["occurrences"]:
         key = (occurrence["source_doc_id"], occurrence["target_doc_id"],
                occurrence["support_chunk_id"])
@@ -44,8 +47,6 @@ def graph_payload(index: dict) -> dict:
             graph.number_of_edges() != index["semantic_assertions"] +
             index["court_citation_occurrences"]):
         raise RuntimeError("Unexpected projection size; review the graph before exporting")
-    # The layout is fixed for reproducibility; the browser only pans and zooms it.
-    positions = nx.spring_layout(graph, seed=23, iterations=240, k=0.35)
     nodes = []
     for uri, attrs in graph.nodes(data=True):
         kind = attrs.get("kind") or uri.removeprefix(BASE).split("/", 1)[0]
@@ -62,23 +63,32 @@ def graph_payload(index: dict) -> dict:
                                "semantic_assessments": int(coverage[source["id"]]["semantic_assessments"])})
         elif kind == "assessment":
             row = assessments[token]
-            label = token.replace("_", " ")
+            label = f"Article {row['article']} · {row['issue'].replace('_', ' ')}"
             support = row["candidate_support"]
             additional = row.get("additional_supports", [])
+            pdf_url = (ROOT / row["source_path"]).as_uri()
+            if "quote" in row:
+                evidence = [{"page": row["page"], "role": "court finding",
+                             "quote": row["quote"], "source_url": pdf_url + f"#page={row['page']}"}]
+                evidence.extend({"page": item["page"], "role": item["role"].replace("_", " "),
+                                 "quote": item["quote"], "source_url": pdf_url + f"#page={item['page']}"}
+                                for item in row.get("context_supports", []))
+            else:
+                evidence = [{"page": row["page"], "role": "pilot source anchor",
+                             "quote": row["anchor"], "source_url": pdf_url + f"#page={row['page']}"}]
             detail = {"case_id": row["case_id"], "article": row["article"],
                       "right": row["right"], "issue": row["issue"],
                       "outcome": row["outcome"], "qualification": row["qualification"],
                       "reviewer": row.get("reviewer", "pilot seed"),
                       "source_path": row["source_path"],
+                      "evidence": evidence,
                       "supports": [{"page": item["page"], "chunk_id": item["chunk_id"],
                                     "source_url": (ROOT / row["source_path"]).as_uri() +
                                                   f"#page={item['page']}"}
                                    for item in [support, *additional]]}
         else:
             label = token.replace("_", " ")
-        x, y = positions[uri]
-        nodes.append({"id": uri, "kind": kind, "label": label, "x": round(float(x) * 450, 2),
-                      "y": round(float(y) * 370, 2), "detail": detail})
+        nodes.append({"id": uri, "kind": kind, "label": label, "detail": detail})
 
     edges = []
     for source, target, attrs in graph.edges(data=True):
@@ -93,6 +103,15 @@ def graph_payload(index: dict) -> dict:
             detail["pages"] = sorted({item["page"] for item in matches})
             detail["source_url"] = (ROOT / manifest[source_id]["path"]).as_uri() + \
                                    f"#page={matches[0]['page']}"
+            detail["occurrences"] = []
+            for item in matches:
+                key = (item["source_path"], item["page"], item["start"], item["target_case_id"])
+                context = citation_contexts.get(key)
+                if context is None:
+                    raise RuntimeError(f"Citation context missing: {key}")
+                detail["occurrences"].append({"page": item["page"], "context": context,
+                                               "source_url": (ROOT / item["source_path"]).as_uri() +
+                                                             f"#page={item['page']}"})
         edges.append({"source": source, "target": target, "relation": relation,
                       "detail": detail})
     return {"scope": index["scope"], "status": index["status"],
