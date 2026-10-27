@@ -1,0 +1,9 @@
+# Official Gazette judgment publication lookup — 27 October 2026
+
+The official Gazette ActDetail pages were checked by case ID, act number, act type, and printed publication date. The 28 exact judgment matches are preserved in `review_inputs/gazette_judgment_publications_2026-10-27.json` and applied by `apply_gazette_publication_evidence.py`. The script also requires the local original-PDF operative decision date to precede the Gazette date. This brings verified judgment publication dates to **33/46** (five previously checked plus 28 new); the Italy constitution review brings the total date/version checked count to **34/66**. These checks do not verify legal findings or translation quality.
+
+Thirteen judgments still lack an exact Gazette judgment page verified in this pass: KI105/24, KI106/25, KI115/24, KI121/23, KI136/24, KI171/24, KI18/24, KI190/22, KI202/25, KI266/24, KI41/22, KI49/20, and KI73/24. Their **decision dates are already source-extracted**; only Gazette publication evidence remains open. An unsuccessful indexed search does not establish that an act was unpublished.
+
+Some near matches were deliberately excluded: KI121/23 and KI41/22 search results identified dissenting opinions (`MEND`), while a KI171/24 search returned an act numbered KI171/25. KI190/22 has an indexed Gazette result with the expected judgment act number and a 19 September 2024 publication date, but its ActDetail page could not be fetched for this pass; it remains unconfirmed in the durable review. Where both a judgment (`AKGJ`) and dissent (`MEND`) appeared, only the judgment page was used. The joined KI184/23–KI185/23 judgment is represented once by the included KI184/23 PDF and its combined Gazette act number.
+
+The corpus source text and Chroma index were not changed by this metadata pass. The final corpus freeze remains blocked by the remaining publication/version reviews and legal-content/attribution review.
