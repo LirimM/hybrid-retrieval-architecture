@@ -1,6 +1,6 @@
 # Plan progress — 31 October 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The full source corpus and vector index are frozen; graph, gold, and final evaluation remain separate.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, and author-reviewed selected-issue graph are frozen; gold questions and final evaluation remain separate.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -27,8 +27,10 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Offline development graph viewer | `██████████` 100% | One-command, self-contained focused case view; searchable judgments, findings, citations, quotations, source-page links; no services needed |
 | Full-cohort semantic review packets | `██████████` 100% | 46 reproducible, source-linked packets; zero unreviewed for development coverage; excerpts are navigation leads only |
 | Manual semantic intake and validation | `██████████` 100% | 55 development assessments across 40 added judgments; exact PDF page/quote/chunk/hash checks and multi-span provenance |
-| Full-cohort semantic annotation | `██████████` 100% | At least one scoped provisional finding for all 46 judgments; 63 proposed findings author-reviewed; issue completeness remains open |
-| Graph entry author review | `██████████` 100% | 63 finding entries with PDF verification notes and 28 citation/mention entries accepted; final graph admission remains separate |
+| Full-cohort semantic annotation | `██████████` 100% | At least one scoped finding for all 46 judgments; 63 author-reviewed selected-issue findings; exhaustive issue coverage is outside this graph's scope |
+| Graph entry author review | `██████████` 100% | 63 finding entries with PDF verification notes and 28 citation/mention entries accepted; admitted graph frozen separately |
+| Reviewed full-cohort graph admission | `██████████` 100% | 91/91 author entries accepted; 46 judgments, 63 assessments, 25 Court citation occurrences; bounded operative-article audit, SHACL, and fingerprinted freeze passed; candidate D enabled |
+| Reviewed-graph D integration smoke | `██████████` 100% | All 11 development D answers saved under the reviewed graph; complete draft context 11/11; answer texts and evidence IDs match the earlier D run exactly; no final accuracy claim |
 | Pilot question draft quota | `██████████` 100% | 20/20 pilot drafts: 16 Kosovo, four comparative; four negative drafts explicitly unconfirmed; no frozen gold |
 | Development question draft quota | `██████████` 100% | 20/20 development drafts: 16 Kosovo, four comparative; four negative drafts explicitly unconfirmed; 41 original-PDF-checked evidence spans |
 | Planned benchmark question drafts | `███▎░░░░░░` 33% | 40 pilot/development drafts of 120 planned questions; 80 final-test questions await corpus and graph freeze |
@@ -39,7 +41,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Development D assessment-bundle packing | `██████████` 100% | Same eight-span/3,000-token budget; corrected five-span `_011` set now fits; full D context coverage 11/11, answer still omits its time limit |
 | Development context diagnostic | `██████████` 100% | Reproducible 44-row mechanical A–D CSV, exact corrected D answers, source-complete graph verification, and separate API/generator timing |
 | Fresh common-configuration A–D development rerun | `██████████` 100% | 44 fresh answers saved from the same corpus, graph and model configuration; draft complete-context coverage A 0/11, B 2/11, C 2/11, D 11/11; provisional core facts A 0/10, B 5/10, C 7/10, D 9/10 with the disputed date excluded |
-| Final thesis corpus freeze | `░░░░░░░░░░` 0% | All 66 inclusion, provenance, translation-policy, and text-quality checks logged; four extra Court byte matches; 46/46 judgment decision dates source-extracted, date/version review 34/66, legal content 0/66; no final manifest |
+| Final thesis corpus freeze | `██████████` 100% | All 66 included sources and vector content pinned separately from legal annotations; unknown Gazette and constitution dates remain explicit |
 | Frozen benchmark and evaluation | `░░░░░░░░░░` 0% | No final-test questions or quality claims yet |
 
 ## Completed in this milestone
@@ -103,14 +105,16 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Separated source-corpus eligibility from legal/graph annotations in `review_workflow.py`. Frozen `derived/review/final_corpus_manifest.json` for all 66 included sources, linked to the vector-content and chronology freezes. The 158 pending attribution/legal-annotation checks are reported separately and do not block source or vector use. Synthetic freeze tests confirm later legal-annotation edits cannot alter this source manifest.
 - [x] Prepared a source-linked Kosovo graph review sheet and editable 91-row decision ledger: 63 proposed issue-scoped findings and 28 case mentions grouped by PDF and page, with the 22 current question-source judgments first. Exact quoted spans and citation contexts are exposed for manual checking. The graph itself remains provisional.
 - [x] Replaced the unreadable all-node force-layout graph viewer with a focused case browser. One judgment at a time shows its findings, deduplicated direct case links, and other cases sharing recorded issues; the evidence panel shows exact source quotations or citation contexts with original PDF-page links. The graph data and retrieval behavior are unchanged.
-- [x] Recorded thesis-author acceptance of all 91 proposed graph-review entries: 63 issue-scoped findings with per-finding PDF verification notes and 28 case mentions, including applicant-attributed references that remain excluded from Court citation edges. Preserved the author's 63-row input separately and validated the ledger. Issue completeness, source/version concerns, and final graph promotion remain open.
+- [x] Recorded thesis-author acceptance of all 91 proposed graph-review entries: 63 issue-scoped findings with per-finding PDF verification notes and 28 case mentions, including applicant-attributed references that remain excluded from Court citation edges. Preserved the author's 63-row input separately and validated the ledger.
+- [x] Promoted a separate author-reviewed Kosovo graph without editing source PDFs or adjusted texts. Revalidated all 91 ledger rows, original source/chunk links, 46 judgments, 63 findings, 315 semantic assertions, and 25 Court citation occurrences; excluded three applicant-attributed mentions. A bounded audit found no operative constitutional article absent from the graph, while recording that legal issues are not exhaustively annotated. Reconciled the KI113/21 case-number citation despite the applicant-name variant in the source PDFs, retained both names, passed reviewed SHACL, and froze the graph under hash `4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e`. Candidate System D now loads this graph by default; `/health` reports `author_reviewed`.
+- [x] Ran all 11 fact-described development questions through reviewed-graph D and saved exact answers in `derived/benchmark/reviewed_graph_11_d_answer_review.md`. D found a complete draft evidence set in its final context for 11/11, with no abstentions; all 11 answer texts and evidence ID lists matched the prior D run. These questions overlap graph provenance anchors and do not measure generalization or answer accuracy.
 
 ## Open gates before final experiments
 
 - [x] Freeze the 66-source corpus separately from graph findings and benchmark gold; documented chronology unknowns remain visible and can be superseded only with new evidence.
-- [ ] Review the scoped legal findings and attribution actually used by the Kosovo graph and benchmark gold. The legacy 158 per-document annotation checks remain a diagnostic, not a prerequisite for using the frozen corpus.
-- [ ] With the 63 findings and 28 case mentions author-reviewed, check issue completeness and source/version concerns, then admit a full-cohort graph and enable system D on the candidate/final profile. The current full candidate API serves vector, BM25, and hybrid retrieval; D remains available only on the eight-document pilot.
-- [ ] Reconcile the KI113/21 applicant-name inconsistency before final graph promotion. Author review confirmed the 28 citation/mention classifications, including applicant-attributed mentions that stay excluded from Court citation edges.
+- [x] Review the scoped legal findings and attribution actually used by the Kosovo graph. The 91 author decisions are admitted to a separate frozen graph; benchmark gold still needs independent review. The legacy 158 per-document annotation checks remain a diagnostic.
+- [x] Admit the author-reviewed 46-judgment graph and enable System D on the candidate profile. The coverage audit verifies operative constitutional article links, but not exhaustive legal issues. The API reports the graph hash and reviewed status.
+- [x] Reconcile the KI113/21 applicant-name inconsistency by checking the KI185/21 citation against KI113/21's case number, judgment date, and paragraph 148; preserve the discrepant names as printed in their PDFs.
 - [ ] Manually quality-check article and judgment spans, including continuation and attribution, before using them as gold evidence. Use `derived/review/numbering_queue.csv` to prioritize the 461 judgment numbering transitions; the queue does not resolve their attribution.
 - [x] Improve development D final-context selection so issue and operative/outcome spans survive reranking and the eight-span/3,000-token budget. All eleven draft evidence sets now fit; `_008`, `_010`, and `_011` were rerun. Independently annotated questions are still needed to test generalization.
 - [ ] Resolve answer synthesis and citation support where complete context is still insufficient in practice, starting with `_011`'s omitted unexpired-licence limit and unaligned global citations. The answer now states the compensation/transition reason. Do not tune on future final-test questions.
@@ -120,11 +124,9 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 
 ## Remaining implementation sequence
 
-1. Prepare a focused review of the provisional Kosovo graph assertions and citations against original source pages, including flagged attribution and source-text conflicts. The 66-source corpus and Chroma content are already pinned.
-2. Have the thesis author confirm or correct those findings and citations, check issue completeness, then freeze the validated graph and enable final System D.
-3. Resolve the 40 draft-question review and eight negative-question adjudications; create and independently annotate the 80 final-test questions only after the corpus and graph are frozen.
-4. Use independently reviewed development questions to validate D packing and resolve answer-synthesis misses, then implement the frozen evaluator and controls: complete evidence sets, answer facts and citation support, latency, flattened semantic-metadata control, and graph ablations.
-5. Lock configurations, run A–D and controls on the frozen test, audit errors, and export reproducible tables, figures, and run manifests for the thesis.
+1. Resolve the 40 draft-question review and eight negative-question adjudications; create and independently annotate the 80 final-test questions against the frozen corpus and reviewed graph.
+2. Use independently reviewed development questions to validate D packing and resolve answer-synthesis misses, then implement the frozen evaluator and controls: complete evidence sets, answer facts and citation support, latency, flattened semantic-metadata control, and graph ablations.
+3. Lock configurations, run A–D and controls on the frozen test, audit errors, and export reproducible tables, figures, and run manifests for the thesis.
 
 ## Reproduce
 

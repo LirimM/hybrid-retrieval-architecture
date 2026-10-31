@@ -76,14 +76,17 @@ class CandidateDevelopmentGraph(PilotGraph):
 
     retrieval_policy = "candidate-assessment-issue-v2"
 
-    def __init__(self, corpus_hash: str):
-        folder = ART / "candidate" / "development_graph"
+    def __init__(self, corpus_hash: str, *, folder: Path | None = None,
+                 expected_status: str = "development_only_candidate_system_d_disabled",
+                 rdf_name: str = "development_graph.ttl",
+                 projection_name: str = "development_projection.graphml"):
+        folder = folder or ART / "candidate" / "development_graph"
         self.index = json.loads((folder / "graph_index.json").read_text(encoding="utf-8"))
         if (self.index.get("corpus_hash") != corpus_hash or
-                self.index.get("status") != "development_only_candidate_system_d_disabled" or
+                self.index.get("status") != expected_status or
                 self.index.get("shacl_conforms") is not True):
-            raise RuntimeError("Candidate development graph is incompatible or unvalidated")
-        directed = nx.read_graphml(folder / "development_projection.graphml")
+            raise RuntimeError("Candidate graph is incompatible or unvalidated")
+        directed = nx.read_graphml(folder / projection_name)
         cases = {}
         assessments = {}
         for source, target, data in directed.edges(data=True):
@@ -114,7 +117,7 @@ class CandidateDevelopmentGraph(PilotGraph):
             row[field] = target.rsplit("/", 1)[-1]
             if data.get("support_chunk"):
                 row["support_chunks"].append(data["support_chunk"])
-        rdf = Graph().parse(folder / "development_graph.ttl", format="turtle")
+        rdf = Graph().parse(folder / rdf_name, format="turtle")
         for row in assessments.values():
             support_uris = list(rdf.objects(URIRef(BASE + "assessment/" + row["id"]),
                                             URIRef(BASE + "supportSpan")))
@@ -131,6 +134,8 @@ class CandidateDevelopmentGraph(PilotGraph):
         self.by_issue = {}
         for row in assessments.values():
             self.by_issue.setdefault((row["right"], row["issue"], row["article"]), []).append(row)
+        self.rdf = rdf
+        self.projection = directed
 
     @staticmethod
     def _terms(value: str) -> set[str]:
@@ -215,3 +220,32 @@ class CandidateDevelopmentGraph(PilotGraph):
                 "seed_nodes": [BASE + "case/" + case_id for case_id in seeds],
                 "graph_hash": self.index["graph_hash"],
                 "retrieval_policy": self.retrieval_policy}
+
+
+class CandidateReviewedGraph(CandidateDevelopmentGraph):
+    """Full-corpus System D; refuses stale or edited author-reviewed artifacts."""
+
+    def __init__(self, corpus_hash: str):
+        from candidate_pipeline import HERE, sha
+        from promote_reviewed_graph import canonical_rdf_hash, projection_hash
+
+        folder = ART / "candidate" / "reviewed_graph"
+        super().__init__(corpus_hash, folder=folder,
+                         expected_status="author_reviewed_candidate_system_d_ready",
+                         rdf_name="reviewed_graph.ttl",
+                         projection_name="reviewed_projection.graphml")
+        freeze = (HERE / "review" / "reviewed_graph_freeze.json").read_bytes()
+        if (self.index != json.loads(freeze) or
+                self.index["review_ledger_sha256"] != sha((HERE / "review" / "graph_review_decisions.csv").read_bytes()) or
+                self.index["review_input_sha256"] != sha((HERE / "review" / "review_inputs" /
+                    "graph_findings_author_review_2026-10-31.csv").read_bytes()) or
+                self.index["coverage_sha256"] != sha((HERE / "review" / "reviewed_graph_coverage.json").read_bytes()) or
+                self.index["reconciliation_sha256"] != sha((HERE / "review" /
+                    "ki11321_citation_reconciliation.md").read_bytes()) or
+                self.index["reviewed_ontology_sha256"] != sha((HERE / "reviewed_graph_ontology.ttl").read_bytes()) or
+                self.index["reviewed_shapes_sha256"] != sha((HERE / "reviewed_graph_shapes.ttl").read_bytes()) or
+                self.index["development_graph_hash"] != json.loads((ART / "candidate" /
+                    "development_graph" / "graph_index.json").read_text(encoding="utf-8"))["graph_hash"] or
+                canonical_rdf_hash(self.rdf) != self.index["rdf_triples_sha256"] or
+                projection_hash(self.projection) != self.index["projection_sha256"]):
+            raise RuntimeError("Reviewed candidate graph differs from its frozen review or content")

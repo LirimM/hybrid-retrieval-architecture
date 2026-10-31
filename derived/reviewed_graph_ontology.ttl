@@ -1,0 +1,13 @@
+@prefix hra: <https://example.org/hybrid-retrieval/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+hra:ReviewedCitationAssertion a owl:Class ;
+  rdfs:label "Thesis-author-reviewed Court citation occurrence"@en .
+hra:authorReviewStatus a owl:DatatypeProperty ;
+  rdfs:label "Thesis author review decision"@en .
+hra:authorReviewDate a owl:DatatypeProperty ;
+  rdfs:label "Thesis author review date"@en .
+hra:pdfVerification a owl:DatatypeProperty ;
+  rdfs:domain hra:Assessment ;
+  rdfs:label "Author's PDF-page verification note"@en .

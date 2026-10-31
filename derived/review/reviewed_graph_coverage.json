@@ -1,0 +1,634 @@
+{
+  "scope": "reviewed_graph_operative_article_coverage_v1",
+  "method": "Exact constitutional Article references after the DECIDES heading are checked against graph article links for every judgment.",
+  "limit": "This checks article coverage, not exhaustive legal-issue or allegation coverage. The graph is a selected-issue representation.",
+  "judgments_checked": 46,
+  "assessments_checked": 63,
+  "missing_operative_articles": 0,
+  "cases": [
+    {
+      "case_id": "case_ki02_23",
+      "source_path": "resources/constitutional_court_decisions/KI02-23.pdf",
+      "assessment_ids": [
+        "ki02_property",
+        "ki02_res_judicata"
+      ],
+      "graph_articles": [
+        "31",
+        "46"
+      ],
+      "operative_constitution_articles": [
+        "31",
+        "46"
+      ]
+    },
+    {
+      "case_id": "case_ki04_24",
+      "source_path": "resources/constitutional_court_decisions/KI04-24.pdf",
+      "assessment_ids": [
+        "ki04_legal_certainty",
+        "ki04_reasonable_time"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki105_24",
+      "source_path": "resources/constitutional_court_decisions/KI105-24.pdf",
+      "assessment_ids": [
+        "ki105_adversarial"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki106_25",
+      "source_path": "resources/constitutional_court_decisions/KI106-25.pdf",
+      "assessment_ids": [
+        "ki106_review_competence"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki108_22",
+      "source_path": "resources/constitutional_court_decisions/KI108-22.pdf",
+      "assessment_ids": [
+        "ki108_hearing"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki111_25",
+      "source_path": "resources/constitutional_court_decisions/KI111-25.pdf",
+      "assessment_ids": [
+        "ki11125_procedural_life"
+      ],
+      "graph_articles": [
+        "25"
+      ],
+      "operative_constitution_articles": [
+        "25"
+      ]
+    },
+    {
+      "case_id": "case_ki113_21",
+      "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+      "assessment_ids": [
+        "ki11321_sms_fair_trial",
+        "ki11321_sms_privacy"
+      ],
+      "graph_articles": [
+        "31",
+        "36"
+      ],
+      "operative_constitution_articles": [
+        "31",
+        "36"
+      ]
+    },
+    {
+      "case_id": "case_ki113_25",
+      "source_path": "resources/constitutional_court_decisions/KI113-25.pdf",
+      "assessment_ids": [
+        "ki11325_adversarial",
+        "ki11325_equality_arms"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki115_24",
+      "source_path": "resources/constitutional_court_decisions/KI115-24.pdf",
+      "assessment_ids": [
+        "ki11524_access",
+        "ki11524_hearing",
+        "ki11524_reasoning"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki11_24",
+      "source_path": "resources/constitutional_court_decisions/KI11-24.pdf",
+      "assessment_ids": [
+        "ki11_chosen_counsel"
+      ],
+      "graph_articles": [
+        "30"
+      ],
+      "operative_constitution_articles": [
+        "30"
+      ]
+    },
+    {
+      "case_id": "case_ki121_22",
+      "source_path": "resources/constitutional_court_decisions/KI121-22.pdf",
+      "assessment_ids": [
+        "ki12122_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki121_23",
+      "source_path": "resources/constitutional_court_decisions/KI121-23.pdf",
+      "assessment_ids": [
+        "ki12123_established_law"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki121_24",
+      "source_path": "resources/constitutional_court_decisions/KI121-24.pdf",
+      "assessment_ids": [
+        "ki12124_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki124_24",
+      "source_path": "resources/constitutional_court_decisions/KI124-24.pdf",
+      "assessment_ids": [
+        "ki12424_lawful_court"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki129_22",
+      "source_path": "resources/constitutional_court_decisions/KI129-22.pdf",
+      "assessment_ids": [
+        "ki12922_detention_reasoning"
+      ],
+      "graph_articles": [
+        "29"
+      ],
+      "operative_constitution_articles": [
+        "29"
+      ]
+    },
+    {
+      "case_id": "case_ki12_26",
+      "source_path": "resources/constitutional_court_decisions/KI12-26.pdf",
+      "assessment_ids": [
+        "ki1226_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki136_24",
+      "source_path": "resources/constitutional_court_decisions/KI136-24.pdf",
+      "assessment_ids": [
+        "ki13624_language_article31",
+        "ki13624_language_article5"
+      ],
+      "graph_articles": [
+        "5",
+        "31"
+      ],
+      "operative_constitution_articles": []
+    },
+    {
+      "case_id": "case_ki156_20",
+      "source_path": "resources/constitutional_court_decisions/KI156-20.pdf",
+      "assessment_ids": [
+        "ki15620_expert_equality",
+        "ki15620_lawful_court",
+        "ki15620_legal_certainty"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki159_20",
+      "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+      "assessment_ids": [
+        "ki15920_judicial_protection",
+        "ki15920_trademark_property"
+      ],
+      "graph_articles": [
+        "46",
+        "54"
+      ],
+      "operative_constitution_articles": [
+        "46"
+      ]
+    },
+    {
+      "case_id": "case_ki159_25",
+      "source_path": "resources/constitutional_court_decisions/KI159-25.pdf",
+      "assessment_ids": [
+        "ki15925_lawful_court",
+        "ki15925_reasoned_decision"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki161_25",
+      "source_path": "resources/constitutional_court_decisions/KI161-25.pdf",
+      "assessment_ids": [
+        "ki16125_reasoning"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki168_22",
+      "source_path": "resources/constitutional_court_decisions/KI168-22.pdf",
+      "assessment_ids": [
+        "ki16822_reasoned_security_measure"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki171_24",
+      "source_path": "resources/constitutional_court_decisions/KI171-24.pdf",
+      "assessment_ids": [
+        "ki17124_reasoning"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki172_23",
+      "source_path": "resources/constitutional_court_decisions/KI172-23.pdf",
+      "assessment_ids": [
+        "ki17223_revision_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki177_22",
+      "source_path": "resources/constitutional_court_decisions/KI177-22.pdf",
+      "assessment_ids": [
+        "ki17722_hearing_request"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki180_25",
+      "source_path": "resources/constitutional_court_decisions/KI180-25.pdf",
+      "assessment_ids": [
+        "ki18025_detention_review",
+        "ki18025_legal_remedy"
+      ],
+      "graph_articles": [
+        "29",
+        "32"
+      ],
+      "operative_constitution_articles": [
+        "32"
+      ]
+    },
+    {
+      "case_id": "case_ki184_23",
+      "source_path": "resources/constitutional_court_decisions/KI184-23.pdf",
+      "assessment_ids": [
+        "ki18423_revision_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki185_21",
+      "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+      "assessment_ids": [
+        "ki18521_license_property",
+        "ki18521_reasoned_decision"
+      ],
+      "graph_articles": [
+        "31",
+        "46"
+      ],
+      "operative_constitution_articles": [
+        "31",
+        "46"
+      ]
+    },
+    {
+      "case_id": "case_ki18_24",
+      "source_path": "resources/constitutional_court_decisions/KI18-24.pdf",
+      "assessment_ids": [
+        "ki1824_legal_certainty"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki18_25",
+      "source_path": "resources/constitutional_court_decisions/KI18-25.pdf",
+      "assessment_ids": [
+        "ki1825_minor_testimony"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki190_22",
+      "source_path": "resources/constitutional_court_decisions/KI190-22.pdf",
+      "assessment_ids": [
+        "ki19022_case_law_consistency"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki196_21",
+      "source_path": "resources/constitutional_court_decisions/KI196-21.pdf",
+      "assessment_ids": [
+        "ki19621_objective_impartiality"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki19_26",
+      "source_path": "resources/constitutional_court_decisions/KI19-26.pdf",
+      "assessment_ids": [
+        "ki1926_medical_death_investigation"
+      ],
+      "graph_articles": [
+        "25"
+      ],
+      "operative_constitution_articles": [
+        "25"
+      ]
+    },
+    {
+      "case_id": "case_ki202_25",
+      "source_path": "resources/constitutional_court_decisions/KI202-25.pdf",
+      "assessment_ids": [
+        "ki20225_hearing"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki214_23",
+      "source_path": "resources/constitutional_court_decisions/KI214-23.pdf",
+      "assessment_ids": [
+        "ki21423_property_restriction"
+      ],
+      "graph_articles": [
+        "46"
+      ],
+      "operative_constitution_articles": [
+        "46"
+      ]
+    },
+    {
+      "case_id": "case_ki220_23",
+      "source_path": "resources/constitutional_court_decisions/KI220-23.pdf",
+      "assessment_ids": [
+        "ki22023_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki237_24",
+      "source_path": "resources/constitutional_court_decisions/KI237-24.pdf",
+      "assessment_ids": [
+        "ki23724_defense_consultation",
+        "ki23724_judicial_protection",
+        "ki23724_legal_remedies"
+      ],
+      "graph_articles": [
+        "31",
+        "32",
+        "54"
+      ],
+      "operative_constitution_articles": []
+    },
+    {
+      "case_id": "case_ki241_23",
+      "source_path": "resources/constitutional_court_decisions/KI241-23.pdf",
+      "assessment_ids": [
+        "ki24123_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki266_24",
+      "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+      "assessment_ids": [
+        "ki26624_arbitration_res_judicata"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki272_23",
+      "source_path": "resources/constitutional_court_decisions/KI272-23.pdf",
+      "assessment_ids": [
+        "ki27223_legal_remedy"
+      ],
+      "graph_articles": [
+        "32"
+      ],
+      "operative_constitution_articles": [
+        "32"
+      ]
+    },
+    {
+      "case_id": "case_ki278_23",
+      "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+      "assessment_ids": [
+        "ki27823_equality",
+        "ki27823_final_decision_enforcement",
+        "ki27823_property_possession"
+      ],
+      "graph_articles": [
+        "24",
+        "31",
+        "46"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki322_25",
+      "source_path": "resources/constitutional_court_decisions/KI322-25.pdf",
+      "assessment_ids": [
+        "ki32225_guidelines_access"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki41_22",
+      "source_path": "resources/constitutional_court_decisions/KI41-22.pdf",
+      "assessment_ids": [
+        "ki4122_hearing"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki49_20",
+      "source_path": "resources/constitutional_court_decisions/KI49-20.pdf",
+      "assessment_ids": [
+        "ki4920_reasoning"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki64_23",
+      "source_path": "resources/constitutional_court_decisions/KI64-23.pdf",
+      "assessment_ids": [
+        "ki6423_reasonable_time"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    },
+    {
+      "case_id": "case_ki73_24",
+      "source_path": "resources/constitutional_court_decisions/KI73-24.pdf",
+      "assessment_ids": [
+        "ki7324_reasonable_time"
+      ],
+      "graph_articles": [
+        "31"
+      ],
+      "operative_constitution_articles": [
+        "31"
+      ]
+    }
+  ]
+}

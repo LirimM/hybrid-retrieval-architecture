@@ -17,7 +17,7 @@ import numpy as np
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-from graph_retrieval import CandidateDevelopmentGraph, PilotGraph
+from graph_retrieval import CandidateDevelopmentGraph, CandidateReviewedGraph, PilotGraph
 from evidence_packing import POLICY as ASSESSMENT_PACKING_POLICY, pack_assessment_bundles, pack_ranked
 from pipeline import HERE, api, embed, model_digest
 from local_http import enable_local_tcp_fallback
@@ -79,12 +79,15 @@ def startup():
     retriever.index(bm25s.tokenize([x["text"] for x in items], show_progress=False))
     vectors = np.load(ART / "exact_vectors.npz")
     candidate_graph_dev = PROFILE == "candidate" and os.environ.get("ENABLE_CANDIDATE_GRAPH_DEV") == "1"
+    reviewed_available = (ART / "reviewed_graph" / "graph_index.json").exists()
     graph = (CandidateDevelopmentGraph(info["corpus_hash"]) if candidate_graph_dev else
+             CandidateReviewedGraph(info["corpus_hash"]) if PROFILE == "candidate" and reviewed_available else
              PilotGraph(info["corpus_hash"]) if PROFILE == "pilot" else None)
     state.update(info=info, lock=lock, client=client, collection=collection, db=db,
                  items=items, by_id={x["id"]: x for x in items}, bm25=retriever,
                  exact_ids=vectors["ids"], exact_vectors=vectors["vectors"],
                  graph=graph, graph_status="provisional_development" if candidate_graph_dev else
+                 "author_reviewed" if isinstance(graph, CandidateReviewedGraph) else
                  "pilot_verified" if PROFILE == "pilot" else "disabled",
                  reranker=Reranker())
 

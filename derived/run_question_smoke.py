@@ -57,8 +57,9 @@ def main() -> None:
     args = parser.parse_args()
     OUTPUT = args.output
     health = call("/health")
-    if health.get("profile") != "candidate" or health.get("graph_status") != "provisional_development":
-        raise RuntimeError("Start the candidate API with -DevelopmentGraph for this smoke run")
+    if health.get("profile") != "candidate" or health.get("graph_status") not in {
+            "provisional_development", "author_reviewed"}:
+        raise RuntimeError("Start the candidate API with a development or reviewed graph for this smoke run")
     corpus_hash = health["corpus_hash"]
     rows = questions()
     if len(rows) != 11:

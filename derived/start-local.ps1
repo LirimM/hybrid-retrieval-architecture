@@ -43,6 +43,11 @@ if (Test-LocalPort 8001) {
   $runningProfile = if ($running.profile) { $running.profile } else { 'pilot' }
   if ($runningProfile -ne $Corpus) { throw "Search API is serving $runningProfile; stop it before starting $Corpus" }
   if ($DevelopmentGraph -and $running.graph_status -ne 'provisional_development') { throw 'Candidate API is running without the development graph; stop it before restarting with -DevelopmentGraph' }
+  if ($Corpus -eq 'candidate' -and -not $DevelopmentGraph -and
+      (Test-Path (Join-Path $art 'reviewed_graph\graph_index.json')) -and
+      $running.graph_status -ne 'author_reviewed') {
+    throw 'Candidate API predates the reviewed graph; stop it before restarting System D'
+  }
 }
 if ((Test-LocalPort 8000) -and -not (Test-LocalPort 8001)) {
   throw 'Chroma is already running without a search API; stop it before selecting a corpus profile'

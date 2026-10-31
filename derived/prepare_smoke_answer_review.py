@@ -87,9 +87,16 @@ def generate(raw_path: Path = RAW, title: str = "Eleven fact-described developme
     for system in systems:
         count = counts[system]
         lines.append(f"| {system} | {count['abstained']}/11 | {count['target_docs']}/11 | {count['complete_evidence']}/11 |")
-    lines += ["", ("The graph used for D here is provisional and already includes all eleven draft evidence sets as provenance anchors. "
+    graph_status = (next(iter(overlay["results"].values()))["answers"]["D"]["graph_status"]
                     if overlay is not None else
-                    "The graph used here is provisional and already includes all eleven draft evidence sets as provenance anchors. ") +
+                    next(iter(rows.values()))["answers"][systems[0]]["graph_status"])
+    if graph_status == "author_reviewed":
+        graph_note = "The graph used here is author-reviewed and already includes all eleven draft evidence sets as provenance anchors. "
+    elif overlay is not None:
+        graph_note = "The graph used for D here is provisional and already includes all eleven draft evidence sets as provenance anchors. "
+    else:
+        graph_note = "The graph used here is provisional and already includes all eleven draft evidence sets as provenance anchors. "
+    lines += ["", graph_note +
               "This document is for manual answer and citation review; no system-level quality winner follows from this selected development set.", ""]
     return "\n".join(lines).encode("utf-8")
 

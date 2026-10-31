@@ -1,0 +1,20 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix hra: <https://example.org/hybrid-retrieval/> .
+
+hra:AuthorReviewedAssessmentShape a sh:NodeShape ;
+  sh:targetClass hra:Assessment ;
+  sh:property [ sh:path hra:authorReviewStatus ; sh:hasValue "accept" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:authorReviewDate ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:pdfVerification ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+hra:AuthorReviewedAssertionShape a sh:NodeShape ;
+  sh:targetClass hra:ReviewedAssertion ;
+  sh:property [ sh:path hra:authorReviewStatus ; sh:hasValue "accept" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:authorReviewDate ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+hra:AuthorReviewedCitationShape a sh:NodeShape ;
+  sh:targetClass hra:ReviewedCitationAssertion ;
+  sh:property [ sh:path hra:authorReviewStatus ; sh:hasValue "accept" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:authorReviewDate ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path hra:attribution ; sh:hasValue "court_reasoning" ] .
