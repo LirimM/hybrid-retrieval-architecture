@@ -362,6 +362,8 @@ Keep duplicate proceedings and paraphrase families in one split. Separate primar
 
 All systems may search the complete frozen corpus. The held-out material is the question set.
 
+Present answerable and unanswerable questions in the same neutral form. Keep the corpus-relative negative label and source scope in evaluator metadata, not in a negative-only question prefix (evaluation protocol Amendment 3, 31 October 2026). Use the same abstention instruction and jurisdiction/version filters for all questions.
+
 ### 4.4 Comparisons and controls
 
 The primary comparison is **D versus C on Kosovo evidence retrieval**.

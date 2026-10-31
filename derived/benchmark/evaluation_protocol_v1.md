@@ -26,6 +26,10 @@ Before any final-system result was viewed, the thesis author rejected the mandat
 
 The thesis author clarified that the evaluation should include all 120 planned questions. Run and score all three splits under one frozen A–D configuration, and save every answer and evidence trace. Report pilot, development, and held-out final-test results separately; an all-120 descriptive summary may be shown with its split composition, but it is not the held-out estimate or the primary D–C comparison. This clarification changes the evaluation coverage, not the final-test composition or its primary endpoint.
 
+### Amendment 3 — 31 October 2026: prevent answerability cues in question presentation
+
+The first final-test negative audit proposed a fixed corpus-scope phrase only for negative questions. That wording would expose the answerability label. Store corpus scope and answerability in evaluator metadata and use the same neutral question presentation, jurisdiction/version filters, and abstention instruction for answerable and unanswerable items. Do not add a negative-only prefix such as “Within the frozen 66-document corpus” to the question text. A receives no retrieved passages; B–D receive their normal evidence under the same question and limits. This changes presentation only; negative gold remains relative to the frozen 66-source corpus and still requires written corpus-wide adjudication.
+
 ## Systems and primary comparison
 
 Run A (local LLM alone), B (Chroma dense RAG), C (BM25+dense fusion, reranker, LLM), and D (C plus reviewed Kosovo graph) with the same generator digest, prompt/output limits, temperature, jurisdiction/version filters, and at most eight evidence spans/3,000 evidence tokens for B–D. System A has no retrieved context. Freeze retrieval depths, reranker, graph traversal, evidence packing, embedding digest, and all model settings before the final run. Run each of the 120 adjudicated questions once through A–D under this common configuration; earlier pilot/development smoke runs do not replace this run. Do not tune against final answers.
