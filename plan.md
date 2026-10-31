@@ -306,6 +306,8 @@ Implement `/search`, `/expand`, and `/answer` as independent local service inter
 | Final test | 64 | 16 | 80 |
 | **Total** | **96** | **24** | **120** |
 
+Run and score all 120 questions against A–D under one frozen configuration, preserving answers and evidence traces. Report pilot, development, and final-test results separately. Pilot/development scores are exploratory because those questions informed implementation; the 80-question final split is the held-out evaluation and supplies the predeclared primary comparison. An all-120 summary is descriptive and must state its split composition.
+
 Include 24 corpus-relative unanswerable questions:
 
 - Four in the pilot.
@@ -316,7 +318,7 @@ The final test therefore contains 52 answerable Kosovo and twelve answerable com
 
 This is a feasible starting design. It does **not** guarantee adequate precision for detecting a five-percentage-point improvement.
 
-Record pilot time for question writing, evidence annotation, second-pass checks, relevance assessment, and answer scoring. Examine paired variability and dependence between questions sharing cases.
+Record pilot time for question writing, evidence annotation, source review, relevance assessment, and answer scoring. Examine paired variability and dependence between questions sharing cases.
 
 Treat 240 questions as an uncommitted stretch target. Expansion must be decided and documented before final-test questions are authored or results examined. It must fit the remaining annotation schedule and improve expected precision through additional source coverage, rather than mostly adding paraphrases.
 

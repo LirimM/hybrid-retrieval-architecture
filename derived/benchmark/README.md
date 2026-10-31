@@ -1,6 +1,6 @@
 # Question stage
 
-The plan targets 120 questions: 20 pilot (16 Kosovo, four comparative), 20 development, and 80 final test. Four pilot, four development, and sixteen final-test questions should be corpus-relative unanswerable. These are targets, not completed counts.
+The plan targets 120 questions: 20 pilot (16 Kosovo, four comparative), 20 development, and 80 final test. Four pilot, four development, and sixteen final-test questions should be corpus-relative unanswerable. These are targets, not completed counts. After adjudicating gold records, run all 120 through A–D under one frozen configuration and report the three splits separately. The 80 final-test questions remain the held-out evaluation; pilot/development results are exploratory. See evaluation protocol Amendment 2.
 
 The [evaluation protocol v1](evaluation_protocol_v1.md) locks the final-test composition, gold-evidence rules, D–C primary endpoint, secondary metrics, controls, and annotation/freeze procedure before final-test authoring. The [40-draft review findings](draft_question_review_findings_2026-10-31.md), reproducible [technical audit](draft_question_technical_audit.csv), and [negative alias screen](draft_negative_alias_screen.json) identify the current review work; run `derived/.venv/Scripts/python.exe derived/audit_question_drafts.py --check` to recheck them. These outputs do not approve the pending author ledger or certify negative questions.
 
