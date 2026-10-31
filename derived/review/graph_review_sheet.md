@@ -2,10 +2,12 @@
 
 Review 63 proposed findings and 28 case mentions against the original PDFs.
 The quoted text and page links are navigation evidence, not automatic legal approval.
-Record `accept`, `revise`, or `reject` with a comment in `graph_review_decisions.csv`.
+Record `accept`, `revise`, or `reject` and the review date in `graph_review_decisions.csv`.
+Use its `pdfverification` column for concise source-page evidence when confirming a finding.
+For `revise` or `reject`, record the reason and correction in `graph_review_corrections.csv` using the same review ID.
 Check the Court's own finding, article, specific issue, outcome, qualification, and any omitted issue.
 For case mentions, decide whether the Court itself relies on the cited case or merely reports a party's submission.
-The frozen corpus contains unofficial working English translations; preserve uncertainty in comments.
+The frozen corpus contains unofficial working English translations; record uncertainty in the corrections file.
 
 Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`. Question-source judgments are listed first.
 

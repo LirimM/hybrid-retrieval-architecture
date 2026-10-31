@@ -13,6 +13,7 @@ from candidate_pipeline import HERE, ROOT, sha
 REVIEW = HERE / "review"
 SHEET = REVIEW / "graph_review_sheet.md"
 LEDGER = REVIEW / "graph_review_decisions.csv"
+CORRECTIONS = REVIEW / "graph_review_corrections.csv"
 SEED = REVIEW / "candidate_semantic_seed.json"
 MANUAL = REVIEW / "candidate_semantic_annotations.json"
 CITATIONS = REVIEW / "case_mention_review.json"
@@ -98,10 +99,12 @@ def prepared() -> tuple[bytes, list[str]]:
     lines = ["# Kosovo graph review sheet", "",
              "Review 63 proposed findings and 28 case mentions against the original PDFs.",
              "The quoted text and page links are navigation evidence, not automatic legal approval.",
-             "Record `accept`, `revise`, or `reject` with a comment in `graph_review_decisions.csv`.",
+             "Record `accept`, `revise`, or `reject` and the review date in `graph_review_decisions.csv`.",
+             "Use its `pdfverification` column for concise source-page evidence when confirming a finding.",
+             "For `revise` or `reject`, record the reason and correction in `graph_review_corrections.csv` using the same review ID.",
              "Check the Court's own finding, article, specific issue, outcome, qualification, and any omitted issue.",
              "For case mentions, decide whether the Court itself relies on the cited case or merely reports a party's submission.",
-             "The frozen corpus contains unofficial working English translations; preserve uncertainty in comments.", "",
+             "The frozen corpus contains unofficial working English translations; record uncertainty in the corrections file.", "",
              f"Corpus hash: `{content['corpus_hash']}`. Question-source judgments are listed first.", ""]
     ordered = sorted(by_case, key=lambda case: (case not in question_cases, case))
     for case_id in ordered:
@@ -134,8 +137,19 @@ def ledger_rows() -> list[dict]:
 
 def check_ledger(ids: list[str]) -> dict[str, int]:
     rows = ledger_rows()
+    with LEDGER.open(encoding="utf-8", newline="") as stream:
+        if csv.DictReader(stream).fieldnames != ["review_id", "decision", "reviewed_on", "pdfverification"]:
+            raise RuntimeError("Graph decision ledger has unexpected columns")
     if len(rows) != len(ids) or {row["review_id"] for row in rows} != set(ids):
         raise RuntimeError("Graph decision ledger IDs differ from review sheet")
+    with CORRECTIONS.open(encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != ["review_id", "correction"]:
+            raise RuntimeError("Graph corrections file has unexpected columns")
+        notes = list(reader)
+    corrections = {row["review_id"]: row["correction"].strip() for row in notes}
+    if len(corrections) != len(notes):
+        raise RuntimeError("Duplicate graph correction ID")
     counts = {key: 0 for key in ("pending", "accept", "revise", "reject")}
     for row in rows:
         decision = row["decision"]
@@ -143,11 +157,18 @@ def check_ledger(ids: list[str]) -> dict[str, int]:
             raise RuntimeError(f"Invalid graph review decision: {row['review_id']}")
         counts[decision] += 1
         if decision != "pending":
-            if not row["reviewer"] or not row["reviewed_on"]:
-                raise RuntimeError(f"Graph decision lacks reviewer/date: {row['review_id']}")
+            if not row["reviewed_on"]:
+                raise RuntimeError(f"Graph decision lacks date: {row['review_id']}")
             date.fromisoformat(row["reviewed_on"])
-        if decision in {"revise", "reject"} and not row["comment"].strip():
-            raise RuntimeError(f"Graph revision/rejection lacks comment: {row['review_id']}")
+        if decision == "accept" and row["review_id"].startswith("finding:") and \
+                not row["pdfverification"].strip():
+            raise RuntimeError(f"Accepted finding lacks PDF verification: {row['review_id']}")
+        if decision in {"revise", "reject"} and not corrections.get(row["review_id"]):
+            raise RuntimeError(f"Graph revision/rejection lacks correction: {row['review_id']}")
+        if decision in {"pending", "accept"} and row["review_id"] in corrections:
+            raise RuntimeError(f"Graph correction has no revise/reject decision: {row['review_id']}")
+    if set(corrections) - set(ids):
+        raise RuntimeError("Graph correction ID is absent from review sheet")
     return counts
 
 
@@ -163,10 +184,13 @@ if __name__ == "__main__":
         SHEET.write_bytes(payload)
         if not LEDGER.exists():
             output = io.StringIO(newline="")
-            writer = csv.DictWriter(output, fieldnames=["review_id", "decision", "comment", "reviewer", "reviewed_on"])
+            writer = csv.DictWriter(output, fieldnames=["review_id", "decision", "reviewed_on", "pdfverification"])
             writer.writeheader()
-            writer.writerows({"review_id": review_id, "decision": "pending", "comment": "",
-                              "reviewer": "", "reviewed_on": ""} for review_id in ids)
+            writer.writerows({"review_id": review_id, "decision": "pending", "reviewed_on": "",
+                              "pdfverification": ""}
+                             for review_id in ids)
             LEDGER.write_bytes(output.getvalue().encode("utf-8"))
+        if not CORRECTIONS.exists():
+            CORRECTIONS.write_text("review_id,correction\n", encoding="utf-8")
     print(json.dumps({"items": len(ids), "decisions": check_ledger(ids),
                       "sheet": str(SHEET), "ledger": str(LEDGER), "checked": args.check}))
