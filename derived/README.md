@@ -67,6 +67,8 @@ The 20 pilot and 20 development drafts live in separate files under `benchmark/`
 
 The first author-reviewed graph integration run saved all 11 exact D answers and mechanical context checks in [benchmark/reviewed_graph_11_d_answer_review.md](benchmark/reviewed_graph_11_d_answer_review.md). Its raw resumable run is `artifacts/candidate/qa/fact_described_smoke_11_v7_reviewed_graph.json`. D used the same evidence IDs and produced the same answer text as the preceding development D run on all 11 prompts; this checks admission and reproducibility, not independent accuracy.
 
+The [evaluation protocol](benchmark/evaluation_protocol_v1.md) now fixes the final-test design and scoring before question authoring. The [40-draft review findings](benchmark/draft_question_review_findings_2026-10-31.md) and `audit_question_drafts.py --check` identify source-verified drafts, eight still-unconfirmed negatives, and the KI185/21 expiry-date conflict in `dev_kosovo_004`. Formal question/gold author decisions remain pending.
+
 ## Run and inspect
 
 ```powershell

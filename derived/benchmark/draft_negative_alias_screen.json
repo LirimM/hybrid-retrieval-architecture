@@ -1,0 +1,196 @@
+{
+  "scope": "draft_negative_alias_screen_v1",
+  "status": "inspection_leads_not_unanswerability_certification",
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "documents_scanned": 66,
+  "pilot_draft_sha256": "f6cfc4d9a96c73d48611b7bbe3f905343a73e2205ec5b762296f1c09884dbe87",
+  "development_draft_sha256": "04cc89fe6705c27bd2f4e529dd658efd995ce33de7c3f22b9eef1738cc5b68b4",
+  "questions": [
+    {
+      "question_id": "pilot_kosovo_013",
+      "split": "pilot",
+      "target_case_id": "case_ki108_22",
+      "aliases_searched": [
+        "AC-I-19-0213"
+      ],
+      "other_document_case_reference_hits": [],
+      "other_document_alias_hits": [],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "pilot_kosovo_014",
+      "split": "pilot",
+      "target_case_id": "case_ki121_23",
+      "aliases_searched": [
+        "Jahir Gashi",
+        "Rev. no. 232/2022"
+      ],
+      "other_document_case_reference_hits": [
+        {
+          "doc_id": "case_ki106_25",
+          "page": 17,
+          "chunk_id": "ee4c8246b178580fabd1c08f"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "page": 12,
+          "chunk_id": "c2e5e3fa8fe48a2e6d57543c"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "page": 13,
+          "chunk_id": "1bf3136efaafac9d3a45d557"
+        }
+      ],
+      "other_document_alias_hits": [
+        {
+          "doc_id": "case_ki106_25",
+          "term": "Jahir Gashi",
+          "page": 17,
+          "snippet": "cases KI83/23 [Applicant Floritzel Siqeca, Judgment of 3 September 2025] and KI121/23 [Applicant Jahir Gashi, Judgment of 3 September 2025]. (i) General principles regarding the concept of “tribunal established by law”"
+        },
+        {
+          "doc_id": "case_ki124_24",
+          "term": "Jahir Gashi",
+          "page": 12,
+          "snippet": "e of law, a court must always be “established by law” (see case of the Court KI121/23, Applicant: Jahir Gashi, Judgment of 3 September 2025, paragraph 60 and the case of the ECtHR Guðmundur Andri Ástráðsson v. Iceland, no. 26"
+        }
+      ],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "pilot_kosovo_015",
+      "split": "pilot",
+      "target_case_id": "case_ki115_24",
+      "aliases_searched": [
+        "Isa Gashi"
+      ],
+      "other_document_case_reference_hits": [],
+      "other_document_alias_hits": [],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "pilot_kosovo_016",
+      "split": "pilot",
+      "target_case_id": "case_ki04_24",
+      "aliases_searched": [
+        "AC-I-23-0613-A0001"
+      ],
+      "other_document_case_reference_hits": [],
+      "other_document_alias_hits": [],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "dev_kosovo_013",
+      "split": "development",
+      "target_case_id": "case_ki113_21",
+      "aliases_searched": [
+        "Bukurije Haxhimurati",
+        "Beauty Haxhimurati"
+      ],
+      "other_document_case_reference_hits": [
+        {
+          "doc_id": "case_ki18_25",
+          "page": 18,
+          "chunk_id": "d08d18b1b8bb771eb426e839"
+        },
+        {
+          "doc_id": "case_ki18_25",
+          "page": 18,
+          "chunk_id": "9e1a59dbec8504766fc20c51"
+        },
+        {
+          "doc_id": "case_ki185_21",
+          "page": 54,
+          "chunk_id": "b287935bbd456c6bbe5e6fe5"
+        },
+        {
+          "doc_id": "case_ki64_23",
+          "page": 21,
+          "chunk_id": "e5005249594d8483d9b45606"
+        }
+      ],
+      "other_document_alias_hits": [
+        {
+          "doc_id": "case_ki18_25",
+          "term": "Bukurije Haxhimurati",
+          "page": 18,
+          "snippet": "c , Judgment of 1 March 2007, paragraph 84; as well as the case of the Court KI113/21, Applicant Bukurije Haxhimurati, Judgment of 20 December 2021, paragraph 130). The Court emphasizes its principled position that it is not the duty"
+        },
+        {
+          "doc_id": "case_ki64_23",
+          "term": "Bukurije Haxhimurati",
+          "page": 21,
+          "snippet": "ion for material and non -material damage before regular courts (Court cases KI113/21, Applicant Bukurije Haxhimurati, Judgment of 20 December 2021, paras. 145-151; KI10/18, Applicant Fahri Deqani, cited above; KI108/18, Applicant Bler"
+        },
+        {
+          "doc_id": "case_ki185_21",
+          "term": "Beauty Haxhimurati",
+          "page": 54,
+          "snippet": "108/18, Applicant Blerta Morina , cited above, paragraph 196; as well as case, KI113/21 Applicant Beauty Haxhimurati, Judgment of 20 December 2021, paragraph 148). 283. However, this does not mean that this Judgment is merely dec"
+        }
+      ],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "dev_kosovo_014",
+      "split": "development",
+      "target_case_id": "case_ki185_21",
+      "aliases_searched": [
+        "CO COLINA"
+      ],
+      "other_document_case_reference_hits": [],
+      "other_document_alias_hits": [],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "split": "development",
+      "target_case_id": "case_ki278_23",
+      "aliases_searched": [
+        "KPCC/D/R/123/2011",
+        "Afërdita Nura"
+      ],
+      "other_document_case_reference_hits": [
+        {
+          "doc_id": "case_ki266_24",
+          "page": 18,
+          "chunk_id": "7f71d4d43798fc9f0799a578"
+        }
+      ],
+      "other_document_alias_hits": [
+        {
+          "doc_id": "case_ki266_24",
+          "term": "Afërdita Nura",
+          "page": 18,
+          "snippet": "haracterization given by the parties in the proceedings (see the Court case: KI278/23, Applicants Afërdita Nura -Lama, Eurfrozina Nura, Dijana Nura - Sahatçiu, Servete Nura , Judgment of 21 October 2025, paragraph 84; also see the"
+        }
+      ],
+      "adjudication": "pending_human_corpus_relative_review"
+    },
+    {
+      "question_id": "dev_kosovo_016",
+      "split": "development",
+      "target_case_id": "case_ki159_20",
+      "aliases_searched": [
+        "Skënderbeu"
+      ],
+      "other_document_case_reference_hits": [],
+      "other_document_alias_hits": [
+        {
+          "doc_id": "case_ki105_24",
+          "term": "Skënderbeu",
+          "page": 3,
+          "snippet": "more, it follows that the Applicant is employed as a class teacher at the lower secondary school “Skënderbeu” in the village of Reçak, Municipality of Shtime, and has signed 2 (two) employment contracts with that municipalit"
+        },
+        {
+          "doc_id": "case_ki12_26",
+          "term": "Skënderbeu",
+          "page": 3,
+          "snippet": "ows from the case file that, since 30 August 2017, the Applicant has been a class teacher at the “Skënderbeu” Primary School in the village of Reçak, Municipality of Shtime, and that she possesses an educational qualification—"
+        }
+      ],
+      "adjudication": "pending_human_corpus_relative_review"
+    }
+  ]
+}
