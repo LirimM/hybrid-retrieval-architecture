@@ -1,0 +1,100 @@
+Query-style corrections and replacement audit
+Review date: 31 October 2026
+Scope: Five query-style mismatches and four replacement proposals.
+
+I compared the question wording with the original repository-matching PDFs and searched the extracted text of all 66 corpus documents for identifying facts, applicant names, proceeding details, and plausible alternative judgments.
+
+The relevant PDF files match their repository Git blob hashes. This review assesses candidate eligibility only; it does not certify gold offsets or answers.
+1. Five query-style mismatches
+Recommendation: keep all five as fact_described, with corrected wording. Their present wording contains KI numbers, but their revised descriptions can identify the intended judgments without disclosing the requested holdings.
+
+Each receives revise because the registered question text must change.
+ID	Decision	Final proposed wording without KI numbers	Corpus-wide identification check
+FT-B2-13	revise	“In the salary-compensation appeal brought by Ramiz Isaku, a former employee of the socially owned enterprise Industria e Duhanit, what reconsideration did the Constitutional Court require of the Special Chamber Appellate Panel, and what substantive issues remained open?”	KI190/22. Ramiz Isaku also appears in KI18/24, but only as a reference to his earlier judgment. KI190/22 identifies him as the applicant.
+FT-B3-07	revise	“How did the Constitutional Court assess procedural time limits differently in Shkelzen Fetiu’s employment claim following an internal appeal to the Kosovo Insurance Bureau and Ali Tahiri’s appeal to the Appellate Prosecution Office, and what common protection of access to legal remedies emerges?”	KI121/24 + KI272/23. Both applicant identities are individually unique in the 66-source text scan. KI161/25 also concerns the Kosovo Insurance Bureau, and KI19/26 also concerns the Appellate Prosecution Office, but neither has the same applicant or procedural-timing dispute.
+FT-B3-09	revise	“How did the implementation directions differ between Mejrem Qehaja Rexha’s prolonged Basic Court proceedings in Gjakova and the constitutional complaint brought by Dish Factory ENA concerning Special Chamber proceedings?”	KI64/23 + KI04/24. KI124/24 mentions Mejrem Qehaja Rexha only when citing KI64/23. The Dish Factory ENA litigation is uniquely identifiable as KI04/24.
+FT-B3-12	revise	“In Saša Milosavljević’s constitutional complaint concerning pre-indictment detention, what compensation route and detention period did the Constitutional Court identify, and what limit did it place on its own power to award compensation?”	KI129/22. The applicant's name is unique in the 66-source scan. Other detention judgments, including KI180/25, do not create ambiguity once the applicant and procedural stage are specified.
+FT-B4-08	revise	“How did the judicial obligations concerning inconsistent case law differ between Shehide Muhadri’s property litigation following an earlier Constitutional Court judgment and Arife Arifi’s salary-compensation litigation before the Special Chamber?”	KI49/20 + KI18/24. Both applicants are uniquely identified. KI18/24 discusses the earlier KI190/22 harmonization judgment, but Arife Arifi is the applicant in KI18/24, not KI190/22.
+
+Required facts and minimal evidence
+ID	Required facts	Error guards	Smallest complete PDF evidence
+FT-B2-13	The Appellate Panel had to reassess the salary claim in light of the relevant harmonization mechanism or its outcome. The substantive legal position and entitlement were not predetermined.	Do not award wages or require a particular interpretation of Article 608. Do not score the wage-period dates: KI190/22 §17 gives August 2003–May 2004, whereas §97 reverses the endpoints.	KI190/22 p.24 §§96–97. Applicant identity: p.1.
+FT-B3-07	KI121/24: the employer-response and subsequent court-filing periods were calculated incorrectly, denying Article 31 access. KI272/23: the appeal mailed on 23 October 2023 was timely, and dismissing it violated Article 32. Joint conclusion: legally controlling submission dates must be respected when determining access to remedies.	Do not assert that a particular internal registration error was proved. Neither underlying claim was decided on its merits.	KI121/24 p.12 §61; p.13 §§64–65. KI272/23 p.8 §§37–38; p.9 §41.
+FT-B3-09	KI64/23 required the Basic Court to report implementation measures by 29 February 2024. KI04/24 additionally required the Special Chamber to decide the merits by 1 June 2026 and notify the Constitutional Court of implementation measures.	These are orders, not proof that implementation occurred or that the merits were ultimately resolved.	KI64/23 p.22, operative III; KI04/24 p.36, operative IV.
+FT-B3-12	Article 29(5) provides the statutory compensation route. The applicant could request compensation from competent public authorities for the detention-extension period after the Basic Court decision of 12 August 2022 until indictment. The Constitutional Court could not itself assign compensation.	Do not assert an awarded amount, automatic payment, or entitlement for a different detention period.	KI129/22 p.24 §§116–118.
+FT-B4-08	KI49/20: the Court of Appeals failed to respond adequately to the earlier constitutional reasoning requirements concerning divergent practice. KI18/24: the Special Chamber Appellate Panel failed to use its available Joint Panel harmonization mechanism. The comparison is response to previous constitutional review versus use of an internal harmonization mechanism.	Do not attribute the Joint Panel mechanism to KI145/18, or treat either finding as an employment/property merits judgment.	KI49/20 p.18 §§79–82; KI18/24 p.14 §§64–68.
+
+All five rewritten questions retain an independently meaningful target. In particular, FT-B3-07, FT-B3-09, and FT-B4-08 require both source documents to establish the requested contrast.
+
+The descriptions use applicant identities to disambiguate cases; they do not state the procedural outcome being requested. This preserves the fact_described query style while acknowledging shared-family dependence.
+2. Replacement-proposal decisions
+I checked the four replacements against the cited PDF pages and the existing pilot, development, and final-test fact targets.
+1
+Accept
+
+3
+Revise
+
+0
+Reject
+
+
+Proposal	Decision	Factual and distinctness assessment	Minimal PDF evidence
+RPL-D1 — KI11/24	revise	The lawyer's dual representation, the applicant's existing counsel, and the narrow restriction are supported. However, “led the Court to consider ... justified” reveals the outcome. The previous evidence set also omitted useful facts from page 13. Distinct from pilot_kosovo_004, which tests Article 30(5) compliance.	KI11/24 p.13 §§61–62; p.14 §§64–66.
+RPL-D2 — KI106/25	revise	The distinction between changing substantive-law interpretation and making new factual findings is directly supported. Improve the question's neutrality and specify the statutory revision authority. Distinct from pilot_kosovo_003, which asks only about Article 31 compliance.	KI106/25 p.20 §§73–75.
+RPL-L1 — KI159/20	accept	Article 54 was expressly dealt with within the Article 46 analysis, and the Court found no Article 54 infringement. This is a different atomic target from the Article 46 trademark outcome in dev_kosovo_003. The cited paragraph alone provides the complete answer.	KI159/20 p.34 §133.
+RPL-C1 — Italy + Germany	revise	Both constitutional provisions are correctly identified, but the comparison should explicitly distinguish the scope of judicial recourse, not merely collect statements about legal remedies. The Italian legal-aid guarantee is a separate textual difference. No existing pilot/development question tests this particular pair.	Italy 51-page PDF p.10, Article 24; Germany PDF p.12, Article 19(4).
+
+RPL-D1 — revised question
+In KI11/24, what roles did lawyers T.R. and A.Q. have in the applicant's defence, and how did Article 54 of the Criminal Procedure Code affect the assessment of A.Q.'s proposed representation?
+
+Required facts: T.R. was already representing the applicant. A.Q. was proposed as an additional lawyer while representing another defendant in the same criminal proceedings. Article 54(1) restricted this arrangement to protect the integrity of proceedings and avoid conflicting interests. The restriction concerned A.Q. as a second lawyer, not all legal representation.
+
+Error guards: Do not claim that the applicant was left without counsel or that the Constitutional Court decided the underlying criminal charge. The earlier pilot already tests the final Article 30(5) outcome.
+
+The correction removes the leading conclusion and makes the case-specific statutory rationale the independent target.
+RPL-D2 — revised question
+In KI106/25, on what factual and statutory basis did the Supreme Court change the lower courts' employment judgments, according to the Constitutional Court's assessment?
+
+Required facts: The Supreme Court relied on the factual situation established by the lower courts, determined that substantive law had been incorrectly applied, and exercised its revision authority under Article 224(1) of the Law on Contested Procedure to change the judgments.
+
+Error guards: Do not claim that the Supreme Court conducted new primary fact-finding or that the Constitutional Court independently decided whether the employer's disciplinary action was justified. The separate Article 31 compliance outcome belongs to the pilot question.
+
+Paragraphs 73–75 on page 20 form a compact complete answer. The specific earlier and later employment-law instruments can be added only if the wording asks for them, in which case paragraph 67 on pages 18–19 would also be required.
+RPL-L1 — accepted wording
+In KI159/20, how did the Constitutional Court treat the separate Article 54 judicial-protection complaint in relation to its Article 46 trademark assessment?
+
+Required facts: The Article 54 allegations were considered within the Article 46 assessment. The Court concluded that the challenged Supreme Court judgment had not violated Article 54.
+
+Error guards: Do not report an affirmative Article 54 violation or confuse this analysis with cancellation of the applicant's registered trademark.
+
+Evidence: KI159/20, page 34, §133. This single paragraph is sufficient.
+RPL-C1 — revised question
+In the indexed Italian Constitutional Court English Constitution and German Basic Law snapshots, how does the scope of judicial recourse differ between Italy's Article 24 and Germany's Article 19(4), and what additional provisions concerning defence and indigent litigants appear in Italy's text?
+
+Required facts: Italy protects legal action by all persons to defend individual rights and legitimate interests, guarantees inviolable defence throughout proceedings, and provides appropriate means for indigent persons to pursue and defend cases. Germany's Article 19(4) specifically provides judicial recourse when public authorities violate a person's rights, ordinarily before ordinary courts if no other jurisdiction is established.
+
+Error guards: Do not say the two provisions have identical scope; do not infer that German law generally lacks legal aid. Germany's Article 19(4) contains an Article 10(2) reservation. Italy's separate clause on redress for judicial errors is not required by this question.
+
+Both texts are necessary to establish the difference. The question is a genuine two-country comparison rather than two independent fact lookups.
+
+3. Updated proposed decisions
+Item	Decision	Query style or proposed action
+FT-B2-13	revise	Keep fact_described; remove KI number and conflicting wage dates
+FT-B3-07	revise	Keep fact_described; identify both applicants and distinct proceedings
+FT-B3-09	revise	Keep fact_described; identify both litigants and ask about implementation orders
+FT-B3-12	revise	Keep fact_described; identify Saša Milosavljević's detention proceedings
+FT-B4-08	revise	Keep fact_described; identify both applicants and compare institutional obligations
+RPL-D1	revise	Remove leading conclusion; make counsel roles and Article 54 rationale essential
+RPL-D2	revise	Make factual basis and Article 224 revision authority essential
+RPL-L1	accept	Keep original proposed wording and single-paragraph evidence
+RPL-C1	revise	Require a substantive two-country distinction
+
+4. Remaining gaps and next review
+The seven Kosovo cross-case gaps remain open. I am not recommending category reallocation on the evidence available at this stage.
+
+The next targeted search should prioritize unused or lightly used judgment families and test each possible pairing against three requirements: both judgments are indispensable; their relationship is legally and factually meaningful; and the resulting required facts are not simply two earlier answers placed side by side.
+
+If all four replacements pass their remaining annotation checks, the proposed answerable inventory would be 57 of 64, with seven cross-case slots still unresolved. The Kosovo query-style distribution would become 22 fact-described and 23 explicit-ID questions, leaving a target of four fact-described and three explicit-ID questions if seven further Kosovo candidates are found.
+
+No timed second review has been imposed. No negative has been certified, no gold offsets have been approved, and no A–D outputs have been examined.

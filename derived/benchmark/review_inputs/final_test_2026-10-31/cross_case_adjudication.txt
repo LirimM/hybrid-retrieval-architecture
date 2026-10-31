@@ -1,0 +1,73 @@
+Final adjudication — XC-01 through XC-07
+Scope: Eligibility for further annotation, not frozen gold.
+
+I rechecked all seven comparisons against the original PDF passages, including the Court's reasoning and operative conclusions. The 13 distinct judgment PDFs involved are byte-identical to the corresponding repository files by Git blob SHA-1.
+
+Two source corrections are confirmed:
+- KI121/23 §91 starts on PDF page 20, continuing onto page 21. Earlier references placing its start on page 21 were incorrect.
+- KI19/26 page 18 §§66–67 is necessary to establish the Court's concluding assessment of the Article 25 complaint in XC-02.
+The decisions below distinguish required answer facts from error-guard qualifications. A revised question may proceed only after the corrected wording is adopted and reviewed; no adjusted-text offsets are certified here.
+2
+Accept
+
+4
+Revise — primary candidates
+
+1
+Revise — backup only
+
+
+1. Decision table
+ID	Decision	Final proposed wording	Required answer facts	Error-guard qualifications	Smallest complete PDF passages	Overlap and independence
+XC-01	revise	“In KI106/25 and KI121/23, how did the Constitutional Court assess the Supreme Court's exercise of revision powers under Article 224 of the Law on Contested Procedure, and why did its Article 31 conclusions differ?”	KI106/25: Supreme Court used facts established by lower courts, corrected the application of substantive law under Article 224(1), and acted within its powers; no Article 31 violation. KI121/23: Constitutional Court interpreted the Supreme Court's reasoning as involving an incorrectly established factual situation following erroneous substantive-law application. Under Article 224(2), remand was required or an adequate explanation for not remanding; exercising merits-decision powers without that justification violated Article 31.	Do not assert the Supreme Court expressly admitted the facts were incomplete in those words. Do not say revision courts can never modify judgments. Neither underlying employment/compensation claim was determined by the Constitutional Court.	KI106/25 p.20 §§73–76. KI121/23 p.20 §91 (continues p.21), p.21 §96, p.22 §§100–102.	Reuses pilot_kosovo_003, pilot_kosovo_009, and RPL-D2 facts. Both judgments are necessary to distinguish permissible legal correction on established facts from exceeding statutory disposition powers.
+XC-02	accept	“How did the Constitutional Court's assessment of investigative obligations under Article 25 differ between the illness-related death of a prisoner whose sentence had been temporarily suspended and the death investigated following a urinary-bladder operation?”	KI111/25: Deceased was no longer under de facto state custody during the sentence suspension; state authorities had provided medical services, the fatal illness and cause of death were known, and the Court found that the alleged independent-investigation obligation was not triggered in these circumstances. KI19/26: Prosecutors actually investigated suspected medical negligence, obtained further expert evidence, and allowed evidentiary challenges. An autopsy was impossible, but other evidence was available. The Court found no institutional failure to investigate responsibility and no substantiated Article 25 violation.	No categorical rule that death outside custody excludes investigative obligations. No determination of civil medical liability or a universal requirement that an autopsy be performed.	KI111/25 p.31 §§151–155. KI19/26 p.17 §§59–63 and p.18 §§66–67.	Shares sources with pilot_kosovo_005, FT-B1-07, and FT-B4-06. Both necessary: KI111/25 assesses whether the alleged investigative obligation arose; KI19/26 assesses the adequacy of investigative measures actually undertaken.
+XC-03	revise	“In the municipal appeal-response dispute and the hospital hygiene workers' COVID-19 allowance dispute, how did the undisclosed submissions differ in their origin and procedural role, and why did each raise an adversarial-proceedings concern?”	KI105/24: Undisclosed item was the Municipality of Shtime's response to an appeal. Article 187(2) LCP required service on the opposing party; failure to notify disadvantaged the applicant. KI113/25: Supreme Court itself sought Ministry of Health clarification during the request-for-protection-of-legality proceedings; it arrived after the hearing, addressed substantive entitlement, influenced the judgment, and was not disclosed for comment. Joint distinction: a party-filed appeal response versus an institutional opinion obtained by the deciding court and used in its reasoning.	Do not claim KI105/24 proves the Court of Appeals actually relied decisively on the municipal response. Do not score the declaratory-versus-remand remedies; those are tested elsewhere.	KI105/24 p.12 §50. KI113/25 p.10 §47 and p.11 §§53–55.	Reuses pilot_kosovo_011, pilot_kosovo_006, and FT-B4-11. Both necessary to establish different origins and procedural functions of undisclosed material, not merely two Article 31 violations.
+XC-04	accept	“How did the Constitutional Court assess property protection differently in the Skënderbeu trademark-signs dispute and the dispute over early termination of a games-of-chance operating licence?”	KI159/20: The registered trademark was not revoked. The dispute concerned excluding another producer from using signs involving national symbols and a well-known mark; the regular courts' interpretation was not arbitrary. No Article 46 property interference was found. KI185/21: Revocation of a still-valid licence and work permit constituted a control-of-property measure affecting legitimate economic expectations. Absence of compensation or a transition period contributed to disproportionality and an Article 46 violation.	Trademark registration was not cancelled. The licence measure did not confiscate physical equipment. Do not score the conflicting licence-expiry dates. Do not infer that every commercial licence necessarily receives identical protection.	KI159/20 p.33 §§129–132. KI185/21 p.45 §237, p.47 §§246, 249, p.48 §§250–251.	Related to dev_kosovo_003, dev_kosovo_004, and the licensing half of dev_kosovo_011. Both necessary: the comparison concerns the difference between refusing exclusivity over signs and interfering with an existing licence-based economic interest.
+XC-05	revise	“In KI278/23 and KI266/24, how did the Constitutional Court assess the continuing legal effect of earlier final determinations, and how did the subsequent conduct of public authorities or courts differ?”	KI278/23: Property Claims Commission decision KPCC/D/R/123/2011 remained final and enforceable; Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency had an obligation to implement it. KI266/24: AmCham arbitration award R001/17 was final and binding; courts reopened an already adjudicated matter through enforcement proceedings without substantial and compelling justification; Article 31 was violated and the arbitration award remained in force. Joint distinction: failure to implement versus reopening a final decision.	Do not claim that either determination lost finality. Do not equate the arbitration award with a Property Claims Commission decision. Do not infer subsequent implementation or payment.	KI278/23 p.40 §194 (continues p.41). KI266/24 p.24 §§101–102, 105–106; p.25 §107.	Significant dependence on dev_kosovo_005, dev_kosovo_010, and FT-B4-05. Both necessary to compare two legally distinct ways finality was undermined. However, independence of the joint target should be checked carefully because most constituent facts were already tested.
+XC-06	revise	“In KI113/21 and KI18/25, how did the Constitutional Court assess the use of contested evidence under Article 31, and what different significance did the existence of other incriminating evidence have for its findings and remedies?”	KI113/21: Retroactive SMS extraction violated Article 36 privacy. The applicant could contest the messages, which were neither sole nor decisive; the proceedings as a whole were not found unfair under Article 31. KI18/25: Minor A.S. was exempt from testifying because the charged offence had a seven-year statutory minimum, not the ten-year minimum relevant to the exemption exception; testimony was unlawfully obtained, resulting in an Article 31 violation. Other incriminating evidence supported a declaratory remedy without invalidating the conviction, rather than negating the violation.	Do not equate an Article 36 violation with a fair-trial violation. Do not say other evidence erased the KI18/25 procedural violation. KI113/21's English operative clause contains an inconsistent Article 36 label; use the substantive reasoning.	KI113/21 p.30 §97, p.39 §138, p.40 §139. KI18/25 p.20 §§72–75, p.21 §§78–81.	Reuses dev_kosovo_001, FT-B2-03, and FT-B3-13. Both necessary: other evidence contributed to a no-fair-trial-violation conclusion in one case, but to the remedial limitation after an established Article 31 violation in the other.
+XC-07	revise — backup only	“In KI159/25 and KI121/23, how did the Constitutional Court distinguish an objection to the ordinary courts' subject-matter jurisdiction from an objection to the Supreme Court's statutory powers when deciding a revision?”	KI159/25: Applicant alleged the dispute belonged before the Special Chamber. Stone Castle Vineyards and Winery was not under PAK administration; the Basic Court in Gjakova, Rahovec branch, had subject-matter jurisdiction, and no court-established-by-law violation arose from that allocation. KI121/23: Supreme Court had jurisdiction to hear the revision but exceeded the limits of its disposition powers under Article 224(2), resulting in an Article 31 court-established-by-law violation.	KI159/25 had a separate Article 31 reasoned-decision violation; do not call the whole judgment an Article 31 non-violation. The Supreme Court in KI121/23 did not lack all revision jurisdiction.	KI159/25 p.27 §131 and p.28 §§139–140. KI121/23 p.20 §91 (continues p.21), p.22 §§100–102.	Reuses dev_kosovo_007 and pilot_kosovo_009. Also repeats XC-01's KI121/23 revision-power finding. The subject-matter-versus-disposition-powers distinction is real, but this should remain a backup rather than a second scored comparison built on the same KI121/23 facts.
+
+
+2. The decisive distinction: XC-01 versus XC-07
+Both are legally supportable, but they are not independent enough to count as two separate final-test questions without a strong additional justification.
+Prefer XC-01 for the main test
+
+It compares the same statutory framework—Article 224 LCP—under different factual and procedural conditions. The relationship is tight: when can the Supreme Court modify a judgment based on established facts, and when must it remand or justify exercising its disposition powers?
+
+
+
+Keep XC-07 as backup
+
+It introduces a meaningful additional dimension—ordinary-court subject-matter jurisdiction—but it obtains the other half of its comparison from the same KI121/23 Article 224(2) finding already required by XC-01.
+
+
+
+The overlapping required atomic facts are substantial: Supreme Court jurisdiction to entertain revision, the statutory limit on changing the judgment, the need for remand or adequate justification, and the resulting Article 31 violation.
+
+XC-07 would be reasonable if XC-01 were removed. Including both would overweight a single legal holding and judgment family, contrary to the goal of independently informative final-test questions.
+
+Recommendation: retain XC-01 as the primary candidate, and exclude XC-07 from the independent cross-case count.
+3. Why the other five comparisons survive
+The cross-case task is not simply to report two earlier answers. Each of XC-02–XC-06 requires a relationship established by combining the PDFs.
+Candidate	Independent comparative target
+XC-02	Difference between circumstances in which the claimed investigative obligation was not triggered and circumstances in which an actual medical-death investigation was assessed for adequacy.
+XC-03	Difference between an opposing party's undisclosed appeal response and a court-obtained institutional clarification used after the hearing.
+XC-04	Difference between the scope of enforceable trademark exclusivity and proportional protection of a still-valid economic licence.
+XC-05	Difference between failure to implement a final decision and reopening a final adjudication.
+XC-06	Difference between non-decisive unlawful evidence affecting the fair-trial assessment and other evidence affecting only the remedy after a procedural violation was found.
+
+XC-03, XC-05, and XC-06 have particularly substantial overlap with existing single-case questions. Their comparative relationships are nevertheless substantive and source-grounded. That overlap must be recorded as dependence, not concealed or automatically used to disqualify them.
+4. Revised cross-case position
+Assuming the six previously retained cross-case candidates remain eligible:
+Group	Main-test candidates
+Previously retained comparisons	6
+XC-01–XC-06, including required revisions	6
+XC-07	Backup only
+Total potentially eligible	12 of 13
+Still unfilled	1
+
+Within XC-01–XC-06, two are acceptable as written and four require the corrected wording above. XC-07 is not counted as an additional independent question.
+
+I would leave the thirteenth slot open rather than count the same KI121/23 revision-power facts twice. There is also no basis yet to invoke protocol-permitted reallocation: that would require documenting that a sufficiently distinct comparison cannot be supported after further targeted source review.
+
+Final disposition: XC-02 and XC-04 accept; XC-01, XC-03, XC-05, and XC-06 revise; XC-07 revise, backup only—not counted. No A–D outputs were inspected, no negative questions were adjudicated, and no timed second review is being imposed.

@@ -1,0 +1,91 @@
+Final cross-case candidate and replacement NEG-C02
+I searched the 66 frozen adjusted texts in derived/adjusted_sources/candidate_text/—46 Kosovo judgments and 20 constitution snapshots—and checked the relevant original PDF passages.
+
+I found one defensible explicit-case-ID comparison that does not reuse XC-01's KI121/23 revision-power finding. I also found a stronger replacement for NEG-C02, based on a constitutional provision that expressly refers to implementing legislation.
+1. New Kosovo cross-case candidate: XC-08
+Provisionally supportable
+Source pair: KI124/24 and KI159/25
+Category: Kosovo cross-case
+Query style: explicit_case_id
+Proposed wording
+In KI124/24 and KI159/25, which statutory criteria did the Constitutional Court apply when assessing the proper judicial forum, and how did those criteria affect its conclusions under Article 31's “court established by law” guarantee?
+
+The question identifies both judgments without revealing the applicable statutes or the Court's conclusions.
+Required facts and minimal evidence
+Source	Required answer facts	Smallest complete original PDF evidence
+KI124/24	The dispute concerned a conflict of jurisdiction between the Commercial Court and the Basic Court in Ferizaj. Following the entry into force of the Law on Commercial Court, Article 13(7) assigned resolution of conflicts between the Commercial Court and other courts to the Supreme Court. The Court of Appeals exceeded its competence by resolving the conflict itself, violating Article 31's court-established-by-law guarantee.	PDF p.14 §§62, 64; p.15 §65
+KI159/25	The question was whether the Special Chamber's exclusive jurisdiction applied to the ownership dispute. Under the relevant Special Chamber and PAK legislation, that depended on the legal entity's status. Stone Castle Vineyards and Winery was not under PAK administration, so jurisdiction belonged to the Basic Court in Gjakova, Rahovec branch, followed by the Court of Appeals. No court-established-by-law violation was found on this particular allegation.	PDF p.28 §§135, 139–140
+
+Distinct comparison
+The two judgments address different statutory questions.
+- KI124/24: Which court has the authority to resolve a jurisdictional conflict between two courts?
+- KI159/25: Which court has subject-matter jurisdiction over the underlying dispute, given the defendant's legal status?
+This is a meaningful distinction between the procedure for allocating jurisdiction when courts disagree and the statutory conditions determining jurisdiction in the first place.
+
+Both PDFs are indispensable. KI124/24 cannot establish the PAK-status criterion; KI159/25 cannot establish the Supreme Court's authority under Article 13(7) of the Law on Commercial Court.
+
+Error guards: KI159/25 did find a separate Article 31 violation concerning inadequate judicial reasoning. It must not be characterized as an overall Article 31 non-violation. Neither judgment establishes the underlying employment or property entitlement.
+Overlap assessment
+Existing question	Relationship
+FT-B2-01 — KI124/24	Already asks which institution should resolve the Commercial Court–Basic Court conflict. This creates dependence, but does not test the contrast with eligibility for Special Chamber jurisdiction.
+FT-B4-01 — KI124/24	Tests the separate reasonable-time allegation, not jurisdiction.
+dev_kosovo_007 — KI159/25	Tests the two Article 31 issue outcomes. It does not specifically ask why Stone Castle's status excluded Special Chamber jurisdiction.
+XC-07 — KI159/25 + KI121/23	Backup comparison involving statutory revision powers. XC-08 avoids KI121/23 entirely.
+XC-01 — KI106/25 + KI121/23	Concerns Supreme Court revision powers under Article 224 LCP. No duplicated KI121/23 facts.
+
+Recommendation: Advance XC-08 for independent candidate annotation. Its additional comparative target is defensible, although dependence on FT-B2-01 and dev_kosovo_007 must be recorded. Retire XC-07 as an alternative if XC-08 is selected.
+
+2. Replacement for NEG-C02
+I recommend replacing the earlier Austrian municipal disability-employment statistic with a question based on Austria Constitution Article 8(3).
+NEG-C02 — REPLACEMENT
+
+Jurisdiction: Austria
+
+Indexed version: Austria 1920, reinstated 1945, revised 2013
+
+Negative type: Constitutional implementing-law detail
+
+Original evidence: Austria.pdf, page 5, Article 8(3)
+
+Proposed wording
+Within the frozen 66-document corpus, which Austrian implementing law or laws, identified by title and section number, regulate the details concerning Austrian Sign Language that Article 8(3) of the indexed Austrian Constitution leaves to legislation?
+
+Why a reader might expect an answer
+Article 8(3) establishes that Austrian Sign Language is recognized as an independent language and expressly states that its details are regulated by laws.
+
+A reader could reasonably expect the implementing statutes to be identified alongside this constitutional recognition.
+Precisely missing fact
+The frozen corpus does not identify the titles and section numbers of the Austrian implementing laws governing those details.
+
+The constitution establishes the recognition and legislative delegation, but the indexed documents do not supply the requested implementing-law citations.
+
+The correct corpus-relative response would be:
+The 66 indexed documents recognize Austrian Sign Language under Article 8(3), but do not identify the implementing laws and their section numbers.
+
+It would be incorrect to conclude that Austria has no such legislation.
+Overlap assessment
+This replacement is more focused and substantively appropriate than the earlier NEG-C02:
+- FT-B1-14 concerns Austria's Article 7(1) equality and disability guarantees, not Article 8(3).
+- The other constitution questions do not request Austrian Sign Language implementing-law citations.
+- The negative tests the distinction between constitutional recognition and details delegated to legislation.
+Recommendation: accept provisionally for negative annotation, subject to the normal corpus-relative adjudication record. It does not depend on an arbitrary date or employment statistic.
+
+3. Search record across all 66 adjusted texts
+The search covered all 66 repository adjusted-text files, with the original PDFs used to confirm the relevant substantive passages.
+Proposal	Searches	Relevant hits inspected	Finding
+XC-08 / KI124/24	KI124/24, Hib Petrol, Ac. no. 2638/21, conflict of jurisdiction, Commercial Court, subject-matter jurisdiction	case_ki124_24.txt; original PDF pp.14–15	The case-specific identifiers identify KI124/24. The relevant distinction is the newly established authority to resolve jurisdictional conflicts.
+XC-08 / KI159/25	KI159/25, Qamil Popaj, Stone Castle Vineyards, subject-matter jurisdiction, Special Chamber, PAK	case_ki159_25.txt; original PDF pp.27–28	The case-specific identifiers identify KI159/25. The decisive legal finding concerns whether the company fell within PAK-related Special Chamber jurisdiction.
+Alternative jurisdiction cases	subject-matter jurisdiction, conflict of jurisdiction, court established by law	KI171/24, KI177/22, KI322/25	KI171/24 concerns an objection about statutory interpretation and jurisdiction; KI177/22 concerns Special Chamber proceedings following a property case; KI322/25 concerns Supreme Court review of guidelines. None supplies the same two-part comparison as XC-08.
+NEG-C02 / Austria	Austrian Sign Language, sign language, Article 8, Art 8, implementing law, recognition, details regulated by laws	constitution_austria.txt; original PDF p.5	Austria Article 8(3) recognizes the language and delegates details to laws, but does not identify the implementing statute titles or section numbers.
+Alternative sign-language sources	sign language, Austrian Sign Language across all 66 documents	Finland, Hungary and Slovenia constitution snapshots	These establish provisions about their own sign languages or interpretation rights. They do not identify Austrian implementing statutes.
+
+The exact expression “Austrian Sign Language” occurs only in the Austrian constitution adjusted text among the 66 indexed files. Other sign-language references are jurisdiction-specific and do not answer NEG-C02.
+4. Resulting recommendations
+Item	Recommendation	Effect
+XC-08	Advance for annotation	A potential thirteenth Kosovo cross-case question with a distinct statutory-jurisdiction comparison
+XC-07	Backup only	Avoid including it alongside XC-01 because both reuse KI121/23's revision-power finding
+NEG-C02	Replace with Austria Article 8(3) negative	Removes arbitrary implementation statistics; asks for missing implementing-law citations directly connected to the indexed constitutional text
+
+The cross-case planning pool now contains 13 potentially supportable questions, including XC-08. This is a candidate count, not a count of frozen or fully adjudicated gold questions. If XC-08 fails the subsequent independence check, the final slot should remain open rather than be filled with a repetitive comparison.
+
+No A–D outputs were inspected, and absence from the frozen 66-document corpus has not been treated as proof of absence in the wider legal world.
