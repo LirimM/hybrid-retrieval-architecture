@@ -10,7 +10,8 @@
     "negative_audit.txt": "2838ee59c853b34e0f6e7c19d5532c4942f817ecda1ca0761d6eb07ff8a1798e",
     "query_style_and_replacement_audit.txt": "d1f2f312abea63252ee10c1b82aea0761f0ca080939bdd71e02d66e6e94999bf",
     "reconciled_final_test_decision_sheet.csv": "2ed0e0d2f9f808858430fa8608193bda511cb5ba42b1070874e2d248aec8a51b",
-    "reconciled_gap_replacement_proposals.csv": "06e14b2bd6177beec3d286543ba8b59d8d8966695f916b1f9d67a3ccbf4e730e"
+    "reconciled_gap_replacement_proposals.csv": "06e14b2bd6177beec3d286543ba8b59d8d8966695f916b1f9d67a3ccbf4e730e",
+    "targeted_candidate_review.txt": "3806fe3cea66da8f32e2baf0869302fe565dd22d5f61ca2e1874ce3a289dfa16"
   },
   "counts": {
     "Constitution answerable": 12,
@@ -1117,8 +1118,8 @@
         "terms": "Italy, Article 24, indigent, legal action, legal aid, annual income, income ceiling, eligibility threshold, 2023",
         "hits_inspected": "Italy Article 24: contains the guarantee of appropriate assistance but no numerical income test. Other constitution texts' financial provisions do not supply Italy's implementing civil legal-aid threshold."
       },
-      "source_review_status": "retain_for_author_review",
-      "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md",
+      "source_review_status": "provisional_accept",
+      "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "constitution_italy",
@@ -1826,12 +1827,12 @@
       "question": "In the former tobacco-enterprise employee's salary-compensation case decided by the Special Chamber Appellate Panel in August 2022, what reconsideration did the Constitutional Court require of the Panel, and which substantive issues remained open?",
       "answerable": true,
       "primary_family": "KI190-22",
-      "required_facts": "SCSC Appellate Panel was to reconsider May 2003–August 2004 salary-compensation arguments and take into account the relevant harmonization mechanism or its result; substantive entitlement not predetermined.",
-      "error_guards": "No wage amount awarded; no command to adopt a particular harmonized interpretation.",
+      "required_facts": "The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result. The Constitutional Court did not predetermine the substantive entitlement or legal position.",
+      "error_guards": "Do not score the precise wage-period dates: KI190/22's factual history and §97 give inconsistent descriptions. Do not assert that wages were awarded or a particular Article 608 interpretation was mandated.",
       "minimal_pdf_passages": "KI190-22.pdf p.24 §§96–97",
       "dependence": "B3-01 tests the different primary fact: past jurisprudential divergence and unused Joint Panel mechanism; same family.",
       "source_review_status": "provisional_accept",
-      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt",
+      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki190_22",
@@ -2564,8 +2565,8 @@
       "error_guards": "An actual internal registration error is not definitively established; underlying claims remain undecided.",
       "minimal_pdf_passages": "KI121-24.pdf p.12 §61, p.13 §§64–65; KI272-23.pdf p.8 §§37–38, p.9 §41",
       "dependence": "Genuine two-source time-limit-mechanism comparison; dependent on B2-02 and B1-11, NOT automatic rejection.",
-      "source_review_status": "revise_proposed",
-      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt",
+      "source_review_status": "provisional_accept",
+      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki121_24",
@@ -2633,7 +2634,7 @@
       "track": "Kosovo answerable",
       "category": "cross-case",
       "query_style": "fact_described",
-      "question": "How did the Constitutional Court treat contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving a minor's testimony, and what role did other incriminating evidence play in each case's finding and remedy?",
+      "question": "How did the Constitutional Court assess contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving testimony from a minor, and how did other incriminating evidence affect the fair-trial assessment or relief in each?",
       "answerable": true,
       "primary_family": "KI113-21|KI18-25",
       "required_facts": "KI113/21: Retroactive SMS extraction violated Article 36 privacy. The applicant could contest the messages, which were neither sole nor decisive; the proceedings as a whole were not found unfair under Article 31. KI18/25: Minor A.S. was exempt from testifying because the charged offence had a seven-year statutory minimum, not the ten-year minimum relevant to the exemption exception; testimony was unlawfully obtained, resulting in an Article 31 violation. Other incriminating evidence supported a declaratory remedy without invalidating the conviction, rather than negating the violation.",
@@ -2641,7 +2642,7 @@
       "minimal_pdf_passages": "KI113/21 p.30 §97, p.39 §138, p.40 §139. KI18/25 p.20 §§72–75, p.21 §§78–81.",
       "dependence": "Reuses dev_kosovo_001, FT-B2-03, and FT-B3-13. Both necessary: other evidence contributed to a no-fair-trial-violation conclusion in one case, but to the remedial limitation after an established Article 31 violation in the other.",
       "source_review_status": "revise_proposed",
-      "review_origin": "cross_case_adjudication.txt; fact-described wording normalized locally to preserve the predeclared style stratum",
+      "review_origin": "cross_case_adjudication.txt; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki113_21",
@@ -2724,7 +2725,7 @@
       "minimal_pdf_passages": "KI64-23.pdf p.22 operative III; KI04-24.pdf p.36 operative IV",
       "dependence": "Cross-case KI64/23|KI04/24 retained INSTEAD of rejected B3-03; KI64/23 reused in B1-08 and B2-11 for other facts.",
       "source_review_status": "provisional_accept",
-      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt",
+      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki64_23",
@@ -2778,7 +2779,7 @@
       "track": "Kosovo answerable",
       "category": "cross-case",
       "query_style": "explicit_case_id",
-      "question": "In KI124/24 and KI159/25, how did the applicable jurisdictional statutes affect the Constitutional Court's separate court-established-by-law assessments?",
+      "question": "In KI124/24 and KI159/25, how did the jurisdictional questions before the Constitutional Court differ, and how did the applicable statutory criteria affect each court-established-by-law assessment?",
       "answerable": true,
       "primary_family": "KI124-24|KI159-25",
       "required_facts": "KI124/24: Article 13(7) of the Law on Commercial Court gave the Supreme Court authority to resolve the inter-court conflict; the Court of Appeals resolved it itself, violating Article 31's court-established-by-law principle. KI159/25: Stone Castle was not under PAK administration, so Special Chamber jurisdiction did not apply; the Basic Court in Gjakova, Rahovec branch, then the Court of Appeals had jurisdiction; no court-established-by-law violation on that allegation.",
@@ -2786,7 +2787,7 @@
       "minimal_pdf_passages": "KI124-24.pdf pp.14–15 §§62–65; KI159-25.pdf p.28 §§135–140",
       "dependence": "FT-B2-01 reuses KI124/24's Supreme Court conflict-resolution fact; dev_kosovo_007 tests KI159/25 outcomes. Include in family/dependence sensitivity analysis.",
       "source_review_status": "source_supported_pending_author",
-      "review_origin": "final_slots_proposal.txt; final_slot_candidate_reanalysis_2026-10-31.md",
+      "review_origin": "final_slots_proposal.txt; final_slot_candidate_reanalysis_2026-10-31.md; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki124_24",
@@ -2899,8 +2900,8 @@
       "error_guards": "Article 29(5) is constitutional, not statutory. Do not assert an awarded amount, payment, or entitlement for a different detention period.",
       "minimal_pdf_passages": "KI129-22.pdf p.24 §§116–118",
       "dependence": "Competence language overlaps B2-11 KI64/23; detention period and Article 29(5) route must distinguish.",
-      "source_review_status": "revise_proposed",
-      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt",
+      "source_review_status": "provisional_accept",
+      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki129_22",
@@ -3331,8 +3332,8 @@
         "terms": "Netherlands, Article 121, pronounced in public, criminal trial, deadline, days, time limit, 2008",
         "hits_inspected": "Netherlands Article 121: publicity and reason-giving requirements, no number of days. Other indexed constitutions also contain an Article 121, but those numbering coincidences do not establish Dutch procedural law."
       },
-      "source_review_status": "retain_for_author_review",
-      "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md",
+      "source_review_status": "provisional_accept",
+      "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "constitution_netherlands",
@@ -3743,8 +3744,8 @@
       "error_guards": "Neither adjudicates merits of employment claims; KI145/18 requirement not asserted as the source of the internal Joint Panel mechanism.",
       "minimal_pdf_passages": "KI49-20.pdf p.18 §§79–82; KI18-24.pdf p.14 §§64–67",
       "dependence": "True institutional obligation comparison, dependent B1-06 and B3-01 (KI190/22 related SCSC mechanism).",
-      "source_review_status": "revise_proposed",
-      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt",
+      "source_review_status": "provisional_accept",
+      "review_origin": "reconciled_final_test_decision_sheet.csv; article29_and_cross_case_proposals.txt; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "case_ki49_20",
@@ -4462,8 +4463,8 @@
         "terms": "Poland, Article 45(2), private life, public hearing, exclusion, closed proceedings, statistics, 2009",
         "hits_inspected": "Poland Article 45(2): lists permissible grounds for publicity exceptions but no frequency data. Mentions of Polish proceedings in Kosovo judgments are not nationwide 2009 closure statistics."
       },
-      "source_review_status": "retain_for_author_review",
-      "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md",
+      "source_review_status": "provisional_accept",
+      "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md; targeted_candidate_review.txt",
       "documents": [
         {
           "id": "constitution_poland",
@@ -4489,5 +4490,5 @@
       ]
     }
   ],
-  "candidate_register_sha256": "ff193adb61c9e3ee0467d2c2ba51d2cbff99f293e6aecae8e279e12daa9c1526"
+  "candidate_register_sha256": "08a5a907e8530aface604cc8bd3ba15264f41d1e1b112815e0bf1956e47a16f1"
 }

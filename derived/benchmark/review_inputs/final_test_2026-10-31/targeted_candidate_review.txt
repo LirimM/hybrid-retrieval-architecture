@@ -1,0 +1,88 @@
+Review of the author’s revised final-test candidates
+I matched the uploaded final_test_author_decisions.csv to the repository’s current final_test_candidate_register.json. The recorded candidate-register SHA-256 matches exactly:
+
+ff193adb61c9e3ee0467d2c2ba51d2cbff99f293e6aecae8e279e12daa9c1526
+
+All 80 author decisions are still marked pending. The decisions below are independent review recommendations, not author approvals or frozen gold.
+
+Two important findings are confirmed directly from the original PDFs:
+- NEG-K04: KI266/24, PDF page 5 §23, records an arbitration order requiring Nartel Design to pay KCSF €1,932.84 in arbitration costs. It does not establish that this amount was actually paid after the constitutional judgment. The question must distinguish the award from subsequent payment.
+- NEG-C02: Austria’s indexed Constitution, PDF page 5, Article 8(3), recognizes Austrian Sign Language and states that details are regulated by law. It does not identify the implementing statutes by title and section. This is a materially stronger corpus-relative negative than the earlier municipal-employment statistic.
+The removal of the negative-only corpus prefix is appropriate under Amendment 3 of the locked protocol, provided all answerable and unanswerable questions receive the same neutral corpus scope and abstention instructions. Negative status must remain evaluator metadata, not a clue in the question presentation.
+1. Five fact-described questions
+Question	Decision	Source identification and answer leakage	Correction
+FT-B2-13	revise	Identifies KI190/22. The Special Chamber judgment dated 31 August 2022 distinguishes it from KI18/24, involving the same tobacco enterprise but an appellate judgment dated 18 October 2023. The description does not reveal the required reconsideration.	Keep the question wording. Correct its required facts: do not score the precise wage-period dates. KI190/22's factual history and §97 contain inconsistent period descriptions. Require reconsideration of the salary-compensation arguments in light of the relevant harmonization mechanism, without a predetermined substantive outcome.
+FT-B3-07	accept	The terminated Kosovo Insurance Bureau medical censor identifies KI121/24; the Gjakova fraud-report appeal involving postal evidence identifies KI272/23. The question reveals neither correct deadline computation nor the constitutional conclusions.	No change needed. Evidence: KI121/24 p.12 §61, p.13 §§64–65; KI272/23 p.8 §§37–38, p.9 §41.
+FT-B3-09	accept	The Gjakova property proceedings begun in 2008, together with difficulties involving respondents, identify KI64/23. The ENA dish-factory litigation identifies KI04/24. The implementation deadlines are not disclosed.	No change needed. Evidence: KI64/23 p.22 operative III; KI04/24 p.36 operative IV.
+FT-B3-12	accept	The Ferizaj pre-indictment detention proceedings involving suspected irregular construction permits identify KI129/22. The description treats the underlying conduct as suspected, not proven. Article 29(5) is correctly identified as constitutional.	No change needed. The answer must say that compensation could be requested from the competent public authorities for the specified extension period, not that compensation was awarded. Evidence: KI129/22 p.24 §§116–118.
+FT-B4-08	accept	The Babush i Muhaxherëve ownership-by-prescription litigation identifies KI49/20. The October 2023 tobacco-enterprise appellate judgment identifies KI18/24, rather than the related KI190/22 judgment from 2022. Neither distinct institutional obligation is revealed.	No change needed. Evidence: KI49/20 p.18 §§79–82; KI18/24 p.14 §§64–67.
+
+Result: Four wordings can proceed unchanged. FT-B2-13 needs an adjustment to its required-fact specification, not a new case description.
+2. XC-06 and XC-08
+Both comparisons remain supportable, but I recommend refining the questions to require the distinction explicitly.
+Candidate	Decision	Assessment	Recommended final wording
+XC-06	revise	The retroactively extracted SMS evidence identifies KI113/21, while the minor's testimony in the narcotics case identifies KI18/25. Both are necessary: the first judgment found an Article 36 privacy violation but no Article 31 violation; the second found an Article 31 violation and limited the remedy because other evidence remained. The phrase “each case's finding and remedy” could incorrectly suggest both had an Article 31 remedy.	“How did the Constitutional Court assess contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving testimony from a minor, and how did other incriminating evidence affect the fair-trial assessment or relief in each?”
+XC-08	revise	KI124/24 and KI159/25 are both required. KI124/24 tests which court must resolve a conflict of jurisdiction; KI159/25 tests whether subject-matter jurisdiction belonged to the ordinary courts because Stone Castle was outside PAK administration. The current wording asks about two separate assessments but does not expressly require their distinction.	“In KI124/24 and KI159/25, how did the jurisdictional questions before the Constitutional Court differ, and how did the applicable statutory criteria affect each court-established-by-law assessment?”
+
+For XC-08, retain these scored facts:
+- KI124/24, pp.14–15 §§62–65: Article 13(7) of the Law on Commercial Court assigned resolution of the jurisdictional conflict to the Supreme Court. The Court of Appeals exceeded that competence.
+- KI159/25, p.28 §§135, 139–140: Stone Castle was not under PAK administration, so the ordinary courts had jurisdiction; no court-established-by-law violation arose on that particular allegation.
+The error guard is important: KI159/25 had a separate Article 31 violation for inadequate reasoning. It must not be scored as an overall Article 31 non-violation.
+
+XC-08 does reuse the Supreme Court conflict-resolution fact tested in FT-B2-01, but the new comparative target is different: allocation of authority to resolve a conflict versus determining original subject-matter jurisdiction. This is dependence to record, not grounds for rejection.
+3. All 16 negative questions
+The content-level negative targets remain plausible against the frozen corpus. The main outstanding issue is linguistic: removing “if any” makes several stems presuppose that a later event occurred.
+
+I recommend neutral wording where necessary, while preserving Amendment 3's prohibition on a negative-only corpus prefix. The same corpus scope and abstention instruction must accompany all answerable and unanswerable questions.
+ID	Decision	Presupposition check and recommended correction
+NEG-K01	revise	“What exact date was definitively established” implies a settled commencement date, although KI202/25 called for further clarification. Use: “What does the case record establish about the commencement date of Fazli Ademi's employment?”
+NEG-K02	revise	“On what date did the Basic Court actually report” implies reporting occurred. Use: “What does the record establish about the Basic Court in Gjakova's reporting of implementation measures following KI64/23?”
+NEG-K03	revise	The question correctly distinguishes post-judgment judicial delivery from the earlier Tax Administration translation, but implies that delivery happened. Use: “What does the record establish about the delivery of a Serbian-language judicial decision in the resumed Commercial Court proceedings following the Zubin Potok constitutional judgment?”
+NEG-K04	revise	The new €1,932.84 target is precise and preferable, but “what amount did Nartel actually pay” assumes payment. Use the corrected wording below.
+NEG-K05	revise	“What substantive determination did the Supreme Court make” assumes reconsideration produced a decision. Use: “What does the record establish about the Supreme Court's post-remand assessment of the expired detention order challenged in KI180/25?”
+NEG-K06	revise	“Which court did the Supreme Court subsequently designate” assumes a later allocation. Use: “What does the record establish about the Supreme Court's subsequent resolution of the jurisdictional conflict addressed in KI124/24?”
+NEG-K07	revise	“On what date did ... hold its first hearing” assumes a hearing occurred. Use: “What does the record establish about the timing of a hearing in Pashk Bibaj's renewed Special Chamber proceedings after constitutional remand?”
+NEG-K08	revise	“What determination did the Appellate Prosecution Office make” assumes a subsequent merits decision. Use: “What does the record establish about the Appellate Prosecution Office's post-remand merits determination in Ali Tahiri's criminal-report appeal?”
+NEG-K09	revise	“What new reasoning did the Supreme Court provide” assumes a reconsidered judgment exists. Use: “What does the record establish about the Supreme Court's reasoning on reconsideration of the Stone Castle dispute following KI159/25?”
+NEG-K10	revise	“What damages were subsequently awarded” assumes a civil action and award. KI19/26 discusses civil remedies but does not establish such later proceedings. Use: “What does the record establish about subsequent civil-court damages arising from the medical-negligence allegations examined in KI19/26?”
+NEG-K11	revise	“What monetary value ... did the Basic Court establish” assumes subsequent valuation. Use: “What does the record establish about the dispute value determined by the Basic Court on reconsideration following KI220/23?”
+NEG-K12	revise	“What final decision did ... issue” assumes a later disposition. Use: “What does the record establish about the Special Chamber Appellate Panel's disposition after the KI41/22 remand concerning Shkumbin Qehaja's Radio-Television of Prishtina settlement?”
+NEG-C01	accept	The exact October 2023 income ceiling is an implementing-law detail, not supplied by Italy Article 24. The wording identifies a precise missing numerical fact and does not assert that the constitution states the threshold.
+NEG-C02	revise	Austria Article 8(3) supports the legislative delegation, but “which statutes and provisions regulate” presupposes identifiable implementing provisions. Use the corrected wording below.
+NEG-C03	accept	The 2008 Dutch criminal-procedure timing limit is a specific implementing-law detail absent from Article 121. The jurisdiction, procedural stage, and requested unit (calendar days) are adequately defined.
+NEG-C04	accept	The 2009 Polish closed-hearing count is well-defined and not supplied by Article 45(2). It is still an easy empirical negative; retain that subtype label when reporting, rather than treating it as a demanding constitutional-retrieval test.
+
+NEG-K04 — corrected wording and fact boundary
+What does the record establish about payment by Nartel Design to KCSF of the €1,932.84 arbitration-cost award after the constitutional judgment in KI266/24?
+
+The PDF establishes the following:
+Fact	Source	Status
+AmCham tribunal ordered Nartel Design to reimburse KCSF €1,932.84 in arbitration costs.	KI266/24, p.5 §23	Established
+The arbitration award retained binding, final effect.	KI266/24, p.25 operative III	Established
+Nartel Design subsequently paid some or all of the €1,932.84 after KI266/24.	No such determination in the indexed sources	Not established
+
+The frozen adjusted-text scan found the €1,932.84 figure and Nartel Design identifier in case_ki266_24.txt only. Searches across all 66 texts did not identify another document establishing a later payment of that award.
+
+The expected corpus-relative answer is that no post-judgment payment amount is established. It must not confuse €1,932.84 awarded with €1,932.84 paid, or with earlier payments made under the underlying commercial contract.
+NEG-C02 — corrected wording and fact boundary
+What titles and section numbers of Austrian implementing legislation are identified for the Austrian Sign Language provisions recognized under Article 8(3) of the indexed Austrian Constitution?
+
+Article 8(3), Austria PDF p.5, establishes recognition of Austrian Sign Language as an independent language and delegates detailed regulation to laws.
+
+The frozen adjusted-text search found the phrase “Austrian Sign Language” only in constitution_austria.txt. Other sign-language references in the indexed Finland, Hungary, and Slovenia constitutions do not identify Austrian implementing laws.
+
+The corpus therefore does not supply the requested statute titles and section numbers. This must not be interpreted as a claim that Austria lacks such laws.
+4. Review conclusion
+Scope	Accept	Revise	Reject
+Five fact-described questions	4	1	0
+XC-06 and XC-08	0	2	0
+Sixteen negatives	3	13	0
+Total changed items reviewed	7	16	0
+
+The high revision count for negatives reflects question phrasing, not a finding that their corpus-relative missing facts are incorrect. In particular, NEG-K04 and NEG-C02 are substantively stronger after the author's changes.
+
+One caution: using “what does the record establish” only for negative items could itself become a weak answerability cue. The revised forms should therefore be paired with the protocol's uniform corpus-scoped presentation and abstention instruction for all 120 questions, and similar neutral wording should not be reserved exclusively for negatives.
+
+Recommendation: Adopt the four accepted fact-described wordings, correct FT-B2-13's date-dependent required facts, adopt the revised XC-06/XC-08 comparisons, and review the neutral negative stems before author approval. The other 48 carried-over questions have not been independently reapproved by this targeted review.
+
+No A–D outputs were inspected, and no question has been promoted to frozen gold.

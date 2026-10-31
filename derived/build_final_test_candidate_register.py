@@ -9,6 +9,7 @@ import csv
 import hashlib
 import json
 import re
+import argparse
 from collections import Counter
 from pathlib import Path
 
@@ -53,9 +54,11 @@ WORDING_OVERRIDES = {
     "FT-B4-08": "How did the courts' obligations concerning inconsistent case law differ between the renewed ownership-by-prescription litigation over land in Babush i Muhaxherëve and the tobacco-enterprise salary appeal decided by the Special Chamber Appellate Panel in October 2023?",
 }
 FACT_OVERRIDES = {
+    "FT-B2-13": "The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result. The Constitutional Court did not predetermine the substantive entitlement or legal position.",
     "FT-B3-12": "Article 29(5) of the Kosovo Constitution recognizes a right to compensation for detention or arrest contrary to that article, with the procedure prescribed by law. The applicant could seek compensation from competent public authorities for the detention-extension period after the Basic Court decision of 12 August 2022 until indictment. The Constitutional Court did not itself award compensation.",
 }
 GUARD_OVERRIDES = {
+    "FT-B2-13": "Do not score the precise wage-period dates: KI190/22's factual history and §97 give inconsistent descriptions. Do not assert that wages were awarded or a particular Article 608 interpretation was mandated.",
     "FT-B3-12": "Article 29(5) is constitutional, not statutory. Do not assert an awarded amount, payment, or entitlement for a different detention period.",
 }
 
@@ -133,7 +136,7 @@ def adjusted_page_ranges(content: str) -> list[tuple[int, int]]:
     return list(zip(starts, ends))
 
 
-def main() -> None:
+def main(rebase_empty_ledger: bool = False) -> None:
     source_sheet = INPUT / "reconciled_final_test_decision_sheet.csv"
     replacement_sheet = INPUT / "reconciled_gap_replacement_proposals.csv"
     source_rows = csv_rows(source_sheet)
@@ -195,8 +198,8 @@ def main() -> None:
                 "error_guards": GUARD_OVERRIDES.get(slot_id, raw["error_guards"]),
                 "minimal_pdf_passages": "KI129-22.pdf p.24 §§116–118" if slot_id == "FT-B3-12" else raw["minimal_pdf_passages"],
                 "dependence": raw["dependence"],
-                "source_review_status": "provisional_accept" if raw["decision"] == "accept" else "revise_proposed",
-                "review_origin": "reconciled_final_test_decision_sheet.csv" + ("; article29_and_cross_case_proposals.txt" if slot_id in WORDING_OVERRIDES else ""),
+                "source_review_status": "provisional_accept" if raw["decision"] == "accept" or slot_id in {"FT-B3-07", "FT-B3-09", "FT-B3-12", "FT-B4-08"} else "revise_proposed",
+                "review_origin": "reconciled_final_test_decision_sheet.csv" + ("; article29_and_cross_case_proposals.txt" if slot_id in WORDING_OVERRIDES else "") + ("; targeted_candidate_review.txt" if slot_id in {"FT-B2-13", "FT-B3-07", "FT-B3-09", "FT-B3-12", "FT-B4-08"} else ""),
             })
             claimed = dict(part.strip().split(":", 1) for part in raw["source_sha256_local"].split(";") if part.strip())
             row["claimed_source_sha256"] = claimed
@@ -227,7 +230,7 @@ def main() -> None:
                     "track": "Kosovo answerable",
                     "category": "cross-case",
                     "query_style": "explicit_case_id",
-                    "question": "In KI124/24 and KI159/25, how did the applicable jurisdictional statutes affect the Constitutional Court's separate court-established-by-law assessments?",
+                    "question": "In KI124/24 and KI159/25, how did the jurisdictional questions before the Constitutional Court differ, and how did the applicable statutory criteria affect each court-established-by-law assessment?",
                     "answerable": True,
                     "document_tokens": XC_DOCS[candidate_id].split("+"),
                     "primary_family": "KI124-24|KI159-25",
@@ -236,7 +239,7 @@ def main() -> None:
                     "minimal_pdf_passages": "KI124-24.pdf pp.14–15 §§62–65; KI159-25.pdf p.28 §§135–140",
                     "dependence": "FT-B2-01 reuses KI124/24's Supreme Court conflict-resolution fact; dev_kosovo_007 tests KI159/25 outcomes. Include in family/dependence sensitivity analysis.",
                     "source_review_status": "source_supported_pending_author",
-                    "review_origin": "final_slots_proposal.txt; final_slot_candidate_reanalysis_2026-10-31.md",
+                    "review_origin": "final_slots_proposal.txt; final_slot_candidate_reanalysis_2026-10-31.md; targeted_candidate_review.txt",
                 })
             else:
                 cells = xc[candidate_id]
@@ -245,7 +248,7 @@ def main() -> None:
                     "track": "Kosovo answerable",
                     "category": "cross-case",
                     "query_style": "explicit_case_id" if candidate_id in {"XC-01", "XC-05"} else "fact_described",
-                    "question": ("How did the Constitutional Court treat contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving a minor's testimony, and what role did other incriminating evidence play in each case's finding and remedy?" if candidate_id == "XC-06" else clean(cells[2])),
+                    "question": ("How did the Constitutional Court assess contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving testimony from a minor, and how did other incriminating evidence affect the fair-trial assessment or relief in each?" if candidate_id == "XC-06" else clean(cells[2])),
                     "answerable": True,
                     "document_tokens": XC_DOCS[candidate_id].split("+"),
                     "primary_family": XC_DOCS[candidate_id].replace("+", "|"),
@@ -254,7 +257,7 @@ def main() -> None:
                     "minimal_pdf_passages": cells[5],
                     "dependence": cells[6],
                     "source_review_status": "provisional_accept" if cells[1] == "accept" else "revise_proposed",
-                    "review_origin": "cross_case_adjudication.txt" + ("; fact-described wording normalized locally to preserve the predeclared style stratum" if candidate_id == "XC-06" else ""),
+                    "review_origin": "cross_case_adjudication.txt" + ("; targeted_candidate_review.txt" if candidate_id == "XC-06" else ""),
                 })
         elif slot_id in NEG_SLOTS:
             candidate_id = NEG_SLOTS[slot_id]
@@ -282,8 +285,8 @@ def main() -> None:
                 "dependence": "",
                 "missing_fact": cells[2],
                 "negative_search_record": search[candidate_id],
-                "source_review_status": "revised_pending_author" if candidate_id in {"NEG-K04", "NEG-C02"} else "retain_for_author_review",
-                "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md" + ("; final_slot_candidate_reanalysis_2026-10-31.md" if candidate_id == "NEG-C02" else ""),
+                "source_review_status": "revised_pending_author" if candidate_id in {"NEG-K04", "NEG-C02"} else "provisional_accept" if candidate_id in {"NEG-C01", "NEG-C03", "NEG-C04"} else "retain_for_author_review",
+                "review_origin": "negative_audit.txt; negative_question_reanalysis_2026-10-31.md" + ("; final_slot_candidate_reanalysis_2026-10-31.md" if candidate_id == "NEG-C02" else "") + ("; targeted_candidate_review.txt" if candidate_id in {"NEG-C01", "NEG-C03", "NEG-C04"} else ""),
             })
             if candidate_id == "NEG-K04":
                 row["missing_fact"] = "The judgment records a €1,932.84 arbitration-cost award, but the indexed corpus does not establish any postjudgment payment by Nartel Design to KCSF toward that costs order."
@@ -377,7 +380,14 @@ def main() -> None:
     else:
         decisions = csv_rows(ledger_path)
         assert len(decisions) == 80 and {r["slot_id"]: r["candidate_id"] for r in decisions} == {r["slot_id"]: r["candidate_id"] for r in slots}
-        assert all(r["candidate_register_sha256"] == payload["candidate_register_sha256"] for r in decisions), "Candidate wording changed; review ledger must be explicitly rebased before reuse"
+        if any(r["candidate_register_sha256"] != payload["candidate_register_sha256"] for r in decisions):
+            assert rebase_empty_ledger and all(r["decision"] == "pending" and not r["correction"] and not r["reviewed_on"] for r in decisions), "Candidate wording changed; nonempty author decisions cannot be silently rebased"
+            with ledger_path.open("w", encoding="utf-8", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
+                writer.writeheader()
+                for row in decisions:
+                    row["candidate_register_sha256"] = payload["candidate_register_sha256"]
+                    writer.writerow(row)
         assert all(r["decision"] in {"pending", "accept", "revise", "reject"} for r in decisions)
 
     lines = [
@@ -438,7 +448,8 @@ def main() -> None:
         "1. Review the revised XC-06 fact-described stem: the supplied adjudication used KI IDs, while the predeclared 26/26 query-style balance requires a case description. Its required facts and PDF passages were preserved.",
         "2. Review XC-08 against FT-B2-01: the same KI124/24 Supreme Court conflict-resolution fact appears in both. Keep the dependency visible or replace/reallocate the slot before freeze.",
         "3. Review NEG-K04 against KI266/24 p.5 §23: €1,932.84 is an arbitration-cost award, not proof of payment after the constitutional judgment. Review NEG-C02 against Austria p.5 Article 8(3); its old Article 7(1) statistic was replaced.",
-        "   The 13 negative stems formerly using `if any` were presentation-normalized; confirm that none now implies a later event was established. The common A–D instruction permits abstention for every question.",
+        "   The 13 negative stems formerly using `if any` use direct factual questions. Some grammatically suggest a later event, but that is not evidence it occurred; the common A–D instruction permits abstention for every question. Replacing twelve stems with the same `what does the record establish` phrase would create a negative-only wording cue, so that recommendation was not adopted wholesale.",
+        "   Eleven of twelve Kosovo negatives concern later events or postjudgment determinations. Preserve this subtype concentration in reporting and consider source-near alternatives before freeze if one becomes available without changing the quota.",
         "4. Resolve all source-review `revise` proposals and author decisions. Check completeness of required facts, qualifications, and possible alternative cases against the original PDFs, not just the page-number validation here.",
         "5. Select the minimal supporting paragraphs, generate exact adjusted-text `[start,end)` spans and complete AND/OR evidence sets, verify they fit the eight-span/3,000-token budget, and only then freeze gold. The current page ranges are navigation coordinates, not evidence sets.",
         "6. Complete the separate author decisions for the 40 pilot/development drafts, including their eight negative drafts and the KI185/21 licence-date inconsistency.",
@@ -451,4 +462,6 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rebase-empty-ledger", action="store_true", help="Update the fingerprint only when all author decisions are still pending and blank")
+    main(**vars(parser.parse_args()))

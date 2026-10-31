@@ -2,7 +2,7 @@
 
 This is a review sheet for **80 proposed questions**, not approved gold. Every author decision is pending. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.
 
-Candidate register SHA-256: `ff193adb61c9e3ee0467d2c2ba51d2cbff99f293e6aecae8e279e12daa9c1526`. Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`.
+Candidate register SHA-256: `08a5a907e8530aface604cc8bd3ba15264f41d1e1b112815e0bf1956e47a16f1`. Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`.
 
 For each item, check that the question is unambiguous, the required facts and qualifications match the cited PDF pages, and the two-source comparisons truly need both documents. For negatives, check the missing-fact boundary and the documented corpus search. Record `accept`, `revise`, or `reject` with a correction and date in the separate editable `final_test_author_decisions.csv`; pending items cannot enter the gold freeze. Rebuilding this sheet does not overwrite that ledger.
 
@@ -236,7 +236,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Author decision:** pending
 - **Correction/comment:**
 
-### FT-B1-20 — NEG-C01 (retain_for_author_review)
+### FT-B1-20 — NEG-C01 (provisional_accept)
 
 - **Question:** What annual income ceiling applied to eligibility for state-supported legal assistance in Italian civil proceedings as of October 2023 under the arrangements contemplated by Article 24?
 - **Track/category/style:** Constitution negative / corpus_relative_unanswerable / jurisdiction_named
@@ -400,8 +400,8 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Track/category/style:** Kosovo answerable / attribution/outcome / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI190-22.pdf
 - **PDF evidence:** KI190-22.pdf p.24 §§96–97
-- **Expected facts or absence:** SCSC Appellate Panel was to reconsider May 2003–August 2004 salary-compensation arguments and take into account the relevant harmonization mechanism or its result; substantive entitlement not predetermined.
-- **Error guards:** No wage amount awarded; no command to adopt a particular harmonized interpretation.
+- **Expected facts or absence:** The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result. The Constitutional Court did not predetermine the substantive entitlement or legal position.
+- **Error guards:** Do not score the precise wage-period dates: KI190/22's factual history and §97 give inconsistent descriptions. Do not assert that wages were awarded or a particular Article 608 interpretation was mandated.
 - **Overlap:** B3-01 tests the different primary fact: past jurisprudential divergence and unused Joint Panel mechanism; same family.
 - **Author decision:** pending
 - **Correction/comment:**
@@ -564,7 +564,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Author decision:** pending
 - **Correction/comment:**
 
-### FT-B3-07 — FT-B3-07 (revise_proposed)
+### FT-B3-07 — FT-B3-07 (provisional_accept)
 
 - **Question:** How did the Constitutional Court assess procedural deadlines differently in the claim following termination of a Kosovo Insurance Bureau medical censor's employment and the Gjakova fraud-report appeal for which registered-post evidence was disputed, and what common protection of access to remedies emerges?
 - **Track/category/style:** Kosovo answerable / cross-case / fact_described
@@ -578,7 +578,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 
 ### FT-B3-08 — XC-06 (revise_proposed)
 
-- **Question:** How did the Constitutional Court treat contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving a minor's testimony, and what role did other incriminating evidence play in each case's finding and remedy?
+- **Question:** How did the Constitutional Court assess contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving testimony from a minor, and how did other incriminating evidence affect the fair-trial assessment or relief in each?
 - **Track/category/style:** Kosovo answerable / cross-case / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI113-21.pdf, resources/constitutional_court_decisions/KI18-25.pdf
 - **PDF evidence:** KI113/21 p.30 §97, p.39 §138, p.40 §139. KI18/25 p.20 §§72–75, p.21 §§78–81.
@@ -602,7 +602,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 
 ### FT-B3-10 — XC-08 (source_supported_pending_author)
 
-- **Question:** In KI124/24 and KI159/25, how did the applicable jurisdictional statutes affect the Constitutional Court's separate court-established-by-law assessments?
+- **Question:** In KI124/24 and KI159/25, how did the jurisdictional questions before the Constitutional Court differ, and how did the applicable statutory criteria affect each court-established-by-law assessment?
 - **Track/category/style:** Kosovo answerable / cross-case / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI124-24.pdf, resources/constitutional_court_decisions/KI159-25.pdf
 - **PDF evidence:** KI124-24.pdf pp.14–15 §§62–65; KI159-25.pdf p.28 §§135–140
@@ -624,7 +624,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Author decision:** pending
 - **Correction/comment:**
 
-### FT-B3-12 — FT-B3-12 (revise_proposed)
+### FT-B3-12 — FT-B3-12 (provisional_accept)
 
 - **Question:** In the constitutional complaint concerning pre-indictment detention during a Ferizaj investigation into suspected irregular construction permits, what compensation possibility did the Court identify under Article 29(5) of the Constitution, for which detention period, and through which authorities?
 - **Track/category/style:** Kosovo answerable / attribution/outcome / fact_described
@@ -720,7 +720,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Author decision:** pending
 - **Correction/comment:**
 
-### FT-B3-20 — NEG-C03 (retain_for_author_review)
+### FT-B3-20 — NEG-C03 (provisional_accept)
 
 - **Question:** What maximum number of calendar days did Dutch criminal-procedure law applicable in 2008 allow between the closure of an ordinary first-instance criminal trial and public pronouncement of the judgment?
 - **Track/category/style:** Constitution negative / corpus_relative_unanswerable / jurisdiction_named
@@ -818,7 +818,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Author decision:** pending
 - **Correction/comment:**
 
-### FT-B4-08 — FT-B4-08 (revise_proposed)
+### FT-B4-08 — FT-B4-08 (provisional_accept)
 
 - **Question:** How did the courts' obligations concerning inconsistent case law differ between the renewed ownership-by-prescription litigation over land in Babush i Muhaxherëve and the tobacco-enterprise salary appeal decided by the Special Chamber Appellate Panel in October 2023?
 - **Track/category/style:** Kosovo answerable / cross-case / fact_described
@@ -962,7 +962,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Author decision:** pending
 - **Correction/comment:**
 
-### FT-B4-20 — NEG-C04 (retain_for_author_review)
+### FT-B4-20 — NEG-C04 (provisional_accept)
 
 - **Question:** How many court hearings throughout Poland were ordered closed specifically to protect a party's private life during calendar year 2009 under the type of exception recognized by Article 45(2)?
 - **Track/category/style:** Constitution negative / corpus_relative_unanswerable / jurisdiction_named
