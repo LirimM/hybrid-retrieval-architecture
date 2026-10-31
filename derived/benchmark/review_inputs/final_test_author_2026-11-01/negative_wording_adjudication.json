@@ -1,0 +1,31 @@
+{
+  "reviewed_on": "2026-11-01",
+  "previous_candidate_register_sha256": "bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5df32788a1",
+  "accepted_as_written": [
+    "FT-B1-17",
+    "FT-B1-18",
+    "FT-B2-17",
+    "FT-B2-18",
+    "FT-B2-19",
+    "FT-B3-18",
+    "FT-B3-19",
+    "FT-B4-17",
+    "FT-B4-19"
+  ],
+  "corrected": {
+    "FT-B1-19": {
+      "question": "Following KI136/24, did the Commercial Court deliver a Serbian-language judicial decision in the Zubin Potok tax proceedings, and if so, on what date?",
+      "reason": "Resumed proceedings would imply that proceedings actually resumed; KI136/24 establishes the language obligation, not subsequent delivery."
+    },
+    "FT-B3-17": {
+      "question": "Following KI177/22, did the Special Chamber Appellate Panel hold a hearing in Pashk Bibaj's case, and if so, on what date?",
+      "reason": "Renewed proceedings would imply that post-remand proceedings took place; KI177/22 orders reconsideration but does not establish a later hearing."
+    },
+    "FT-B4-18": {
+      "question": "Following KI220/23, was the monetary value of the underlying property dispute subsequently determined by a court in the same proceedings, and if so, what value was fixed?",
+      "reason": "KI220/23 remanded the Supreme Court's decision, not directly the Basic Court's; the prior wording incorrectly assumed Basic Court reconsideration."
+    }
+  },
+  "decision_after_corrections": "accept_all_12",
+  "answerability_scope": "The frozen 66 documents do not establish the requested fact; this does not assert that the later event never occurred."
+}

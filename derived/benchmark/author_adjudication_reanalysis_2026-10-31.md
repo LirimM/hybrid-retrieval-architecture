@@ -8,7 +8,7 @@ The first ledger update recorded **65 accept, 15 revise, zero reject**, all date
 2026-10-31. The 15 authored revisions were then applied to a new candidate
 version with fingerprint
 `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5df32788a1`.
-The ledger now records **68 accept and 12 revise** against that version.
+The intermediate ledger recorded **68 accept and 12 revise** against that version.
 Its correction fields preserve the original 15 revision instructions.
 
 ## Source and design recheck
@@ -66,8 +66,32 @@ in the archived notes. No gold record or A–D result is frozen.
 
 ## Next gate
 
-Have the thesis author accept or correct the twelve adapted Kosovo negative
-stems, assess the remaining yes/no cue, and select exact minimal adjusted-text
-evidence spans and complete sets, then freeze final-test gold. The separate 40
-pilot/development decisions and their gold records are still pending before
-the common 120-question A–D run.
+The thesis author has since accepted nine of the twelve adapted Kosovo negative
+stems and supplied three corrections. See the follow-up review below. The next
+gate is exact minimal adjusted-text evidence spans and complete sets before
+final-test gold freeze. The separate 40 pilot/development decisions and their
+gold records are still pending before the common 120-question A–D run.
+
+## Follow-up negative wording review — 1 November 2026
+
+The nine accepted-as-written stems and three exact author corrections are
+archived in `review_inputs/final_test_author_2026-11-01/`. FT-B1-19 no longer
+implies that Commercial Court proceedings resumed. FT-B3-17 no longer implies
+that Special Chamber appellate proceedings or a hearing occurred after remand.
+FT-B4-18 no longer assigns the subsequent property-value determination to the
+Basic Court; KI220/23 remanded the Supreme Court's decision. The first two
+corrected stems explicitly name KI136/24 and KI177/22, so their `query_style`
+metadata changed from `fact_described` to `explicit_case_id`. The planned 26/26
+style balance for the 52 answerable Kosovo questions did not change.
+
+The guarded migration checked that only those three slot records changed,
+that the other 77 records were identical, and that the prior ledger contained
+68 accept and the expected 12 revise decisions. All twelve negative stems are
+now accepted, giving **80/80 author-accepted final-test wordings** against
+fingerprint `2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb`.
+This accepts corpus-relative absence only: the 66 frozen documents do not
+establish the requested fact. It does not assert that the later event never
+occurred. The negative set remains concentrated on postjudgment events, and
+the three corrected stems' `if so` phrasing may itself be a cue. Report
+negative-subtype results and do not treat this wording acceptance as gold
+evidence certification or a final system result.

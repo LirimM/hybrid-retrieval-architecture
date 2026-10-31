@@ -57,8 +57,15 @@ def main() -> None:
     base_hash = json.loads((REVIEW / "review_inputs" / "final_test_2026-10-31" /
                             "author_revision_overrides.json").read_text(encoding="utf-8"))[
                                 "base_candidate_register_sha256"]
-    migrated = register["candidate_register_sha256"] != base_hash
+    final_review = json.loads((REVIEW / "review_inputs" / "final_test_author_2026-11-01" /
+                               "negative_wording_adjudication.json").read_text(encoding="utf-8"))
+    current_hash = register["candidate_register_sha256"]
+    migrated = current_hash != base_hash
+    finalized = current_hash not in {base_hash, final_review["previous_candidate_register_sha256"]}
     slots = {row["slot_id"]: row for row in register["slots"]}
+    if finalized:
+        assert all(slots[slot_id]["question"] == item["question"]
+                   for slot_id, item in final_review["corrected"].items())
     with LEDGER.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
         fields = reader.fieldnames
@@ -77,12 +84,14 @@ def main() -> None:
                 row["candidate_register_sha256"] != register["candidate_register_sha256"]):
             raise ValueError(f"Candidate identity or fingerprint mismatch: {slot_id}")
         correction = reason if decision == "revise" else ""
-        expected_decision = (decision if not migrated or candidate_id.startswith("NEG-K")
-                             else "accept")
-        expected = (expected_decision, correction, REVIEW_DATE)
+        expected_decision = ("accept" if finalized else
+                             decision if not migrated or candidate_id.startswith("NEG-K") else "accept")
+        expected_date = (final_review["reviewed_on"] if finalized and candidate_id.startswith("NEG-K")
+                         else REVIEW_DATE)
+        expected = (expected_decision, correction, expected_date)
         present = (row["decision"], row["correction"], row["reviewed_on"])
         if present != expected:
-            if (args.reopen_balanced_negatives and migrated and candidate_id.startswith("NEG-K")
+            if (args.reopen_balanced_negatives and migrated and not finalized and candidate_id.startswith("NEG-K")
                     and present == ("accept", correction, REVIEW_DATE)):
                 row["decision"] = "revise"
                 changed = True
@@ -102,7 +111,8 @@ def main() -> None:
             writer.writeheader()
             writer.writerows(rows)
         os.replace(temp, LEDGER)
-    print(f"Author notes: 65 accept, 15 revise; ledger migrated={migrated}; changed={changed}; checked={args.check}")
+    print(f"Author notes: 65 accept, 15 revise; ledger migrated={migrated}; "
+          f"final negative review={finalized}; changed={changed}; checked={args.check}")
 
 
 if __name__ == "__main__":

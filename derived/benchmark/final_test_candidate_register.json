@@ -5,7 +5,7 @@
   "graph_freeze_hash": "4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e",
   "input_sha256": {
     "article29_and_cross_case_proposals.txt": "d5ad962478928164e9ec1dbe70c941fbca1f70942479f0df0d8f3500113af3e4",
-    "author_revision_overrides.json": "f383e5173375ee980575a9ce54b0a1f158935ae33fcaeb71884ec12198f10339",
+    "author_revision_overrides.json": "9eb10f32e1848974fd32abb9517eabbea7bd05b35fb08c19605297b9d7cc07ea",
     "cross_case_adjudication.txt": "a3fd66ae79c0b279b9b12b7897c116a01b77e8b11de8eb8188a18f0e0f55ef76",
     "final_slots_proposal.txt": "e2e24d97c53ad83f9eaa502d4a4274b0a85cd3876f93c82ee0820c5fecb9479e",
     "negative_audit.txt": "2838ee59c853b34e0f6e7c19d5532c4942f817ecda1ca0761d6eb07ff8a1798e",
@@ -1056,8 +1056,8 @@
       "candidate_id": "NEG-K03",
       "track": "Kosovo negative",
       "category": "corpus_relative_unanswerable",
-      "query_style": "fact_described",
-      "question": "In the resumed Commercial Court proceedings after the Zubin Potok tax-case judgment, was a Serbian-language judicial decision delivered, and on what date?",
+      "query_style": "explicit_case_id",
+      "question": "Following KI136/24, did the Commercial Court deliver a Serbian-language judicial decision in the Zubin Potok tax proceedings, and if so, on what date?",
       "answerable": false,
       "primary_family": "KI136-24",
       "required_facts": "",
@@ -3149,8 +3149,8 @@
       "candidate_id": "NEG-K07",
       "track": "Kosovo negative",
       "category": "corpus_relative_unanswerable",
-      "query_style": "fact_described",
-      "question": "In Pashk Bibaj’s renewed Special Chamber appellate proceedings, was a hearing held after constitutional remand, and on what date?",
+      "query_style": "explicit_case_id",
+      "question": "Following KI177/22, did the Special Chamber Appellate Panel hold a hearing in Pashk Bibaj's case, and if so, on what date?",
       "answerable": false,
       "primary_family": "KI177-22",
       "required_facts": "",
@@ -4331,7 +4331,7 @@
       "track": "Kosovo negative",
       "category": "corpus_relative_unanswerable",
       "query_style": "explicit_case_id",
-      "question": "In the KI220/23 property dispute, did the Basic Court determine a dispute value on reconsideration, and what was it?",
+      "question": "Following KI220/23, was the monetary value of the underlying property dispute subsequently determined by a court in the same proceedings, and if so, what value was fixed?",
       "answerable": false,
       "primary_family": "KI220-23",
       "required_facts": "",
@@ -4498,5 +4498,5 @@
       ]
     }
   ],
-  "candidate_register_sha256": "bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5df32788a1"
+  "candidate_register_sha256": "2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb"
 }

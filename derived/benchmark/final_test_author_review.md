@@ -1,8 +1,8 @@
 # Final-test candidate author review
 
-This is a review sheet for **80 proposed questions**, not frozen gold. The author ledger records 68 accept, 12 revise, and 0 pending decisions. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.
+This is a review sheet for **80 proposed questions**, not frozen gold. The author ledger records 80 accept, 0 revise, and 0 pending decisions. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.
 
-Candidate register SHA-256: `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5df32788a1`. Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`.
+Candidate register SHA-256: `2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb`. Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`.
 
 The separate `final_test_author_decisions.csv` is the author decision record. For negatives, approval is corpus-relative to the frozen 66 documents. Rebuilding this sheet does not overwrite the ledger. Gold evidence spans and complete sets remain a separate freeze gate.
 
@@ -193,7 +193,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** KI202/25 required further factual clarification of when employment began. Missing: A judicially established commencement date, as opposed to parties' positions or an inferred employment period.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI202/25, Ajshe Ademi, Fazli Ademi, AC-I-23-0698; employment began, commencement, employment relationship, salary, duration — KI202/25: p.15 explains that commencement required clarification at a hearing. No definitive commencement date established. No other frozen document identified a later determination tied to this applicant/proceeding.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B1-18 — NEG-K02 (retain_for_author_review)
 
@@ -204,18 +204,18 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** KI64/23 ordered the Basic Court to report by 29 February 2024. Missing: The actual date of any report or proof of compliance.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI64/23, Mejrem Qehaja Rexha, C. no. 863/08; 29 February 2024, notify, report, implementation, measures taken — KI64/23: deadline appears in the order, not in a compliance report. KI124/24: mentions KI64/23 as a reasonable-time precedent, without supplying implementation details.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B1-19 — NEG-K03 (retain_for_author_review)
 
-- **Question:** In the resumed Commercial Court proceedings after the Zubin Potok tax-case judgment, was a Serbian-language judicial decision delivered, and on what date?
-- **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
+- **Question:** Following KI136/24, did the Commercial Court deliver a Serbian-language judicial decision in the Zubin Potok tax proceedings, and if so, on what date?
+- **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI136-24.pdf
 - **PDF evidence:** KI136/24, pp.24–25
 - **Expected facts or absence:** The Court identified official-language deficiencies and imposed continuing obligations. Missing: A post-judgment Commercial Court delivery date.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI136/24, Zubin Potok, ARJ. UZVP. no. 36/2024; Serbian, translation, Commercial Court, delivered, implementation — KI136/24: records a Tax Administration translation of a draft report sent on 21 July 2023. That is a genuine earlier event and would answer an inadequately worded translation question. It does not establish delivery of a new Commercial Court judicial decision after the constitutional judgment.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B1-20 — NEG-C01 (provisional_accept)
 
@@ -415,7 +415,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** The judgment records a €1,932.84 arbitration-cost award, but the indexed corpus does not establish any postjudgment payment by Nartel Design to KCSF toward that costs order.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI266/24, KCSF, Kosovar Civil Society Foundation, AmCham, R001/17, Nartel Design; payment, paid, collected, enforcement, execution, transferred — KI266/24: contains historical payments and claims, including an earlier €106,086 payment and a €41,600 claim discussed in the arbitration chronology. These are not proof of post-judgment recovery through execution of the preserved award.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B2-18 — NEG-K05 (retain_for_author_review)
 
@@ -426,7 +426,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** The Constitutional Court rejected treating the expired detention challenge as moot and remanded it. Missing: The Supreme Court's later retrospective legality determination.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI180/25, Engjellush Ibrahimi, Pml. no. 323/2025; expired detention, moot, reconsideration, Supreme Court, legality — KI180/25: records the original mootness dismissal and constitutional remand. No reconsidered Supreme Court decision establishing the detention's substantive legality was identified.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B2-19 — NEG-K06 (retain_for_author_review)
 
@@ -437,7 +437,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** KI124/24 explained that the Supreme Court was competent to resolve the conflict between courts. Missing: An actual subsequent Supreme Court allocation decision.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI124/24, Hib Petrol, Ac. no. 2638/21, Commercial Court, Basic Court in Ferizaj; conflict of jurisdiction, competence, Supreme Court, subsequent decision — KI124/24: identifies the Supreme Court's competence to resolve the conflict, but does not report a later allocation made by that court. The original Court of Appeals decision cannot be substituted for the requested later Supreme Court action.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B2-20 — NEG-C02 (revised_pending_author)
 
@@ -630,14 +630,14 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 
 ### FT-B3-17 — NEG-K07 (retain_for_author_review)
 
-- **Question:** In Pashk Bibaj’s renewed Special Chamber appellate proceedings, was a hearing held after constitutional remand, and on what date?
-- **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
+- **Question:** Following KI177/22, did the Special Chamber Appellate Panel hold a hearing in Pashk Bibaj's case, and if so, on what date?
+- **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI177-22.pdf
 - **PDF evidence:** KI177/22, pp.18–19
 - **Expected facts or absence:** KI177/22 found that non-notification deprived the applicant of an opportunity to request a hearing and ordered reconsideration. Missing: A later hearing date or confirmation that one occurred.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI177/22, Pashk Bibaj, AC-II-21-0058; hearing, oral proceedings, session, retrial, remand, notification — KI177/22: establishes the lost opportunity to request a hearing and directs reconsideration. KI113/25 and KI136/24: cite KI177/22 for procedural principles; neither reports a later hearing in Pashk Bibaj's case.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B3-18 — NEG-K08 (retain_for_author_review)
 
@@ -648,7 +648,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** The Court invalidated the procedural dismissal based on the appeal's filing date. Missing: The prosecutor's subsequent substantive decision on the fraud report.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI272/23, Ali Tahiri, AKPA. II. no. 163/23; fraud, criminal report, reconsideration, Appellate Prosecution Office, merits — KI272/23: contains the original fraud report and the procedural dismissal invalidated by the Constitutional Court. No subsequent prosecutorial merits determination is supplied.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B3-19 — NEG-K09 (retain_for_author_review)
 
@@ -659,7 +659,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** KI159/25 invalidated the earlier Supreme Court judgment for inadequate reasoning. Missing: The reasoning of any subsequent Supreme Court judgment on reconsideration.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI159/25, Qamil Popaj, Stone Castle, Rev. no. 24/2025; new judgment, reasoned, reconsideration, Supreme Court — KI159/25: records the earlier Supreme Court reasoning and constitutional remand. KI322/25: contains an unrelated proceeding identifier ending 24/2025; it is not a subsequent Stone Castle judgment.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B3-20 — NEG-C03 (provisional_accept)
 
@@ -859,18 +859,18 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** KI19/26 discusses the availability of civil remedies alongside criminal investigation. Missing: A later civil-liability finding and any associated damages award.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI19/26, Bekim Krasniqi, AKAP. II. no. 391/25; medical negligence, civil court, damages, liability, compensation — KI19/26: discusses civil remedies and states that the applicant had not initiated related civil proceedings at the time under review. It does not establish whether a later civil proceeding occurred or resulted in damages.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B4-18 — NEG-K11 (retain_for_author_review)
 
-- **Question:** In the KI220/23 property dispute, did the Basic Court determine a dispute value on reconsideration, and what was it?
+- **Question:** Following KI220/23, was the monetary value of the underlying property dispute subsequently determined by a court in the same proceedings, and if so, what value was fixed?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI220-23.pdf
 - **PDF evidence:** KI220/23, pp.12–15
 - **Expected facts or absence:** KI220/23 identified failures to determine the dispute value under Article 36 LCP. Missing: A later, judicially determined monetary value for that particular dispute.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI220/23, Zijadin Havolli, Rev. no. 178/2023; Article 36, value of dispute, €15, Basic Court, reconsideration — KI220/23: explains the unresolved valuation problem. KI241/23: contains very similar €15-fee and Article 36 reasoning, but concerns another dispute. Neither supplies a later monetary valuation for Zijadin Havolli's case.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B4-19 — NEG-K12 (retain_for_author_review)
 
@@ -881,7 +881,7 @@ The separate `final_test_author_decisions.csv` is the author decision record. Fo
 - **Expected facts or absence:** KI41/22 remanded the hearing-related procedural violation; earlier courts had already considered settlement C. no. 3159/17. Missing: The result of the renewed proceedings, not the historical settlement or earlier annulment.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI41/22, Shkumbin Qehaja, AC-I-21-0867, C. no. 3159/17, Radio-Television of Prishtina; settlement, annulment, hearing, remand, final decision — KI41/22: contains the historical 2019 settlement and earlier Special Chamber decisions. Those facts are already answerable and must not be confused with the result of the subsequent constitutional remand, which the frozen collection does not establish.
-- **Author decision:** revise
+- **Author decision:** accept
 
 ### FT-B4-20 — NEG-C04 (provisional_accept)
 

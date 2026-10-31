@@ -1,6 +1,6 @@
 # Applied final-test author revisions
 
-Candidate fingerprint: `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5df32788a1`. These 15 slots were revised from the thesis author's notes. The 65 other slot records were unchanged by the migration. This is a wording and fact-review aid, not frozen gold.
+Candidate fingerprint: `2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb`. These 15 slots were revised from the thesis author's notes. The 65 other slot records were unchanged by the migration. This is a wording and fact-review aid, not frozen gold.
 
 ## FT-B1-09 — FT-B1-09
 
@@ -28,8 +28,8 @@ Candidate fingerprint: `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5d
 
 ## FT-B1-19 — NEG-K03
 
-- **Question:** In the resumed Commercial Court proceedings after the Zubin Potok tax-case judgment, was a Serbian-language judicial decision delivered, and on what date?
-- **Track/style:** Kosovo negative / fact_described
+- **Question:** Following KI136/24, did the Commercial Court deliver a Serbian-language judicial decision in the Zubin Potok tax proceedings, and if so, on what date?
+- **Track/style:** Kosovo negative / explicit_case_id
 - **Expected fact or absence:** The Court identified official-language deficiencies and imposed continuing obligations. Missing: A post-judgment Commercial Court delivery date.
 - **Source pages:** KI136/24, pp.24–25
 - **Author correction:** Revise question to avoid presupposing delivery: "What does the available record establish about the date of delivery of a Serbian-language judicial decision in the resumed Commercial Court proceedings following the Zubin Potok tax-case judgment?" Missing fact: a post-constitutional-judgment judicial decision served in Serbian and its date. KI136/24 PDF p.4 §24 records a 21 July 2023 TAK draft-report translation, not the requested later Commercial Court decision; pp.24–25 establish duties but not subsequent compliance.
@@ -68,8 +68,8 @@ Candidate fingerprint: `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5d
 
 ## FT-B3-17 — NEG-K07
 
-- **Question:** In Pashk Bibaj’s renewed Special Chamber appellate proceedings, was a hearing held after constitutional remand, and on what date?
-- **Track/style:** Kosovo negative / fact_described
+- **Question:** Following KI177/22, did the Special Chamber Appellate Panel hold a hearing in Pashk Bibaj's case, and if so, on what date?
+- **Track/style:** Kosovo negative / explicit_case_id
 - **Expected fact or absence:** KI177/22 found that non-notification deprived the applicant of an opportunity to request a hearing and ordered reconsideration. Missing: A later hearing date or confirmation that one occurred.
 - **Source pages:** KI177/22, pp.18–19
 - **Author correction:** Avoid assuming a hearing was held after remand. Replace with: "What does the available record establish about the date of a hearing in Pashk Bibaj’s renewed Special Chamber appellate proceedings following KI177/22?" Missing fact is a post-remand hearing and its date; KI177/22 PDF pp.18–19 establishes procedural opportunity and remand, not the later occurrence.
@@ -108,7 +108,7 @@ Candidate fingerprint: `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5d
 
 ## FT-B4-18 — NEG-K11
 
-- **Question:** In the KI220/23 property dispute, did the Basic Court determine a dispute value on reconsideration, and what was it?
+- **Question:** Following KI220/23, was the monetary value of the underlying property dispute subsequently determined by a court in the same proceedings, and if so, what value was fixed?
 - **Track/style:** Kosovo negative / explicit_case_id
 - **Expected fact or absence:** KI220/23 identified failures to determine the dispute value under Article 36 LCP. Missing: A later, judicially determined monetary value for that particular dispute.
 - **Source pages:** KI220/23, pp.12–15

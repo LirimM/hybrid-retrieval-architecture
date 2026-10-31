@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 INPUT = ROOT / "derived/benchmark/review_inputs/final_test_2026-10-31"
 OUT = ROOT / "derived/benchmark"
+FINAL_NEGATIVE_REVIEW = OUT / "review_inputs/final_test_author_2026-11-01/negative_wording_adjudication.json"
 
 XC_SLOTS = [
     "FT-B1-12", "FT-B1-13", "FT-B2-08", "FT-B2-09",
@@ -137,7 +138,8 @@ def adjusted_page_ranges(content: str) -> list[tuple[int, int]]:
     return list(zip(starts, ends))
 
 
-def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = False) -> None:
+def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = False,
+         migrate_final_negative_review: bool = False) -> None:
     source_sheet = INPUT / "reconciled_final_test_decision_sheet.csv"
     replacement_sheet = INPUT / "reconciled_gap_replacement_proposals.csv"
     author_edits = json.loads((INPUT / "author_revision_overrides.json").read_text(encoding="utf-8"))
@@ -305,7 +307,7 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
 
         if slot_id in author_edits["edits"]:
             for field, value in author_edits["edits"][slot_id].items():
-                assert field in {"question", "required_facts", "error_guards", "minimal_pdf_passages"}
+                assert field in {"question", "query_style", "required_facts", "error_guards", "minimal_pdf_passages"}
                 assert row.get(field) != value, (slot_id, field)
                 row[field] = value
         assert row["question"] and row["document_tokens"]
@@ -387,7 +389,44 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
         decisions = csv_rows(ledger_path)
         assert len(decisions) == 80 and {r["slot_id"]: r["candidate_id"] for r in decisions} == {r["slot_id"]: r["candidate_id"] for r in slots}
         if any(r["candidate_register_sha256"] != payload["candidate_register_sha256"] for r in decisions):
-            if migrate_author_revisions:
+            if migrate_final_negative_review:
+                review = json.loads(FINAL_NEGATIVE_REVIEW.read_text(encoding="utf-8"))
+                old = json.loads((OUT / "final_test_candidate_register.json").read_text(encoding="utf-8"))
+                assert old["candidate_register_sha256"] == review["previous_candidate_register_sha256"]
+                assert {r["candidate_register_sha256"] for r in decisions} == {old["candidate_register_sha256"]}
+                assert Counter(r["decision"] for r in decisions) == {"accept": 68, "revise": 12}
+                assert {r["slot_id"] for r in decisions if r["decision"] == "revise"} == BALANCED_NEGATIVE_SLOTS
+                assert set(review["accepted_as_written"]) | set(review["corrected"]) == BALANCED_NEGATIVE_SLOTS
+                assert len(review["accepted_as_written"]) == 9 and len(review["corrected"]) == 3
+                assert review["decision_after_corrections"] == "accept_all_12"
+                assert old["input_sha256"].keys() == payload["input_sha256"].keys()
+                assert {name for name in old["input_sha256"]
+                        if old["input_sha256"][name] != payload["input_sha256"][name]} == {"author_revision_overrides.json"}
+                old_slots = {s["slot_id"]: s for s in old["slots"]}
+                assert set(old_slots) == {s["slot_id"] for s in slots}
+                for new_slot in slots:
+                    slot_id = new_slot["slot_id"]
+                    old_slot = old_slots[slot_id]
+                    if slot_id in review["corrected"]:
+                        changed = {key for key in new_slot if new_slot[key] != old_slot[key]}
+                        expected_changed = {"question", "query_style"} if slot_id in {"FT-B1-19", "FT-B3-17"} else {"question"}
+                        assert changed == expected_changed, slot_id
+                        assert new_slot["question"] == review["corrected"][slot_id]["question"]
+                        if "query_style" in changed:
+                            assert old_slot["query_style"] == "fact_described"
+                            assert new_slot["query_style"] == "explicit_case_id"
+                    else:
+                        assert new_slot == old_slot, slot_id
+                for decision in decisions:
+                    decision["candidate_register_sha256"] = payload["candidate_register_sha256"]
+                    if decision["slot_id"] in BALANCED_NEGATIVE_SLOTS:
+                        decision["decision"] = "accept"
+                        decision["reviewed_on"] = review["reviewed_on"]
+                with ledger_path.open("w", encoding="utf-8", newline="") as handle:
+                    writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
+                    writer.writeheader()
+                    writer.writerows(decisions)
+            elif migrate_author_revisions:
                 old = json.loads((OUT / "final_test_candidate_register.json").read_text(encoding="utf-8"))
                 assert old["candidate_register_sha256"] == author_edits["base_candidate_register_sha256"]
                 assert {r["candidate_register_sha256"] for r in decisions} == {old["candidate_register_sha256"]}
@@ -475,14 +514,17 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
             "",
         ]
     (OUT / "final_test_applied_revisions.md").write_text("\n".join(revision_lines), encoding="utf-8")
+    final_negative_review = json.loads(FINAL_NEGATIVE_REVIEW.read_text(encoding="utf-8"))
     negative_lines = [
         "# Kosovo negative wording review",
         "",
-        f"Candidate fingerprint: `{payload['candidate_register_sha256']}`. These twelve stems preserve the author's missing-fact targets while replacing the repeated `record establishes` wording. Record `accept` or `revise` for these rows in `final_test_author_decisions.csv`. No gold result is frozen.",
+        f"Candidate fingerprint: `{payload['candidate_register_sha256']}`. These twelve stems preserve the author's missing-fact targets while replacing the repeated `record establishes` wording. Author decisions: {sum(decisions_by_slot[s]['decision'] == 'accept' for s in BALANCED_NEGATIVE_SLOTS)}/12 accept. No gold result is frozen.",
         "",
     ]
     for slot_id in sorted(BALANCED_NEGATIVE_SLOTS):
         item = revised_by_slot[slot_id]
+        final_reason = (final_negative_review["corrected"][slot_id]["reason"]
+                        if slot_id in final_negative_review["corrected"] else "Accepted as written")
         negative_lines += [
             f"## {slot_id} — {item['candidate_id']}",
             "",
@@ -491,6 +533,8 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
             f"- **Missing fact:** {item['missing_fact']}",
             f"- **Source pages:** {item['minimal_pdf_passages']}",
             f"- **Original author correction:** {decisions_by_slot[slot_id]['correction']}",
+            f"- **Final author decision:** {decisions_by_slot[slot_id]['decision']} ({decisions_by_slot[slot_id]['reviewed_on']})",
+            f"- **Final review note:** {final_reason}",
             "",
         ]
     (OUT / "final_test_negative_wording_review.md").write_text("\n".join(negative_lines), encoding="utf-8")
@@ -527,11 +571,11 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
         "3. Review NEG-K04 against KI266/24 p.5 §23: €1,932.84 is an arbitration-cost award, not proof of payment after the constitutional judgment. Review NEG-C02 against Austria p.5 Article 8(3); its old Article 7(1) statistic was replaced.",
         f"   The author's non-presupposing negative revisions were adapted to avoid a repeated `record establishes` opener. The word `record` occurs in {record_cue_negative}/16 negative stems and {record_cue_answerable}/64 answerable stems. The yes/no-and-detail format may still be an answerability cue; assess it before gold freeze and report negative results by subtype. The common A–D presupposition instruction applies to all questions.",
         "   Eleven of twelve Kosovo negatives concern later events or postjudgment determinations. Preserve this subtype concentration in reporting and consider source-near alternatives before freeze if one becomes available without changing the quota.",
-        "4. Fifteen author-directed revisions were applied with a controlled ledger-fingerprint migration. Twelve Kosovo negative stems were adapted to remove a repeated wording cue and remain `revise` pending author wording approval. Check completeness of required facts, qualifications, and possible alternative cases against the original PDFs, not just the page-number validation here.",
+        f"4. Fifteen author-directed revisions and the follow-up negative wording corrections were applied with controlled ledger-fingerprint migrations. The author ledger records {author_counts['accept']}/80 accept decisions. Check completeness of required facts and qualifications against the original PDFs when annotating gold evidence; page-number validation alone does not establish support.",
         "5. Select the minimal supporting paragraphs, generate exact adjusted-text `[start,end)` spans and complete AND/OR evidence sets, verify they fit the eight-span/3,000-token budget, and only then freeze gold. The current page ranges are navigation coordinates, not evidence sets.",
         "6. Complete the separate author decisions for the 40 pilot/development drafts, including their eight negative drafts and the KI185/21 licence-date inconsistency.",
         "",
-        "The 80 final-test candidates have author decisions; twelve wording revisions remain open. They are not ready for the common A–D benchmark run until gold evidence is annotated and frozen.",
+        "The 80 final-test candidate wordings are author accepted. They are not ready for the common A–D benchmark run until gold evidence is annotated and frozen.",
         "",
     ]
     (OUT / "final_test_register_validation.md").write_text("\n".join(report), encoding="utf-8")
@@ -542,4 +586,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rebase-empty-ledger", action="store_true", help="Update the fingerprint only when all author decisions are still pending and blank")
     parser.add_argument("--migrate-author-revisions", action="store_true", help="Apply the 15 exact author revisions and migrate their nonempty ledger after checking unchanged accepted slots")
+    parser.add_argument("--migrate-final-negative-review", action="store_true", help="Apply the three final negative wording corrections and migrate the 80-row author ledger after validating all unchanged slots")
     main(**vars(parser.parse_args()))
