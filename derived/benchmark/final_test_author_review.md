@@ -1,10 +1,10 @@
 # Final-test candidate author review
 
-This is a review sheet for **80 proposed questions**, not approved gold. Every author decision is pending. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.
+This is a review sheet for **80 proposed questions**, not frozen gold. The author ledger records 68 accept, 12 revise, and 0 pending decisions. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.
 
-Candidate register SHA-256: `08a5a907e8530aface604cc8bd3ba15264f41d1e1b112815e0bf1956e47a16f1`. Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`.
+Candidate register SHA-256: `bc334d76266c0d6d0ced80d941b9889e2ccb730ed3cb3265d48ccb5df32788a1`. Corpus hash: `9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733`.
 
-For each item, check that the question is unambiguous, the required facts and qualifications match the cited PDF pages, and the two-source comparisons truly need both documents. For negatives, check the missing-fact boundary and the documented corpus search. Record `accept`, `revise`, or `reject` with a correction and date in the separate editable `final_test_author_decisions.csv`; pending items cannot enter the gold freeze. Rebuilding this sheet does not overwrite that ledger.
+The separate `final_test_author_decisions.csv` is the author decision record. For negatives, approval is corpus-relative to the frozen 66 documents. Rebuilding this sheet does not overwrite the ledger. Gold evidence spans and complete sets remain a separate freeze gate.
 
 ## Batch 1
 
@@ -17,8 +17,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** A judge previously participated in appellate proceedings and later on the Supreme Court panel in the same matter; the Court found objectively justified doubts about impartiality; challenged Supreme Court judgment was invalidated.
 - **Error guards:** Do not assert guilt or decide the underlying merits; separate reasoning allegation need not be scored.
 - **Overlap:** KI196/21 also appeared in rejected B2-08; primary family KI196/21.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-02 — FT-B1-02 (revise_proposed)
 
@@ -29,8 +28,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Employment itself was not contested; beginning and duration of employment needed clarification at a hearing with applicant and Liquidation Authority; no hearing violated Article 31; appellate judgment invalidated and remanded.
 - **Error guards:** €12,016.90 was a claimed, not awarded, salary amount; a separate €1,000.74 employment-termination amount is not the award sought here.
 - **Overlap:** Shared KI202/25 with B4-07; employment facts distinguish from pilot KI115/24.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-03 — FT-B1-03 (provisional_accept)
 
@@ -41,8 +39,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Non-disclosure was rejected for insufficient exceptional justification; Court found Article 31 access-to-court violation; Supreme Court revision decision invalidated and remanded.
 - **Error guards:** No adjudication of the property title; anonymity rejection is independent of successful access-to-court complaint.
 - **Overlap:** Same revision-value theme as dev KI172/23+KI184/23 and KI220/23, but separate anonymity disposition.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-04 — FT-B1-04 (revise_proposed)
 
@@ -53,8 +50,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Supreme Court failed to assess the contested guidelines against the substantive legal requirements (including Electricity Law Article 37(2)); that failure denied substantive judicial review/access to court under Article 31.
 - **Error guards:** The Constitutional Court did not decide whether the guidelines were lawful or assess damages.
 - **Overlap:** KI322/25 is also part of B4-09 comparison; B2-10 was rejected.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-05 — FT-B1-05 (provisional_accept)
 
@@ -65,8 +61,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Conditional request was a real request, not waiver; no hearing at either instance; factual and legal matters were at issue; appellate panel omitted a sufficient justification and failed to address request; Article 31 violation.
 - **Error guards:** No categorical right to oral hearing in every appeal; property/settlement merits not decided.
 - **Overlap:** Shared case family with B4-07 comparative hearing question; earlier page references were inconsistent and are corrected here.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-06 — FT-B1-06 (provisional_accept)
 
@@ -77,8 +72,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Court of Appeals failed to respond adequately to KI145/18 reasoning instructions regarding differing judicial case law; Article 31 violation; the Article 24 complaint was not examined separately.
 - **Error guards:** Article 24 non-examination is not a ruling of non-violation; underlying salary/right claim not adjudicated.
 - **Overlap:** Shared family with B4-08 comparative; B3-08 was rejected for repeating both earlier targets.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-07 — FT-B1-07 (revise_proposed)
 
@@ -89,8 +83,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** An autopsy could not be performed in the circumstances; alternative expert/witness evidence was evaluated and the parties could challenge expert material; the challenged appellate prosecution decision was not contrary to Article 25.
 - **Error guards:** No Constitutional Court medical-causation or negligence determination; do not generalize to all prosecution decisions.
 - **Overlap:** B4-06 separately tests legal remedies under Articles 32/54; pilot KI111/25 concerns a different death.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-08 — FT-B1-08 (provisional_accept)
 
@@ -101,20 +94,18 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI64/23: roughly fourteen years without first-instance merits judgment, inactivity and procedural failings; Article 31 violation. KI73/24: active management of procedurally complex tax proceedings with multiple decisions; no substantiated reasonable-time violation. Contrast rests on court conduct and proceedings, not the subject matter alone.
 - **Error guards:** No general rule that property proceedings are slow or taxes timely; neither judgment decides tax/property merits.
 - **Overlap:** Cross-case pair KI64/23|KI73/24; KI64/23 reused in B2-11 and B3-09 with distinct operative/compensation facts.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-09 — FT-B1-09 (revise_proposed)
 
 - **Question:** In a Kosovo tax dispute in which a party requested Serbian-language documents and proceedings, how did the authorities respond to that request and what did the Constitutional Court decide?
 - **Track/category/style:** Kosovo answerable / direct factual / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI136-24.pdf
-- **PDF evidence:** KI136-24.pdf p.23 §96; p.24 §§99–101
-- **Expected facts or absence:** Applicant requested Serbian; revenue and judicial processes did not respect chosen official language; the Court found infringements under Articles 5 and 31.
-- **Error guards:** No resolution of substantive tax assessment; no finding of voluntary waiver solely from participation in Albanian.
+- **PDF evidence:** KI136-24.pdf p.4 §24; p.23 §96; p.24 §§99–101
+- **Expected facts or absence:** After the applicant's 17 July 2023 request, TAK emailed a Serbian translation of the draft audit report on 21 July 2023. The later audit report, appeal decision, and judicial proceedings did not respect the chosen Serbian official language, and the applicant had not expressly waived it. The Constitutional Court found violations of Articles 5 and 31.
+- **Error guards:** Do not claim that TAK never translated any document. Distinguish the translated draft audit report from the later audit report, appeal decision, and judicial proceedings; do not infer postjudgment compliance.
 - **Overlap:** B3-04 targets statutory language duties and B4-10 operative consequences; avoid repeated target facts.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-10 — FT-B1-10 (provisional_accept)
 
@@ -125,8 +116,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Expiry does not erase the right to retrospective judicial review of detention legality; dismissal as moot infringed Articles 29(4) and 32.
 - **Error guards:** The Court did not itself establish whether the original detention had been lawful.
 - **Overlap:** KI180/25 repeated in rejected B1-12 comparison, not otherwise separately scored.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-11 — FT-B1-11 (revise_proposed)
 
@@ -137,8 +127,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Postal evidence showed submission on 23 October 2023 within the eight-day deadline; postal submission controlled, not later receipt/registration; rejection infringed Article 32.
 - **Error guards:** An actual internal clerical error was not conclusively established; no merits finding on prosecutorial complaint.
 - **Overlap:** B3-07 compares two distinct deadline mechanisms; B4-12 focuses on the remand remedy.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-12 — XC-01 (revise_proposed)
 
@@ -149,8 +138,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI106/25: Supreme Court used facts established by lower courts, corrected the application of substantive law under Article 224(1), and acted within its powers; no Article 31 violation. KI121/23: Constitutional Court interpreted the Supreme Court's reasoning as involving an incorrectly established factual situation following erroneous substantive-law application. Under Article 224(2), remand was required or an adequate explanation for not remanding; exercising merits-decision powers without that justification violated Article 31.
 - **Error guards:** Do not assert the Supreme Court expressly admitted the facts were incomplete in those words. Do not say revision courts can never modify judgments. Neither underlying employment/compensation claim was determined by the Constitutional Court.
 - **Overlap:** Reuses pilot_kosovo_003, pilot_kosovo_009, and RPL-D2 facts. Both judgments are necessary to distinguish permissible legal correction on established facts from exceeding statutory disposition powers.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-13 — XC-02 (provisional_accept)
 
@@ -161,8 +149,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI111/25: Deceased was no longer under de facto state custody during the sentence suspension; state authorities had provided medical services, the fatal illness and cause of death were known, and the Court found that the alleged independent-investigation obligation was not triggered in these circumstances. KI19/26: Prosecutors actually investigated suspected medical negligence, obtained further expert evidence, and allowed evidentiary challenges. An autopsy was impossible, but other evidence was available. The Court found no institutional failure to investigate responsibility and no substantiated Article 25 violation.
 - **Error guards:** No categorical rule that death outside custody excludes investigative obligations. No determination of civil medical liability or a universal requirement that an autopsy be performed.
 - **Overlap:** Shares sources with pilot_kosovo_005, FT-B1-07, and FT-B4-06. Both necessary: KI111/25 assesses whether the alleged investigative obligation arose; KI19/26 assesses the adequacy of investigative measures actually undertaken.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-14 — FT-B1-14 (revise_proposed)
 
@@ -173,8 +160,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Nationals equal before law; privileges on birth, sex, estate, class, religion excluded; disability discrimination prohibited; Federation, Länder and municipalities commit to equal treatment of disabled and nondisabled persons in everyday life.
 - **Error guards:** Do not include Article 7(2) separate gender promotion obligations or current-law changes.
 - **Overlap:** Distinct from Belgium/Luxembourg equality comparison B1-15 and pilot Germany/Albania provisions.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-15 — FT-B1-15 (revise_proposed)
 
@@ -185,8 +171,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Belgium: Belgians equal before law, conditional civil/military service eligibility, women–men equality guaranteed. Luxembourg: Luxembourgers equal before law, law specifies non-Luxembourger employment eligibility, women–men rights/duties equality and state action to remove obstacles.
 - **Error guards:** Do not make real-world/effectiveness or broad nationality-rights claims; Belgium Article 11 not needed.
 - **Overlap:** Constitution two-country pair Belgium|Luxembourg, not earlier comparison.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-16 — FT-B1-16 (provisional_accept)
 
@@ -197,44 +182,40 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Impartial, fair treatment of matters within a reasonable time; decisions accompanied by reasons as provided by Act.
 - **Error guards:** Do not import judicial trial guarantees of Article XXVIII or compensation in XXIV(2).
 - **Overlap:** Hungary repeated in rejected B2-16 comparison; this item retained.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B1-17 — NEG-K01 (retain_for_author_review)
 
-- **Question:** What exact date was definitively established as the commencement of Fazli Ademi's employment in the Special Chamber unpaid-salaries proceedings?
+- **Question:** In Fazli Ademi’s Special Chamber unpaid-salaries claim, did the competent court determine when his employment began, and what date did it find?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI202-25.pdf
 - **PDF evidence:** KI202/25, p.15 §§68–72
 - **Expected facts or absence:** KI202/25 required further factual clarification of when employment began. Missing: A judicially established commencement date, as opposed to parties' positions or an inferred employment period.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI202/25, Ajshe Ademi, Fazli Ademi, AC-I-23-0698; employment began, commencement, employment relationship, salary, duration — KI202/25: p.15 explains that commencement required clarification at a hearing. No definitive commencement date established. No other frozen document identified a later determination tied to this applicant/proceeding.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B1-18 — NEG-K02 (retain_for_author_review)
 
-- **Question:** On what date did the Basic Court in Gjakova actually report implementation measures to the Constitutional Court following KI64/23?
+- **Question:** In KI64/23, did the Basic Court in Gjakova later submit an implementation report to the Constitutional Court, and on what date?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI64-23.pdf
 - **PDF evidence:** KI64/23, p.22, operative III
 - **Expected facts or absence:** KI64/23 ordered the Basic Court to report by 29 February 2024. Missing: The actual date of any report or proof of compliance.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI64/23, Mejrem Qehaja Rexha, C. no. 863/08; 29 February 2024, notify, report, implementation, measures taken — KI64/23: deadline appears in the order, not in a compliance report. KI124/24: mentions KI64/23 as a reasonable-time precedent, without supplying implementation details.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B1-19 — NEG-K03 (retain_for_author_review)
 
-- **Question:** On what date did the Commercial Court first deliver a Serbian-language judicial decision in the resumed proceedings following the constitutional judgment concerning the Zubin Potok tax dispute?
+- **Question:** In the resumed Commercial Court proceedings after the Zubin Potok tax-case judgment, was a Serbian-language judicial decision delivered, and on what date?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI136-24.pdf
 - **PDF evidence:** KI136/24, pp.24–25
 - **Expected facts or absence:** The Court identified official-language deficiencies and imposed continuing obligations. Missing: A post-judgment Commercial Court delivery date.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI136/24, Zubin Potok, ARJ. UZVP. no. 36/2024; Serbian, translation, Commercial Court, delivered, implementation — KI136/24: records a Tax Administration translation of a draft report sent on 21 July 2023. That is a genuine earlier event and would answer an inadequately worded translation question. It does not establish delivery of a new Commercial Court judicial decision after the constitutional judgment.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B1-20 — NEG-C01 (provisional_accept)
 
@@ -245,8 +226,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 24 assures indigent litigants appropriate means for legal action and defence. A reader might reasonably seek the implementing eligibility threshold. Missing: The numerical income ceiling established by applicable Italian law.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** Italy, Article 24, indigent, legal action, legal aid, annual income, income ceiling, eligibility threshold, 2023 — Italy Article 24: contains the guarantee of appropriate assistance but no numerical income test. Other constitution texts' financial provisions do not supply Italy's implementing civil legal-aid threshold.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ## Batch 2
 
@@ -259,8 +239,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** The Court of Appeals was required to refer the conflict for resolution by the Supreme Court; it could not determine the allocation itself.
 - **Error guards:** The Constitutional Court did not decide employment entitlement; Article 31 established-by-law violation is background, not additional requested fact.
 - **Overlap:** KI124/24 is also B4-01 (different reasonable-time issue); rejected B2-08 cross-case reused it.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-02 — FT-B2-02 (provisional_accept)
 
@@ -271,8 +250,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Employer had 15 days to answer internal appeal; court filing on 5 May 2016 was within the follow-up 30 days; Supreme Court’s contrary calculation improperly denied Article 31 access to court.
 - **Error guards:** No underlying salary entitlement adjudicated.
 - **Overlap:** B3-07 contrasts deadline computation with KI272/23 mailing date; same source dependence.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-03 — FT-B2-03 (revise_proposed)
 
@@ -283,8 +261,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Minor A.S. testimony unlawfully obtained; evidence also included guilty plea, border/video record and interceptions; testimony not sole or decisive; Court found Article 31 procedural noncompliance but gave a declaratory finding without annulling criminal judgment.
 - **Error guards:** Do not state that evidence was legally permissible or that a retrial was required; Constitutional Court did not retry criminal merits.
 - **Overlap:** B3-13 addresses separate Article 29 and 33 objections. Rejected B2-09 also invoked same testimony/remedy.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-04 — FT-B2-04 (revise_proposed)
 
@@ -295,8 +272,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Material revision-admissibility objection under Law on Contested Procedure Article 211(4)(c) was not addressed; lack of reasons violated Article 31.
 - **Error guards:** Do not decide employment compensation; separate Articles 24/49 were not affirmatively decided.
 - **Overlap:** Other cases find reasoning defects (KI49/20, KI161/25), but this issue is a specific revision-admissibility objection.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-05 — FT-B2-05 (revise_proposed)
 
@@ -307,8 +283,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Panel omitted essential allegations and failed adequately to reason the dismissal of interim security; Article 31 violation.
 - **Error guards:** The property title was not decided; separate Article 46 not separately examined (a target only in B3-11).
 - **Overlap:** Shared with B3-11 (Article 46 non-examination) and B4-09 (contrast of reasoning with access to substantive review).
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-06 — FT-B2-06 (revise_proposed)
 
@@ -319,8 +294,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Applicant not notified when case transferred to SCSC Appellate Panel; could not request hearing under Article 69; lost procedural opportunity infringed Article 31.
 - **Error guards:** Court did not decide that every SCSC appeal requires hearing or determine property ownership.
 - **Overlap:** Rejected B3-10 comparison repeats these notification facts; distinct from B1-05 conditional hearing request.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-07 — FT-B2-07 (provisional_accept)
 
@@ -331,8 +305,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Supreme Court discussed costs but failed to address asserted erroneous application of substantive law and unpaid salary claim for 1 Apr 2012–29 Mar 2016; Article 31 reasoned-decision guarantee breached.
 - **Error guards:** Salary entitlement and amount were not awarded.
 - **Overlap:** Rejected B3-08 restated this and B1-06; shared reasoning doctrine with KI49/20 but separate omission.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-08 — XC-03 (revise_proposed)
 
@@ -343,8 +316,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI105/24: Undisclosed item was the Municipality of Shtime's response to an appeal. Article 187(2) LCP required service on the opposing party; failure to notify disadvantaged the applicant. KI113/25: Supreme Court itself sought Ministry of Health clarification during the request-for-protection-of-legality proceedings; it arrived after the hearing, addressed substantive entitlement, influenced the judgment, and was not disclosed for comment. Joint distinction: a party-filed appeal response versus an institutional opinion obtained by the deciding court and used in its reasoning.
 - **Error guards:** Do not claim KI105/24 proves the Court of Appeals actually relied decisively on the municipal response. Do not score the declaratory-versus-remand remedies; those are tested elsewhere.
 - **Overlap:** Reuses pilot_kosovo_011, pilot_kosovo_006, and FT-B4-11. Both necessary to establish different origins and procedural functions of undisclosed material, not merely two Article 31 violations.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-09 — XC-04 (provisional_accept)
 
@@ -355,8 +327,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI159/20: The registered trademark was not revoked. The dispute concerned excluding another producer from using signs involving national symbols and a well-known mark; the regular courts' interpretation was not arbitrary. No Article 46 property interference was found. KI185/21: Revocation of a still-valid licence and work permit constituted a control-of-property measure affecting legitimate economic expectations. Absence of compensation or a transition period contributed to disproportionality and an Article 46 violation.
 - **Error guards:** Trademark registration was not cancelled. The licence measure did not confiscate physical equipment. Do not score the conflicting licence-expiry dates. Do not infer that every commercial licence necessarily receives identical protection.
 - **Overlap:** Related to dev_kosovo_003, dev_kosovo_004, and the licensing half of dev_kosovo_011. Both necessary: the comparison concerns the difference between refusing exclusivity over signs and interfering with an existing licence-based economic interest.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-10 — XC-05 (revise_proposed)
 
@@ -367,8 +338,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI278/23: Property Claims Commission decision KPCC/D/R/123/2011 remained final and enforceable; Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency had an obligation to implement it. KI266/24: AmCham arbitration award R001/17 was final and binding; courts reopened an already adjudicated matter through enforcement proceedings without substantial and compelling justification; Article 31 was violated and the arbitration award remained in force. Joint distinction: failure to implement versus reopening a final decision.
 - **Error guards:** Do not claim that either determination lost finality. Do not equate the arbitration award with a Property Claims Commission decision. Do not infer subsequent implementation or payment.
 - **Overlap:** Significant dependence on dev_kosovo_005, dev_kosovo_010, and FT-B4-05. Both necessary to compare two legally distinct ways finality was undermined. However, independence of the joint target should be checked carefully because most constituent facts were already tested.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-11 — FT-B2-11 (provisional_accept)
 
@@ -379,8 +349,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Court lacked legal authority to order compensation; remedies may be sought from competent regular courts or public authorities as permitted by law.
 - **Error guards:** Court awarded no amount; this is not a guarantee a compensation claim will succeed.
 - **Overlap:** KI64/23 in B1-08 for delay merits and B3-09 for implementation directions; distinct competence fact.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-12 — FT-B2-12 (revise_proposed)
 
@@ -391,8 +360,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 46 allegation was not independently examined after Article 31 finding; underlying appeal substance remained for regular courts.
 - **Error guards:** Do not interpret non-examination as finding Article 46 not violated; Court did not decide employment/property merits.
 - **Overlap:** Rejected B2-10 reused KI12/26 access-to-court facts.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-13 — FT-B2-13 (provisional_accept)
 
@@ -403,8 +371,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result. The Constitutional Court did not predetermine the substantive entitlement or legal position.
 - **Error guards:** Do not score the precise wage-period dates: KI190/22's factual history and §97 give inconsistent descriptions. Do not assert that wages were awarded or a particular Article 608 interpretation was mandated.
 - **Overlap:** B3-01 tests the different primary fact: past jurisprudential divergence and unused Joint Panel mechanism; same family.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-14 — FT-B2-14 (provisional_accept)
 
@@ -415,8 +382,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** No arbitrary detention; judicial authority safeguards individual liberty as law specifies; no death sentence.
 - **Error guards:** No sentencing ranges or additional criminal-procedure rules inferred.
 - **Overlap:** No pilot/development overlap in same articles; France reused in B3-16 for Declaration Article 11.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-15 — FT-B2-15 (revise_proposed)
 
@@ -427,8 +393,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Czech: prescribed assertion of rights before independent/impartial court or competent body and review of public-administration decisions (with specified qualifications); Netherlands: access to a court established by law, representation in legal and administrative proceedings and statutory legal aid.
 - **Error guards:** Czech Charter provision is not Czech Constitution Article 36; do not claim Czech Article 36 directly provides legal aid.
 - **Overlap:** Unique Czech|Netherlands pair; Dutch Articles 17–18 separate from B4-15 Article 121.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-16 — RPL-C1 (revise_proposed)
 
@@ -439,56 +404,51 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Italy: all persons may bring legal action to protect individual rights and legitimate interests; defence is inviolable throughout proceedings; appropriate means are assured to indigent persons. Germany Article 19(4): recourse to courts when public authorities violate rights, before ordinary courts if no other jurisdiction is established.
 - **Error guards:** Do not equate the provisions' scope or infer Germany lacks legal aid. Germany Article 19(4) has an Article 10(2) reservation. Italy's judicial-error clause is outside the requested facts.
 - **Overlap:** No existing Italy/Germany pair. dev_comparative_004 concerns Spain/Croatia counsel; Italy/Germany specifies different legal remedy scopes and indigent support.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B2-17 — NEG-K04 (revised_pending_author)
 
-- **Question:** After the constitutional judgment in KI266/24, what amount did Nartel Design actually pay KCSF toward the arbitration tribunal's costs order?
+- **Question:** In the period after KI266/24, did Nartel Design pay KCSF toward the €1,932.84 arbitration-cost award, and how much?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI266-24.pdf
 - **PDF evidence:** KI266-24.pdf p.5 §23; p.25 operative clauses III–IV
 - **Expected facts or absence:** The judgment records a €1,932.84 arbitration-cost award, but the indexed corpus does not establish any postjudgment payment by Nartel Design to KCSF toward that costs order.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI266/24, KCSF, Kosovar Civil Society Foundation, AmCham, R001/17, Nartel Design; payment, paid, collected, enforcement, execution, transferred — KI266/24: contains historical payments and claims, including an earlier €106,086 payment and a €41,600 claim discussed in the arbitration chronology. These are not proof of post-judgment recovery through execution of the preserved award.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B2-18 — NEG-K05 (retain_for_author_review)
 
-- **Question:** What substantive determination did the Supreme Court make about the legality of Engjellush Ibrahimi's expired detention order when reconsidering the case after the Constitutional Court's judgment?
+- **Question:** In Engjellush Ibrahimi’s expired-detention-order case, did the Supreme Court issue a retrospective legality assessment after remand, and what did it conclude?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI180-25.pdf
 - **PDF evidence:** KI180/25, pp.12–13
 - **Expected facts or absence:** The Constitutional Court rejected treating the expired detention challenge as moot and remanded it. Missing: The Supreme Court's later retrospective legality determination.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI180/25, Engjellush Ibrahimi, Pml. no. 323/2025; expired detention, moot, reconsideration, Supreme Court, legality — KI180/25: records the original mootness dismissal and constitutional remand. No reconsidered Supreme Court decision establishing the detention's substantive legality was identified.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B2-19 — NEG-K06 (retain_for_author_review)
 
-- **Question:** Which court did the Supreme Court subsequently designate to hear the underlying commercial-jurisdiction dispute following KI124/24?
+- **Question:** In the KI124/24 Basic Court–Commercial Court jurisdictional conflict, did the Supreme Court later designate the competent court, and which one?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI124-24.pdf
 - **PDF evidence:** KI124/24, pp.14–16
 - **Expected facts or absence:** KI124/24 explained that the Supreme Court was competent to resolve the conflict between courts. Missing: An actual subsequent Supreme Court allocation decision.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI124/24, Hib Petrol, Ac. no. 2638/21, Commercial Court, Basic Court in Ferizaj; conflict of jurisdiction, competence, Supreme Court, subsequent decision — KI124/24: identifies the Supreme Court's competence to resolve the conflict, but does not report a later allocation made by that court. The original Court of Appeals decision cannot be substituted for the requested later Supreme Court action.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B2-20 — NEG-C02 (revised_pending_author)
 
-- **Question:** Which Austrian statutes and provisions, by title and section number, regulate the details of Austrian Sign Language recognized in Article 8(3) of the indexed Austrian Constitution?
+- **Question:** What titles and section numbers of Austrian implementing laws are identified for the details of Austrian Sign Language referred to in Article 8(3) of the indexed Austrian Constitution?
 - **Track/category/style:** Constitution negative / corpus_relative_unanswerable / jurisdiction_named
 - **Sources:** resources/constitutions/Austria.pdf
 - **PDF evidence:** Austria.pdf p.5 Article 8(3)
 - **Expected facts or absence:** Austria Article 8(3) recognizes Austrian Sign Language and delegates details to laws, but the indexed corpus does not identify implementing statute titles and sections.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** Austrian Sign Language; sign language; Austria; Article 8(3); implementing law; details regulated by laws — Austria Article 8(3), original PDF p.5; other indexed sign-language provisions concern Finland, Hungary, and Slovenia and do not give Austrian implementing statute citations.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ## Batch 3
 
@@ -501,8 +461,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** SCSC Appellate Panel showed profound, long-standing divergences in salary compensation case law; Joint Panel mechanism available but not used; legal-certainty defect engaged Article 31.
 - **Error guards:** Do not call SCSC Appellate Panel simply Supreme Court in general; no predetermined salary award.
 - **Overlap:** B2-13 separately addresses prospective remand scope; same SCSC family.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-02 — RPL-D1 (revise_proposed)
 
@@ -513,8 +472,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** T.R. already represented the applicant. A.Q. was proposed as an additional lawyer while representing another defendant in the same criminal proceedings. Article 54(1) restricted this arrangement to avoid conflicting interests; the applicant was not deprived of all legal representation.
 - **Error guards:** Do not claim that the applicant lacked counsel or that the Constitutional Court decided the criminal charge. The earlier pilot tests the Article 30(5) outcome.
 - **Overlap:** pilot_kosovo_004 asks only whether challenged restriction violated Article 30(5); this candidate seeks the dual-representation conflict and limited scope; family reused.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-03 — RPL-D2 (revise_proposed)
 
@@ -525,8 +483,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** The Supreme Court relied on facts established by the lower courts, found incorrect application of substantive law, and used Article 224(1) of the Law on Contested Procedure to change the judgments.
 - **Error guards:** Do not claim new primary fact-finding or that the Constitutional Court determined employment liability. The separate Article 31 outcome is tested in the pilot.
 - **Overlap:** pilot_kosovo_003 asks Article 31(2) compliance; this candidate targets substantive-law correction versus fact-finding, new atoms in same family.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-04 — FT-B3-04 (revise_proposed)
 
@@ -537,8 +494,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 4(2) protects communication and receiving services/documents in either official language from central institutions; Article 12 requires courts to respect the participant’s official-language choice.
 - **Error guards:** Do not score separate case-specific violation from B1-09 or operative interim measure from B4-10; no waiver inferred merely from Albanian filings.
 - **Overlap:** Case family KI136/24 shared with B1-09 (failure/violation) and B4-10 (operative directions).
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-05 — FT-B3-05 (revise_proposed)
 
@@ -549,8 +505,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Regular courts addressed requests: M.M., V.K., V.H. connected to other criminal events; S.B. not materially connected to charged event; the refusals were assessed as sufficiently explained and did not make trial unfair under Article 31.
 - **Error guards:** No general permission to deny defence witnesses; distinct from counsel-consultation complaint.
 - **Overlap:** dev_kosovo_008 tests counsel consultation; B4-13 tests procedural interim/hearing requests.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-06 — RPL-L1 (provisional_accept)
 
@@ -561,8 +516,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** The Article 54 allegation was dealt with within the examination of Article 46 property/trademark arguments; the Court found the challenged Supreme Court judgment did not infringe Article 54.
 - **Error guards:** Do not call an Article 54 allegation an independently established violation. The trademark was not cancelled; symbols-use controversy is not a ruling on cancellation.
 - **Overlap:** dev_kosovo_003 tests Article 46 non-violation in the product-signs dispute, not the handling of Article 54. Same family; require independence review.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-07 — FT-B3-07 (provisional_accept)
 
@@ -573,8 +527,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI121/24: wrong computation of employer-response and subsequent employment claim period denied Article 31 access to court; KI272/23: postal submission on 23 Oct 2023 met appeal deadline despite later registration, so rejection violated Article 32; shared legal relation is the correct legally operative timing rule.
 - **Error guards:** An actual internal registration error is not definitively established; underlying claims remain undecided.
 - **Overlap:** Genuine two-source time-limit-mechanism comparison; dependent on B2-02 and B1-11, NOT automatic rejection.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-08 — XC-06 (revise_proposed)
 
@@ -585,8 +538,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI113/21: Retroactive SMS extraction violated Article 36 privacy. The applicant could contest the messages, which were neither sole nor decisive; the proceedings as a whole were not found unfair under Article 31. KI18/25: Minor A.S. was exempt from testifying because the charged offence had a seven-year statutory minimum, not the ten-year minimum relevant to the exemption exception; testimony was unlawfully obtained, resulting in an Article 31 violation. Other incriminating evidence supported a declaratory remedy without invalidating the conviction, rather than negating the violation.
 - **Error guards:** Do not equate an Article 36 violation with a fair-trial violation. Do not say other evidence erased the KI18/25 procedural violation. KI113/21's English operative clause contains an inconsistent Article 36 label; use the substantive reasoning.
 - **Overlap:** Reuses dev_kosovo_001, FT-B2-03, and FT-B3-13. Both necessary: other evidence contributed to a no-fair-trial-violation conclusion in one case, but to the remedial limitation after an established Article 31 violation in the other.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-09 — FT-B3-09 (provisional_accept)
 
@@ -597,8 +549,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI64/23: Basic Court must report implementation measures by 29 Feb 2024; KI04/24: SCSC must decide underlying merits by 1 Jun 2026 and notify constitutional court of measures; contrast: reporting-only order vs explicit merits-decision deadline and reporting.
 - **Error guards:** Neither constitutional decision awards property compensation or predetermines merits.
 - **Overlap:** Cross-case KI64/23|KI04/24 retained INSTEAD of rejected B3-03; KI64/23 reused in B1-08 and B2-11 for other facts.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-10 — XC-08 (source_supported_pending_author)
 
@@ -609,8 +560,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI124/24: Article 13(7) of the Law on Commercial Court gave the Supreme Court authority to resolve the inter-court conflict; the Court of Appeals resolved it itself, violating Article 31's court-established-by-law principle. KI159/25: Stone Castle was not under PAK administration, so Special Chamber jurisdiction did not apply; the Basic Court in Gjakova, Rahovec branch, then the Court of Appeals had jurisdiction; no court-established-by-law violation on that allegation.
 - **Error guards:** KI159/25 separately found an Article 31 violation for inadequate Supreme Court reasoning. Do not call the judgment an overall Article 31 non-violation. Neither underlying entitlement was decided.
 - **Overlap:** FT-B2-01 reuses KI124/24's Supreme Court conflict-resolution fact; dev_kosovo_007 tests KI159/25 outcomes. Include in family/dependence sensitivity analysis.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-11 — FT-B3-11 (revise_proposed)
 
@@ -621,8 +571,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Court did not separately examine Article 46 allegation after finding Article 31 violation.
 - **Error guards:** Not a ruling of no property violation; underlying title and interim merits not determined.
 - **Overlap:** B2-05 targets reasoning failure, B4-09 compares procedural omissions; guard there, scored finding here.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-12 — FT-B3-12 (provisional_accept)
 
@@ -633,8 +582,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 29(5) of the Kosovo Constitution recognizes a right to compensation for detention or arrest contrary to that article, with the procedure prescribed by law. The applicant could seek compensation from competent public authorities for the detention-extension period after the Basic Court decision of 12 August 2022 until indictment. The Constitutional Court did not itself award compensation.
 - **Error guards:** Article 29(5) is constitutional, not statutory. Do not assert an awarded amount, payment, or entitlement for a different detention period.
 - **Overlap:** Competence language overlaps B2-11 KI64/23; detention period and Article 29(5) route must distinguish.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-13 — FT-B3-13 (provisional_accept)
 
@@ -645,8 +593,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 29 and Article 33 objections were not independently substantiated as violations.
 - **Error guards:** Do not label Articles 29/33 operative violations; conviction remained in force but need not be a scored fact.
 - **Overlap:** B2-03 separately targets minor-witness evidence and declaratory Article 31 finding.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-14 — FT-B3-14 (provisional_accept)
 
@@ -657,8 +604,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Equal protection in proceedings determining rights, duties or legal interests before courts, other state bodies, local community authorities, and bearers of public authority.
 - **Error guards:** Not equivalent to Article 23 separate public-trial or delay provisions.
 - **Overlap:** dev_comparative_003 covers Slovenia Article 23; separate text.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-15 — FT-B3-15 (provisional_accept)
 
@@ -669,8 +615,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Legal defence when rights or legitimate interests violated or endangered; right to counsel while appearing before a state agency.
 - **Error guards:** No automatic particular litigation result or universal free representation inferred.
 - **Overlap:** Distinct single-country provision.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-16 — FT-B3-16 (revise_proposed)
 
@@ -681,44 +626,40 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** French Declaration: free communication of ideas/opinions with speaking, writing and publishing allowed, subject to abuse defined by law; Swedish Instrument: everyone may convey information and express ideas, opinions and feelings toward public institutions orally, pictorially, in writing or otherwise.
 - **Error guards:** French provision is appended Declaration, not 1958 constitution Article 11; do not import all Swedish Chapter 2 freedoms or infer identical limitation regimes.
 - **Overlap:** Unique France|Sweden pair; B2-14 uses different France Articles 66/66-1.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B3-17 — NEG-K07 (retain_for_author_review)
 
-- **Question:** On what date did the Special Chamber Appellate Panel hold its first hearing in the renewed proceedings concerning Pashk Bibaj's property claim after constitutional remand?
+- **Question:** In Pashk Bibaj’s renewed Special Chamber appellate proceedings, was a hearing held after constitutional remand, and on what date?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI177-22.pdf
 - **PDF evidence:** KI177/22, pp.18–19
 - **Expected facts or absence:** KI177/22 found that non-notification deprived the applicant of an opportunity to request a hearing and ordered reconsideration. Missing: A later hearing date or confirmation that one occurred.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI177/22, Pashk Bibaj, AC-II-21-0058; hearing, oral proceedings, session, retrial, remand, notification — KI177/22: establishes the lost opportunity to request a hearing and directs reconsideration. KI113/25 and KI136/24: cite KI177/22 for procedural principles; neither reports a later hearing in Pashk Bibaj's case.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B3-18 — NEG-K08 (retain_for_author_review)
 
-- **Question:** What determination did the Appellate Prosecution Office make on the merits of Ali Tahiri's criminal-report appeal after the remand ordered in KI272/23?
+- **Question:** In Ali Tahiri’s fraud-report appeal after KI272/23, did the Appellate Prosecution Office issue a merits decision on remand, and what was it?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI272-23.pdf
 - **PDF evidence:** KI272/23, pp.9–10
 - **Expected facts or absence:** The Court invalidated the procedural dismissal based on the appeal's filing date. Missing: The prosecutor's subsequent substantive decision on the fraud report.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI272/23, Ali Tahiri, AKPA. II. no. 163/23; fraud, criminal report, reconsideration, Appellate Prosecution Office, merits — KI272/23: contains the original fraud report and the procedural dismissal invalidated by the Constitutional Court. No subsequent prosecutorial merits determination is supplied.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B3-19 — NEG-K09 (retain_for_author_review)
 
-- **Question:** What new reasoning did the Supreme Court provide when reconsidering the Stone Castle ownership dispute following the constitutional judgment concerning Qamil Popaj?
+- **Question:** In Qamil Popaj’s Stone Castle ownership case, did the Supreme Court issue new reasoning after constitutional remand, and what did it say?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI159-25.pdf
 - **PDF evidence:** KI159/25, pp.28–30
 - **Expected facts or absence:** KI159/25 invalidated the earlier Supreme Court judgment for inadequate reasoning. Missing: The reasoning of any subsequent Supreme Court judgment on reconsideration.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI159/25, Qamil Popaj, Stone Castle, Rev. no. 24/2025; new judgment, reasoned, reconsideration, Supreme Court — KI159/25: records the earlier Supreme Court reasoning and constitutional remand. KI322/25: contains an unrelated proceeding identifier ending 24/2025; it is not a subsequent Stone Castle judgment.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B3-20 — NEG-C03 (provisional_accept)
 
@@ -729,8 +670,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 121 requires public pronouncement of judgments. Missing: The applicable criminal-procedure deadline in days, which Article 121 does not specify.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** Netherlands, Article 121, pronounced in public, criminal trial, deadline, days, time limit, 2008 — Netherlands Article 121: publicity and reason-giving requirements, no number of days. Other indexed constitutions also contain an Article 121, but those numbering coincidences do not establish Dutch procedural law.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ## Batch 4
 
@@ -743,8 +683,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Reasonable-time allegation rejected as manifestly ill-founded; approximately three years and one month of proceedings, with active steps and no excessive delay under case circumstances.
 - **Error guards:** Do not conflate with distinct established-by-law Article 31 violation; no universal three-year permissible threshold.
 - **Overlap:** Shared with B2-01 jurisdictional allocation, a different Article 31 issue.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-02 — FT-B4-02 (revise_proposed)
 
@@ -755,8 +694,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Applicant raised statutory-duration/extension objection under Article 190 including ordinary eight-month limit; Court of Appeals did not answer material objection; Article 29(4) with ECHR Article 5(4) breached.
 - **Error guards:** No independent Court determination that the eight-month threshold was necessarily violated; extension mechanisms exist.
 - **Overlap:** B3-12 targets distinct detention compensation avenue.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-03 — FT-B4-03 (provisional_accept)
 
@@ -767,8 +705,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Reasonable-time violation unanimous; legal certainty violation by five votes to two.
 - **Error guards:** Distinct Article 31 holdings, no claim about later SCSC merits outcome.
 - **Overlap:** pilot_kosovo_002 asks only principles, not votes; B3-09 separately concerns implementation.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-04 — FT-B4-04 (provisional_accept)
 
@@ -779,20 +716,18 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Ministry A-188/18 of 21 Jun 2018 upheld by Court of Appeals Ac. 4881/19; final binding/res judicata; four later enforcement/judicial acts inconsistent with Articles 31 and 46.
 - **Error guards:** Do not treat property de facto confiscation and Article 31 res judicata as the same finding; no compensation fixed.
 - **Overlap:** Pilot KI02/23 asks Art31 principle and Art46 violation; this targets identity and effect of final administrative act.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-05 — FT-B4-05 (revise_proposed)
 
-- **Question:** In the enforcement dispute over AmCham arbitration decision R001/17, what binding status did the Court assign the award, and which subsequent enforcement and judicial acts did it invalidate?
+- **Question:** In the enforcement dispute over AmCham arbitration decision R001/17, what binding status did the Court assign the award, and which enforcement and judicial acts did it invalidate?
 - **Track/category/style:** Kosovo answerable / linked case/provision / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI266-24.pdf
 - **PDF evidence:** KI266-24.pdf p.25 §107 and operative clauses III–IV
 - **Expected facts or absence:** Award R001/17 dated 22 Mar 2018 remained binding/final res judicata; four acts invalid: enforcement P.2054/17; Commercial 2nd K.Dh.Shk II.1170/24; Commercial 1st KPPP 1033/22; Court of Appeals AC 4647/20.
 - **Error guards:** Award itself not annulled; commercial dispute merits not decided anew.
 - **Overlap:** dev_kosovo_010 tests finality rationale; four named invalidations provide additional operative atomic facts.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-06 — FT-B4-06 (revise_proposed)
 
@@ -803,8 +738,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Applicants had avenue to challenge Basic Prosecution decision in Appellate Prosecution Office; complaint was examined; facts did not demonstrate separate Articles 32/54 violation.
 - **Error guards:** Unfavourable outcome does not mean no remedy; no medical-negligence finding; Article 25 investigation not the direct scored issue.
 - **Overlap:** B1-07 asks autopsy, expert evidence and Article25; same family, different provision.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-07 — FT-B4-07 (revise_proposed)
 
@@ -815,8 +749,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI202/25: although employment itself not disputed, start/duration and evaluation of unpaid salary evidence required hearing involving the applicant and Liquidation Authority. KI41/22: conditional request did not waive hearing; no instance heard case involving mixed fact and law; appellate panel did not adequately explain omission.
 - **Error guards:** Do not infer a categorical rule for all SCSC cases; neither judgment awarded wages or decided property/settlement merits.
 - **Overlap:** True two-source explanation of two different hearing defects; dependent on B1-02 and B1-05 but requires their comparison. No invented general norm.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-08 — FT-B4-08 (provisional_accept)
 
@@ -827,8 +760,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI49/20: appellate court failed to address KI145/18 instruction for reasoned response to inconsistent precedent; KI18/24: SCSC Appellate Panel did not use available Joint Panel harmonization mechanism in face of divergence; contrast external constitutional instruction vs internal institutional mechanism.
 - **Error guards:** Neither adjudicates merits of employment claims; KI145/18 requirement not asserted as the source of the internal Joint Panel mechanism.
 - **Overlap:** True institutional obligation comparison, dependent B1-06 and B3-01 (KI190/22 related SCSC mechanism).
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-09 — FT-B4-09 (revise_proposed)
 
@@ -839,8 +771,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** KI168/22: inadequate reasons addressing essential arguments in denial of interim security measure; KI322/25: denial of effective substantive judicial review of contested market-transition guidelines; contrast poor justification of provisional decision vs failure to review merits of guideline legality.
 - **Error guards:** Neither property ownership nor guideline legality determined by the Constitutional Court; avoid describing omissions as intentional refusal.
 - **Overlap:** True two-source distinction, dependent B2-05 and B1-04.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-10 — FT-B4-10 (revise_proposed)
 
@@ -851,8 +782,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Regular courts were to respect requested official language in ongoing proceedings/documents; separately, interim-measure request rejected unanimously.
 - **Error guards:** Interim rejection does not remove language-rights finding; no substantive tax liability determined; no implementation deadline required by wording.
 - **Overlap:** B1-09 tests violation facts, B3-04 statutory obligations; this tests operative handling.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-11 — FT-B4-11 (provisional_accept)
 
@@ -863,8 +793,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Supreme Court judgment CML no.13/2024 invalidated and remanded; ordinary courts must reconsider underlying COVID-19 allowance claim.
 - **Error guards:** Constitutional Court did not award allowance or find salary entitlement.
 - **Overlap:** pilot_kosovo_006 asks unserved clarification and Article31 adversarial defect; distinct operative outcome.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-12 — FT-B4-12 (revise_proposed)
 
@@ -875,8 +804,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Dismissal declared invalid and case remanded for reconsideration; Appellate Prosecution Office to review the appeal, retaining its own decision on merits.
 - **Error guards:** No ruling that the underlying prosecutorial complaint should succeed; avoid inconsistent English decision-number renderings.
 - **Overlap:** B1-11 date/timeliness, B3-07 time-limit comparison; remedy distinct.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-13 — FT-B4-13 (provisional_accept)
 
@@ -887,8 +815,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Interim-measure request rejected; distinct Constitutional Court hearing request rejected because written record sufficed.
 - **Error guards:** These were ancillary procedural requests, not separate Article 31/32/54 merits findings. Do not interpret rejection of a hearing request as a decision on criminal guilt.
 - **Overlap:** dev_kosovo_008 tests counsel issue outcome; B3-05 defence witnesses. No connection to medical facts.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-14 — FT-B4-14 (revise_proposed)
 
@@ -899,8 +826,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Personal liberty inviolable; Danish subjects protected against confinement for political/religious beliefs or descent; detention requires law; arrested person presented to judge within 24 hours; if not promptly released, reasoned judicial ruling no later than three days and bail decision if applicable.
 - **Error guards:** Section 71(3) contains Greenland statutory exception; no general rule for all detention stages or forms of custody.
 - **Overlap:** Distinct from other Denmark constitutional public-proceedings comparison B4-15.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-15 — FT-B4-15 (revise_proposed)
 
@@ -911,8 +837,7 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Denmark: judicial proceedings public and oral to greatest extent possible; Netherlands: hearings public except as statute permits, judgments provide reasons and are pronounced publicly.
 - **Error guards:** Do not treat Danish widest-extent phrase as identical to Dutch statutory exceptions or import Dutch reasons duty into Denmark.
 - **Overlap:** True two-country comparison; Netherlands B2-15 uses Articles17–18, no repeat.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-16 — FT-B4-16 (revise_proposed)
 
@@ -923,44 +848,40 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Kosovo: fair/impartial public hearing within reasonable time before independent and impartial tribunal established by law; Poland: fair/public hearing without undue delay before competent, impartial, independent court.
 - **Error guards:** Do not import Kosovo Article 31(3) or Poland Article 45(2) exceptions, or claim different real-world quality of rights.
 - **Overlap:** Poland pilot/dev Article45(2) asks hearing exceptions, not same text; cross-country pair Kosovo|Poland.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept
 
 ### FT-B4-17 — NEG-K10 (retain_for_author_review)
 
-- **Question:** What damages were subsequently awarded by a civil court for the medical-negligence allegations examined in KI19/26?
+- **Question:** In the KI19/26 medical-negligence matter, did a civil court later award damages, and in what amount?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI19-26.pdf
 - **PDF evidence:** KI19/26, pp.18–20
 - **Expected facts or absence:** KI19/26 discusses the availability of civil remedies alongside criminal investigation. Missing: A later civil-liability finding and any associated damages award.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI19/26, Bekim Krasniqi, AKAP. II. no. 391/25; medical negligence, civil court, damages, liability, compensation — KI19/26: discusses civil remedies and states that the applicant had not initiated related civil proceedings at the time under review. It does not establish whether a later civil proceeding occurred or resulted in damages.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B4-18 — NEG-K11 (retain_for_author_review)
 
-- **Question:** What monetary value of the underlying property dispute did the Basic Court establish on reconsideration following KI220/23?
+- **Question:** In the KI220/23 property dispute, did the Basic Court determine a dispute value on reconsideration, and what was it?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / explicit_case_id
 - **Sources:** resources/constitutional_court_decisions/KI220-23.pdf
 - **PDF evidence:** KI220/23, pp.12–15
 - **Expected facts or absence:** KI220/23 identified failures to determine the dispute value under Article 36 LCP. Missing: A later, judicially determined monetary value for that particular dispute.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI220/23, Zijadin Havolli, Rev. no. 178/2023; Article 36, value of dispute, €15, Basic Court, reconsideration — KI220/23: explains the unresolved valuation problem. KI241/23: contains very similar €15-fee and Article 36 reasoning, but concerns another dispute. Neither supplies a later monetary valuation for Zijadin Havolli's case.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B4-19 — NEG-K12 (retain_for_author_review)
 
-- **Question:** What final decision did the Special Chamber Appellate Panel issue after constitutional remand concerning the validity of the earlier Radio-Television of Prishtina court settlement involving Shkumbin Qehaja?
+- **Question:** In Shkumbin Qehaja’s Radio-Television of Prishtina settlement dispute, did the Special Chamber Appellate Panel issue a new disposition after constitutional remand, and what was its result?
 - **Track/category/style:** Kosovo negative / corpus_relative_unanswerable / fact_described
 - **Sources:** resources/constitutional_court_decisions/KI41-22.pdf
 - **PDF evidence:** KI41/22, pp.3–4 and 21–23
 - **Expected facts or absence:** KI41/22 remanded the hearing-related procedural violation; earlier courts had already considered settlement C. no. 3159/17. Missing: The result of the renewed proceedings, not the historical settlement or earlier annulment.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** KI41/22, Shkumbin Qehaja, AC-I-21-0867, C. no. 3159/17, Radio-Television of Prishtina; settlement, annulment, hearing, remand, final decision — KI41/22: contains the historical 2019 settlement and earlier Special Chamber decisions. Those facts are already answerable and must not be confused with the result of the subsequent constitutional remand, which the frozen collection does not establish.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** revise
 
 ### FT-B4-20 — NEG-C04 (provisional_accept)
 
@@ -971,5 +892,4 @@ For each item, check that the question is unambiguous, the required facts and qu
 - **Expected facts or absence:** Article 45(2) expressly recognizes protection of private life as a possible ground for limiting publicity. Missing: A nationwide count of hearings actually closed for that reason in 2009.
 - **Error guards:** Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.
 - **Search record:** Poland, Article 45(2), private life, public hearing, exclusion, closed proceedings, statistics, 2009 — Poland Article 45(2): lists permissible grounds for publicity exceptions but no frequency data. Mentions of Polish proceedings in Kosovo judgments are not nationwide 2009 closure statistics.
-- **Author decision:** pending
-- **Correction/comment:**
+- **Author decision:** accept

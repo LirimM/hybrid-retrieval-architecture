@@ -49,9 +49,15 @@ def read_notes() -> dict[str, tuple[str, str, str | None]]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--reopen-balanced-negatives", action="store_true",
+                        help="Mark adapted Kosovo negative stems for author wording review")
     args = parser.parse_args()
     notes = read_notes()
     register = json.loads(REGISTER.read_text(encoding="utf-8"))
+    base_hash = json.loads((REVIEW / "review_inputs" / "final_test_2026-10-31" /
+                            "author_revision_overrides.json").read_text(encoding="utf-8"))[
+                                "base_candidate_register_sha256"]
+    migrated = register["candidate_register_sha256"] != base_hash
     slots = {row["slot_id"]: row for row in register["slots"]}
     with LEDGER.open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.DictReader(stream)
@@ -71,9 +77,18 @@ def main() -> None:
                 row["candidate_register_sha256"] != register["candidate_register_sha256"]):
             raise ValueError(f"Candidate identity or fingerprint mismatch: {slot_id}")
         correction = reason if decision == "revise" else ""
-        expected = (decision, correction, REVIEW_DATE)
+        expected_decision = (decision if not migrated or candidate_id.startswith("NEG-K")
+                             else "accept")
+        expected = (expected_decision, correction, REVIEW_DATE)
         present = (row["decision"], row["correction"], row["reviewed_on"])
         if present != expected:
+            if (args.reopen_balanced_negatives and migrated and candidate_id.startswith("NEG-K")
+                    and present == ("accept", correction, REVIEW_DATE)):
+                row["decision"] = "revise"
+                changed = True
+                continue
+            if migrated:
+                raise ValueError(f"Migrated author decision differs: {slot_id}")
             if present != ("pending", "", ""):
                 raise ValueError(f"Existing author decision differs: {slot_id}")
             if args.check:
@@ -87,7 +102,7 @@ def main() -> None:
             writer.writeheader()
             writer.writerows(rows)
         os.replace(temp, LEDGER)
-    print(f"Author decisions: 65 accept, 15 revise; changed={changed}; checked={args.check}")
+    print(f"Author notes: 65 accept, 15 revise; ledger migrated={migrated}; changed={changed}; checked={args.check}")
 
 
 if __name__ == "__main__":

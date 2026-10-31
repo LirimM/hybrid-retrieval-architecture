@@ -37,6 +37,7 @@ NEG_SLOTS = {
        for batch in range(1, 5) for slot in (17, 18, 19)},
     **{f"FT-B{batch}-20": f"NEG-C{batch:02d}" for batch in range(1, 5)},
 }
+BALANCED_NEGATIVE_SLOTS = {slot for slot, candidate in NEG_SLOTS.items() if candidate.startswith("NEG-K")}
 NEG_DOCS = {
     "NEG-K01": "KI202-25", "NEG-K02": "KI64-23", "NEG-K03": "KI136-24",
     "NEG-K04": "KI266-24", "NEG-K05": "KI180-25", "NEG-K06": "KI124-24",
@@ -136,9 +137,11 @@ def adjusted_page_ranges(content: str) -> list[tuple[int, int]]:
     return list(zip(starts, ends))
 
 
-def main(rebase_empty_ledger: bool = False) -> None:
+def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = False) -> None:
     source_sheet = INPUT / "reconciled_final_test_decision_sheet.csv"
     replacement_sheet = INPUT / "reconciled_gap_replacement_proposals.csv"
+    author_edits = json.loads((INPUT / "author_revision_overrides.json").read_text(encoding="utf-8"))
+    assert len(author_edits["edits"]) == 15
     source_rows = csv_rows(source_sheet)
     replacement_rows = {row["target_slot"]: row for row in csv_rows(replacement_sheet)}
     assert len(source_rows) == 80 and len({r["id"] for r in source_rows}) == 80
@@ -300,6 +303,11 @@ def main(rebase_empty_ledger: bool = False) -> None:
         else:
             raise AssertionError(f"No candidate for {slot_id}")
 
+        if slot_id in author_edits["edits"]:
+            for field, value in author_edits["edits"][slot_id].items():
+                assert field in {"question", "required_facts", "error_guards", "minimal_pdf_passages"}
+                assert row.get(field) != value, (slot_id, field)
+                row[field] = value
         assert row["question"] and row["document_tokens"]
         assert "Within the frozen 66-document corpus" not in row["question"]
         docs = []
@@ -365,8 +373,6 @@ def main(rebase_empty_ledger: bool = False) -> None:
     }
     canonical = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     payload["candidate_register_sha256"] = hashlib.sha256(canonical).hexdigest()
-    (OUT / "final_test_candidate_register.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
     ledger_path = OUT / "final_test_author_decisions.csv"
     ledger_columns = ["slot_id", "candidate_id", "decision", "correction", "reviewed_on", "candidate_register_sha256"]
     if not ledger_path.exists():
@@ -381,23 +387,52 @@ def main(rebase_empty_ledger: bool = False) -> None:
         decisions = csv_rows(ledger_path)
         assert len(decisions) == 80 and {r["slot_id"]: r["candidate_id"] for r in decisions} == {r["slot_id"]: r["candidate_id"] for r in slots}
         if any(r["candidate_register_sha256"] != payload["candidate_register_sha256"] for r in decisions):
-            assert rebase_empty_ledger and all(r["decision"] == "pending" and not r["correction"] and not r["reviewed_on"] for r in decisions), "Candidate wording changed; nonempty author decisions cannot be silently rebased"
-            with ledger_path.open("w", encoding="utf-8", newline="") as handle:
-                writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
-                writer.writeheader()
-                for row in decisions:
-                    row["candidate_register_sha256"] = payload["candidate_register_sha256"]
-                    writer.writerow(row)
+            if migrate_author_revisions:
+                old = json.loads((OUT / "final_test_candidate_register.json").read_text(encoding="utf-8"))
+                assert old["candidate_register_sha256"] == author_edits["base_candidate_register_sha256"]
+                assert {r["candidate_register_sha256"] for r in decisions} == {old["candidate_register_sha256"]}
+                old_slots = {s["slot_id"]: s for s in old["slots"]}
+                assert {s["slot_id"] for s in slots} == set(old_slots)
+                revised = {r["slot_id"] for r in decisions if r["decision"] == "revise" and r["correction"]}
+                assert revised == set(author_edits["edits"])
+                assert all(r["decision"] == "accept" for r in decisions if r["slot_id"] not in revised)
+                for new_slot in slots:
+                    old_slot = old_slots[new_slot["slot_id"]]
+                    if new_slot["slot_id"] not in revised:
+                        assert new_slot == old_slot, new_slot["slot_id"]
+                    else:
+                        changed_fields = {key for key in new_slot if new_slot[key] != old_slot[key]}
+                        allowed = set(author_edits["edits"][new_slot["slot_id"]]) | {"cited_pdf_pages", "cited_adjusted_page_ranges"}
+                        assert changed_fields <= allowed, (new_slot["slot_id"], changed_fields - allowed)
+                for decision in decisions:
+                    decision["candidate_register_sha256"] = payload["candidate_register_sha256"]
+                    if decision["slot_id"] in revised and decision["slot_id"] not in BALANCED_NEGATIVE_SLOTS:
+                        decision["decision"] = "accept"
+                with ledger_path.open("w", encoding="utf-8", newline="") as handle:
+                    writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
+                    writer.writeheader()
+                    writer.writerows(decisions)
+            else:
+                assert rebase_empty_ledger and all(r["decision"] == "pending" and not r["correction"] and not r["reviewed_on"] for r in decisions), "Candidate wording changed; nonempty author decisions cannot be silently rebased"
+                with ledger_path.open("w", encoding="utf-8", newline="") as handle:
+                    writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
+                    writer.writeheader()
+                    for row in decisions:
+                        row["candidate_register_sha256"] = payload["candidate_register_sha256"]
+                        writer.writerow(row)
         assert all(r["decision"] in {"pending", "accept", "revise", "reject"} for r in decisions)
+    (OUT / "final_test_candidate_register.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    decisions_by_slot = {r["slot_id"]: r for r in csv_rows(ledger_path)}
+    author_counts = Counter(r["decision"] for r in decisions_by_slot.values())
     lines = [
         "# Final-test candidate author review",
         "",
-        "This is a review sheet for **80 proposed questions**, not approved gold. Every author decision is pending. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.",
+        f"This is a review sheet for **80 proposed questions**, not frozen gold. The author ledger records {author_counts['accept']} accept, {author_counts['revise']} revise, and {author_counts['pending']} pending decisions. The PDF and adjusted-text hashes match the frozen corpus; complete evidence offsets have not been annotated.",
         "",
         f"Candidate register SHA-256: `{payload['candidate_register_sha256']}`. Corpus hash: `{vector['corpus_hash']}`.",
         "",
-        "For each item, check that the question is unambiguous, the required facts and qualifications match the cited PDF pages, and the two-source comparisons truly need both documents. For negatives, check the missing-fact boundary and the documented corpus search. Record `accept`, `revise`, or `reject` with a correction and date in the separate editable `final_test_author_decisions.csv`; pending items cannot enter the gold freeze. Rebuilding this sheet does not overwrite that ledger.",
+        "The separate `final_test_author_decisions.csv` is the author decision record. For negatives, approval is corpus-relative to the frozen 66 documents. Rebuilding this sheet does not overwrite the ledger. Gold evidence spans and complete sets remain a separate freeze gate.",
         "",
     ]
     for batch in range(1, 5):
@@ -417,11 +452,53 @@ def main(rebase_empty_ledger: bool = False) -> None:
                 lines.append(f"- **Overlap:** {row['dependence']}")
             if not row["answerable"]:
                 lines.append(f"- **Search record:** {row['negative_search_record']['terms']} — {row['negative_search_record']['hits_inspected']}")
-            lines += ["- **Author decision:** pending", "- **Correction/comment:**", ""]
+            decision = decisions_by_slot[row["slot_id"]]
+            lines += [f"- **Author decision:** {decision['decision']}", ""]
     (OUT / "final_test_author_review.md").write_text("\n".join(lines), encoding="utf-8")
+    revised_by_slot = {s["slot_id"]: s for s in slots if s["slot_id"] in author_edits["edits"]}
+    revision_lines = [
+        "# Applied final-test author revisions",
+        "",
+        f"Candidate fingerprint: `{payload['candidate_register_sha256']}`. These 15 slots were revised from the thesis author's notes. The 65 other slot records were unchanged by the migration. This is a wording and fact-review aid, not frozen gold.",
+        "",
+    ]
+    for slot_id in sorted(revised_by_slot):
+        item = revised_by_slot[slot_id]
+        revision_lines += [
+            f"## {slot_id} — {item['candidate_id']}",
+            "",
+            f"- **Question:** {item['question']}",
+            f"- **Track/style:** {item['track']} / {item['query_style']}",
+            f"- **Expected fact or absence:** {item['required_facts'] if item['answerable'] else item['missing_fact']}",
+            f"- **Source pages:** {item['minimal_pdf_passages']}",
+            f"- **Author correction:** {decisions_by_slot[slot_id]['correction']}",
+            "",
+        ]
+    (OUT / "final_test_applied_revisions.md").write_text("\n".join(revision_lines), encoding="utf-8")
+    negative_lines = [
+        "# Kosovo negative wording review",
+        "",
+        f"Candidate fingerprint: `{payload['candidate_register_sha256']}`. These twelve stems preserve the author's missing-fact targets while replacing the repeated `record establishes` wording. Record `accept` or `revise` for these rows in `final_test_author_decisions.csv`. No gold result is frozen.",
+        "",
+    ]
+    for slot_id in sorted(BALANCED_NEGATIVE_SLOTS):
+        item = revised_by_slot[slot_id]
+        negative_lines += [
+            f"## {slot_id} — {item['candidate_id']}",
+            "",
+            f"- **Current question:** {item['question']}",
+            f"- **Query style:** {item['query_style']}",
+            f"- **Missing fact:** {item['missing_fact']}",
+            f"- **Source pages:** {item['minimal_pdf_passages']}",
+            f"- **Original author correction:** {decisions_by_slot[slot_id]['correction']}",
+            "",
+        ]
+    (OUT / "final_test_negative_wording_review.md").write_text("\n".join(negative_lines), encoding="utf-8")
     status_counts = Counter(s["source_review_status"] for s in slots)
     unique_sources = {d["id"] for s in slots for d in s["documents"]}
     page_locations = sum(len(s["cited_adjusted_page_ranges"]) for s in slots)
+    record_cue_answerable = sum("record" in s["question"].lower() for s in slots if s["answerable"])
+    record_cue_negative = sum("record" in s["question"].lower() for s in slots if not s["answerable"])
     report = [
         "# Final-test candidate register validation",
         "",
@@ -435,7 +512,7 @@ def main(rebase_empty_ledger: bool = False) -> None:
         f"- All referenced PDFs and adjusted texts match the frozen SHA-256 manifest. The 80 candidates cite {len(unique_sources)} distinct source documents.",
         f"- All cited PDF page numbers fall within the corresponding indexed page ranges; {page_locations} exact adjusted-text **page** ranges are recorded for navigation. These whole-page ranges are not gold evidence spans.",
         "- All 16 negatives have a recorded corpus-search summary. No negative-only corpus-scope prefix or `if any` phrase appears in question text; no fact-described prompt contains a KI case number.",
-        "- No duplicate question strings or frozen complete-evidence sets; all 80 author decisions remain pending.",
+        f"- No duplicate question strings or frozen complete-evidence sets; author ledger: {author_counts['accept']} accept, {author_counts['revise']} revise, {author_counts['pending']} pending.",
         "",
         "## Review status, not gold approval",
         "",
@@ -448,13 +525,13 @@ def main(rebase_empty_ledger: bool = False) -> None:
         "1. Review the revised XC-06 fact-described stem: the supplied adjudication used KI IDs, while the predeclared 26/26 query-style balance requires a case description. Its required facts and PDF passages were preserved.",
         "2. Review XC-08 against FT-B2-01: the same KI124/24 Supreme Court conflict-resolution fact appears in both. Keep the dependency visible or replace/reallocate the slot before freeze.",
         "3. Review NEG-K04 against KI266/24 p.5 §23: €1,932.84 is an arbitration-cost award, not proof of payment after the constitutional judgment. Review NEG-C02 against Austria p.5 Article 8(3); its old Article 7(1) statistic was replaced.",
-        "   The 13 negative stems formerly using `if any` use direct factual questions. Some grammatically suggest a later event, but that is not evidence it occurred; the common A–D instruction permits abstention for every question. Replacing twelve stems with the same `what does the record establish` phrase would create a negative-only wording cue, so that recommendation was not adopted wholesale.",
+        f"   The author's non-presupposing negative revisions were adapted to avoid a repeated `record establishes` opener. The word `record` occurs in {record_cue_negative}/16 negative stems and {record_cue_answerable}/64 answerable stems. The yes/no-and-detail format may still be an answerability cue; assess it before gold freeze and report negative results by subtype. The common A–D presupposition instruction applies to all questions.",
         "   Eleven of twelve Kosovo negatives concern later events or postjudgment determinations. Preserve this subtype concentration in reporting and consider source-near alternatives before freeze if one becomes available without changing the quota.",
-        "4. Resolve all source-review `revise` proposals and author decisions. Check completeness of required facts, qualifications, and possible alternative cases against the original PDFs, not just the page-number validation here.",
+        "4. Fifteen author-directed revisions were applied with a controlled ledger-fingerprint migration. Twelve Kosovo negative stems were adapted to remove a repeated wording cue and remain `revise` pending author wording approval. Check completeness of required facts, qualifications, and possible alternative cases against the original PDFs, not just the page-number validation here.",
         "5. Select the minimal supporting paragraphs, generate exact adjusted-text `[start,end)` spans and complete AND/OR evidence sets, verify they fit the eight-span/3,000-token budget, and only then freeze gold. The current page ranges are navigation coordinates, not evidence sets.",
         "6. Complete the separate author decisions for the 40 pilot/development drafts, including their eight negative drafts and the KI185/21 licence-date inconsistency.",
         "",
-        "The 80 final-test candidates are ready for source-based author adjudication. They are not ready for the common A–D benchmark run.",
+        "The 80 final-test candidates have author decisions; twelve wording revisions remain open. They are not ready for the common A–D benchmark run until gold evidence is annotated and frozen.",
         "",
     ]
     (OUT / "final_test_register_validation.md").write_text("\n".join(report), encoding="utf-8")
@@ -464,4 +541,5 @@ def main(rebase_empty_ledger: bool = False) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rebase-empty-ledger", action="store_true", help="Update the fingerprint only when all author decisions are still pending and blank")
+    parser.add_argument("--migrate-author-revisions", action="store_true", help="Apply the 15 exact author revisions and migrate their nonempty ledger after checking unchanged accepted slots")
     main(**vars(parser.parse_args()))
