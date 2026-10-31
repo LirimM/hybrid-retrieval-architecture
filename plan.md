@@ -354,7 +354,7 @@ Represent alternative evidence sets as OR alternatives, with all necessary spans
 
 Build gold records from source text independently of graph outputs. Keep graph assertions and benchmark annotations in separate artifacts.
 
-Perform a second annotation pass after at least seven days. Hide system identities during final answer assessment. Describe this as intra-annotator consistency checking.
+The thesis author reviews and adjudicates the questions against the source PDFs and frozen adjusted text. Record revisions and resolve open decisions before freezing gold; a timed second pass is not required (evaluation protocol Amendment 1, 31 October 2026). Hide system identities during final answer assessment. Disclose that gold annotation has one reviewer.
 
 Keep duplicate proceedings and paraphrase families in one split. Separate primary target case families across splits where feasible. Do not treat every citation-connected case as one group, since common citations could collapse the corpus into a single component.
 
