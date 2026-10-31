@@ -26,6 +26,7 @@ from reranker import Reranker
 PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
 if PROFILE not in {"pilot", "candidate"}:
     raise RuntimeError(f"Unknown retrieval profile: {PROFILE}")
+PRESUPPOSITION_GUARD = "Do not infer that an event occurred solely because the question asks about it. "
 ART = HERE / "artifacts" / ("candidate" if PROFILE == "candidate" else "")
 app = FastAPI(title=f"{PROFILE.capitalize()} hybrid retrieval", version="0.2")
 state = {}
@@ -236,6 +237,7 @@ def answer(req: AnswerRequest):
     if req.system == "A":
         prompt = ("Answer the factual research question using only your existing knowledge. "
                   "No documents are supplied. Preserve attribution, qualifications, and distinct outcomes. "
+                  + PRESUPPOSITION_GUARD +
                   "If you cannot answer reliably, say you do not know and set abstained to true; "
                   "do not invent a specific judgment or finding. "
                   "Return JSON with keys answer (string), abstained (boolean), claims (array of strings), "
@@ -243,6 +245,7 @@ def answer(req: AnswerRequest):
                   f"Question: {req.question}")
     else:
         prompt = ("Answer the factual research question. Preserve attribution, qualifications, and distinct outcomes. "
+                  + PRESUPPOSITION_GUARD +
                   "When the question names an exact article, answer from that article's text first; "
                   "do not replace its specific conditions with a general limitation rule from another article. "
                   "State each explicit condition or exception needed to answer the question. "

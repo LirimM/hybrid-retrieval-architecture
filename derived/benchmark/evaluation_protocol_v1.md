@@ -30,6 +30,10 @@ The thesis author clarified that the evaluation should include all 120 planned q
 
 The first final-test negative audit proposed a fixed corpus-scope phrase only for negative questions. That wording would expose the answerability label. Store corpus scope and answerability in evaluator metadata and use the same neutral question presentation, jurisdiction/version filters, and abstention instruction for answerable and unanswerable items. Do not add a negative-only prefix such as “Within the frozen 66-document corpus” to the question text. A receives no retrieved passages; B–D receive their normal evidence under the same question and limits. This changes presentation only; negative gold remains relative to the frozen 66-source corpus and still requires written corpus-wide adjudication.
 
+### Amendment 4 — 31 October 2026: common presupposition guard
+
+Before gold freeze or the final A–D run, a repeated targeted review highlighted that direct negative stems can imply an undocumented later event. Apply the same instruction to every A–D prompt and every question: “Do not infer that an event occurred solely because the question asks about it.” Keep A's no-document condition and B–D's evidence requirement. This makes the existing abstention rule explicit without creating a negative-only wording cue. Record prompt hashes with the run; earlier development outputs used different prompt hashes and do not substitute for the common run.
+
 ## Systems and primary comparison
 
 Run A (local LLM alone), B (Chroma dense RAG), C (BM25+dense fusion, reranker, LLM), and D (C plus reviewed Kosovo graph) with the same generator digest, prompt/output limits, temperature, jurisdiction/version filters, and at most eight evidence spans/3,000 evidence tokens for B–D. System A has no retrieved context. Freeze retrieval depths, reranker, graph traversal, evidence packing, embedding digest, and all model settings before the final run. Run each of the 120 adjudicated questions once through A–D under this common configuration; earlier pilot/development smoke runs do not replace this run. Do not tune against final answers.
