@@ -43,6 +43,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Final-test gold evidence preparation | `██████████` 100% | 155 answerable and 27 negative provenance spans checked against adjusted text and full PDF extraction; all 80 reference/evidence records accepted |
 | Final-test source-review reconciliation | `██████████` 100% | Earlier 79-accept/one-revise proposals superseded by 80 final accepts; 78 negative-search patterns and 76 evidence-set packing estimates checked |
 | Final-test gold freeze | `██████████` 100% | Immutable 80-record JSON, accepted ledger, source/graph/protocol hashes, exact offsets, OR/AND complete sets, and mutation guards |
+| Pilot/development gold review preparation | `██████████` 100% | 40 pending proposals; 32 answerable E1 sets, 84 answerable spans and eight negative premise spans checked; all 66 texts searched; accepted guards restored; rubric proposed |
 | Gold record approval | `██████▋░░░` 67% | 80/120 reference/evidence records accepted and frozen; 40 pilot/development gold records and atomic scoring rubric remain |
 | Draft query-cue audit and stratification | `██████████` 100% | 11/24 answerable Kosovo prompts now fact-described; 13 retain case IDs; cue validator and paired explicit variants added; uniqueness awaits author review |
 | Initial fact-described question smoke | `██████████` 100% | 11 B/C/D retrieval screens and all 44 A–D answers saved; provisional graph anchors overlap draft evidence, so no benchmark claim |
@@ -134,6 +135,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 
 ## Open gates before final experiments
 
+- [x] Import and reanalyze the five supplied pilot/development gold-preparation files. All 40 sign-offs are pending, so none is promoted to accepted gold. Validate local source hashes/offsets and complete PDF spans; restore accepted qualification guards and fact boundaries, normalize source document IDs, and prepare a clean focused review and scoring rubric. Retain the accepted exploratory negative wording as a documented cue limitation. The rubric separates positive answer requirements, prohibited inferences, evaluator notes, and A's non-applicable citation/retrieval scores.
+
 - [x] Import the 80 final author gold decisions and freeze the accepted final-test reference/evidence snapshot. `final_test_gold.json` pins 64 answerable questions, 16 negatives, 76 complete evidence sets, 182 source spans, and the frozen source/graph/protocol references. Gold hash: `b89b4b63be9f1bf0397fc8f12e0a4a556da35f3118b73b2efc65f3e96dd57ce2`. Mutation checks reject unresolved decisions, modified facts/qualifications, source-byte changes, and attempts to overwrite a differing freeze. Identity/date fields are omitted from local decision records.
 
 - [x] Freeze the 66-source corpus separately from graph findings and benchmark gold; documented chronology unknowns remain visible and can be superseded only with new evidence.
@@ -149,7 +152,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 
 ## Remaining implementation sequence
 
-1. Prepare and approve the 40 pilot/development gold records and the atomic answer-scoring rubric; inspect their shared negative-stem cue before the common 120-question run. The 80 held-out final-test reference/evidence records are already frozen and must not guide tuning.
+1. Review and approve the prepared 40 pilot/development gold records and proposed answer-scoring rubric. Confirm the expanded comparative fact units and the documented exploratory negative-stem cue. The 80 held-out final-test reference/evidence records are already frozen and must not guide tuning.
 2. Use independently reviewed development questions to validate D packing and resolve answer-synthesis misses, then implement the frozen evaluator and controls: complete evidence sets, answer facts and citation support, latency, flattened semantic-metadata control, and graph ablations.
 3. Lock configurations, run A–D and controls on the frozen test, audit errors, and export reproducible tables, figures, and run manifests for the thesis.
 

@@ -1,0 +1,215 @@
+{
+  "documents_scanned": 66,
+  "questions": [
+    {
+      "question_id": "pilot_kosovo_013",
+      "documents_scanned": 66,
+      "query_count": 2,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*108\\s*[/\\-]\\s*22\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki108_22": 2
+          }
+        },
+        {
+          "pattern": "AC\\-I\\-19\\-0213",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki108_22": 7
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "pilot_kosovo_014",
+      "documents_scanned": 66,
+      "query_count": 3,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*121\\s*[/\\-]\\s*23\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki106_25": 2,
+            "case_ki121_23": 6,
+            "case_ki124_24": 2
+          }
+        },
+        {
+          "pattern": "Jahir\\ Gashi",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki106_25": 1,
+            "case_ki121_23": 2,
+            "case_ki124_24": 1
+          }
+        },
+        {
+          "pattern": "Rev\\.\\ no\\.\\ 232/2022",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki121_23": 13
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "pilot_kosovo_015",
+      "documents_scanned": 66,
+      "query_count": 2,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*115\\s*[/\\-]\\s*24\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki115_24": 4
+          }
+        },
+        {
+          "pattern": "Isa\\ Gashi",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki115_24": 2
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "pilot_kosovo_016",
+      "documents_scanned": 66,
+      "query_count": 2,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*4\\s*[/\\-]\\s*24\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki04_24": 5
+          }
+        },
+        {
+          "pattern": "AC\\-I\\-23\\-0613\\-A0001",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki04_24": 4
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "dev_kosovo_013",
+      "documents_scanned": 66,
+      "query_count": 3,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*113\\s*[/\\-]\\s*21\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki113_21": 1,
+            "case_ki18_25": 4,
+            "case_ki185_21": 1,
+            "case_ki64_23": 1
+          }
+        },
+        {
+          "pattern": "Bukurije\\ Haxhimurati",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki113_21": 2,
+            "case_ki18_25": 1,
+            "case_ki64_23": 1
+          }
+        },
+        {
+          "pattern": "Beauty\\ Haxhimurati",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki185_21": 1
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "dev_kosovo_014",
+      "documents_scanned": 66,
+      "query_count": 2,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*185\\s*[/\\-]\\s*21\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki185_21": 4
+          }
+        },
+        {
+          "pattern": "CO\\ COLINA",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki185_21": 5
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "documents_scanned": 66,
+      "query_count": 3,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*278\\s*[/\\-]\\s*23\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki266_24": 1,
+            "case_ki278_23": 3
+          }
+        },
+        {
+          "pattern": "KPCC/D/R/123/2011",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki278_23": 23
+          }
+        },
+        {
+          "pattern": "Afërdita\\ Nura",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki266_24": 1,
+            "case_ki278_23": 21
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    },
+    {
+      "question_id": "dev_kosovo_016",
+      "documents_scanned": 66,
+      "query_count": 2,
+      "searches": [
+        {
+          "pattern": "\\bKI\\s*0*159\\s*[/\\-]\\s*20\\b",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki159_20": 1
+          }
+        },
+        {
+          "pattern": "Skënderbeu",
+          "flags": "IGNORECASE",
+          "occurrences_by_doc_id": {
+            "case_ki105_24": 1,
+            "case_ki12_26": 1,
+            "case_ki159_20": 11
+          }
+        }
+      ],
+      "status": "lexical_leads_only_author_gold_scope_pending"
+    }
+  ]
+}
