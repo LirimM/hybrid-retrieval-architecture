@@ -1,10 +1,11 @@
-"""Apply the ten supplied draft corrections while keeping their review decisions open."""
+"""Reproduce the ten draft corrections and their subsequent review decisions."""
 from __future__ import annotations
 
 import argparse
 import copy
 import csv
 import hashlib
+import io
 import json
 import sqlite3
 from collections import Counter
@@ -17,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BENCH = ROOT / "derived/benchmark"
 INPUT = BENCH / "review_inputs/pilot_development_2026-11-01"
 OVERRIDES = INPUT / "revision_overrides.json"
+CONFIRMATION = INPUT / "revision_confirmation_2026-11-01.json"
 SPLITS = ("pilot_question_drafts.json", "development_question_drafts.json")
 REVIEW = BENCH / "pilot_development_applied_revisions.md"
 SHEET = BENCH / "question_review_sheet.md"
@@ -55,12 +57,21 @@ def evidence_from_spec(spec: dict, documents: dict, db: sqlite3.Connection) -> d
 
 def prepare() -> tuple[dict[Path, bytes], dict[Path, bytes]]:
     overrides = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    confirmation = json.loads(CONFIRMATION.read_text(encoding="utf-8"))
+    if (confirmation["source_review"] != "revision_confirmation_review.txt" or
+            sha((INPUT / confirmation["source_review"]).read_bytes()) !=
+            confirmation["source_review_sha256"]):
+        raise ValueError("Follow-up review source differs")
     with (INPUT / "question_review_decisions_imported.csv").open(encoding="utf-8-sig", newline="") as stream:
         review = list(csv.DictReader(stream))
     revised = {r["question_id"] for r in review if r["decision"] == "revise"}
     if (len(review) != 40 or Counter(r["decision"] for r in review) != {"accept": 30, "revise": 10} or
             revised != set(overrides["questions"]) | {"dev_comparative_002"}):
         raise ValueError("Revision overrides differ from the supplied 40-row review")
+    confirmed = confirmation["decisions"]
+    if set(confirmed) != revised or any(entry["decision"] != "accept" or
+                                        not entry["comment"].strip() for entry in confirmed.values()):
+        raise ValueError("Follow-up review does not confirm exactly the ten revisions")
     documents = {row["id"]: row for row in json.loads(
         (ROOT / "derived/artifacts/candidate/source_manifest.json").read_text(encoding="utf-8"))}
     outputs: dict[Path, bytes] = {}
@@ -95,6 +106,13 @@ def prepare() -> tuple[dict[Path, bytes], dict[Path, bytes]]:
                     if fact in row["expected_atomic_facts"]:
                         raise ValueError("Finland residual fact is already present in base draft")
                     row["expected_atomic_facts"].append(fact)
+                if qid in confirmed and row["answerable"] is False:
+                    row["review_status"] = "draft_corpus_relative_negative_reviewed_not_gold"
+                    row["required_qualifications"] = [
+                        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."]
+                    row["unanswerability_review"]["status"] = "corpus_relative_reviewed_not_gold"
+                    row["unanswerability_review"]["audit_reference"] = (
+                        "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv")
                 old_by_id[qid] = old_rows[qid]
                 new_by_id[qid] = row
             outputs[path] = (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
@@ -109,11 +127,12 @@ def prepare() -> tuple[dict[Path, bytes], dict[Path, bytes]]:
                      "source_evidence", "acceptable_evidence_sets", "explicit_case_query_variant"}
                     if qid == "dev_kosovo_004" else
                     {"expected_atomic_facts"} if qid == "dev_comparative_002" else
-                    {"question"} if qid in overrides["questions"] else set())
+                    {"question", "review_status", "required_qualifications", "unanswerability_review"}
+                    if qid in overrides["questions"] else set())
         if changed != expected:
             raise ValueError(f"Unexpected changed fields for {qid}: {changed ^ expected}")
     lines = ["# Applied pilot/development draft revisions", "",
-             "The supplied source review proposed ten revisions. These changes are applied to the draft JSON, but the ten decision-ledger rows remain `revise` until the thesis author confirms the new wording and facts. The eight negatives remain corpus-relative and are not frozen gold.", ""]
+             "The ten revisions are applied to the draft JSON and accepted in the question review ledger after the supplied follow-up review. The eight negatives are supported only as corpus-relative abstention questions by the recorded 66-document audit. No gold evidence or scoring record is frozen.", ""]
     for qid in sorted(revised):
         old, new = old_by_id[qid], new_by_id[qid]
         lines += [f"## {qid}", "", f"- Previous question: {old['question']}",
@@ -125,10 +144,24 @@ def prepare() -> tuple[dict[Path, bytes], dict[Path, bytes]]:
         elif qid == "dev_comparative_002":
             lines += ["- Added fact: " + overrides[qid]["expected_atomic_facts_to_append"]]
         else:
-            lines += ["- Review: confirm that the yes/no question does not imply the later event occurred and that the frozen corpus lacks the requested fact."]
+            lines += ["- Review: accepted as a corpus-relative negative; the frozen corpus does not establish the later fact, and the event must not be described as never occurring."]
         lines += [""]
-    lines += ["All eight negative stems use `if so`; this shared phrasing may cue answerability. These pilot/development questions are exploratory. Review their wording before gold freeze and report negative results separately.", ""]
+    lines += ["All eight negative stems use `if so`; this shared phrasing may cue answerability. These pilot/development questions are exploratory. Address that cue in scoring or a documented wording revision before gold freeze, and report negative results separately.", ""]
     outputs[REVIEW] = "\n".join(lines).encode("utf-8")
+    ledger = io.StringIO(newline="")
+    writer = csv.DictWriter(ledger, fieldnames=["question_id", "decision", "comment"],
+                            lineterminator="\n")
+    writer.writeheader()
+    for entry in review:
+        qid = entry["question_id"]
+        if qid in confirmed:
+            if confirmed[qid]["question"] != new_by_id[qid]["question"]:
+                raise ValueError(f"Follow-up review confirms a different question: {qid}")
+            writer.writerow({"question_id": qid, **{key: confirmed[qid][key]
+                                                      for key in ("decision", "comment")}})
+        else:
+            writer.writerow(entry)
+    outputs[BENCH / "question_review_decisions.csv"] = ledger.getvalue().encode("utf-8")
     return outputs, snapshots
 
 
@@ -151,7 +184,8 @@ def main() -> None:
             raise ValueError("Question review sheet differs after draft revision")
     else:
         REVIEW_SHEET.write_bytes(sheet)
-    print(json.dumps({"drafts": 40, "changed": 10, "ledger_revisions_open": 10,
+    print(json.dumps({"drafts": 40, "changed": 10, "accepted": 40,
+                      "ledger_revisions_open": 0,
                       "check": args.check}, indent=2))
 
 

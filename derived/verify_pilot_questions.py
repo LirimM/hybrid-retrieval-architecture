@@ -52,15 +52,16 @@ def validate(data: dict, check_original_pdfs: bool = False) -> dict:
             if row.get("answerable") is False:
                 review = row.get("unanswerability_review", {})
                 if (row["track"] != "kosovo" or
-                        row.get("review_status") != "draft_unanswerability_unconfirmed" or
+                        row.get("review_status") != "draft_corpus_relative_negative_reviewed_not_gold" or
                         row.get("expected_atomic_facts") != [] or
                         row.get("source_assessment_ids") != [] or
                         row.get("acceptable_evidence_sets") != [] or
-                        review.get("status") != "pending_full_corpus_adjudication" or
+                        review.get("status") != "corpus_relative_reviewed_not_gold" or
+                        not review.get("audit_reference") or
                         not review.get("search_queries") or
                         not review.get("source_anchor_chunks") or
                         not review.get("reason")):
-                    raise RuntimeError(f"Unanswerable draft is prematurely certified: {qid}")
+                    raise RuntimeError(f"Negative draft review metadata differs: {qid}")
                 if row.get("case_id") not in documents or documents[row["case_id"]]["kind"] != "judgment":
                     raise RuntimeError(f"Unanswerable draft case is absent: {qid}")
                 for chunk_id in review["source_anchor_chunks"]:
@@ -136,12 +137,12 @@ def validate(data: dict, check_original_pdfs: bool = False) -> dict:
     counts = {"draft_questions": len(questions),
               "kosovo": sum(row["track"] == "kosovo" for row in questions),
               "comparative": sum(row["track"] == "comparative" for row in questions),
-              "unanswerable_unconfirmed": sum(row["answerable"] is False for row in questions),
+              "corpus_relative_negative_reviewed": sum(row["answerable"] is False for row in questions),
               "frozen_gold": False}
     if (counts["kosovo"] > 16 or counts["comparative"] > 4 or
-            counts["unanswerable_unconfirmed"] > 4 or
+            counts["corpus_relative_negative_reviewed"] > 4 or
             (len(questions) == 20 and (counts["kosovo"], counts["comparative"],
-                                       counts["unanswerable_unconfirmed"]) != (16, 4, 4))):
+                                       counts["corpus_relative_negative_reviewed"]) != (16, 4, 4))):
         raise RuntimeError("Pilot draft quotas differ from the plan")
     return counts
 

@@ -95,7 +95,7 @@ def prepare() -> tuple[bytes, bytes]:
                               "aliases_searched": NEGATIVE_ALIASES[qid],
                               "other_document_case_reference_hits": screens[qid]["other_document_hits"],
                               "other_document_alias_hits": hits,
-                              "adjudication": "pending_human_corpus_relative_review"})
+                              "adjudication": question["unanswerability_review"]["status"]})
     negative_payload = {"scope": "draft_negative_alias_screen_v1",
                         "status": "inspection_leads_not_unanswerability_certification",
                         "corpus_hash": pilot["corpus_hash"],
@@ -119,8 +119,8 @@ def prepare() -> tuple[bytes, bytes]:
             qid = question["id"]
             negative = negative_by_id.get(qid)
             if negative:
-                result, priority, action = ("source_anchor_valid_negative_unconfirmed", "high",
-                                            "inspect_all_plausible_hits_and_adjudicate")
+                result, priority, action = ("corpus_relative_negative_reviewed_not_gold", "medium",
+                                            "validate_negative_scoring_and_gold_scope")
             elif qid == "dev_kosovo_004":
                 if any("August 2019" in fact for fact in question["expected_atomic_facts"]):
                     result, priority, action = ("source_spans_valid_conflicting_expiry_dates", "critical",

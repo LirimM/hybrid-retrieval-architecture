@@ -29,7 +29,7 @@ def source_pages(row: dict, assessments: dict) -> str:
                          for item in ref.get("context_supports", []))
     if not pairs:
         case = row.get("case_id") or ", ".join(row.get("source_case_ids", []))
-        return f"{case}: corpus-wide adjudication needed"
+        return f"{case}: reviewed 66-document audit; gold anchors pending"
     return ", ".join(f"{doc} p.{page}" for doc, page in sorted(pairs))
 
 
@@ -44,11 +44,11 @@ def generate() -> bytes:
     lines = [
         "# Question review sheet — pilot and development drafts",
         "",
-        "These 40 drafts are **not frozen gold**. For each question, inspect its cited original source page and decide whether the wording, expected facts, scope, and evidence are complete. A checked source span proves location, not answer correctness. The four negative drafts in each split need full-corpus adjudication; a missing case reference does not prove unanswerability.",
+        "These 40 questions are accepted in the review ledger but **not frozen gold**. For each answerable question, inspect its cited original source page and decide whether the expected facts, scope, and evidence are complete. A checked source span proves location, not answer correctness. The four corpus-relative negatives in each split have a recorded 66-document audit; their exact gold scoring records remain pending.",
         "",
         "The `fact_described` Kosovo prompts omit case numbers so retrieval must discover the source from the described facts. Their prior case-number wording is retained in each draft as `explicit_case_query_variant` for paired diagnostic use; do not count both wordings as independent questions. Check that each fact description identifies its intended case without giving away the answer. `explicit_case_id` prompts measure known-case lookup. Comparative prompts identify the jurisdiction and indexed snapshot.",
         "",
-        "Record `accept`, `revise`, or `reject` and comments in the separate `question_review_decisions.csv`. Keep this generated sheet unchanged so `--check` can confirm it matches the draft files. Do not change the `answerable` flag of a negative draft until the corpus-wide review is complete.",
+        "Question decisions and reasons are in `question_review_decisions.csv`. Keep this generated sheet unchanged so `--check` can confirm it matches the draft files. The negative answerability labels are corpus-relative; no wider-world nonexistence claim is warranted.",
         "",
     ]
     for heading, questions in (("Pilot", pilot), ("Development", development)):
@@ -57,7 +57,7 @@ def generate() -> bytes:
                   "|---|---|---|---|---|---|"]
         for row in questions:
             expected = ("; ".join(row["expected_atomic_facts"]) if row["answerable"]
-                        else "Unanswerability unconfirmed — search and adjudicate the frozen corpus")
+                        else "The frozen 66-document corpus does not establish the requested later fact")
             lines.append("| " + " | ".join(cell(part) for part in (
                 row["id"], row["query_style"], row["question"], expected,
                 "; ".join(row["required_qualifications"]),

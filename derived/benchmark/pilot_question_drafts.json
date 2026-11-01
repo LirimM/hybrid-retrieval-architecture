@@ -512,13 +512,13 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_assessment_ids": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "reason": "The cited operative text orders retrial but does not state the later merits result.",
         "source_anchor_chunks": [
           "9a0773f569f50da660486313"
@@ -526,7 +526,8 @@
         "search_queries": [
           "KI108/22 SCSC Appellate Panel retrial final merits",
           "AC-I-19-0213 after remand"
-        ]
+        ],
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     },
@@ -539,13 +540,13 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_assessment_ids": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "reason": "The checked judgment says the lower court should reassess after remand and does not prejudge compensation.",
         "source_anchor_chunks": [
           "7adeff4714a197793b23e719"
@@ -553,7 +554,8 @@
         "search_queries": [
           "KI121/23 compensation after retrial final award",
           "Rev. no. 232/2022 subsequent compensation"
-        ]
+        ],
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     },
@@ -566,13 +568,13 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_assessment_ids": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "reason": "The checked passage calls for a further assessment of entitlement, not a final amount.",
         "source_anchor_chunks": [
           "f64d3fafe35b9ffc44b8bc38"
@@ -580,7 +582,8 @@
         "search_queries": [
           "KI115/24 unpaid salaries compensation after reconsideration",
           "KI115/24 final award 1991 1999"
-        ]
+        ],
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     },
@@ -593,13 +596,13 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Abstain unless a later decision in the frozen corpus supplies the requested outcome."
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_assessment_ids": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "reason": "The operative clause orders a future merits decision; the later result requires corpus-wide adjudication.",
         "source_anchor_chunks": [
           "3d416dbcb497125553dc36f7"
@@ -607,7 +610,8 @@
         "search_queries": [
           "KI04/24 Special Chamber merits decision after order",
           "KI04/24 1 June 2026 merits outcome"
-        ]
+        ],
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     }

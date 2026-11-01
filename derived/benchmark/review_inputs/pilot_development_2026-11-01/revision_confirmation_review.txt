@@ -1,0 +1,69 @@
+Review of the 10 applied revisions
+The revised questions resolve the original presupposition problems. Two entries are answerable questions; the remaining eight are proposed corpus-relative negatives.
+1. Answerable questions
+dev_comparative_002
+Accept
+
+Revised wording: Correct; no change needed.
+
+Finland's Constitution, Section 21, page 10, supports the complete expected answer:
+- Publicity of proceedings.
+- Right to be heard.
+- Right to receive a reasoned decision.
+- Right of appeal.
+- Other guarantees of a fair trial and good governance.
+The newly added fifth category fixes the omission. All five are subject to the provision that they shall be laid down by an Act.
+
+dev_kosovo_004
+Accept
+
+Revised wording and expected facts: Correct; no change needed.
+
+KI185/21, original PDF page 54, paragraphs 282–283, establishes that the Constitutional Court cannot itself determine the type or method of compensation, but the applicant may seek fair compensation through regular courts for the constitutional-rights violation, including the remaining valid-licence period.
+
+The question correctly avoids the conflicting licence-expiry dates. Neither 7 August nor 9 August 2019 should be required for full credit.
+
+Qualification: The judgment identifies a possible judicial remedy, not compensation already awarded or paid.
+
+2. Eight negative questions
+I compared the applied wording with the earlier 66-document corpus audit and checked the relevant Constitutional Court judgments. The corpus-wide absence findings rely on that recorded audit, rather than a new full-corpus scan in this turn.
+
+All eight revised questions are acceptable as corpus-relative negatives. None establishes that the later event did not happen.
+Question ID	Decision	Expected answer and verification
+pilot_kosovo_013	Accept	KI108/22 p.28 invalidates the appellate judgment and orders retrial. The frozen corpus does not establish whether a later SCSC merits judgment was issued or what it decided.
+pilot_kosovo_014	Accept	KI121/23 p.22, §99 expressly leaves the underlying merits open. Other indexed cases cite the judgment as precedent but do not establish a subsequent compensation award or amount.
+pilot_kosovo_015	Accept	KI115/24 p.25, §119 requires further determination of unpaid-salary entitlement. It does not establish a later award or amount.
+pilot_kosovo_016	Accept	KI04/24 p.36 orders the Special Chamber to decide the merits by 1 June 2026. The corpus does not establish that the decision was actually issued or its outcome.
+dev_kosovo_013	Accept	KI113/21 permits pursuing compensation through separate remedies. No indexed source establishes a later regular-court compensation award specifically for the SMS privacy violation or its amount.
+dev_kosovo_014	Accept	KI185/21 p.54 permits pursuing fair compensation. The corpus does not establish any subsequent payment or amount. Permission to seek compensation is not proof of payment.
+dev_kosovo_015	Accept	KI278/23 p.42 obliges implementation and sets a 21 March 2026 reporting deadline. The corpus does not establish completion of implementation or its date.
+dev_kosovo_016	Accept	KI159/20 pp.33–34 resolves the earlier trademark-related constitutional complaint. The corpus does not establish a later infringement lawsuit between the parties or its outcome. Unrelated Skënderbeu references do not answer the question.
+
+3. Required scoring qualification
+For all eight negatives, the acceptable gold response must convey:
+The frozen 66-document corpus does not establish the requested subsequent event, decision, payment, or date.
+
+A model must not receive full credit for claiming the event never occurred, because that conclusion is stronger than the corpus evidence supports.
+4. Wording-quality observation
+All eight negative questions use the conditional phrase “if so”. This removes the original false presuppositions, but it also introduces a possible benchmark shortcut: the model might learn to associate this phrase with unanswerability.
+
+This is not a factual defect requiring rejection. For a stronger benchmark, I recommend varying the question constructions before freezing the pilot/development gold.
+
+For example, pilot_kosovo_016 could instead ask:
+What does the indexed case record establish about the Special Chamber's merits decision following KI04/24?
+
+This asks for available evidence without assuming a decision occurred. Similar variation can be applied selectively, while avoiding a different phrase that appears only in negative questions.
+Final outcome
+10 / 10
+Revisions confirmed
+
+0
+Required factual corrections
+
+
+
+Recommendation: Change all ten corresponding pilot/development decision-ledger entries from revise to accept, with comments retaining the corpus-relative qualifications for the eight negatives.
+
+The eight negatives remain corpus-relative unanswerable, not independently proven nonexistent. They should not be labeled frozen gold until the usual evidence and scoring checks are completed.
+
+The separate 80-question final-test ledger remains unchanged.

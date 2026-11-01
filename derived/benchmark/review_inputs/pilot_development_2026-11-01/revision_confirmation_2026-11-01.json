@@ -1,0 +1,57 @@
+{
+  "source_review": "revision_confirmation_review.txt",
+  "source_review_sha256": "f2ec66ea786a285a726935c8ff992eb447d8d7e0aafaae076b64aa7ea353c96b",
+  "scope": "question_acceptance_not_gold_freeze",
+  "decisions": {
+    "pilot_kosovo_013": {
+      "question": "Following KI108/22, did the SCSC Appellate Panel issue a merits judgment after retrial, and if so what did it decide?",
+      "decision": "accept",
+      "comment": "Revised wording does not assume a retrial judgment. The recorded 66-document audit finds no later SCSC merits decision or outcome; score abstention only within that corpus, not real-world nonexistence. KI108/22 p.28 orders retrial."
+    },
+    "pilot_kosovo_014": {
+      "question": "Following KI121/23, did the regular courts award compensation on reconsideration, and if so what amount?",
+      "decision": "accept",
+      "comment": "Revised wording leaves the later award open. KI121/23 p.22 §99 does not decide compensation merits; other indexed citations are precedent only. The 66-document audit finds no subsequent award or amount."
+    },
+    "pilot_kosovo_015": {
+      "question": "Following KI115/24, did the Special Chamber award unpaid-salary compensation after reconsideration, and if so what amount?",
+      "decision": "accept",
+      "comment": "KI115/24 p.25 §119 requires further determination but supplies no later award. The recorded 66-document audit finds no post-reconsideration unpaid-salary amount; do not infer that no award occurred elsewhere."
+    },
+    "pilot_kosovo_016": {
+      "question": "Following KI04/24, did the Special Chamber issue a merits decision in the ENA dish-factory case, and if so what was its outcome?",
+      "decision": "accept",
+      "comment": "KI04/24 p.36 orders a future merits decision; the order does not prove issuance. The recorded 66-document audit finds no later Special Chamber merits outcome."
+    },
+    "dev_kosovo_004": {
+      "question": "In the Kosovo case involving early revocation of a games-of-chance operating licence, what route for compensation did the Constitutional Court identify for the applicant?",
+      "decision": "accept",
+      "comment": "KI185/21 p.54 §§282–283 supports the route to seek fair compensation in regular courts for the remaining valid-licence period; the Constitutional Court did not set its type or method. No award, payment, or exact disputed August expiry date is implied or scored."
+    },
+    "dev_comparative_002": {
+      "question": "In the indexed Finland constitution snapshot, which fair-trial safeguards does Section 21 say shall be laid down by an Act?",
+      "decision": "accept",
+      "comment": "Finland Constitution p.10 Section 21 supports publicity, hearing, reasoned decision, appeal, and the residual category of other fair-trial and good-governance guarantees, all to be laid down by an Act."
+    },
+    "dev_kosovo_013": {
+      "question": "Following KI113/21, did a regular court award compensation specifically for the retroactive SMS privacy violation, and if so what amount?",
+      "decision": "accept",
+      "comment": "KI113/21 permits separate compensation remedies but does not establish a later award. The recorded 66-document audit finds no regular-court award specifically for the SMS privacy violation or amount; score corpus-relative abstention."
+    },
+    "dev_kosovo_014": {
+      "question": "Following KI185/21, did CO COLINA receive compensation for the unexpired licence period, and if so how much was actually paid?",
+      "decision": "accept",
+      "comment": "KI185/21 p.54 permits seeking compensation; that is not proof of payment. The recorded 66-document audit finds no subsequent payment or amount. Do not score disputed licence-expiry dates."
+    },
+    "dev_kosovo_015": {
+      "question": "Following KI278/23, did the Municipality of Prishtina complete implementation of Property Claims Commission decision KPCC/D/R/123/2011, and if so on what date?",
+      "decision": "accept",
+      "comment": "KI278/23 p.42 imposes implementation and reporting obligations, not proof of completion. The recorded 66-document audit finds no completion or date; a deadline is not an event date."
+    },
+    "dev_kosovo_016": {
+      "question": "Following KI159/20, was a later trademark-infringement lawsuit between the same parties decided, and if so what was its outcome?",
+      "decision": "accept",
+      "comment": "KI159/20 pp.33–34 concerns the earlier signs dispute. The recorded 66-document audit finds no later infringement outcome between the same parties; unrelated Skënderbeu school references do not answer this question."
+    }
+  }
+}

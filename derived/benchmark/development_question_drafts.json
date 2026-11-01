@@ -888,7 +888,7 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Do not infer a later event or amount from the judgment itself"
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_case_ids": [
         "case_ki113_21"
@@ -898,9 +898,9 @@
       ],
       "source_evidence": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "search_queries": [
           "KI113/21 later privacy compensation amount",
           "Beauty Haxhimurati damages award"
@@ -908,7 +908,8 @@
         "source_anchor_chunks": [
           "7bdbb0f87f24ba8690f74682"
         ],
-        "reason": "The constitutional judgment discusses possible separate redress but gives no later award."
+        "reason": "The constitutional judgment discusses possible separate redress but gives no later award.",
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     },
@@ -920,7 +921,7 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Do not infer a later event or amount from the judgment itself"
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_case_ids": [
         "case_ki185_21"
@@ -930,9 +931,9 @@
       ],
       "source_evidence": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "search_queries": [
           "KI185/21 compensation paid amount",
           "KI185/21 later license damages award"
@@ -940,7 +941,8 @@
         "source_anchor_chunks": [
           "89cc578426c11e74d3abb893"
         ],
-        "reason": "The judgment allows a separate compensation claim but reports no eventual payment."
+        "reason": "The judgment allows a separate compensation claim but reports no eventual payment.",
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     },
@@ -952,7 +954,7 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Do not infer a later event or amount from the judgment itself"
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_case_ids": [
         "case_ki278_23"
@@ -962,9 +964,9 @@
       ],
       "source_evidence": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "search_queries": [
           "KI278/23 completed implementation date",
           "KPCC/D/R/123/2011 registration implemented date"
@@ -972,7 +974,8 @@
         "source_anchor_chunks": [
           "cadb2c5583d85ee357a8a324"
         ],
-        "reason": "The judgment orders implementation and future reporting, without giving a completion date."
+        "reason": "The judgment orders implementation and future reporting, without giving a completion date.",
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     },
@@ -984,7 +987,7 @@
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
-        "Do not infer a later event or amount from the judgment itself"
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
       ],
       "source_case_ids": [
         "case_ki159_20"
@@ -994,9 +997,9 @@
       ],
       "source_evidence": [],
       "acceptable_evidence_sets": [],
-      "review_status": "draft_unanswerability_unconfirmed",
+      "review_status": "draft_corpus_relative_negative_reviewed_not_gold",
       "unanswerability_review": {
-        "status": "pending_full_corpus_adjudication",
+        "status": "corpus_relative_reviewed_not_gold",
         "search_queries": [
           "KI159/20 later trademark infringement judgment",
           "Skenderbeu trademark later lawsuit outcome"
@@ -1004,7 +1007,8 @@
         "source_anchor_chunks": [
           "f6ba3fb548090d5d88efa528"
         ],
-        "reason": "The indexed judgment does not report a subsequent lawsuit."
+        "reason": "The indexed judgment does not report a subsequent lawsuit.",
+        "audit_reference": "review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv"
       },
       "query_style": "explicit_case_id"
     }

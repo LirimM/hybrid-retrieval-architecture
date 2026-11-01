@@ -45,7 +45,7 @@ def validate(payload: dict) -> dict:
     ids = set()
     original_pages = {}
     canonical_cache = {}
-    counts = {"kosovo": 0, "comparative": 0, "unanswerable_unconfirmed": 0,
+    counts = {"kosovo": 0, "comparative": 0, "corpus_relative_negative_reviewed": 0,
               "evidence_spans_checked": 0}
     db = sqlite3.connect(ART / "lookup.sqlite3")
     try:
@@ -75,22 +75,23 @@ def validate(payload: dict) -> dict:
                 review = row.get("unanswerability_review", {})
                 case_ids = row["source_case_ids"]
                 if (track != "kosovo" or row["category"] != "corpus_relative_unanswerable" or
-                        row.get("review_status") != "draft_unanswerability_unconfirmed" or
+                        row.get("review_status") != "draft_corpus_relative_negative_reviewed_not_gold" or
                         row.get("expected_atomic_facts") != [] or
                         row.get("source_evidence") != [] or
                         row.get("acceptable_evidence_sets") != [] or
                         len(case_ids) != 1 or row["source_doc_ids"] != case_ids or
                         case_ids[0] in pilot_cases or
-                        review.get("status") != "pending_full_corpus_adjudication" or
+                        review.get("status") != "corpus_relative_reviewed_not_gold" or
+                        not review.get("audit_reference") or
                         not review.get("search_queries") or
                         not review.get("source_anchor_chunks") or
                         not review.get("reason")):
-                    raise RuntimeError(f"Negative draft prematurely certified: {qid}")
+                    raise RuntimeError(f"Negative draft review metadata differs: {qid}")
                 for chunk_id in review["source_anchor_chunks"]:
                     found = db.execute("SELECT doc_id FROM chunks WHERE id=?", (chunk_id,)).fetchone()
                     if found is None or found[0] != case_ids[0]:
                         raise RuntimeError(f"Negative draft anchor differs: {qid}")
-                counts["unanswerable_unconfirmed"] += 1
+                counts["corpus_relative_negative_reviewed"] += 1
                 continue
 
             evidence = row.get("source_evidence")
@@ -155,7 +156,7 @@ def validate(payload: dict) -> dict:
                 raise RuntimeError(f"Evidence set or split differs: {qid}")
     finally:
         db.close()
-    if (counts["kosovo"], counts["comparative"], counts["unanswerable_unconfirmed"]) != (16, 4, 4):
+    if (counts["kosovo"], counts["comparative"], counts["corpus_relative_negative_reviewed"]) != (16, 4, 4):
         raise RuntimeError("Development draft quotas differ")
     return {"draft_questions": 20, **counts, "frozen_gold": False}
 
