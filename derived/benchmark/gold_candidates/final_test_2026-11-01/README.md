@@ -1,5 +1,21 @@
 # Final-test evidence leads — not gold
 
+**Repository-side update:** Both supplied preparation ZIPs are archived under
+`../../review_inputs/final_test_gold_prepared_2026-11-01/`. The combined
+[repository-checked JSON](final_test_all80_repository_checked.json),
+[80-row approval CSV](final_test_all80_repository_review.csv),
+[span check CSV](final_test_all80_span_checks.csv), and
+[check report](final_test_all80_repository_check.md) cover all 80 questions.
+The validator checked 155 answerable evidence spans and 27 negative provenance
+spans against the frozen adjusted texts and full extracted PDF page text. Six
+spans needed substantive reanchoring, including two Italy Article 24 spans;
+eight page lists were corrected. The two original ZIPs and the accepted
+question register are unchanged. **All 80 gold approval decisions remain
+pending.** Run `derived/.venv/Scripts/python.exe
+derived/validate_final_test_prepared_gold.py --check` to reproduce this output.
+The original package description below is retained for provenance; its
+missing-Italy-text limitation is resolved in the repository-checked artifact.
+
 This folder holds the 1 November 2026 package supplied by the thesis author from
 a prior GPT-6 review. The 80 question texts and the candidate-register and corpus
 fingerprints match the repository. The 64 answerable records contain proposed

@@ -2,6 +2,8 @@
 
 The 66-document source corpus, chronology, Chroma content, and selected-issue Kosovo graph are frozen in separate manifests. All 80 final-test question wordings are accepted, but no gold evidence set is frozen. Automated checks establish source identity and quote location; they cannot approve legal meaning or answer completeness.
 
+The latest supplied preparation covers all 80 final-test questions. Repository-side validation checked 155 answerable evidence spans and 27 negative provenance spans against the frozen adjusted text and full PDF extraction, and resolved Italy Article 24's local text offset. Use the [combined approval CSV](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_repository_review.csv) with the [source-check report](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_repository_check.md). All 80 gold decisions remain pending. Review legal sufficiency, complete AND/OR evidence sets, the 16 corpus-relative negatives, and the source guards before any gold freeze; do not use A–D outputs to change the decisions.
+
 ## 1. Question review — ready now
 
 Read `../benchmark/question_review_sheet.md` alongside the original PDF pages listed there. It covers 20 pilot and 20 development questions. The initial supplied review recorded 30 accept and 10 revise decisions; the follow-up review accepted all ten applied corrections, as shown in [the focused revision sheet](../benchmark/pilot_development_applied_revisions.md). The active `../benchmark/question_review_decisions.csv` now has 40 accept decisions, with no reviewer or date columns. Run `derived/.venv/Scripts/python.exe derived/verify_question_review_decisions.py` to count them. Question acceptance does not freeze gold evidence or scoring.
@@ -20,4 +22,4 @@ Current checked counts among 66 included sources: filename/country identifiers *
 
 The selected-issue graph already contains 63 author-reviewed findings and 25 Court-reasoning citation occurrences; three applicant-attributed mentions remain excluded from Court citation edges. The [graph review ledger](graph_review_decisions.csv) is frozen provenance for that graph. Its date column is retained because the graph hash depends on the ledger bytes and author-review dates are embedded in the RDF. Changing that historical ledger would require an explicit new graph version. Full-cohort coverage does not certify exhaustive issue annotation.
 
-The next review task is to adjudicate exact gold evidence and scoring for the accepted pilot/development questions and the 80 accepted final-test wordings. Keep benchmark gold outside Chroma and graph-construction inputs.
+The next review task is to adjudicate the repository-checked final-test proposals and pilot/development gold scoring. Keep benchmark gold outside Chroma and graph-construction inputs.
