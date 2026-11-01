@@ -1,4 +1,17 @@
-# Final-test evidence leads — not gold
+# Final-test evidence preparation archive
+
+All 80 final-test records are now author accepted and frozen in
+[final_test_gold.json](../../final_test_gold.json), with an
+[accepted decision ledger](../../final_test_gold_author_decisions.csv),
+[freeze manifest](../../final_test_gold_freeze.json), and
+[current status report](../../final_test_gold_status.md).
+
+This folder preserves the earlier preparation stages. Its pending/proposed
+fields describe those stages; use the accepted ledger above for current status.
+Verify the accepted snapshot with
+`derived/.venv/Scripts/python.exe derived/freeze_final_test_gold.py check`.
+
+## Historical preparation notes
 
 **Follow-up review:** The supplied 80-row source review recommends 79 accepts
 and one revision. The revision for FT-B2-16 asked for Italy's indexed-text

@@ -1,0 +1,30 @@
+{
+  "schema": "final_test_gold_freeze_v1",
+  "status": "frozen",
+  "gold_file": "final_test_gold.json",
+  "gold_hash": "b89b4b63be9f1bf0397fc8f12e0a4a556da35f3118b73b2efc65f3e96dd57ce2",
+  "gold_file_text_sha256": "b11e05cfec6c97765c689cc3cbeb3234709e6105b6431d08defd1afd3170e768",
+  "text_hash_semantics": "UTF-8 after universal newline normalization",
+  "author_decision_ledger_text_sha256": "4f97dcea7aa3c0cd820b61c4563ebf70710d44b73ab30cb3e8d0486cc7ac1279",
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "graph_freeze_hash": "4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e",
+  "candidate_register_sha256": "2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb",
+  "counts": {
+    "questions": 80,
+    "answerable": 64,
+    "corpus_relative_negatives": 16,
+    "complete_evidence_sets": 76,
+    "answerable_spans": 155,
+    "negative_provenance_spans": 27
+  },
+  "inputs_text_sha256": {
+    "derived/benchmark/review_inputs/final_test_gold_author_2026-11-01/import_manifest.json": "cdef9f226aad6ee474cdfeb628dd041c90dcccbd00c203fd34b69066043dff8e",
+    "derived/benchmark/review_inputs/final_test_gold_author_2026-11-01/final_test_all80_decision_manifest.json": "a05ce85554c182e362553cc80ba14636f236e68f53c5eaae5cb5be6b5252f327",
+    "derived/benchmark/review_inputs/final_test_gold_author_2026-11-01/final_test_all80_final_author_decisions.csv": "d1e4c155d6e6a6f84992aef4f3108d865bd6568265cfb33e286207615ba9582f",
+    "derived/benchmark/review_inputs/final_test_gold_author_2026-11-01/final_test_gold_focus_review_author_decided.csv": "e390ba57659f4c4d85da385347b2baeb894f865fba5cc0f6ce7a3afb400cfbd9",
+    "derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_repository_checked.json": "9e646319a5203839405141e8998f28a0ef8d937960901c98719cb68acbc9d827",
+    "derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_span_checks.csv": "f35bba83d155ac5c95ecbb3241b22960b1f313708d08e6f2a9477454c492e5b8",
+    "derived/benchmark/evaluation_protocol_v1.md": "b2179696bfae41d99ae4727bfb6a48c4e632a2891d606da13fdbc6bd63b63796"
+  },
+  "freeze_hash": "6639b0e7413cb5cc202a390326864e0403012bf1e73fdee108af07d295cc9d77"
+}

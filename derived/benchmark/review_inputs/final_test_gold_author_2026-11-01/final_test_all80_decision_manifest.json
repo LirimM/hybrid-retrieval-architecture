@@ -1,0 +1,21 @@
+{
+  "schema": "final_test_author_decisions_v1",
+  "total": 80,
+  "accepted": 80,
+  "revised": 0,
+  "answerable": 64,
+  "corpus_relative_negatives": 16,
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "candidate_register_sha256": "2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb",
+  "source_reconciliation_file_sha256": "e4fec8d61553d151a57b5110866accf952722b19ce89b1a6674ab12500bdfd54",
+  "source_reanalysis_file_sha256": "0e464e0ddef6bed751e437cf3d7056799802c1f793b7605c3fa65eb900a8927d",
+  "resolution_FT_B2_16": {
+    "final_decision": "accept",
+    "italy_page": 10,
+    "italy_indexed_start": 9151,
+    "italy_indexed_end_exclusive": 9539
+  },
+  "negative_rule": "corpus-relative unanswerability only, 66 frozen sources; no external nonexistence claim",
+  "gold_status": "not_frozen",
+  "review_file": "final_test_gold_focus_review_author_decided.csv"
+}

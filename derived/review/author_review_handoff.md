@@ -1,10 +1,10 @@
 # Thesis-author review handoff — updated 1 November 2026
 
-The 66-document source corpus, chronology, Chroma content, and selected-issue Kosovo graph are frozen in separate manifests. All 80 final-test question wordings are accepted, but no gold evidence set is frozen. Automated checks establish source identity and quote location; they cannot approve legal meaning or answer completeness.
+The 66-document source corpus, chronology, Chroma content, selected-issue Kosovo graph, and 80 final-test gold records are frozen in separate manifests. The supplied final decisions accept all 80 reference/evidence records, including the 16 corpus-relative negatives. The 40 pilot/development gold records remain to be completed.
 
-The latest supplied preparation covers all 80 final-test questions. Repository-side validation checked 155 answerable evidence spans and 27 negative provenance spans against the frozen adjusted text and full PDF extraction, and resolved Italy Article 24's local text offset. Use the [combined approval CSV](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_repository_review.csv) with the [source-check report](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_repository_check.md). All 80 gold decisions remain pending. Review legal sufficiency, complete AND/OR evidence sets, the 16 corpus-relative negatives, and the source guards before any gold freeze; do not use A–D outputs to change the decisions.
+Use the [accepted gold decision ledger](../benchmark/final_test_gold_author_decisions.csv), [gold JSON](../benchmark/final_test_gold.json), and [status report](../benchmark/final_test_gold_status.md) for current final-test records. The freeze pins 76 complete evidence sets, 155 answerable spans, 27 negative premise spans, source hashes, and exact character offsets. Verify with `derived/.venv/Scripts/python.exe derived/freeze_final_test_gold.py check`. The Italy Article 24 offset issue is resolved.
 
-A later [80-row source review](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_followup_reanalysis.md) proposes 79 accepts and one revision. The revision's Italy text-offset condition is resolved in the repository, leaving no known source-location blocker. The [reconciliation CSV](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_followup_reconciliation.csv) keeps that proposal separate from thesis-author gold approval.
+The earlier [80-row source-review reconciliation](../benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_followup_reanalysis.md) remains a historical proposal. Its pending fields are superseded by the separate final accepted ledger. Final-test reference/evidence approval is complete; the next annotation task is pilot/development gold and the answer-scoring rubric.
 
 ## 1. Question review — ready now
 
@@ -24,4 +24,4 @@ Current checked counts among 66 included sources: filename/country identifiers *
 
 The selected-issue graph already contains 63 author-reviewed findings and 25 Court-reasoning citation occurrences; three applicant-attributed mentions remain excluded from Court citation edges. The [graph review ledger](graph_review_decisions.csv) is frozen provenance for that graph. Its date column is retained because the graph hash depends on the ledger bytes and author-review dates are embedded in the RDF. Changing that historical ledger would require an explicit new graph version. Full-cohort coverage does not certify exhaustive issue annotation.
 
-The next review task is to adjudicate the repository-checked final-test proposals and pilot/development gold scoring. Keep benchmark gold outside Chroma and graph-construction inputs.
+The next review task is pilot/development gold and the answer-scoring rubric. Keep benchmark gold outside Chroma and graph-construction inputs.
