@@ -69,6 +69,8 @@ The first author-reviewed graph integration run saved all 11 exact D answers and
 
 The [evaluation protocol](benchmark/evaluation_protocol_v1.md) fixes the final-test design and scoring before final results. The [40-draft review findings](benchmark/draft_question_review_findings_2026-10-31.md) document the original KI185/21 expiry-date conflict; the [applied revision sheet](benchmark/pilot_development_applied_revisions.md) shows its compensation-route replacement and the eight revised negative stems. All 40 pilot/development question wordings are accepted; their gold evidence/scoring records remain pending. The separate 80-record final-test gold freeze is complete.
 
+The later [pilot/development gold review](benchmark/gold_candidates/pilot_development_reviewed_2026-11-01/README.md) records 38 accepts and an approved rubric. The two requested corrections are applied in the reviewed gold layer; only [their confirmation rows](benchmark/gold_candidates/pilot_development_reviewed_2026-11-01/revision_confirmation_2.csv) remain before the 40-record freeze. The original draft files and preparation snapshots retain their historical wording/status.
+
 ## Run and inspect
 
 ```powershell
