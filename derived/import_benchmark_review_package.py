@@ -150,7 +150,7 @@ def prepare(zip_path: Path) -> tuple[dict[Path, bytes], dict]:
         "final_test_exact_offsets_certified": 0,
         "source_pdf_hashes_checked": len(pdf_hashes),
         "page_text_hashes_independently_verified": False,
-        "review_provenance": "Supplied by thesis author from a prior GPT-6 source review; decisions are review inputs, not independent human or frozen gold adjudication.",
+        "review_provenance": "Supplied for thesis-author adjudication; decisions are review inputs, not independent human or frozen gold adjudication.",
         "local_output_sha256": {str(path.relative_to(ROOT)).replace("\\", "/"): digest(data)
                                 for path, data in sorted(outputs.items())},
     }

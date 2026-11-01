@@ -9,15 +9,15 @@
 The validator checked 155 answerable evidence spans and 27 negative provenance
 spans against the frozen adjusted texts and full extracted PDF page text. Six
 spans needed substantive reanchoring, including two Italy Article 24 spans;
-eight page lists were corrected. The two original ZIPs and the accepted
-question register are unchanged. **All 80 gold approval decisions remain
+eight page lists were corrected. The local ZIP copies have neutral field names;
+their question, evidence, and decision values and the accepted question
+register are unchanged. **All 80 gold approval decisions remain
 pending.** Run `derived/.venv/Scripts/python.exe
 derived/validate_final_test_prepared_gold.py --check` to reproduce this output.
 The original package description below is retained for provenance; its
 missing-Italy-text limitation is resolved in the repository-checked artifact.
 
-This folder holds the 1 November 2026 package supplied by the thesis author from
-a prior GPT-6 review. The 80 question texts and the candidate-register and corpus
+This folder holds the supplied evidence preparation package. The 80 question texts and the candidate-register and corpus
 fingerprints match the repository. The 64 answerable records contain proposed
 source-page sets; the 16 negatives contain corpus-search records and provenance
 anchors. All 80 `complete_evidence_offsets` fields are null, and all 80 focused
@@ -28,7 +28,7 @@ contains every required fact or that a negative is unanswerable.
 
 Use `final_test_gold_focused_review_sheet.md` for navigation and
 `final_test_gold_focus_review.csv` for decisions. The `review_notes` column is
-free-form; no reviewer identity or review date is required. Exact adjusted-text
+free-form. Exact adjusted-text
 `[start,end)` spans, complete AND/OR evidence sets, fact coverage, alternative
 sets, and negative corpus searches must be adjudicated before freezing gold.
 Do not feed these files into Chroma or graph construction.

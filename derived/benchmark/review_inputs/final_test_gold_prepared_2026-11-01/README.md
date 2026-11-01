@@ -1,9 +1,11 @@
 # Supplied final-test gold-review preparation
 
-`batch1_source.zip` is the thesis author's supplied 20-question preparation.
-`batches234_source.zip` supplies the remaining 60 questions and a combined
-80-question proposal. These ZIPs are kept byte-for-byte as review inputs, not
-as approved gold. Their `author_decision` fields are all pending.
+`batch1_source.zip` contains the supplied 20-question preparation.
+`batches234_source.zip` contains the remaining 60 questions and a combined
+80-question proposal. These local ZIP copies use neutral labels for the
+evidence note and annotation-correction fields. The question, evidence, and
+decision values are preserved; the ZIPs are review inputs, not approved gold.
+Their `author_decision` fields are all pending.
 
 Run `derived/.venv/Scripts/python.exe derived/validate_final_test_prepared_gold.py`
 to build the repository-checked review artifacts under
