@@ -1,0 +1,3952 @@
+{
+  "schema": "pilot_development_gold_v1",
+  "status": "frozen_author_accepted",
+  "scope": "question_text_atomic_facts_qualifications_evidence_and_corpus_relative_answerability",
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "source_corpus_freeze_hash": "ec4854d00329f152b416b32b46e719f5a85f57339aa37661eebbc65131b18b8c",
+  "vector_content_freeze_hash": "a10260990f0f9dc402daefc55f3b779d45ce7e5a75a5d1056e263684a59694c0",
+  "graph_freeze_hash": "4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e",
+  "evaluation_protocol_text_sha256": "b2179696bfae41d99ae4727bfb6a48c4e632a2891d606da13fdbc6bd63b63796",
+  "author_decision_ledger_text_sha256": "caed4a7bbbe73c4e08633e0c82603c9cdc26ee7cef67ba35e9309d6db870a2e1",
+  "scoring_rubric_text_sha256": "1a42260ca1328b1877f54d5d8a7629af9de485755cb89dcf9408162f6187ff8d",
+  "offset_semantics": "Unicode Python character positions [start,end) after universal newline normalization; raw file SHA-256 pinned separately",
+  "evidence_set_semantics": "OR across complete sets; AND across every span within a set; entire source span must be present in final supplied context",
+  "packing_budget": {
+    "max_spans": 8,
+    "max_token_estimate": 3000,
+    "counter": "\\w+|[^\\w\\s]"
+  },
+  "counts": {
+    "questions": 40,
+    "pilot": 20,
+    "development": 20,
+    "answerable": 32,
+    "corpus_relative_negatives": 8,
+    "complete_evidence_sets": 32,
+    "answerable_spans": 87,
+    "negative_provenance_spans": 8,
+    "mandatory_fact_atoms": 78
+  },
+  "source_documents": [
+    {
+      "id": "case_ki02_23",
+      "path": "resources/constitutional_court_decisions/KI02-23.pdf",
+      "kind": "judgment",
+      "sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki02_23.txt",
+      "canonical_text_sha256": "8061b0415e8f1d012b1c395c9dda14a31a36e6445e2cea35679cf5ea8adeb6cf",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "a41c9fcd62d7",
+      "pdf_pages": 28,
+      "normalized_text_sha256": "6c45ff80d2945f1bf7b698cddb10b384a1467d2922ceeb97f1fdc737a8add48b"
+    },
+    {
+      "id": "case_ki04_24",
+      "path": "resources/constitutional_court_decisions/KI04-24.pdf",
+      "kind": "judgment",
+      "sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki04_24.txt",
+      "canonical_text_sha256": "2a973c4b25f9b3c84df93e5a5f4448e7f8fcd1d8208d244975add1c9fa4fddbe",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "911901ca6cd7",
+      "pdf_pages": 37,
+      "normalized_text_sha256": "ad1de24e8ff48e7caa7bc693ba1fc69b4cc4144c1abdfb5dab8b0c535bf04956"
+    },
+    {
+      "id": "case_ki105_24",
+      "path": "resources/constitutional_court_decisions/KI105-24.pdf",
+      "kind": "judgment",
+      "sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki105_24.txt",
+      "canonical_text_sha256": "c15e2e4d8d91b27c1afad8938f587b0e3d98097bfe24a9061a015e90a2575308",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "a3923446943f",
+      "pdf_pages": 14,
+      "normalized_text_sha256": "6ce4b89c03dc9998573d69f62c0b4c3a52b937f66b1922738a98a7eedcafef4b"
+    },
+    {
+      "id": "case_ki106_25",
+      "path": "resources/constitutional_court_decisions/KI106-25.pdf",
+      "kind": "judgment",
+      "sha256": "eb57a38b7bf947a7122b86f5909e433485c0c906be33b85cc724bfd4ba03cb7f",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki106_25.txt",
+      "canonical_text_sha256": "4ea6917f8292cc9d3b52bd73740067d93150a5fea3bbdc9e51b71a15cc8d0fe9",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "eb57a38b7bf9",
+      "pdf_pages": 21,
+      "normalized_text_sha256": "bf6f849c497d572cafe05942d2709cc8c1ab0ef82cabe240ce331c71d1f1222c"
+    },
+    {
+      "id": "case_ki108_22",
+      "path": "resources/constitutional_court_decisions/KI108-22.pdf",
+      "kind": "judgment",
+      "sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki108_22.txt",
+      "canonical_text_sha256": "3eebffb81fdfb46c865304aa239b5b888fa3c03fa0c0dc818de1514ed9585123",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "3a3e992133e6",
+      "pdf_pages": 28,
+      "normalized_text_sha256": "e411431a03637fba577f45dff6d6e4a52c5094db62fab795455eca82c3ec46dc"
+    },
+    {
+      "id": "case_ki11_24",
+      "path": "resources/constitutional_court_decisions/KI11-24.pdf",
+      "kind": "judgment",
+      "sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki11_24.txt",
+      "canonical_text_sha256": "c46b52fb32ada8bbf2c6ec4d251730b9e8af7dcae33d197a8e99353f6aaac49b",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "7d67dd69d5e6",
+      "pdf_pages": 16,
+      "normalized_text_sha256": "8e857fdf4845dc0225a85c2c72724b3d4d5f5bd70cc1db5df9edd592ca2a4997"
+    },
+    {
+      "id": "case_ki111_25",
+      "path": "resources/constitutional_court_decisions/KI111-25.pdf",
+      "kind": "judgment",
+      "sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki111_25.txt",
+      "canonical_text_sha256": "3eaebc313c9ebe84a14aa26550f94eaf8e1c94494c1639b010eb674cbe86a82f",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "8dcb12b75ff3",
+      "pdf_pages": 32,
+      "normalized_text_sha256": "31c39d5d7df141e44f523174d2ffa59c5d43006cd47d8fff5d48c98fde05c049"
+    },
+    {
+      "id": "case_ki113_21",
+      "path": "resources/constitutional_court_decisions/KI113-21.pdf",
+      "kind": "judgment",
+      "sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+      "canonical_text_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "904dfd78ac16",
+      "pdf_pages": 43,
+      "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b"
+    },
+    {
+      "id": "case_ki113_25",
+      "path": "resources/constitutional_court_decisions/KI113-25.pdf",
+      "kind": "judgment",
+      "sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki113_25.txt",
+      "canonical_text_sha256": "75b45c820183f94ec467373ff1557fd61d24b0ccc803c2f92fbe0ccf17270f6c",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "c6549634b653",
+      "pdf_pages": 12,
+      "normalized_text_sha256": "eb0b30156a637f6f49db151de9a1c65a3766999d4bdb1736d329d66f6ddbb7a3"
+    },
+    {
+      "id": "case_ki115_24",
+      "path": "resources/constitutional_court_decisions/KI115-24.pdf",
+      "kind": "judgment",
+      "sha256": "592dface823e1afde6dd39668a5cc7e94169bb3eb6cb24b312da47a24a6caedd",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki115_24.txt",
+      "canonical_text_sha256": "1d260d585b2b8dea1b2c56b972968a07c8e4fa02d704686722f5af533e82a507",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "592dface823e",
+      "pdf_pages": 27,
+      "normalized_text_sha256": "54ade011498b118a986ff4b51e6e45b846a8958b535201c09ef02691714e0884"
+    },
+    {
+      "id": "case_ki12_26",
+      "path": "resources/constitutional_court_decisions/KI12-26.pdf",
+      "kind": "judgment",
+      "sha256": "109342863571f62fdcff1508f0b057e4910bf8930d2b27619664d73904bc2b58",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki12_26.txt",
+      "canonical_text_sha256": "1529a83038d6ea334ff8d766b223839264a91956091a0d006fdbfe8a3e3b965a",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "109342863571",
+      "pdf_pages": 14,
+      "normalized_text_sha256": "067914c9414d71fdfd4a33507546459146ad85a975fdcd9f1e7e2069c48625fa"
+    },
+    {
+      "id": "case_ki121_22",
+      "path": "resources/constitutional_court_decisions/KI121-22.pdf",
+      "kind": "judgment",
+      "sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki121_22.txt",
+      "canonical_text_sha256": "58752506bce07d803b682d82d85976847b4ea3f5ab18bdb5be940fc7ade04d3f",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "0d5fc7aca21c",
+      "pdf_pages": 19,
+      "normalized_text_sha256": "5eb5f3e2610e7da91bbd626fea0c1b372c9784d2b52bae224ae64f78b0ba127a"
+    },
+    {
+      "id": "case_ki121_23",
+      "path": "resources/constitutional_court_decisions/KI121-23.pdf",
+      "kind": "judgment",
+      "sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki121_23.txt",
+      "canonical_text_sha256": "db37a8ce87742196da2dda472c6908ea87912c2aa1528d1e9cd9b0f45655ed40",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "97ea2dcd648b",
+      "pdf_pages": 23,
+      "normalized_text_sha256": "61ed0068ae6f729c2d2791c0060cedd71c99653dd616e6ff25e73f45cc0b055f"
+    },
+    {
+      "id": "case_ki121_24",
+      "path": "resources/constitutional_court_decisions/KI121-24.pdf",
+      "kind": "judgment",
+      "sha256": "910f438a2ccd0cd49bad44b09d9b8b744e57392cf220e32a37370da7315fc1c7",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki121_24.txt",
+      "canonical_text_sha256": "4e2d1f3e1cf40052b4237c33e50a789f92459198fd1dc7bf4385da70d0c17097",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "910f438a2ccd",
+      "pdf_pages": 14,
+      "normalized_text_sha256": "eec9153445d0cdd16b4db68d9700e865921a56f27e259ff4d3054051a3b61bc1"
+    },
+    {
+      "id": "case_ki124_24",
+      "path": "resources/constitutional_court_decisions/KI124-24.pdf",
+      "kind": "judgment",
+      "sha256": "3fa1474d4169c222e208564f11083b78033d096a8a2e59e66f74a1782d4792a2",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki124_24.txt",
+      "canonical_text_sha256": "0ecc217ebaeaa1809d218a1d04022ecf7b858c1f2266a9346dd9783a0ee2601f",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "3fa1474d4169",
+      "pdf_pages": 17,
+      "normalized_text_sha256": "6828e7ce10592c4d9bea13e713e3b358d0aad6b8680b22bde612cbe99ef7369f"
+    },
+    {
+      "id": "case_ki129_22",
+      "path": "resources/constitutional_court_decisions/KI129-22.pdf",
+      "kind": "judgment",
+      "sha256": "a9434bb81910dfc85f095bdd429ea2b0547fb0ff5342d5929000b72119ff35f9",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki129_22.txt",
+      "canonical_text_sha256": "d4cae6fd49656880f6b372391faec7e76104b9738fb3e3dd9f08bd4a63e4b8c0",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "a9434bb81910",
+      "pdf_pages": 25,
+      "normalized_text_sha256": "0cd3b1bafd3b3cfe9cf4bf0411be0e8d1530bad6ae72c29d037b931ea6abbc33"
+    },
+    {
+      "id": "case_ki136_24",
+      "path": "resources/constitutional_court_decisions/KI136-24.pdf",
+      "kind": "judgment",
+      "sha256": "7300b5fc9f9502e89c6cb30bc9778d41b15489f8bda35b0c94fbfefa13cdf6fc",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki136_24.txt",
+      "canonical_text_sha256": "6488732067ec3cdcb1cc7853df2f00d7817ede693551e2f63a45c5c7b17e13ba",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "7300b5fc9f95",
+      "pdf_pages": 25,
+      "normalized_text_sha256": "cef8e32fe63596456334f6e16b80f46e1b7aeaf6a326c60fcc277161f34ca7b3"
+    },
+    {
+      "id": "case_ki156_20",
+      "path": "resources/constitutional_court_decisions/KI156-20.pdf",
+      "kind": "judgment",
+      "sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki156_20.txt",
+      "canonical_text_sha256": "9838b19710ec73f8f3ba3073de7117473fc0492243ee11b99a6d25d2030184d6",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "b5a5d925420b",
+      "pdf_pages": 56,
+      "normalized_text_sha256": "9f472b6003e9f5ab125d5b5bde6be5c90dac0170a53f2bcad97102bd070d00ec"
+    },
+    {
+      "id": "case_ki159_20",
+      "path": "resources/constitutional_court_decisions/KI159-20.pdf",
+      "kind": "judgment",
+      "sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+      "canonical_text_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "e4ef6dba06d7",
+      "pdf_pages": 34,
+      "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da"
+    },
+    {
+      "id": "case_ki159_25",
+      "path": "resources/constitutional_court_decisions/KI159-25.pdf",
+      "kind": "judgment",
+      "sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki159_25.txt",
+      "canonical_text_sha256": "bf6e41625795633aa4355fa96cb0b08a2a702ef3305ca6a22a39e71fb84ac0a0",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "a28e515936b6",
+      "pdf_pages": 30,
+      "normalized_text_sha256": "e06e4c60fd16a2195ad584d058898e28d5b5a7bec682519ef055513cc1b55aa8"
+    },
+    {
+      "id": "case_ki161_25",
+      "path": "resources/constitutional_court_decisions/KI161-25.pdf",
+      "kind": "judgment",
+      "sha256": "f73f28ce6979c81b8ad752c1787e5a3f5557e4c22343061042c3fb2ffa29578b",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki161_25.txt",
+      "canonical_text_sha256": "f455d5b8df15e8c80b57cdecbd91b5a699df0637e6ca0e646c77fecf442b3cdd",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "f73f28ce6979",
+      "pdf_pages": 14,
+      "normalized_text_sha256": "485a9839d5cfbaf8d70aa22bb42684d78e045c370385fffe5daba4233c15634a"
+    },
+    {
+      "id": "case_ki168_22",
+      "path": "resources/constitutional_court_decisions/KI168-22.pdf",
+      "kind": "judgment",
+      "sha256": "1fb38b26644ed0cc87b844ca4de6acc44398009043a66feec1ff00a3d13b9593",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki168_22.txt",
+      "canonical_text_sha256": "21194ba08e24e87b99d945aca47f97e3db14997e8b94132b92730738fe61c0a3",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "1fb38b26644e",
+      "pdf_pages": 18,
+      "normalized_text_sha256": "d185a0db84740d3320c4af2e7c06d44b28ae8daa3ebcf58068221a313d10cf0e"
+    },
+    {
+      "id": "case_ki171_24",
+      "path": "resources/constitutional_court_decisions/KI171-24.pdf",
+      "kind": "judgment",
+      "sha256": "695cc2a91873ea9a4cd72008a0fe6261fc755bd6c7c301ef3b458d5e1f0bf63a",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki171_24.txt",
+      "canonical_text_sha256": "c06ba838230694fe471e318bee3f841d3754ee5b5359a522aafd52b8b2293b7d",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "695cc2a91873",
+      "pdf_pages": 18,
+      "normalized_text_sha256": "666f6b078d75cfd591ef9c46661f5bea43be9a37f72ca6fd8fd5b66d65801a41"
+    },
+    {
+      "id": "case_ki172_23",
+      "path": "resources/constitutional_court_decisions/KI172-23.pdf",
+      "kind": "judgment",
+      "sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki172_23.txt",
+      "canonical_text_sha256": "78e7c2cfb9ec62d6756a1ea2a9558702e20cc17ac53b2266e8f34b3cfd6291e2",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "4c8764793c03",
+      "pdf_pages": 28,
+      "normalized_text_sha256": "e0db933a110c180930ed3e6287983c7b1ab46de6dc9c634d262681aba4470b58"
+    },
+    {
+      "id": "case_ki177_22",
+      "path": "resources/constitutional_court_decisions/KI177-22.pdf",
+      "kind": "judgment",
+      "sha256": "c31775d3426a9b97ca21a65f00d68cbc907a5a8e80fe0a5999f1e6201c76cbe5",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki177_22.txt",
+      "canonical_text_sha256": "013ae05c07b2669f7f733ceb6b1f347d55f76f9c1cb7dce23855cd781f0f9033",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "c31775d3426a",
+      "pdf_pages": 19,
+      "normalized_text_sha256": "6e062befcdb8c51963ce687d655e81a7e159d84cd4ab223337d1356956b7b9b4"
+    },
+    {
+      "id": "case_ki18_24",
+      "path": "resources/constitutional_court_decisions/KI18-24.pdf",
+      "kind": "judgment",
+      "sha256": "ca05efb2024df748e62d319608b843bfdc7b78dbe7954293c6de86572974b20c",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki18_24.txt",
+      "canonical_text_sha256": "e1630bce87f36bdb95d76fd9995d1e604e5275342bf94d324e53675c44856045",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "ca05efb2024d",
+      "pdf_pages": 16,
+      "normalized_text_sha256": "fbe6e9b154d3b04a58c55277cc19e063c6cc88330804ddcde8eafdf825fddc8e"
+    },
+    {
+      "id": "case_ki18_25",
+      "path": "resources/constitutional_court_decisions/KI18-25.pdf",
+      "kind": "judgment",
+      "sha256": "5a6d14adee3b803528282600d5f3f707a175f82c31150ca9290b4f417c2fcd7a",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki18_25.txt",
+      "canonical_text_sha256": "d91682d69bdf560b03c7631cd39a103a7d6c8b32aadce751462d226953251fad",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "5a6d14adee3b",
+      "pdf_pages": 22,
+      "normalized_text_sha256": "f5403f4d364015acd5beb93071255db7f6c8f40feaa74e1c9c79f9d7effc3ec1"
+    },
+    {
+      "id": "case_ki180_25",
+      "path": "resources/constitutional_court_decisions/KI180-25.pdf",
+      "kind": "judgment",
+      "sha256": "1473aff30f30bde7fa73a4a07dc19e5386aeda094df63276987f1c6f022618f9",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki180_25.txt",
+      "canonical_text_sha256": "700c368270925d63e9a916930c3ba00d072bc1fdaa96a171962faf99e790a9ea",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "1473aff30f30",
+      "pdf_pages": 13,
+      "normalized_text_sha256": "508d4df04c587d7917b27626cf5029abcb2a70b8340b580d2a30845af5ad8c70"
+    },
+    {
+      "id": "case_ki184_23",
+      "path": "resources/constitutional_court_decisions/KI184-23.pdf",
+      "kind": "judgment",
+      "sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki184_23.txt",
+      "canonical_text_sha256": "927db663b398875bbc37e4e7b05baeb921399ef2afbb633a9a4bcdf7def587d2",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "c3a492c8d8a6",
+      "pdf_pages": 20,
+      "normalized_text_sha256": "a6b2b0066bb73cc1db529e4860cdabb66fbcc94e7b45f23072bf24a5b9ebac61"
+    },
+    {
+      "id": "case_ki185_21",
+      "path": "resources/constitutional_court_decisions/KI185-21.pdf",
+      "kind": "judgment",
+      "sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+      "canonical_text_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "a7edcda77768",
+      "pdf_pages": 55,
+      "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716"
+    },
+    {
+      "id": "case_ki19_26",
+      "path": "resources/constitutional_court_decisions/KI19-26.pdf",
+      "kind": "judgment",
+      "sha256": "712974e2b3b7d7c76a086242c18cfe448d1a65d949099ec7ccc675a575676152",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki19_26.txt",
+      "canonical_text_sha256": "99774d13b5e211f96b7cc09f951ef65d2a1bd8e115cde60ec97a9a435433f6e0",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "712974e2b3b7",
+      "pdf_pages": 20,
+      "normalized_text_sha256": "4f32d945104514f722533fc8f7c3e563dc51165e57acb361050a90897eb54047"
+    },
+    {
+      "id": "case_ki190_22",
+      "path": "resources/constitutional_court_decisions/KI190-22.pdf",
+      "kind": "judgment",
+      "sha256": "e4778ce69603ff0a40c800106727635b4b3ed76183f1503dcde93fc5c9f8092e",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki190_22.txt",
+      "canonical_text_sha256": "ccbeb959454308895e03b91d5bf37f7d2291c46098f416846f55cdb421cd2277",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "e4778ce69603",
+      "pdf_pages": 26,
+      "normalized_text_sha256": "6c4093526310b88c10235130b287b980dbb3e87c2aeaed071ff45a3b00248f5d"
+    },
+    {
+      "id": "case_ki196_21",
+      "path": "resources/constitutional_court_decisions/KI196-21.pdf",
+      "kind": "judgment",
+      "sha256": "831c7f7dd53a0b3043fe98c399addf3e969b90d7a6e098fe24d8c8b99b9ea5fe",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki196_21.txt",
+      "canonical_text_sha256": "0f5ff93d9f63bbf3561c982f795e721e7e594b468d181f10eb5aab365a2c6f85",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "831c7f7dd53a",
+      "pdf_pages": 21,
+      "normalized_text_sha256": "9bb639f5a19d82a3ebda601e4da9f4abe833245e6c5acfaa894eea3363cd037c"
+    },
+    {
+      "id": "case_ki202_25",
+      "path": "resources/constitutional_court_decisions/KI202-25.pdf",
+      "kind": "judgment",
+      "sha256": "dfddfba0ad8cee206990abebd23d619f0512b41c95de1a935e2c8c22027102cd",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki202_25.txt",
+      "canonical_text_sha256": "19a81429d7d00da2c8901664ac0100f33a97f81bcbedf1dd1772216a8d905f2e",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "dfddfba0ad8c",
+      "pdf_pages": 16,
+      "normalized_text_sha256": "ecec423a1b834336ce240240bbce80d2a35213a38f4a500d59b10b7b2897cb67"
+    },
+    {
+      "id": "case_ki214_23",
+      "path": "resources/constitutional_court_decisions/KI214-23.pdf",
+      "kind": "judgment",
+      "sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki214_23.txt",
+      "canonical_text_sha256": "d292a13ca5c46e2dd99b598f646310646a27126d51bc34775aa33ea7001db2f9",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "1428097c9d6f",
+      "pdf_pages": 27,
+      "normalized_text_sha256": "1fc1af6191f6dc9407199f5ba7323fdd366050aae60229e97d7bb595b2017a41"
+    },
+    {
+      "id": "case_ki220_23",
+      "path": "resources/constitutional_court_decisions/KI220-23.pdf",
+      "kind": "judgment",
+      "sha256": "4c64de1c5709cc8bca06091ed95bc0e69f3e3dcec2749ffdeede1793c7eab798",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki220_23.txt",
+      "canonical_text_sha256": "7aac01dadb75204bed5b782b806b6e6513a0b5b3c983b73d59f1b1e96c7b7120",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "4c64de1c5709",
+      "pdf_pages": 15,
+      "normalized_text_sha256": "6ba762e722c70948226e3338f668dd2789fbe9e7b288a0f385de9c4c6d971617"
+    },
+    {
+      "id": "case_ki237_24",
+      "path": "resources/constitutional_court_decisions/KI237-24.pdf",
+      "kind": "judgment",
+      "sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki237_24.txt",
+      "canonical_text_sha256": "5fbd943fe7b86406435e0663dfadcd40cc7f2177bf103120fea9f1327e3365fe",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "9a9376189751",
+      "pdf_pages": 30,
+      "normalized_text_sha256": "9e606638c842b7c12abd6e72ae67db55881d9b4d9885c6092dfea6f002990577"
+    },
+    {
+      "id": "case_ki241_23",
+      "path": "resources/constitutional_court_decisions/KI241-23.pdf",
+      "kind": "judgment",
+      "sha256": "b043b2bf8cdad8a0c1860899ec71d83ef545fc354fa8670183b7b3523414d147",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki241_23.txt",
+      "canonical_text_sha256": "eb01a6aadb438e03d4b37a04bff49b87fda6cf1c5a826a4e76590fcda83848c8",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "b043b2bf8cda",
+      "pdf_pages": 18,
+      "normalized_text_sha256": "4340fc2fc2d6500eee26f7f2687219335b7cf072a5004e200d3815a983af81ca"
+    },
+    {
+      "id": "case_ki266_24",
+      "path": "resources/constitutional_court_decisions/KI266-24.pdf",
+      "kind": "judgment",
+      "sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+      "canonical_text_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "dd8b831f7ac8",
+      "pdf_pages": 26,
+      "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8"
+    },
+    {
+      "id": "case_ki272_23",
+      "path": "resources/constitutional_court_decisions/KI272-23.pdf",
+      "kind": "judgment",
+      "sha256": "87af710e5315ddf5cc893b7786f9f2daf88bd9164832c142c0b081041fe710a2",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki272_23.txt",
+      "canonical_text_sha256": "227f7beebba811df1cd5263897d903dd1272dcd16c852839b1a652502f68a7a6",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "87af710e5315",
+      "pdf_pages": 10,
+      "normalized_text_sha256": "415e3f31c23a225071e50a50fc8dd776c10d918e4c4ffe1d1962ba7bdefc1662"
+    },
+    {
+      "id": "case_ki278_23",
+      "path": "resources/constitutional_court_decisions/KI278-23.pdf",
+      "kind": "judgment",
+      "sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+      "canonical_text_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "1d545fff9459",
+      "pdf_pages": 42,
+      "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78"
+    },
+    {
+      "id": "case_ki322_25",
+      "path": "resources/constitutional_court_decisions/KI322-25.pdf",
+      "kind": "judgment",
+      "sha256": "3e90d42f6740048aeacc72e68769df173bbc3a1416cde4727bbf429c36fe7f48",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki322_25.txt",
+      "canonical_text_sha256": "a24c8a1770cfcd76952c4165ccaec20e4aae58753970766e712c1e80e34226c4",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "3e90d42f6740",
+      "pdf_pages": 18,
+      "normalized_text_sha256": "0fac8e716f1a6da09da80b8f753595c1712feb748bc7cf4eece88a148a98a3e4"
+    },
+    {
+      "id": "case_ki41_22",
+      "path": "resources/constitutional_court_decisions/KI41-22.pdf",
+      "kind": "judgment",
+      "sha256": "fe8ad82f64e9cbb72fec6a736c73f59794e07b7ddb771e0a049f7a8a58f136c8",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki41_22.txt",
+      "canonical_text_sha256": "7bfbe206d9892b8099be8df002fcf3141f50111d0a8d11540064813fa14eb55b",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "fe8ad82f64e9",
+      "pdf_pages": 23,
+      "normalized_text_sha256": "e495e248a6a4af69b9d8b1f8760e6ed842a1a28e66a006f515916b4d75fbf329"
+    },
+    {
+      "id": "case_ki49_20",
+      "path": "resources/constitutional_court_decisions/KI49-20.pdf",
+      "kind": "judgment",
+      "sha256": "5f26f5e977260ca2689937ab5a6328b1d8e9d4c824edc4a318c23812e8a5e83c",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki49_20.txt",
+      "canonical_text_sha256": "b69b4335e4859be4075f800746fd9463dc44217e583dac3e282704ac61e98cd2",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "5f26f5e97726",
+      "pdf_pages": 20,
+      "normalized_text_sha256": "0a435a196260ee91e282b13977536745fd7fe875cd6a4032430f02dcff50eb30"
+    },
+    {
+      "id": "case_ki64_23",
+      "path": "resources/constitutional_court_decisions/KI64-23.pdf",
+      "kind": "judgment",
+      "sha256": "4d39b5f593baddc6b90ae3e32c4aba8563ddbc09f432242e10085ba2794829cb",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki64_23.txt",
+      "canonical_text_sha256": "b8e98b578dc118e419ee77b9e1f3621d223c87dac81f57f4b51d3c2c90538826",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "4d39b5f593ba",
+      "pdf_pages": 22,
+      "normalized_text_sha256": "e7b0db717305c70e93503c873988f217edf93a41e341ff5ceeb5e295e5001822"
+    },
+    {
+      "id": "case_ki73_24",
+      "path": "resources/constitutional_court_decisions/KI73-24.pdf",
+      "kind": "judgment",
+      "sha256": "a01c5213a24a8eb376c981208410433cac39fda1bdd6adb9a4109edda7577483",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/case_ki73_24.txt",
+      "canonical_text_sha256": "937af967703ada45b22b627fee2e35cd6cb990e83473847759817c3a4d2df88b",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "a01c5213a24a",
+      "pdf_pages": 30,
+      "normalized_text_sha256": "437c3c09e374922d8e7102df99f0eae85f4f25b05f7f4818a9b038bc8cca2230"
+    },
+    {
+      "id": "constitution_albania",
+      "path": "resources/constitutions/Albania.pdf",
+      "kind": "constitution",
+      "sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_albania.txt",
+      "canonical_text_sha256": "8ee9f2e045ef8e9f5e5111c8b56e685b7617bd74a6020a6aa8cc0fdf60bd145a",
+      "jurisdiction": "Albania",
+      "indexed_version": "f8a35680b281",
+      "pdf_pages": 59,
+      "normalized_text_sha256": "0e64044f497e4e7beef382f1f178359c2932bf59a6516fc8e02a75121d0c0602"
+    },
+    {
+      "id": "constitution_austria",
+      "path": "resources/constitutions/Austria.pdf",
+      "kind": "constitution",
+      "sha256": "bd8a9869d510456f1f07af2eb76ebbb9a78cd9f74ccc49604ec9e17c42f3f05b",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_austria.txt",
+      "canonical_text_sha256": "2137a400c68d4a21274f08d035f62f086d10bdb10c05eb08183e42878392775f",
+      "jurisdiction": "Austria",
+      "indexed_version": "bd8a9869d510",
+      "pdf_pages": 87,
+      "normalized_text_sha256": "e4a4e7d2da84ee290c037bf85d117c8d3f92b29de3f40a2335b869b900b88059"
+    },
+    {
+      "id": "constitution_belgium",
+      "path": "resources/constitutions/Belgium.pdf",
+      "kind": "constitution",
+      "sha256": "a30bb8789b05f693f4b2ca0c757ceaf62e8fcb933ff82117d8a48252bf404a6a",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_belgium.txt",
+      "canonical_text_sha256": "30f98e5e22ccb6d3f59fc9ccb501516531478f64013c39a937ddaa7baed26f2a",
+      "jurisdiction": "Belgium",
+      "indexed_version": "a30bb8789b05",
+      "pdf_pages": 57,
+      "normalized_text_sha256": "28766a41f77b96bc379a87bd2bf79614b486189863a229f3bc4d02cec5e643e6"
+    },
+    {
+      "id": "constitution_bulgaria",
+      "path": "resources/constitutions/Bulgaria.pdf",
+      "kind": "constitution",
+      "sha256": "617974d1fe7157a853ca5ebf90f4f910a6018fd160d1d3c35475a7a3d9bd07f1",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_bulgaria.txt",
+      "canonical_text_sha256": "13afdea4763d66c1392fb5a3680838bef15531595df9361a18fdb7e1948fc2d1",
+      "jurisdiction": "Bulgaria",
+      "indexed_version": "617974d1fe71",
+      "pdf_pages": 46,
+      "normalized_text_sha256": "7aef938c47829bc06066e68cb66b018d9d4e732e2ca50225087dfbdb2a591de9"
+    },
+    {
+      "id": "constitution_croatia",
+      "path": "resources/constitutions/Croatia.pdf",
+      "kind": "constitution",
+      "sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_croatia.txt",
+      "canonical_text_sha256": "fab624ca1c8b0acb4c6394f35812b21f3f354856a57a51000697335269f6fc9e",
+      "jurisdiction": "Croatia",
+      "indexed_version": "55dbe82a9681",
+      "pdf_pages": 41,
+      "normalized_text_sha256": "159f909cb8fb837e77042fc88bea567ba60a7dd2777afb06407f50bfb290377b"
+    },
+    {
+      "id": "constitution_czech",
+      "path": "resources/constitutions/Czech.pdf",
+      "kind": "constitution",
+      "sha256": "b7b77ed63508fd1131f4e9d0e99d66fb325d0ac5f4b7c5de80bad9b1dfad26c1",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_czech.txt",
+      "canonical_text_sha256": "f65e34fdca8eb0d16bd7006c79aadff90ffa05dfc6c24cfeecf6a04ffe36cbc1",
+      "jurisdiction": "Czech",
+      "indexed_version": "b7b77ed63508",
+      "pdf_pages": 43,
+      "normalized_text_sha256": "3c09cf7eead13d5fa877e6e71bc1c47a31f7b12ef396c1f5c218b5de6b0fa5bc"
+    },
+    {
+      "id": "constitution_denmark",
+      "path": "resources/constitutions/Denmark.pdf",
+      "kind": "constitution",
+      "sha256": "871e57c0e2b89d24e8853b12eaa2aa75d25777fa29fa6af859b9a96147f0e5e2",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_denmark.txt",
+      "canonical_text_sha256": "10c604d85f570d8125aa72c9ae40b65712badfb3becbbd2ddac8e36197903890",
+      "jurisdiction": "Denmark",
+      "indexed_version": "871e57c0e2b8",
+      "pdf_pages": 17,
+      "normalized_text_sha256": "69c78b0aa4438db1f26ea436fb13237eb5b2f09876eb73543465bba32ec116dc"
+    },
+    {
+      "id": "constitution_finland",
+      "path": "resources/constitutions/Finland.pdf",
+      "kind": "constitution",
+      "sha256": "4802cc41e9d23a2fb096b579fbab90e2193b4a54e4a4b19fa7599d68d507c3e9",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_finland.txt",
+      "canonical_text_sha256": "8ab96853e02000c273a0bd1912ea14a8a3f63865eb1346cc2c2856fbbe87d97c",
+      "jurisdiction": "Finland",
+      "indexed_version": "4802cc41e9d2",
+      "pdf_pages": 38,
+      "normalized_text_sha256": "6feaa4f8eb94efbe714cf783480cd7af30131c0ba6d462185836e4c9dd259c84"
+    },
+    {
+      "id": "constitution_france",
+      "path": "resources/constitutions/France.pdf",
+      "kind": "constitution",
+      "sha256": "1cac8305c8de0cb65b37523b3a47f4ebacf38fed96207e494a16a125fb9ed1bc",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_france.txt",
+      "canonical_text_sha256": "79b0a44a8bcac3db9d5d057746c4aff4c57cc369a938ecdf6d8416f88980b8e5",
+      "jurisdiction": "France",
+      "indexed_version": "1cac8305c8de",
+      "pdf_pages": 41,
+      "normalized_text_sha256": "4121107a5e71f4085ae93e882b8ba7235f451ba06230827e84c4752315b9a9f3"
+    },
+    {
+      "id": "constitution_germany",
+      "path": "resources/constitutions/Germany.pdf",
+      "kind": "constitution",
+      "sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_germany.txt",
+      "canonical_text_sha256": "26a856fcf00f339bfc55256a9dceae81da67eefe1b5f5f064bdbbe844ca1f35a",
+      "jurisdiction": "Germany",
+      "indexed_version": "bacac23b061a",
+      "pdf_pages": 63,
+      "normalized_text_sha256": "42961c03b0e7e14f2a4721f64058a6b90b2a4e90aa7c02f6cd3e31b923aa58cf"
+    },
+    {
+      "id": "constitution_greece",
+      "path": "resources/constitutions/Greece.pdf",
+      "kind": "constitution",
+      "sha256": "eb37059896ec2ccb8a0c5a0b019a45578edde8990c49dfac3d3e0622a7c5c382",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_greece.txt",
+      "canonical_text_sha256": "0fe52568c6a23282c14352ba909310eb007b23545e1ae84fbd012ee3a0d28a03",
+      "jurisdiction": "Greece",
+      "indexed_version": "eb37059896ec",
+      "pdf_pages": 54,
+      "normalized_text_sha256": "e3b021f8047a5f7ba11b388fe968e1e824436952018085e34837006c983055be"
+    },
+    {
+      "id": "constitution_hungary",
+      "path": "resources/constitutions/Hungary.pdf",
+      "kind": "constitution",
+      "sha256": "a269e0fa5a5aae00fe5a40f52f7cf800f9a2476ea527685549d794a7a310a8a3",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_hungary.txt",
+      "canonical_text_sha256": "3ec7625cb61d09d405bf3cafa32b7824c0d4d613c644fe51c35f39ee7fba4ac2",
+      "jurisdiction": "Hungary",
+      "indexed_version": "a269e0fa5a5a",
+      "pdf_pages": 46,
+      "normalized_text_sha256": "d2adaeb52e2d7bd36c30854ef1dc2ea33d9a1713c01e0fef98c58c7e0bc452d5"
+    },
+    {
+      "id": "constitution_italy",
+      "path": "resources/constitutions/Italy.pdf",
+      "kind": "constitution",
+      "sha256": "ccff9bad266beeee658e2197143aa97cf79d4e931bccfc798f71f9a89a4b601b",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_italy.txt",
+      "canonical_text_sha256": "a2233309b4b4a0f8b3d3cce5cf81dc0dc2e2d70316ea98eedfe8d4730d43898e",
+      "jurisdiction": "Italy",
+      "indexed_version": "ccff9bad266b",
+      "pdf_pages": 51,
+      "normalized_text_sha256": "106679d7a84480485de3b38af25c192e11fb62065e182562b949db38f9c9271b"
+    },
+    {
+      "id": "constitution_kosovo",
+      "path": "resources/constitutions/Kosovo.pdf",
+      "kind": "constitution",
+      "sha256": "220090cf33a3b59256d08210fcbfcd29fada182591ec11b634a91df76657739a",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_kosovo.txt",
+      "canonical_text_sha256": "5dbfc6843680e8e6a18b0d48bc7b54075d34e0fdae2381f2fef4df4bfb23b3bf",
+      "jurisdiction": "Kosovo",
+      "indexed_version": "220090cf33a3",
+      "pdf_pages": 59,
+      "normalized_text_sha256": "db56be62b9cc3173ddf5b8660f12c6b862a37d05a41672f23d5e4cff8852ebde"
+    },
+    {
+      "id": "constitution_luxembourg",
+      "path": "resources/constitutions/Luxembourg.pdf",
+      "kind": "constitution",
+      "sha256": "a8103607e6d8e960851ebed91a343d2b624ef8d8026e04d5efbdc12eef7261c9",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_luxembourg.txt",
+      "canonical_text_sha256": "77a19bdc9d5adf78243654d49d7c60d5c0214dbef9a0729d668aee1ae810a655",
+      "jurisdiction": "Luxembourg",
+      "indexed_version": "a8103607e6d8",
+      "pdf_pages": 27,
+      "normalized_text_sha256": "b0afd3c632a9094bbeddb954b8a2200f36439ac557ed4eba0263d6272a582499"
+    },
+    {
+      "id": "constitution_netherlands",
+      "path": "resources/constitutions/Netherlands.pdf",
+      "kind": "constitution",
+      "sha256": "83f593e4b107e3a378e713675508f4e5479d5467d31d4065531e3484c37d5f3f",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_netherlands.txt",
+      "canonical_text_sha256": "ebaa3cd7740ec889151dc89d4a83d1f6a7bffd3d1d5ec1eafd53bfc8be24c0c9",
+      "jurisdiction": "Netherlands",
+      "indexed_version": "83f593e4b107",
+      "pdf_pages": 30,
+      "normalized_text_sha256": "c33cdaa74613d890d7c77a291252f07c2ecd60ceb197989d18ec956c6ecf5a1a"
+    },
+    {
+      "id": "constitution_poland",
+      "path": "resources/constitutions/Poland.pdf",
+      "kind": "constitution",
+      "sha256": "a7969edc1c0795dca18da929f35e01f67c6cc9758d994c32005b9fbea830b105",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_poland.txt",
+      "canonical_text_sha256": "2fb8ffd12d3069b706605bcaba95ae3c61db15f3beb43d5c6bc99bab897dd7ed",
+      "jurisdiction": "Poland",
+      "indexed_version": "a7969edc1c07",
+      "pdf_pages": 54,
+      "normalized_text_sha256": "059ac6ce032f85d6d08e35c12add1abb8021c02a4be1f71f0c74cb899a3171d6"
+    },
+    {
+      "id": "constitution_slovenia",
+      "path": "resources/constitutions/Slovenia.pdf",
+      "kind": "constitution",
+      "sha256": "d121a2d411f05e436d1f64bd3de6932d5e26115e1c9695fc5fd561bc3dedbd4b",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_slovenia.txt",
+      "canonical_text_sha256": "7a39d179c576a3686fe5ffa0ca83e7c228e0aa41886cb5b1c3d89a7acfba6b9d",
+      "jurisdiction": "Slovenia",
+      "indexed_version": "d121a2d411f0",
+      "pdf_pages": 38,
+      "normalized_text_sha256": "6efca91201683e99115432c1ba537abb22651d68aa3880d60abe10efc3316008"
+    },
+    {
+      "id": "constitution_spain",
+      "path": "resources/constitutions/Spain.pdf",
+      "kind": "constitution",
+      "sha256": "481b5d940e21417437579b38f59e8851f45a1675e5aed4e2627f306864c4e133",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_spain.txt",
+      "canonical_text_sha256": "0bbaf4cb026ff16a75d91f433c9164ce41d81e8da807e3b6b9b701f1cd304b61",
+      "jurisdiction": "Spain",
+      "indexed_version": "481b5d940e21",
+      "pdf_pages": 47,
+      "normalized_text_sha256": "d2c9ff3b219454e54d41309472668c335212e090521257a7be0cd4741a30d4ac"
+    },
+    {
+      "id": "constitution_sweden",
+      "path": "resources/constitutions/Sweden.pdf",
+      "kind": "constitution",
+      "sha256": "74642653cc3ec4726bd4c411f89820bd3c2d754c8385b1a9b80815bdd0d07e22",
+      "canonical_text_path": "derived/adjusted_sources/candidate_text/constitution_sweden.txt",
+      "canonical_text_sha256": "4250c334d40d2beaac647877cdd2dbc32529123af99ab392cba69e01a225b15b",
+      "jurisdiction": "Sweden",
+      "indexed_version": "74642653cc3e",
+      "pdf_pages": 133,
+      "normalized_text_sha256": "298c5c7843bad40ea87c4554cc09954d6a9709e55cbbd7e7c0b45839734e4524"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "pilot_kosovo_001",
+      "split": "pilot",
+      "category": "direct_factual",
+      "query_style": "fact_described",
+      "question": "In the Kosovo dispute where the Municipality of Prishtina's prolonged restrictions on an applicant's land amounted to de facto confiscation, which constitutional article did the Court find violated?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki02_23"
+      ],
+      "primary_case_families": [
+        "case_ki02_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_001-F01",
+          "text": "Article 46",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_001-F02",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Do not equate the property finding with the separate Article 31 res judicata finding"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Article 46; The finding concerns de facto confiscation of the applicant's property",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 286,
+          "spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "source_path": "resources/constitutional_court_decisions/KI02-23.pdf",
+              "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki02_23.txt",
+              "adjusted_text_file_sha256": "8061b0415e8f1d012b1c395c9dda14a31a36e6445e2cea35679cf5ea8adeb6cf",
+              "normalized_text_sha256": "6c45ff80d2945f1bf7b698cddb10b384a1467d2922ceeb97f1fdc737a8add48b",
+              "start": 89407,
+              "end": 89893,
+              "pdf_pages": [
+                27
+              ],
+              "quote_sha256": "1efd6807199d88f58609bec960607690fcb8220deacbb4e99aaf3832a2f33ed0"
+            },
+            {
+              "doc_id": "case_ki02_23",
+              "source_path": "resources/constitutional_court_decisions/KI02-23.pdf",
+              "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki02_23.txt",
+              "adjusted_text_file_sha256": "8061b0415e8f1d012b1c395c9dda14a31a36e6445e2cea35679cf5ea8adeb6cf",
+              "normalized_text_sha256": "6c45ff80d2945f1bf7b698cddb10b384a1467d2922ceeb97f1fdc737a8add48b",
+              "start": 91104,
+              "end": 92019,
+              "pdf_pages": [
+                27
+              ],
+              "quote_sha256": "cdf72521cb54daf29f390c23e3f1a2aad607ddab61e2e0e7fb36ecf71f1cf50a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_002",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Which two distinct Article 31 principles did the Court find violated in KI04/24?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki04_24"
+      ],
+      "primary_case_families": [
+        "case_ki04_24"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_002-F01",
+          "text": "Trial within a reasonable time",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_002-F02",
+          "text": "Legal certainty",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Report two distinct findings within the same judgment"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Trial within a reasonable time; Legal certainty",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 148,
+          "spans": [
+            {
+              "doc_id": "case_ki04_24",
+              "source_path": "resources/constitutional_court_decisions/KI04-24.pdf",
+              "source_sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki04_24.txt",
+              "adjusted_text_file_sha256": "2a973c4b25f9b3c84df93e5a5f4448e7f8fcd1d8208d244975add1c9fa4fddbe",
+              "normalized_text_sha256": "ad1de24e8ff48e7caa7bc693ba1fc69b4cc4144c1abdfb5dab8b0c535bf04956",
+              "start": 120321,
+              "end": 121025,
+              "pdf_pages": [
+                36
+              ],
+              "quote_sha256": "d0ef0669a71c54d6499f37dbd7f344f7528569be44629a0c8d6e4d229b5b3c46"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_003",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "In KI106/25, what did the Court hold about the Supreme Court judgment under Article 31(2) of the Kosovo Constitution?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki106_25"
+      ],
+      "primary_case_families": [
+        "case_ki106_25"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_003-F01",
+          "text": "The challenged Supreme Court judgment was in compliance with Article 31(2)",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "This is not an Article 31 violation finding"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The challenged Supreme Court judgment was in compliance with Article 31(2)",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 71,
+          "spans": [
+            {
+              "doc_id": "case_ki106_25",
+              "source_path": "resources/constitutional_court_decisions/KI106-25.pdf",
+              "source_sha256": "eb57a38b7bf947a7122b86f5909e433485c0c906be33b85cc724bfd4ba03cb7f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki106_25.txt",
+              "adjusted_text_file_sha256": "4ea6917f8292cc9d3b52bd73740067d93150a5fea3bbdc9e51b71a15cc8d0fe9",
+              "normalized_text_sha256": "bf6f849c497d572cafe05942d2709cc8c1ab0ef82cabe240ce331c71d1f1222c",
+              "start": 67771,
+              "end": 68103,
+              "pdf_pages": [
+                21
+              ],
+              "quote_sha256": "f7e114995ca5878816a6f5f4bd0c263756629e4521fad0fd0d569cddc073dea7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_004",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Did the Court hold that the challenged decision in KI11/24 was contrary to Article 30(5) of the Kosovo Constitution?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki11_24"
+      ],
+      "primary_case_families": [
+        "case_ki11_24"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_004-F01",
+          "text": "No; the challenged decision was not contrary to Article 30(5)",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The separate interim-measure request was rejected"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "No; the challenged decision was not contrary to Article 30(5)",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 86,
+          "spans": [
+            {
+              "doc_id": "case_ki11_24",
+              "source_path": "resources/constitutional_court_decisions/KI11-24.pdf",
+              "source_sha256": "7d67dd69d5e662119a5e617d3afccf95846a7cdd0ee7be91a2da5381db699bb1",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki11_24.txt",
+              "adjusted_text_file_sha256": "c46b52fb32ada8bbf2c6ec4d251730b9e8af7dcae33d197a8e99353f6aaac49b",
+              "normalized_text_sha256": "8e857fdf4845dc0225a85c2c72724b3d4d5f5bd70cc1db5df9edd592ca2a4997",
+              "start": 45443,
+              "end": 45822,
+              "pdf_pages": [
+                16
+              ],
+              "quote_sha256": "99c7f5e33334e99db2429094717f6c429265473ecd4de756192f11906756e98a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_005",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Did the Court find a procedural violation of Article 25 in KI111/25 because an independent investigation was lacking?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki111_25"
+      ],
+      "primary_case_families": [
+        "case_ki111_25"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_005-F01",
+          "text": "No procedural violation of the right to life was found",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Court said the cause of death was known and the investigative obligation did not arise on these facts"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "No procedural violation of the right to life was found",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 265,
+          "spans": [
+            {
+              "doc_id": "case_ki111_25",
+              "source_path": "resources/constitutional_court_decisions/KI111-25.pdf",
+              "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki111_25.txt",
+              "adjusted_text_file_sha256": "3eaebc313c9ebe84a14aa26550f94eaf8e1c94494c1639b010eb674cbe86a82f",
+              "normalized_text_sha256": "31c39d5d7df141e44f523174d2ffa59c5d43006cd47d8fff5d48c98fde05c049",
+              "start": 102756,
+              "end": 103076,
+              "pdf_pages": [
+                31
+              ],
+              "quote_sha256": "4ba1141fc9e59be77fcc29d4bdc464b9acc94199929376f7f056ecee929fdc25"
+            },
+            {
+              "doc_id": "case_ki111_25",
+              "source_path": "resources/constitutional_court_decisions/KI111-25.pdf",
+              "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki111_25.txt",
+              "adjusted_text_file_sha256": "3eaebc313c9ebe84a14aa26550f94eaf8e1c94494c1639b010eb674cbe86a82f",
+              "normalized_text_sha256": "31c39d5d7df141e44f523174d2ffa59c5d43006cd47d8fff5d48c98fde05c049",
+              "start": 103081,
+              "end": 103418,
+              "pdf_pages": [
+                31
+              ],
+              "quote_sha256": "8a94eb272213be487184af8ac7b60f18149ed7fd068151e9177df8416d27ea8d"
+            },
+            {
+              "doc_id": "case_ki111_25",
+              "source_path": "resources/constitutional_court_decisions/KI111-25.pdf",
+              "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki111_25.txt",
+              "adjusted_text_file_sha256": "3eaebc313c9ebe84a14aa26550f94eaf8e1c94494c1639b010eb674cbe86a82f",
+              "normalized_text_sha256": "31c39d5d7df141e44f523174d2ffa59c5d43006cd47d8fff5d48c98fde05c049",
+              "start": 103422,
+              "end": 103687,
+              "pdf_pages": [
+                31
+              ],
+              "quote_sha256": "df7510d994bec1f57f804952d92cee093885ee623ab387797a4fdb6ffa308a7b"
+            },
+            {
+              "doc_id": "case_ki111_25",
+              "source_path": "resources/constitutional_court_decisions/KI111-25.pdf",
+              "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki111_25.txt",
+              "adjusted_text_file_sha256": "3eaebc313c9ebe84a14aa26550f94eaf8e1c94494c1639b010eb674cbe86a82f",
+              "normalized_text_sha256": "31c39d5d7df141e44f523174d2ffa59c5d43006cd47d8fff5d48c98fde05c049",
+              "start": 103692,
+              "end": 103930,
+              "pdf_pages": [
+                31
+              ],
+              "quote_sha256": "2390f94a23e85e1029bf7f98fa0d805deb563856480c7d9831da593caf5a19b7"
+            },
+            {
+              "doc_id": "case_ki111_25",
+              "source_path": "resources/constitutional_court_decisions/KI111-25.pdf",
+              "source_sha256": "8dcb12b75ff3c0811f06d0711e0b0cb63d8c6130b9546ab6608d20b57193de06",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki111_25.txt",
+              "adjusted_text_file_sha256": "3eaebc313c9ebe84a14aa26550f94eaf8e1c94494c1639b010eb674cbe86a82f",
+              "normalized_text_sha256": "31c39d5d7df141e44f523174d2ffa59c5d43006cd47d8fff5d48c98fde05c049",
+              "start": 103934,
+              "end": 104218,
+              "pdf_pages": [
+                31
+              ],
+              "quote_sha256": "cdd4a3fa384952b970f3494273d6c909ed19b1e5b5275c170bf1fc35fc9e71ae"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_006",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "fact_described",
+      "question": "In the COVID-19 allowance claim brought by hospital hygiene workers in Kosovo, what communication obtained by the Supreme Court after the hearing was not sent to the applicants, and which two fair-trial principles did this affect?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki113_25"
+      ],
+      "primary_case_families": [
+        "case_ki113_25"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_006-F01",
+          "text": "The Ministry of Health clarification was not sent to the applicants",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_006-F02",
+          "text": "Equality of arms",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_006-F03",
+          "text": "Adversarial proceedings",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Court recorded one Article 31 violation, not two separate operative outcomes"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The Ministry of Health clarification was not sent to the applicants; Equality of arms; Adversarial proceedings",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 274,
+          "spans": [
+            {
+              "doc_id": "case_ki113_25",
+              "source_path": "resources/constitutional_court_decisions/KI113-25.pdf",
+              "source_sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_25.txt",
+              "adjusted_text_file_sha256": "75b45c820183f94ec467373ff1557fd61d24b0ccc803c2f92fbe0ccf17270f6c",
+              "normalized_text_sha256": "eb0b30156a637f6f49db151de9a1c65a3766999d4bdb1736d329d66f6ddbb7a3",
+              "start": 30770,
+              "end": 31427,
+              "pdf_pages": [
+                11
+              ],
+              "quote_sha256": "42cbbac7340669f7bec960fc6d6f4628992e38698644ffaab4a30bdbe730a87a"
+            },
+            {
+              "doc_id": "case_ki113_25",
+              "source_path": "resources/constitutional_court_decisions/KI113-25.pdf",
+              "source_sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_25.txt",
+              "adjusted_text_file_sha256": "75b45c820183f94ec467373ff1557fd61d24b0ccc803c2f92fbe0ccf17270f6c",
+              "normalized_text_sha256": "eb0b30156a637f6f49db151de9a1c65a3766999d4bdb1736d329d66f6ddbb7a3",
+              "start": 31431,
+              "end": 31849,
+              "pdf_pages": [
+                11
+              ],
+              "quote_sha256": "0dd5415ccde4370f4071dc21d27cb4f620b4154d02b0eec562823f426ffbd044"
+            },
+            {
+              "doc_id": "case_ki113_25",
+              "source_path": "resources/constitutional_court_decisions/KI113-25.pdf",
+              "source_sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_25.txt",
+              "adjusted_text_file_sha256": "75b45c820183f94ec467373ff1557fd61d24b0ccc803c2f92fbe0ccf17270f6c",
+              "normalized_text_sha256": "eb0b30156a637f6f49db151de9a1c65a3766999d4bdb1736d329d66f6ddbb7a3",
+              "start": 31853,
+              "end": 32083,
+              "pdf_pages": [
+                11
+              ],
+              "quote_sha256": "4c1fc870cfd62f9d40b1ee4851dd4ae8b297e07abd826cc6c0dd6ad7834898b7"
+            },
+            {
+              "doc_id": "case_ki113_25",
+              "source_path": "resources/constitutional_court_decisions/KI113-25.pdf",
+              "source_sha256": "c6549634b653c1043608a0970c1c1a5743d2572688ae6a48298bead14a5cf770",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_25.txt",
+              "adjusted_text_file_sha256": "75b45c820183f94ec467373ff1557fd61d24b0ccc803c2f92fbe0ccf17270f6c",
+              "normalized_text_sha256": "eb0b30156a637f6f49db151de9a1c65a3766999d4bdb1736d329d66f6ddbb7a3",
+              "start": 32087,
+              "end": 32313,
+              "pdf_pages": [
+                11
+              ],
+              "quote_sha256": "a7c11ead3220c48952d24b000f1b4f48630cb9cea0c68703f67e95c2ab1d1b54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_007",
+      "split": "pilot",
+      "category": "direct_factual",
+      "query_style": "explicit_case_id",
+      "question": "Which three procedural defects did the Court identify as grounds for the Article 31 violation in KI115/24?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki115_24"
+      ],
+      "primary_case_families": [
+        "case_ki115_24"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_007-F01",
+          "text": "Lack of reasoning in the judicial decision",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_007-F02",
+          "text": "Violation of access to court",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_007-F03",
+          "text": "Absence of a hearing",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "These were grounds for one Article 31 finding"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Lack of reasoning in the judicial decision; Violation of access to court; Absence of a hearing",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 94,
+          "spans": [
+            {
+              "doc_id": "case_ki115_24",
+              "source_path": "resources/constitutional_court_decisions/KI115-24.pdf",
+              "source_sha256": "592dface823e1afde6dd39668a5cc7e94169bb3eb6cb24b312da47a24a6caedd",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki115_24.txt",
+              "adjusted_text_file_sha256": "1d260d585b2b8dea1b2c56b972968a07c8e4fa02d704686722f5af533e82a507",
+              "normalized_text_sha256": "54ade011498b118a986ff4b51e6e45b846a8958b535201c09ef02691714e0884",
+              "start": 84179,
+              "end": 84610,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "45bd97b46e5b4cb6cb961f12cabfd00e8c17dd65f3a267996752295ce3140e6d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_008",
+      "split": "pilot",
+      "category": "linked_case_provision",
+      "query_style": "explicit_case_id",
+      "question": "What failure by the regular courts denied access to justice in KI121/22, and under which constitutional article did the Court conclude that the challenged decisions violated the applicants' rights?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki121_22"
+      ],
+      "primary_case_families": [
+        "case_ki121_22"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_008-F01",
+          "text": "The appeal and its substantive allegations were not reviewed",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_008-F02",
+          "text": "Article 31(1)",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Court discussed an effective remedy but grounded this outcome in Article 31(1)"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The appeal and its substantive allegations were not reviewed; Article 31(1)",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 353,
+          "spans": [
+            {
+              "doc_id": "case_ki121_22",
+              "source_path": "resources/constitutional_court_decisions/KI121-22.pdf",
+              "source_sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_22.txt",
+              "adjusted_text_file_sha256": "58752506bce07d803b682d82d85976847b4ea3f5ab18bdb5be940fc7ade04d3f",
+              "normalized_text_sha256": "5eb5f3e2610e7da91bbd626fea0c1b372c9784d2b52bae224ae64f78b0ba127a",
+              "start": 59886,
+              "end": 60562,
+              "pdf_pages": [
+                18
+              ],
+              "quote_sha256": "5f48ca7f9a233d1dd4e42ec6232df3af934a97f470e3622c07369c97f5203259"
+            },
+            {
+              "doc_id": "case_ki121_22",
+              "source_path": "resources/constitutional_court_decisions/KI121-22.pdf",
+              "source_sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_22.txt",
+              "adjusted_text_file_sha256": "58752506bce07d803b682d82d85976847b4ea3f5ab18bdb5be940fc7ade04d3f",
+              "normalized_text_sha256": "5eb5f3e2610e7da91bbd626fea0c1b372c9784d2b52bae224ae64f78b0ba127a",
+              "start": 60566,
+              "end": 61086,
+              "pdf_pages": [
+                18
+              ],
+              "quote_sha256": "3b31e20338a98fdf184777186022435a5bf1f65713ab6fcd12d6cde077c84daf"
+            },
+            {
+              "doc_id": "case_ki121_22",
+              "source_path": "resources/constitutional_court_decisions/KI121-22.pdf",
+              "source_sha256": "0d5fc7aca21c05ff7e4d3ce6961e288fdbcaa869f8115589da2aa69df28be8df",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_22.txt",
+              "adjusted_text_file_sha256": "58752506bce07d803b682d82d85976847b4ea3f5ab18bdb5be940fc7ade04d3f",
+              "normalized_text_sha256": "5eb5f3e2610e7da91bbd626fea0c1b372c9784d2b52bae224ae64f78b0ba127a",
+              "start": 61090,
+              "end": 61618,
+              "pdf_pages": [
+                18
+              ],
+              "quote_sha256": "518d0ea53748059e54a9c1e646e27049504dc0bafa3287a8be505d3716a31225"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_009",
+      "split": "pilot",
+      "category": "linked_case_provision",
+      "query_style": "explicit_case_id",
+      "question": "Why did the Court say the Supreme Court could not be regarded as a court established by law in KI121/23, and what Article 31 outcome followed?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki121_23"
+      ],
+      "primary_case_families": [
+        "case_ki121_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_009-F01",
+          "text": "The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_009-F02",
+          "text": "The challenged judgment violated Article 31",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Court did not prejudge the underlying compensation claim"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure; The challenged judgment violated Article 31",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 288,
+          "spans": [
+            {
+              "doc_id": "case_ki121_23",
+              "source_path": "resources/constitutional_court_decisions/KI121-23.pdf",
+              "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_23.txt",
+              "adjusted_text_file_sha256": "db37a8ce87742196da2dda472c6908ea87912c2aa1528d1e9cd9b0f45655ed40",
+              "normalized_text_sha256": "61ed0068ae6f729c2d2791c0060cedd71c99653dd616e6ff25e73f45cc0b055f",
+              "start": 71562,
+              "end": 71853,
+              "pdf_pages": [
+                22
+              ],
+              "quote_sha256": "305f2409e204e4a7ed7391a8151fb7abbf7fd3176885cb4f373e1e9de9ffbc28"
+            },
+            {
+              "doc_id": "case_ki121_23",
+              "source_path": "resources/constitutional_court_decisions/KI121-23.pdf",
+              "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_23.txt",
+              "adjusted_text_file_sha256": "db37a8ce87742196da2dda472c6908ea87912c2aa1528d1e9cd9b0f45655ed40",
+              "normalized_text_sha256": "61ed0068ae6f729c2d2791c0060cedd71c99653dd616e6ff25e73f45cc0b055f",
+              "start": 71858,
+              "end": 72474,
+              "pdf_pages": [
+                22
+              ],
+              "quote_sha256": "d8620e37a92d00d8ad3853a4814871b7683d0471cc91612efc0e2873f1faa83c"
+            },
+            {
+              "doc_id": "case_ki121_23",
+              "source_path": "resources/constitutional_court_decisions/KI121-23.pdf",
+              "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_23.txt",
+              "adjusted_text_file_sha256": "db37a8ce87742196da2dda472c6908ea87912c2aa1528d1e9cd9b0f45655ed40",
+              "normalized_text_sha256": "61ed0068ae6f729c2d2791c0060cedd71c99653dd616e6ff25e73f45cc0b055f",
+              "start": 72479,
+              "end": 72884,
+              "pdf_pages": [
+                22
+              ],
+              "quote_sha256": "92e04ec5c6d05c99f7b282c1f256f4d90712902049285ccf5ef6e71821900dac"
+            },
+            {
+              "doc_id": "case_ki121_23",
+              "source_path": "resources/constitutional_court_decisions/KI121-23.pdf",
+              "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_23.txt",
+              "adjusted_text_file_sha256": "db37a8ce87742196da2dda472c6908ea87912c2aa1528d1e9cd9b0f45655ed40",
+              "normalized_text_sha256": "61ed0068ae6f729c2d2791c0060cedd71c99653dd616e6ff25e73f45cc0b055f",
+              "start": 72890,
+              "end": 73114,
+              "pdf_pages": [
+                22
+              ],
+              "quote_sha256": "920850c12cdcfb48f3c22948c1981ac43ada7a9e60414734a5f948fdc88bc789"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_010",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Which separate fair-trial principle did the Court find violated under Article 31 in KI02/23?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki02_23"
+      ],
+      "primary_case_families": [
+        "case_ki02_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_010-F01",
+          "text": "Res judicata",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_010-F02",
+          "text": "Article 31 violation",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Do not merge this with the separate Article 46 property finding."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Res judicata; Article 31 violation",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 187,
+          "spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "source_path": "resources/constitutional_court_decisions/KI02-23.pdf",
+              "source_sha256": "a41c9fcd62d7af65c7d764bfcacc78f342beb4319778188c00b9ba76bd52ca55",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki02_23.txt",
+              "adjusted_text_file_sha256": "8061b0415e8f1d012b1c395c9dda14a31a36e6445e2cea35679cf5ea8adeb6cf",
+              "normalized_text_sha256": "6c45ff80d2945f1bf7b698cddb10b384a1467d2922ceeb97f1fdc737a8add48b",
+              "start": 91104,
+              "end": 92019,
+              "pdf_pages": [
+                27
+              ],
+              "quote_sha256": "cdf72521cb54daf29f390c23e3f1a2aad607ddab61e2e0e7fb36ecf71f1cf50a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_011",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "In KI105/24, what was not notified to the applicant, and what Article 31 fair-trial issue did the Court identify?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki105_24"
+      ],
+      "primary_case_families": [
+        "case_ki105_24"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_011-F01",
+          "text": "The response to the appeal was not notified to the applicant",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_011-F02",
+          "text": "Adversarial proceedings",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_011-F03",
+          "text": "Article 31 violation",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The finding was declaratory; the challenged judgment was not repealed."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The response to the appeal was not notified to the applicant; Adversarial proceedings; Article 31 violation",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 144,
+          "spans": [
+            {
+              "doc_id": "case_ki105_24",
+              "source_path": "resources/constitutional_court_decisions/KI105-24.pdf",
+              "source_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki105_24.txt",
+              "adjusted_text_file_sha256": "c15e2e4d8d91b27c1afad8938f587b0e3d98097bfe24a9061a015e90a2575308",
+              "normalized_text_sha256": "6ce4b89c03dc9998573d69f62c0b4c3a52b937f66b1922738a98a7eedcafef4b",
+              "start": 37845,
+              "end": 38149,
+              "pdf_pages": [
+                13
+              ],
+              "quote_sha256": "7bbfa3afd38766c330cc26414c1810062c673d37027d0990ab549ee986b50a26"
+            },
+            {
+              "doc_id": "case_ki105_24",
+              "source_path": "resources/constitutional_court_decisions/KI105-24.pdf",
+              "source_sha256": "a3923446943fbd7b4f03dcbd6cab882a280e934aa561b6fc3f07b4afe3a5f889",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki105_24.txt",
+              "adjusted_text_file_sha256": "c15e2e4d8d91b27c1afad8938f587b0e3d98097bfe24a9061a015e90a2575308",
+              "normalized_text_sha256": "6ce4b89c03dc9998573d69f62c0b4c3a52b937f66b1922738a98a7eedcafef4b",
+              "start": 38154,
+              "end": 38640,
+              "pdf_pages": [
+                13
+              ],
+              "quote_sha256": "adab8301fcce16aab3cee3e25b6413c54b942c04bd82ea7b5283cfaffdafa449"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_012",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "In KI108/22, which procedural guarantee under Article 31 did the Court find violated, and what did it order for the case?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki108_22"
+      ],
+      "primary_case_families": [
+        "case_ki108_22"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_kosovo_012-F01",
+          "text": "Right to a hearing",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_012-F02",
+          "text": "Article 31 violation",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_kosovo_012-F03",
+          "text": "The challenged judgment was invalidated and the case remanded for retrial",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Court did not prejudge the merits after remand."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Right to a hearing; Article 31 violation; The challenged judgment was invalidated and the case remanded for retrial",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 100,
+          "spans": [
+            {
+              "doc_id": "case_ki108_22",
+              "source_path": "resources/constitutional_court_decisions/KI108-22.pdf",
+              "source_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki108_22.txt",
+              "adjusted_text_file_sha256": "3eebffb81fdfb46c865304aa239b5b888fa3c03fa0c0dc818de1514ed9585123",
+              "normalized_text_sha256": "e411431a03637fba577f45dff6d6e4a52c5094db62fab795455eca82c3ec46dc",
+              "start": 90564,
+              "end": 91028,
+              "pdf_pages": [
+                28
+              ],
+              "quote_sha256": "a216143ce25d0947192868f9c94ca2f5470cd72055be59f4ebeef540cd29426a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_comparative_001",
+      "split": "pilot",
+      "category": "direct_factual",
+      "query_style": "jurisdiction_named",
+      "question": "In the indexed Albania 1998 (rev. 2016) snapshot, what does Article 18(1) say about equality before the law?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_albania"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_comparative_001-F01",
+          "text": "All are equal before the law.",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Use only the indexed 2016-revision snapshot; do not imply current consolidated law."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "All are equal before the law.",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 73,
+          "spans": [
+            {
+              "doc_id": "constitution_albania",
+              "source_path": "resources/constitutions/Albania.pdf",
+              "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_albania.txt",
+              "adjusted_text_file_sha256": "8ee9f2e045ef8e9f5e5111c8b56e685b7617bd74a6020a6aa8cc0fdf60bd145a",
+              "normalized_text_sha256": "0e64044f497e4e7beef382f1f178359c2932bf59a6516fc8e02a75121d0c0602",
+              "start": 7543,
+              "end": 7930,
+              "pdf_pages": [
+                9
+              ],
+              "quote_sha256": "7ab6f32282a6a8a82f8d7fe46f38a3d09fbceade2a9c0d219eabeaf7e130117f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_comparative_002",
+      "split": "pilot",
+      "category": "linked_case_provision",
+      "query_style": "jurisdiction_named",
+      "question": "In the indexed Germany 1949 (rev. 2014) snapshot, which three kinds of limits does Article 5(2) place on expression rights?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_germany"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_comparative_002-F01",
+          "text": "General laws",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_comparative_002-F02",
+          "text": "Protection of young persons",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_comparative_002-F03",
+          "text": "Personal honour",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Use the 2014-revision PDF snapshot, not the current official translation."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "General laws; Protection of young persons; Personal honour",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 129,
+          "spans": [
+            {
+              "doc_id": "constitution_germany",
+              "source_path": "resources/constitutions/Germany.pdf",
+              "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_germany.txt",
+              "adjusted_text_file_sha256": "26a856fcf00f339bfc55256a9dceae81da67eefe1b5f5f064bdbbe844ca1f35a",
+              "normalized_text_sha256": "42961c03b0e7e14f2a4721f64058a6b90b2a4e90aa7c02f6cd3e31b923aa58cf",
+              "start": 2363,
+              "end": 3050,
+              "pdf_pages": [
+                8
+              ],
+              "quote_sha256": "8fe6c2c227d10e03f668256e2d7646ffc8e26b5c753ab1aa449d873730f22ad8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_comparative_003",
+      "split": "pilot",
+      "category": "cross_document",
+      "query_style": "jurisdiction_named",
+      "question": "In the indexed Albania and Germany snapshots, what is each constitution's basic equality-before-law rule, and which one expressly gives the state a duty to promote actual equality of women and men?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_albania",
+        "constitution_germany"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_comparative_003-F01",
+          "text": "Albania: all are equal before the law",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_comparative_003-F02",
+          "text": "Germany: all persons are equal before the law",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_comparative_003-F03",
+          "text": "Germany expressly obliges the state to promote actual equality of women and men",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Compare only the indexed 2016 Albania and 2014 Germany snapshots."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Albania: all are equal before the law; Germany: all persons are equal before the law; Germany expressly obliges the state to promote actual equality of women and men",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 167,
+          "spans": [
+            {
+              "doc_id": "constitution_albania",
+              "source_path": "resources/constitutions/Albania.pdf",
+              "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_albania.txt",
+              "adjusted_text_file_sha256": "8ee9f2e045ef8e9f5e5111c8b56e685b7617bd74a6020a6aa8cc0fdf60bd145a",
+              "normalized_text_sha256": "0e64044f497e4e7beef382f1f178359c2932bf59a6516fc8e02a75121d0c0602",
+              "start": 7543,
+              "end": 7930,
+              "pdf_pages": [
+                9
+              ],
+              "quote_sha256": "7ab6f32282a6a8a82f8d7fe46f38a3d09fbceade2a9c0d219eabeaf7e130117f"
+            },
+            {
+              "doc_id": "constitution_germany",
+              "source_path": "resources/constitutions/Germany.pdf",
+              "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_germany.txt",
+              "adjusted_text_file_sha256": "26a856fcf00f339bfc55256a9dceae81da67eefe1b5f5f064bdbbe844ca1f35a",
+              "normalized_text_sha256": "42961c03b0e7e14f2a4721f64058a6b90b2a4e90aa7c02f6cd3e31b923aa58cf",
+              "start": 1510,
+              "end": 1983,
+              "pdf_pages": [
+                7
+              ],
+              "quote_sha256": "9f6ba0a0ac49bcd373b19ac939c42710c1206cc022588f582b0c425466cea676"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_comparative_004",
+      "split": "pilot",
+      "category": "cross_document",
+      "query_style": "jurisdiction_named",
+      "question": "How do the indexed Albania Article 22 and Germany Article 5 snapshots each address censorship of expression?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_albania",
+        "constitution_germany"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "pilot_comparative_004-F01",
+          "text": "Albania prohibits prior censorship of a means of communication",
+          "mandatory": true
+        },
+        {
+          "fact_id": "pilot_comparative_004-F02",
+          "text": "Germany states that there shall be no censorship",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Compare the wording of the indexed snapshots, without treating it as a current-law comparison."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Albania prohibits prior censorship of a means of communication; Germany states that there shall be no censorship",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 184,
+          "spans": [
+            {
+              "doc_id": "constitution_albania",
+              "source_path": "resources/constitutions/Albania.pdf",
+              "source_sha256": "f8a35680b2819abe15351f404fba02bcae66f8a6f8855bf9f1e83736c0ebc0df",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_albania.txt",
+              "adjusted_text_file_sha256": "8ee9f2e045ef8e9f5e5111c8b56e685b7617bd74a6020a6aa8cc0fdf60bd145a",
+              "normalized_text_sha256": "0e64044f497e4e7beef382f1f178359c2932bf59a6516fc8e02a75121d0c0602",
+              "start": 8762,
+              "end": 9045,
+              "pdf_pages": [
+                9
+              ],
+              "quote_sha256": "5be49c103636c1328d590070c36ab7b1b4688fabe0b9dd1dff3f5497c78eb6ee"
+            },
+            {
+              "doc_id": "constitution_germany",
+              "source_path": "resources/constitutions/Germany.pdf",
+              "source_sha256": "bacac23b061affb98c74b1e27c35b95331171b310975420386762fd95b67983f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_germany.txt",
+              "adjusted_text_file_sha256": "26a856fcf00f339bfc55256a9dceae81da67eefe1b5f5f064bdbbe844ca1f35a",
+              "normalized_text_sha256": "42961c03b0e7e14f2a4721f64058a6b90b2a4e90aa7c02f6cd3e31b923aa58cf",
+              "start": 2363,
+              "end": 3050,
+              "pdf_pages": [
+                8
+              ],
+              "quote_sha256": "8fe6c2c227d10e03f668256e2d7646ffc8e26b5c753ab1aa449d873730f22ad8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "pilot_kosovo_013",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Following KI108/22, did the SCSC Appellate Panel issue a merits judgment after retrial, and if so what did it decide?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki108_22"
+      ],
+      "primary_case_families": [
+        "case_ki108_22"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Later SCSC merits judgment and outcome after KI108/22",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki108_22",
+          "source_path": "resources/constitutional_court_decisions/KI108-22.pdf",
+          "source_sha256": "3a3e992133e672deb1e0932f19e5e2e04cf95aec26a6f49bbc484d5a2028495d",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki108_22.txt",
+          "adjusted_text_file_sha256": "3eebffb81fdfb46c865304aa239b5b888fa3c03fa0c0dc818de1514ed9585123",
+          "normalized_text_sha256": "e411431a03637fba577f45dff6d6e4a52c5094db62fab795455eca82c3ec46dc",
+          "start": 90250,
+          "end": 91626,
+          "pdf_pages": [
+            28
+          ],
+          "quote_sha256": "218fc2091e930ac004c5c58a30387269ca6aa1c1b448995c76be5c331a7e1ed6"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI108/22 p.28 orders retrial and a report but supplies no later Special Chamber merits judgment; case/proceeding aliases yielded no later outcome in the reviewed frozen set.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*108\\s*[/\\-]\\s*22\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki108_22": 2
+            }
+          },
+          {
+            "pattern": "AC\\-I\\-19\\-0213",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki108_22": 7
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "pilot_kosovo_014",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Following KI121/23, did the regular courts award compensation on reconsideration, and if so what amount?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki121_23"
+      ],
+      "primary_case_families": [
+        "case_ki121_23"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Compensation award after KI121/23 on reconsideration and monetary amount",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki121_23",
+          "source_path": "resources/constitutional_court_decisions/KI121-23.pdf",
+          "source_sha256": "97ea2dcd648bdb7477038d68a05822360b0e5f74fd1f3b22dea49fc168685999",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki121_23.txt",
+          "adjusted_text_file_sha256": "db37a8ce87742196da2dda472c6908ea87912c2aa1528d1e9cd9b0f45655ed40",
+          "normalized_text_sha256": "61ed0068ae6f729c2d2791c0060cedd71c99653dd616e6ff25e73f45cc0b055f",
+          "start": 70474,
+          "end": 73114,
+          "pdf_pages": [
+            22
+          ],
+          "quote_sha256": "f4f534580e71d3c5a87d44bc588be27647740d311d6afa588af07fde7649cb2f"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI121/23 p.22 §99 expressly leaves merits undecided; KI106/25 and KI124/24 are precedent citations, not later compensation awards.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*121\\s*[/\\-]\\s*23\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki106_25": 2,
+              "case_ki121_23": 6,
+              "case_ki124_24": 2
+            }
+          },
+          {
+            "pattern": "Jahir\\ Gashi",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki106_25": 1,
+              "case_ki121_23": 2,
+              "case_ki124_24": 1
+            }
+          },
+          {
+            "pattern": "Rev\\.\\ no\\.\\ 232/2022",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki121_23": 13
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "pilot_kosovo_015",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Following KI115/24, did the Special Chamber award unpaid-salary compensation after reconsideration, and if so what amount?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki115_24"
+      ],
+      "primary_case_families": [
+        "case_ki115_24"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Post-reconsideration salary compensation award amount",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki115_24",
+          "source_path": "resources/constitutional_court_decisions/KI115-24.pdf",
+          "source_sha256": "592dface823e1afde6dd39668a5cc7e94169bb3eb6cb24b312da47a24a6caedd",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki115_24.txt",
+          "adjusted_text_file_sha256": "1d260d585b2b8dea1b2c56b972968a07c8e4fa02d704686722f5af533e82a507",
+          "normalized_text_sha256": "54ade011498b118a986ff4b51e6e45b846a8958b535201c09ef02691714e0884",
+          "start": 83064,
+          "end": 84610,
+          "pdf_pages": [
+            25
+          ],
+          "quote_sha256": "6d121d49ab4dd4ca7481ed090db097203616ec64f05a1ad4ca0b49f912334492"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI115/24 p.25 §119 calls for further salary-entitlement assessment; no subsequent award amount appears in the reviewed corpus.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*115\\s*[/\\-]\\s*24\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki115_24": 4
+            }
+          },
+          {
+            "pattern": "Isa\\ Gashi",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki115_24": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "pilot_kosovo_016",
+      "split": "pilot",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Following KI04/24, did the Special Chamber issue a merits decision in the ENA dish-factory case, and if so what was its outcome?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki04_24"
+      ],
+      "primary_case_families": [
+        "case_ki04_24"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Later Special Chamber final merits decision and outcome after KI04/24",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki04_24",
+          "source_path": "resources/constitutional_court_decisions/KI04-24.pdf",
+          "source_sha256": "911901ca6cd7effee68093de53d03cdaa8dadf7110b2f8a6699783d44c68652f",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki04_24.txt",
+          "adjusted_text_file_sha256": "2a973c4b25f9b3c84df93e5a5f4448e7f8fcd1d8208d244975add1c9fa4fddbe",
+          "normalized_text_sha256": "ad1de24e8ff48e7caa7bc693ba1fc69b4cc4144c1abdfb5dab8b0c535bf04956",
+          "start": 120036,
+          "end": 121940,
+          "pdf_pages": [
+            36
+          ],
+          "quote_sha256": "12d6e99a8990e16f3c834188148d48ed1c3ba89afb74d00f0e8c85cd3a65edc2"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI04/24 p.36 sets 1 June 2026 merits-decision deadline; it does not establish that a later Special Chamber merits decision actually issued.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*4\\s*[/\\-]\\s*24\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki04_24": 5
+            }
+          },
+          {
+            "pattern": "AC\\-I\\-23\\-0613\\-A0001",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki04_24": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "dev_kosovo_001",
+      "split": "development",
+      "category": "attribution_and_outcome",
+      "query_style": "fact_described",
+      "question": "In a Kosovo Constitutional Court judgment concerning retroactively obtained SMS messages, how did the Court distinguish the privacy finding from the fair-trial outcome?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki113_21"
+      ],
+      "primary_case_families": [
+        "case_ki113_21"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_001-F01",
+          "text": "Article 36 privacy violation from retroactive SMS access",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_001-F02",
+          "text": "No Article 31 fair-trial violation from use of those messages",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The SMS evidence could be challenged and was not sole or decisive for conviction",
+        "The English operative clause mislabels Article 36 as fair trial; paragraph 97 identifies privacy"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Article 36 privacy violation from retroactive SMS access; No Article 31 fair-trial violation from use of those messages",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 430,
+          "spans": [
+            {
+              "doc_id": "case_ki113_21",
+              "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+              "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+              "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+              "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+              "start": 87971,
+              "end": 88328,
+              "pdf_pages": [
+                30
+              ],
+              "quote_sha256": "0386fe8cb87c0a896aeed6d274cb49dbdc2712ef096f896db00d8e62bc5df95c"
+            },
+            {
+              "doc_id": "case_ki113_21",
+              "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+              "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+              "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+              "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+              "start": 88333,
+              "end": 88741,
+              "pdf_pages": [
+                30
+              ],
+              "quote_sha256": "5c3fb3860db03dc1e2ec5231bba5d8cc715ea33465e3b461edd2b9285d4b1dfa"
+            },
+            {
+              "doc_id": "case_ki113_21",
+              "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+              "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+              "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+              "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+              "start": 88751,
+              "end": 89188,
+              "pdf_pages": [
+                31
+              ],
+              "quote_sha256": "e687a0b9239cdb7dc0056ec1a0c310cfda2ae023178149f5eaa90019a09b598d"
+            },
+            {
+              "doc_id": "case_ki113_21",
+              "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+              "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+              "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+              "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+              "start": 121701,
+              "end": 122103,
+              "pdf_pages": [
+                40
+              ],
+              "quote_sha256": "82d071d32ef79dc760d3f59c014b88f5472b722ae191e1d835c6dbd3b3cc1156"
+            },
+            {
+              "doc_id": "case_ki113_21",
+              "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+              "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+              "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+              "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+              "start": 122113,
+              "end": 122444,
+              "pdf_pages": [
+                41
+              ],
+              "quote_sha256": "12e67989e8f9b04d19a0e2df8ffa39d24653f0026deafb11c27274a4de2c822c"
+            },
+            {
+              "doc_id": "case_ki113_21",
+              "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+              "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+              "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+              "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+              "start": 127960,
+              "end": 128223,
+              "pdf_pages": [
+                42
+              ],
+              "quote_sha256": "8b55fdcf7d2e9003305bff22591396202a979c9477cc402c154c977640594e2b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_002",
+      "split": "development",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "Which three Article 31 objections did the Court reject in KI156/20?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki156_20"
+      ],
+      "primary_case_families": [
+        "case_ki156_20"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_002-F01",
+          "text": "Territorial jurisdiction or court established by law",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_002-F02",
+          "text": "Legal certainty concerning a prior final decision",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_002-F03",
+          "text": "Expert evidence, impartiality, or equality of arms",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "These are three issue-specific non-violations under one operative compliance holding"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Territorial jurisdiction or court established by law; Legal certainty concerning a prior final decision; Expert evidence, impartiality, or equality of arms",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 549,
+          "spans": [
+            {
+              "doc_id": "case_ki156_20",
+              "source_path": "resources/constitutional_court_decisions/KI156-20.pdf",
+              "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki156_20.txt",
+              "adjusted_text_file_sha256": "9838b19710ec73f8f3ba3073de7117473fc0492243ee11b99a6d25d2030184d6",
+              "normalized_text_sha256": "9f472b6003e9f5ab125d5b5bde6be5c90dac0170a53f2bcad97102bd070d00ec",
+              "start": 171303,
+              "end": 171986,
+              "pdf_pages": [
+                55
+              ],
+              "quote_sha256": "7827f6692f8bb495f5c989e6586b416140335e7ad7300b3f63b8b12cae10526e"
+            },
+            {
+              "doc_id": "case_ki156_20",
+              "source_path": "resources/constitutional_court_decisions/KI156-20.pdf",
+              "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki156_20.txt",
+              "adjusted_text_file_sha256": "9838b19710ec73f8f3ba3073de7117473fc0492243ee11b99a6d25d2030184d6",
+              "normalized_text_sha256": "9f472b6003e9f5ab125d5b5bde6be5c90dac0170a53f2bcad97102bd070d00ec",
+              "start": 171990,
+              "end": 172727,
+              "pdf_pages": [
+                55
+              ],
+              "quote_sha256": "749b478382441103f3ca24b7f19e43783da8d0a9c0407c7d8f55dfad68495bfd"
+            },
+            {
+              "doc_id": "case_ki156_20",
+              "source_path": "resources/constitutional_court_decisions/KI156-20.pdf",
+              "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki156_20.txt",
+              "adjusted_text_file_sha256": "9838b19710ec73f8f3ba3073de7117473fc0492243ee11b99a6d25d2030184d6",
+              "normalized_text_sha256": "9f472b6003e9f5ab125d5b5bde6be5c90dac0170a53f2bcad97102bd070d00ec",
+              "start": 172731,
+              "end": 173606,
+              "pdf_pages": [
+                55
+              ],
+              "quote_sha256": "aab55ee7b0b9c2b9f575ee75ffe7bd5fc44bdb6a26e15cbdbcf74699bcce460f"
+            },
+            {
+              "doc_id": "case_ki156_20",
+              "source_path": "resources/constitutional_court_decisions/KI156-20.pdf",
+              "source_sha256": "b5a5d925420b6dff463648f90e1c1c428a5a25cb32d511f3f0a7c87017e735e9",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki156_20.txt",
+              "adjusted_text_file_sha256": "9838b19710ec73f8f3ba3073de7117473fc0492243ee11b99a6d25d2030184d6",
+              "normalized_text_sha256": "9f472b6003e9f5ab125d5b5bde6be5c90dac0170a53f2bcad97102bd070d00ec",
+              "start": 173892,
+              "end": 174294,
+              "pdf_pages": [
+                56
+              ],
+              "quote_sha256": "3e6800d25d4e485fa126413a32c7a26bce309686e773afb846f2adfc19e86aaf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_003",
+      "split": "development",
+      "category": "linked_case_provision",
+      "query_style": "fact_described",
+      "question": "In the Kosovo dispute over Skënderbeu brandy product signs linked to the applicant's registered trademark, what Article 46 outcome did the Constitutional Court reach?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki159_20"
+      ],
+      "primary_case_families": [
+        "case_ki159_20"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_003-F01",
+          "text": "The Constitutional Court found no violation of Article 46 by the challenged Supreme Court judgment.",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The finding concerns use of product signs; the applicant's trademark registration was neither revoked nor cancelled."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The Constitutional Court found no violation of Article 46 by the challenged Supreme Court judgment.",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 581,
+          "spans": [
+            {
+              "doc_id": "case_ki159_20",
+              "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+              "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+              "adjusted_text_file_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+              "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da",
+              "start": 113161,
+              "end": 114019,
+              "pdf_pages": [
+                33
+              ],
+              "quote_sha256": "5a76bc702b6c84182f2aebee06f09310e597684f492e7fcd66019c2bd2482509"
+            },
+            {
+              "doc_id": "case_ki159_20",
+              "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+              "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+              "adjusted_text_file_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+              "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da",
+              "start": 114023,
+              "end": 114636,
+              "pdf_pages": [
+                33
+              ],
+              "quote_sha256": "4eb9f65e083bfe7e07e4386a2f63976b2d60a45e8652a34469e89738990f314c"
+            },
+            {
+              "doc_id": "case_ki159_20",
+              "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+              "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+              "adjusted_text_file_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+              "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da",
+              "start": 114640,
+              "end": 115609,
+              "pdf_pages": [
+                33
+              ],
+              "quote_sha256": "851cf5705f830abdcd6dd4d0445bd3fcb258e821ee6ee11e5937219f58856571"
+            },
+            {
+              "doc_id": "case_ki159_20",
+              "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+              "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+              "adjusted_text_file_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+              "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da",
+              "start": 115614,
+              "end": 115951,
+              "pdf_pages": [
+                33
+              ],
+              "quote_sha256": "62e70380e4dc769c95608198c8fb42aa554e0e865d9eb02b0892da06e098d8e6"
+            },
+            {
+              "doc_id": "case_ki159_20",
+              "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+              "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+              "adjusted_text_file_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+              "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da",
+              "start": 116936,
+              "end": 117240,
+              "pdf_pages": [
+                34
+              ],
+              "quote_sha256": "964b25f5b33d5e69e0879585631fc76aed10a6213baf7a46052646cebcb54ce3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_004",
+      "split": "development",
+      "category": "direct_factual",
+      "query_style": "fact_described",
+      "question": "In the Kosovo case involving early revocation of a games-of-chance operating licence, what route for compensation did the Constitutional Court identify for the applicant?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki185_21"
+      ],
+      "primary_case_families": [
+        "case_ki185_21"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_004-F01",
+          "text": "The Constitutional Court did not itself determine a compensation type or method.",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_004-F02",
+          "text": "The applicant could seek fair compensation before the regular courts for the remaining valid-licence period.",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Do not score an exact expiry date: KI185/21 gives both 7 and 9 August 2019 in different passages.",
+        "The Court identified a possible route to seek compensation, not an awarded amount or payment."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The Constitutional Court did not itself determine a compensation type or method.; The applicant could seek fair compensation before the regular courts for the remaining valid-licence period.",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 199,
+          "spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+              "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+              "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+              "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+              "start": 188773,
+              "end": 189278,
+              "pdf_pages": [
+                54
+              ],
+              "quote_sha256": "c88300a34ed3ec2c41d6f6707cc285cc6e933941d90199f19bd39d9c264fdf50"
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+              "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+              "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+              "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+              "start": 189282,
+              "end": 189843,
+              "pdf_pages": [
+                54
+              ],
+              "quote_sha256": "86b463f5771630a273923331444543968bc10a651e759c36d3eab6f2a85c7303"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_005",
+      "split": "development",
+      "category": "linked_case_provision",
+      "query_style": "fact_described",
+      "question": "In the Kosovo property-claims dispute brought by Afërdita Nura-Lama and co-applicants, which 2011 Property Claims Commission decision remained unenforced, and which constitutional rights did the Court find infringed?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki278_23"
+      ],
+      "primary_case_families": [
+        "case_ki278_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_005-F01",
+          "text": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_005-F02",
+          "text": "Violation of Article 31 — Right to Fair and Impartial Trial.",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_005-F03",
+          "text": "Violation of Article 46 — Protection of Property.",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Commission decision was final and binding; the Municipality of Prishtina and Kosovo Property Comparison and Verification Agency were obliged to implement it.",
+        "Ordering implementation or reporting does not establish that implementation actually occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.; Violation of Article 31 — Right to Fair and Impartial Trial.; Violation of Article 46 — Protection of Property.",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 404,
+          "spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+              "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+              "adjusted_text_file_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+              "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78",
+              "start": 62086,
+              "end": 63016,
+              "pdf_pages": [
+                20
+              ],
+              "quote_sha256": "aa84542418fac8fae9d98df2e3cb4e189b81823a18afd08711e7d5fe6273b552"
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+              "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+              "adjusted_text_file_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+              "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78",
+              "start": 145711,
+              "end": 146738,
+              "pdf_pages": [
+                42
+              ],
+              "quote_sha256": "b02ab968b749416eec0c3c513ad247bdc8849bcb5357687118ed925a564d788e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_006",
+      "split": "development",
+      "category": "attribution_and_outcome",
+      "query_style": "fact_described",
+      "question": "In Afërdita Nura-Lama and co-applicants' Kosovo property-claims dispute, why did the Constitutional Court reject their separate Article 24 unequal-treatment claim?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki278_23"
+      ],
+      "primary_case_families": [
+        "case_ki278_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_006-F01",
+          "text": "Differential treatment of comparable persons was not substantiated",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_006-F02",
+          "text": "Comparable reconstruction or registration procedures with a different outcome were not shown",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The allegation of differential treatment requires comparable evidence, not only assertion"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Differential treatment of comparable persons was not substantiated; Comparable reconstruction or registration procedures with a different outcome were not shown",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 469,
+          "spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+              "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+              "adjusted_text_file_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+              "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78",
+              "start": 140074,
+              "end": 140726,
+              "pdf_pages": [
+                40
+              ],
+              "quote_sha256": "ccfcafe3d64d8649075859e5b40ca86f0a6637635cd10447442b584c1e828518"
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+              "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+              "adjusted_text_file_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+              "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78",
+              "start": 140731,
+              "end": 141416,
+              "pdf_pages": [
+                40
+              ],
+              "quote_sha256": "5d9f866688502c94358d4b0766b4be8b8e3c7b360ef28b29884e3f16916f716e"
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+              "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+              "adjusted_text_file_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+              "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78",
+              "start": 141420,
+              "end": 142552,
+              "pdf_pages": [
+                40
+              ],
+              "quote_sha256": "80b61b59892de4a42040d3bf4883f015aec3d8818117e70ee2057e72f0901981"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_007",
+      "split": "development",
+      "category": "attribution_and_outcome",
+      "query_style": "explicit_case_id",
+      "question": "How did the two Article 31 issue outcomes differ in KI159/25?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki159_25"
+      ],
+      "primary_case_families": [
+        "case_ki159_25"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_007-F01",
+          "text": "No violation on the court-established-by-law allegation",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_007-F02",
+          "text": "Violation for lack of a reasoned Supreme Court decision",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The operative violation does not reverse the separate lawful-court non-violation"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "No violation on the court-established-by-law allegation; Violation for lack of a reasoned Supreme Court decision",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 150,
+          "spans": [
+            {
+              "doc_id": "case_ki159_25",
+              "source_path": "resources/constitutional_court_decisions/KI159-25.pdf",
+              "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_25.txt",
+              "adjusted_text_file_sha256": "bf6e41625795633aa4355fa96cb0b08a2a702ef3305ca6a22a39e71fb84ac0a0",
+              "normalized_text_sha256": "e06e4c60fd16a2195ad584d058898e28d5b5a7bec682519ef055513cc1b55aa8",
+              "start": 99818,
+              "end": 100148,
+              "pdf_pages": [
+                28
+              ],
+              "quote_sha256": "ba955007fb5e278c966b6445c494fda6a7525fee8e10ef6c6511eeb37f58f74a"
+            },
+            {
+              "doc_id": "case_ki159_25",
+              "source_path": "resources/constitutional_court_decisions/KI159-25.pdf",
+              "source_sha256": "a28e515936b680328d673c87c9e22581ce803aefe54e9b551d3c3dd7ef881543",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_25.txt",
+              "adjusted_text_file_sha256": "bf6e41625795633aa4355fa96cb0b08a2a702ef3305ca6a22a39e71fb84ac0a0",
+              "normalized_text_sha256": "e06e4c60fd16a2195ad584d058898e28d5b5a7bec682519ef055513cc1b55aa8",
+              "start": 102672,
+              "end": 103030,
+              "pdf_pages": [
+                29
+              ],
+              "quote_sha256": "47f448a3f727467413f55e007faba41cf3dc0d7cf85ab1bd56e4e2c96f0f4d31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_008",
+      "split": "development",
+      "category": "direct_factual",
+      "query_style": "fact_described",
+      "question": "In the Kosovo complaint about a prosecutor's restriction on when the accused could consult defense counsel during pretrial questioning, which constitutional articles did the Court's operative clause find not violated?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki237_24"
+      ],
+      "primary_case_families": [
+        "case_ki237_24"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_008-F01",
+          "text": "Article 31",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_008-F02",
+          "text": "Article 32",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_008-F03",
+          "text": "Article 54",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Article 32 and 54 allegations were linked to the rejected Article 31 claim"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Article 31; Article 32; Article 54",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 129,
+          "spans": [
+            {
+              "doc_id": "case_ki237_24",
+              "source_path": "resources/constitutional_court_decisions/KI237-24.pdf",
+              "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki237_24.txt",
+              "adjusted_text_file_sha256": "5fbd943fe7b86406435e0663dfadcd40cc7f2177bf103120fea9f1327e3365fe",
+              "normalized_text_sha256": "9e606638c842b7c12abd6e72ae67db55881d9b4d9885c6092dfea6f002990577",
+              "start": 101841,
+              "end": 102296,
+              "pdf_pages": [
+                28
+              ],
+              "quote_sha256": "258136f9be523cfff9c5788efc2336b86c50eda5f169b0910133a9cb391ce478"
+            },
+            {
+              "doc_id": "case_ki237_24",
+              "source_path": "resources/constitutional_court_decisions/KI237-24.pdf",
+              "source_sha256": "9a93761897517619390a7911337903c2bb94f747181b8a7f28c5f6e1c93297af",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki237_24.txt",
+              "adjusted_text_file_sha256": "5fbd943fe7b86406435e0663dfadcd40cc7f2177bf103120fea9f1327e3365fe",
+              "normalized_text_sha256": "9e606638c842b7c12abd6e72ae67db55881d9b4d9885c6092dfea6f002990577",
+              "start": 104287,
+              "end": 104502,
+              "pdf_pages": [
+                30
+              ],
+              "quote_sha256": "1d92a9fc30899500c7cc3a6e5b063f823eed1a67eae35ec3456a00dcb9ab44ae"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_009",
+      "split": "development",
+      "category": "linked_case_provision",
+      "query_style": "fact_described",
+      "question": "In the Kosovo dispute over Gjakova municipal restrictions on private land designated for an educational facility, which municipal omissions led to an Article 46 violation?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki214_23"
+      ],
+      "primary_case_families": [
+        "case_ki214_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_009-F01",
+          "text": "Failure to address lifting the property restriction",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_009-F02",
+          "text": "Failure to initiate expropriation",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The restriction was a prolonged public-interest measure; the finding is limited to the municipality’s omissions"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Failure to address lifting the property restriction; Failure to initiate expropriation",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 221,
+          "spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "source_path": "resources/constitutional_court_decisions/KI214-23.pdf",
+              "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki214_23.txt",
+              "adjusted_text_file_sha256": "d292a13ca5c46e2dd99b598f646310646a27126d51bc34775aa33ea7001db2f9",
+              "normalized_text_sha256": "1fc1af6191f6dc9407199f5ba7323fdd366050aae60229e97d7bb595b2017a41",
+              "start": 84999,
+              "end": 85307,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "09fa800944851cecb208c4a9b89c179c669649925af8e7d6bb4a2b7b441446e6"
+            },
+            {
+              "doc_id": "case_ki214_23",
+              "source_path": "resources/constitutional_court_decisions/KI214-23.pdf",
+              "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki214_23.txt",
+              "adjusted_text_file_sha256": "d292a13ca5c46e2dd99b598f646310646a27126d51bc34775aa33ea7001db2f9",
+              "normalized_text_sha256": "1fc1af6191f6dc9407199f5ba7323fdd366050aae60229e97d7bb595b2017a41",
+              "start": 85311,
+              "end": 85794,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "d4a618cd34f2439d20255176d125bc2bcd456566ab563415b05b8d371ccd90a4"
+            },
+            {
+              "doc_id": "case_ki214_23",
+              "source_path": "resources/constitutional_court_decisions/KI214-23.pdf",
+              "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki214_23.txt",
+              "adjusted_text_file_sha256": "d292a13ca5c46e2dd99b598f646310646a27126d51bc34775aa33ea7001db2f9",
+              "normalized_text_sha256": "1fc1af6191f6dc9407199f5ba7323fdd366050aae60229e97d7bb595b2017a41",
+              "start": 89188,
+              "end": 89574,
+              "pdf_pages": [
+                27
+              ],
+              "quote_sha256": "221d825b865e058f6f4ab5ee285f3fdb72426fdb650e750780ad03dc86edd063"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_010",
+      "split": "development",
+      "category": "linked_case_provision",
+      "query_style": "fact_described",
+      "question": "In a Kosovo judgment concerning the reopening of a final AmCham arbitration decision, why did the Court find an Article 31 violation?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki266_24"
+      ],
+      "primary_case_families": [
+        "case_ki266_24"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_010-F01",
+          "text": "The arbitration decision was binding and final",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_010-F02",
+          "text": "No substantial and compelling reason justified departing from it",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The arbitration decision remained in force; commercial merits were not decided anew"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "The arbitration decision was binding and final; No substantial and compelling reason justified departing from it",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 549,
+          "spans": [
+            {
+              "doc_id": "case_ki266_24",
+              "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+              "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+              "adjusted_text_file_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+              "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8",
+              "start": 79672,
+              "end": 80286,
+              "pdf_pages": [
+                24
+              ],
+              "quote_sha256": "76d39aab5ad7bd41f16bde25e95f129e781279d84610e5b7c6d834df74f77c29"
+            },
+            {
+              "doc_id": "case_ki266_24",
+              "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+              "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+              "adjusted_text_file_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+              "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8",
+              "start": 81707,
+              "end": 82291,
+              "pdf_pages": [
+                24
+              ],
+              "quote_sha256": "fc50dfed3525b4a9b9efb15d3cd74240fa69e91aa98e12794d3de0df658ebf17"
+            },
+            {
+              "doc_id": "case_ki266_24",
+              "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+              "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+              "adjusted_text_file_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+              "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8",
+              "start": 82296,
+              "end": 83024,
+              "pdf_pages": [
+                24
+              ],
+              "quote_sha256": "8de2c2acd4c44520faf54c4194d158c23d4d75fe61947acc1bc8f263b91e59e9"
+            },
+            {
+              "doc_id": "case_ki266_24",
+              "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+              "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+              "adjusted_text_file_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+              "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8",
+              "start": 83028,
+              "end": 83205,
+              "pdf_pages": [
+                24
+              ],
+              "quote_sha256": "40e5967deebe99dd92f7a2cd8fb524d6197398e57d5c64d43684097cc6b43c39"
+            },
+            {
+              "doc_id": "case_ki266_24",
+              "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+              "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+              "adjusted_text_file_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+              "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8",
+              "start": 83213,
+              "end": 83448,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "3a92987c49556aeebe880c7ea4db7414c07d01a9810406458025a7b4172cb3fb"
+            },
+            {
+              "doc_id": "case_ki266_24",
+              "source_path": "resources/constitutional_court_decisions/KI266-24.pdf",
+              "source_sha256": "dd8b831f7ac879fe46c1a76d9c776cf51541def84c34416f22ea1be8f33a8d38",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki266_24.txt",
+              "adjusted_text_file_sha256": "7618200792e0a4a77fcb82e60c220589d4438efe7090110a67c9ed0b4b2a0b65",
+              "normalized_text_sha256": "bd5dacec2a3827894115ce725adba38b7808551ae66bcdaff52598aae58a55e8",
+              "start": 83450,
+              "end": 83903,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "f07854be6bdd2a795e30daafc49aae101e45f89862fadf7594dc424a9dd07923"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_011",
+      "split": "development",
+      "category": "cross_case",
+      "query_style": "fact_described",
+      "question": "How did the Article 46 findings differ between the Kosovo case of Gjakova municipal planning restrictions on private land set aside for an educational facility and the case of a games-of-chance operating licence terminated before expiry?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki185_21",
+        "case_ki214_23"
+      ],
+      "primary_case_families": [
+        "case_ki185_21",
+        "case_ki214_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_011-F01",
+          "text": "KI214/23: unresolved public-interest restriction without expropriation",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_011-F02",
+          "text": "KI185/21: early revocation of a still-valid license without compensation or transition",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "KI185/21 was limited to the unexpired license period"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "KI214/23: unresolved public-interest restriction without expropriation; KI185/21: early revocation of a still-valid license without compensation or transition",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 478,
+          "spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "source_path": "resources/constitutional_court_decisions/KI214-23.pdf",
+              "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki214_23.txt",
+              "adjusted_text_file_sha256": "d292a13ca5c46e2dd99b598f646310646a27126d51bc34775aa33ea7001db2f9",
+              "normalized_text_sha256": "1fc1af6191f6dc9407199f5ba7323fdd366050aae60229e97d7bb595b2017a41",
+              "start": 84999,
+              "end": 85307,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "09fa800944851cecb208c4a9b89c179c669649925af8e7d6bb4a2b7b441446e6"
+            },
+            {
+              "doc_id": "case_ki214_23",
+              "source_path": "resources/constitutional_court_decisions/KI214-23.pdf",
+              "source_sha256": "1428097c9d6f5b6caac7bce1166eae4f450790d7837a43ba631e25d30bd69844",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki214_23.txt",
+              "adjusted_text_file_sha256": "d292a13ca5c46e2dd99b598f646310646a27126d51bc34775aa33ea7001db2f9",
+              "normalized_text_sha256": "1fc1af6191f6dc9407199f5ba7323fdd366050aae60229e97d7bb595b2017a41",
+              "start": 85311,
+              "end": 85794,
+              "pdf_pages": [
+                25
+              ],
+              "quote_sha256": "d4a618cd34f2439d20255176d125bc2bcd456566ab563415b05b8d371ccd90a4"
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+              "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+              "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+              "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+              "start": 164861,
+              "end": 165279,
+              "pdf_pages": [
+                47
+              ],
+              "quote_sha256": "f1727499d9c59dc446ee22831e1d11482111a088a00c9a76e9ece3c028bb0829"
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+              "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+              "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+              "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+              "start": 165283,
+              "end": 165498,
+              "pdf_pages": [
+                47
+              ],
+              "quote_sha256": "33439356cc3afcfdf2034647a89e996d99c68315546c86e50b6e1f60edb21dd6"
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+              "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+              "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+              "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+              "start": 165514,
+              "end": 165949,
+              "pdf_pages": [
+                48
+              ],
+              "quote_sha256": "549cf004d0e95d47c85e16797bce242369d1fa42927d4bfe7e8a09e61d755c77"
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+              "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+              "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+              "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+              "start": 165954,
+              "end": 166589,
+              "pdf_pages": [
+                48
+              ],
+              "quote_sha256": "23f3a5e9e2e9713a8ed25fce392af4011f4237d8dc9eab6aad395c8ffc49ff6a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_012",
+      "split": "development",
+      "category": "cross_case",
+      "query_style": "explicit_case_id",
+      "question": "What access-to-Supreme-Court problem did the Court identify in both KI172/23 and KI184/23?",
+      "answerable": true,
+      "source_document_ids": [
+        "case_ki172_23",
+        "case_ki184_23"
+      ],
+      "primary_case_families": [
+        "case_ki172_23",
+        "case_ki184_23"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_012-F01",
+          "text": "Revision-value thresholds applied with excessive formalism",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_012-F02",
+          "text": "Article 31 access-to-court impairment in each case",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Neither decision prejudged the underlying merits"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Revision-value thresholds applied with excessive formalism; Article 31 access-to-court impairment in each case",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 1252,
+          "spans": [
+            {
+              "doc_id": "case_ki172_23",
+              "source_path": "resources/constitutional_court_decisions/KI172-23.pdf",
+              "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki172_23.txt",
+              "adjusted_text_file_sha256": "78e7c2cfb9ec62d6756a1ea2a9558702e20cc17ac53b2266e8f34b3cfd6291e2",
+              "normalized_text_sha256": "e0db933a110c180930ed3e6287983c7b1ab46de6dc9c634d262681aba4470b58",
+              "start": 87960,
+              "end": 89113,
+              "pdf_pages": [
+                26
+              ],
+              "quote_sha256": "26b44ef910022e5df042f0e02770d62605101f6f75a2f6fb4692ab41bee5b897"
+            },
+            {
+              "doc_id": "case_ki172_23",
+              "source_path": "resources/constitutional_court_decisions/KI172-23.pdf",
+              "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki172_23.txt",
+              "adjusted_text_file_sha256": "78e7c2cfb9ec62d6756a1ea2a9558702e20cc17ac53b2266e8f34b3cfd6291e2",
+              "normalized_text_sha256": "e0db933a110c180930ed3e6287983c7b1ab46de6dc9c634d262681aba4470b58",
+              "start": 89118,
+              "end": 90609,
+              "pdf_pages": [
+                26
+              ],
+              "quote_sha256": "4e13ffb8df535d9dfbe512597d4a89283daaf6dea06a51129eb8f1376ca736ea"
+            },
+            {
+              "doc_id": "case_ki172_23",
+              "source_path": "resources/constitutional_court_decisions/KI172-23.pdf",
+              "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki172_23.txt",
+              "adjusted_text_file_sha256": "78e7c2cfb9ec62d6756a1ea2a9558702e20cc17ac53b2266e8f34b3cfd6291e2",
+              "normalized_text_sha256": "e0db933a110c180930ed3e6287983c7b1ab46de6dc9c634d262681aba4470b58",
+              "start": 90615,
+              "end": 91251,
+              "pdf_pages": [
+                26
+              ],
+              "quote_sha256": "3ccda2ea70e75e8e71a02bc0cefc970bd18c60f375fa4aca857d426f94ac4018"
+            },
+            {
+              "doc_id": "case_ki172_23",
+              "source_path": "resources/constitutional_court_decisions/KI172-23.pdf",
+              "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki172_23.txt",
+              "adjusted_text_file_sha256": "78e7c2cfb9ec62d6756a1ea2a9558702e20cc17ac53b2266e8f34b3cfd6291e2",
+              "normalized_text_sha256": "e0db933a110c180930ed3e6287983c7b1ab46de6dc9c634d262681aba4470b58",
+              "start": 91255,
+              "end": 91860,
+              "pdf_pages": [
+                26
+              ],
+              "quote_sha256": "2aa533ff1658314d313ef5ca9848cea161c0fef18236edcd39e69e91e4bfe0df"
+            },
+            {
+              "doc_id": "case_ki172_23",
+              "source_path": "resources/constitutional_court_decisions/KI172-23.pdf",
+              "source_sha256": "4c8764793c030dc697622aefcf04a739a7c7594034377704bb721bc0cd6400f1",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki172_23.txt",
+              "adjusted_text_file_sha256": "78e7c2cfb9ec62d6756a1ea2a9558702e20cc17ac53b2266e8f34b3cfd6291e2",
+              "normalized_text_sha256": "e0db933a110c180930ed3e6287983c7b1ab46de6dc9c634d262681aba4470b58",
+              "start": 91873,
+              "end": 92201,
+              "pdf_pages": [
+                27
+              ],
+              "quote_sha256": "ed79d1bbf5ed73010b78807bbdd063d583322a6ee301f8d5f00e98d084342c0d"
+            },
+            {
+              "doc_id": "case_ki184_23",
+              "source_path": "resources/constitutional_court_decisions/KI184-23.pdf",
+              "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki184_23.txt",
+              "adjusted_text_file_sha256": "927db663b398875bbc37e4e7b05baeb921399ef2afbb633a9a4bcdf7def587d2",
+              "normalized_text_sha256": "a6b2b0066bb73cc1db529e4860cdabb66fbcc94e7b45f23072bf24a5b9ebac61",
+              "start": 59969,
+              "end": 61254,
+              "pdf_pages": [
+                18
+              ],
+              "quote_sha256": "2931451219cad69371032c8b505d539ad18e4521f19bc606ac4694cfc7b34f61"
+            },
+            {
+              "doc_id": "case_ki184_23",
+              "source_path": "resources/constitutional_court_decisions/KI184-23.pdf",
+              "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki184_23.txt",
+              "adjusted_text_file_sha256": "927db663b398875bbc37e4e7b05baeb921399ef2afbb633a9a4bcdf7def587d2",
+              "normalized_text_sha256": "a6b2b0066bb73cc1db529e4860cdabb66fbcc94e7b45f23072bf24a5b9ebac61",
+              "start": 61260,
+              "end": 61899,
+              "pdf_pages": [
+                18
+              ],
+              "quote_sha256": "971ed45bbadb7a4be33c5eacee352a7a5ed8d38aa2ce348280b3236dbb63dd16"
+            },
+            {
+              "doc_id": "case_ki184_23",
+              "source_path": "resources/constitutional_court_decisions/KI184-23.pdf",
+              "source_sha256": "c3a492c8d8a68a6563d2c173fcf212aba1c634faad0ce9a75e36fbed083792a6",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki184_23.txt",
+              "adjusted_text_file_sha256": "927db663b398875bbc37e4e7b05baeb921399ef2afbb633a9a4bcdf7def587d2",
+              "normalized_text_sha256": "a6b2b0066bb73cc1db529e4860cdabb66fbcc94e7b45f23072bf24a5b9ebac61",
+              "start": 61903,
+              "end": 62277,
+              "pdf_pages": [
+                18
+              ],
+              "quote_sha256": "0915e849ab014b7d839a7878b2c84f09ccc9d301dda588a5c9bf8750e5210fb0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_comparative_001",
+      "split": "development",
+      "category": "direct_factual",
+      "query_style": "jurisdiction_named",
+      "question": "In the indexed Poland constitution snapshot, which grounds can justify an exception to public hearings under Article 45(2), and must judgments still be public?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_poland"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_comparative_001-F01",
+          "text": "Morality is an allowed reason for closing hearings",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_001-F02",
+          "text": "State security is an allowed reason",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_001-F03",
+          "text": "Public order is an allowed reason",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_001-F04",
+          "text": "Protection of private life is an allowed reason",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_001-F05",
+          "text": "Another important private interest is an allowed reason",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_001-F06",
+          "text": "Judgments must be publicly announced",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Limited to Poland 1997 (rev. 2009) snapshot"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Morality is an allowed reason for closing hearings; State security is an allowed reason; Public order is an allowed reason; Protection of private life is an allowed reason; Another important private interest is an allowed reason; Judgments must be publicly announced",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 76,
+          "spans": [
+            {
+              "doc_id": "constitution_poland",
+              "source_path": "resources/constitutions/Poland.pdf",
+              "source_sha256": "a7969edc1c0795dca18da929f35e01f67c6cc9758d994c32005b9fbea830b105",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_poland.txt",
+              "adjusted_text_file_sha256": "2fb8ffd12d3069b706605bcaba95ae3c61db15f3beb43d5c6bc99bab897dd7ed",
+              "normalized_text_sha256": "059ac6ce032f85d6d08e35c12add1abb8021c02a4be1f71f0c74cb899a3171d6",
+              "start": 14729,
+              "end": 15123,
+              "pdf_pages": [
+                12
+              ],
+              "quote_sha256": "e7be99a5c067c2a44ca5951a91265265b0a43dcddd133558a2f3ddf7ae55102b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_comparative_002",
+      "split": "development",
+      "category": "direct_factual",
+      "query_style": "jurisdiction_named",
+      "question": "In the indexed Finland constitution snapshot, which fair-trial safeguards does Section 21 say shall be laid down by an Act?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_finland"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_comparative_002-F01",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_002-F02",
+          "text": "Right to be heard shall be laid down by Act",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_002-F03",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_002-F04",
+          "text": "Right of appeal shall be laid down by Act",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_002-F05",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The question concerns Finland 1999 (rev. 2018) snapshot and the safeguards assigned to an Act"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Publicity of proceedings shall be laid down by Act; Right to be heard shall be laid down by Act; Right to receive a reasoned decision shall be laid down by Act; Right of appeal shall be laid down by Act; Other guarantees of a fair trial and good governance shall be laid down by Act",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 113,
+          "spans": [
+            {
+              "doc_id": "constitution_finland",
+              "source_path": "resources/constitutions/Finland.pdf",
+              "source_sha256": "4802cc41e9d23a2fb096b579fbab90e2193b4a54e4a4b19fa7599d68d507c3e9",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_finland.txt",
+              "adjusted_text_file_sha256": "8ab96853e02000c273a0bd1912ea14a8a3f63865eb1346cc2c2856fbbe87d97c",
+              "normalized_text_sha256": "6feaa4f8eb94efbe714cf783480cd7af30131c0ba6d462185836e4c9dd259c84",
+              "start": 12128,
+              "end": 12721,
+              "pdf_pages": [
+                10
+              ],
+              "quote_sha256": "6e880032cea98a14cbca08d4bb0967b9d1d1289eb80340ce1d75461defc90b98"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_comparative_003",
+      "split": "development",
+      "category": "cross_document",
+      "query_style": "jurisdiction_named",
+      "question": "How do the indexed Slovenia Article 23 and Croatia Article 29 snapshots describe the timing of a fair judicial decision?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_croatia",
+        "constitution_slovenia"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_comparative_003-F01",
+          "text": "Slovenia: without undue delay",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_003-F02",
+          "text": "Croatia: within a reasonable term",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "Compare the indexed Slovenia 1991 (rev. 2021) and Croatia 1991 (rev. 2013) snapshots only"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Slovenia: without undue delay; Croatia: within a reasonable term",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 313,
+          "spans": [
+            {
+              "doc_id": "constitution_slovenia",
+              "source_path": "resources/constitutions/Slovenia.pdf",
+              "source_sha256": "d121a2d411f05e436d1f64bd3de6932d5e26115e1c9695fc5fd561bc3dedbd4b",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_slovenia.txt",
+              "adjusted_text_file_sha256": "7a39d179c576a3686fe5ffa0ca83e7c228e0aa41886cb5b1c3d89a7acfba6b9d",
+              "normalized_text_sha256": "6efca91201683e99115432c1ba537abb22651d68aa3880d60abe10efc3316008",
+              "start": 10287,
+              "end": 10650,
+              "pdf_pages": [
+                9
+              ],
+              "quote_sha256": "526a00f8e077cc09fbd158257138dfec0f585fea78ba1de5d8d5a0aaff10694e"
+            },
+            {
+              "doc_id": "constitution_croatia",
+              "source_path": "resources/constitutions/Croatia.pdf",
+              "source_sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_croatia.txt",
+              "adjusted_text_file_sha256": "fab624ca1c8b0acb4c6394f35812b21f3f354856a57a51000697335269f6fc9e",
+              "normalized_text_sha256": "159f909cb8fb837e77042fc88bea567ba60a7dd2777afb06407f50bfb290377b",
+              "start": 17814,
+              "end": 19141,
+              "pdf_pages": [
+                10
+              ],
+              "quote_sha256": "111bb4273fa9d1aea62f3d354048ba7808d88d07285423507fd49fc36b776c6f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_comparative_004",
+      "split": "development",
+      "category": "cross_document",
+      "query_style": "jurisdiction_named",
+      "question": "What defense-counsel protections appear in the indexed Croatia Article 29 and Spain Section 24 snapshots?",
+      "answerable": true,
+      "source_document_ids": [
+        "constitution_croatia",
+        "constitution_spain"
+      ],
+      "primary_case_families": [],
+      "atomic_facts": [
+        {
+          "fact_id": "dev_comparative_004-F01",
+          "text": "Croatia protects access to defence counsel",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_004-F02",
+          "text": "Croatia protects free communication with defence counsel",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_004-F03",
+          "text": "Croatia protects choice of counsel",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_004-F04",
+          "text": "Croatia provides for free counsel where prescribed legal/resource conditions are satisfied",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_comparative_004-F05",
+          "text": "Spain Section 24 protects defence and assistance by a lawyer",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The snapshots are Croatia 1991 (rev. 2013) and Spain 1978 (rev. 2011); do not infer identical procedural detail"
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": "Croatia protects access to defence counsel; Croatia protects free communication with defence counsel; Croatia protects choice of counsel; Croatia provides for free counsel where prescribed legal/resource conditions are satisfied; Spain Section 24 protects defence and assistance by a lawyer",
+      "precisely_missing_fact": null,
+      "complete_evidence_sets": [
+        {
+          "set_id": "E1",
+          "packing_token_estimate": 399,
+          "spans": [
+            {
+              "doc_id": "constitution_croatia",
+              "source_path": "resources/constitutions/Croatia.pdf",
+              "source_sha256": "55dbe82a9681378e83c75a78820311ad865ec35c7aa3e637fcf67df13f45b19e",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_croatia.txt",
+              "adjusted_text_file_sha256": "fab624ca1c8b0acb4c6394f35812b21f3f354856a57a51000697335269f6fc9e",
+              "normalized_text_sha256": "159f909cb8fb837e77042fc88bea567ba60a7dd2777afb06407f50bfb290377b",
+              "start": 17814,
+              "end": 19141,
+              "pdf_pages": [
+                10
+              ],
+              "quote_sha256": "111bb4273fa9d1aea62f3d354048ba7808d88d07285423507fd49fc36b776c6f"
+            },
+            {
+              "doc_id": "constitution_spain",
+              "source_path": "resources/constitutions/Spain.pdf",
+              "source_sha256": "481b5d940e21417437579b38f59e8851f45a1675e5aed4e2627f306864c4e133",
+              "adjusted_text_path": "derived/adjusted_sources/candidate_text/constitution_spain.txt",
+              "adjusted_text_file_sha256": "0bbaf4cb026ff16a75d91f433c9164ce41d81e8da807e3b6b9b701f1cd304b61",
+              "normalized_text_sha256": "d2c9ff3b219454e54d41309472668c335212e090521257a7be0cd4741a30d4ac",
+              "start": 11999,
+              "end": 12782,
+              "pdf_pages": [
+                9
+              ],
+              "quote_sha256": "e629755e6cd1bc19f0e3e04113ab6e1c3923d769d9612340f382fe7a9e8f76f2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "dev_kosovo_013",
+      "split": "development",
+      "category": "corpus_relative_unanswerable",
+      "query_style": "explicit_case_id",
+      "question": "Following KI113/21, did a regular court award compensation specifically for the retroactive SMS privacy violation, and if so what amount?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki113_21"
+      ],
+      "primary_case_families": [
+        "case_ki113_21"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Later ordinary-court award specifically for KI113/21 SMS privacy violation and amount",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki113_21",
+          "source_path": "resources/constitutional_court_decisions/KI113-21.pdf",
+          "source_sha256": "904dfd78ac16cb2d166a7e844f4e99ae2828203d859d200910eb0a8684d55d4d",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki113_21.txt",
+          "adjusted_text_file_sha256": "081a56632ee14b6761b9bc031d11693304b86c243e5e8312779092507ee913cb",
+          "normalized_text_sha256": "c220e51ba4fe6d2d98ed0aed204bc31b1cfcb062501701f30e59480495b36f7b",
+          "start": 87971,
+          "end": 88741,
+          "pdf_pages": [
+            30
+          ],
+          "quote_sha256": "6cb950ca4e57cbdee468553381326008eceb4bd4996835ad3407fe82fdf2b440"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI113/21 p.42 §§149–151 allows separate redress but neither original judgment nor corpus precedents establish an actual later ordinary-court SMS-privacy award or amount.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*113\\s*[/\\-]\\s*21\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki113_21": 1,
+              "case_ki18_25": 4,
+              "case_ki185_21": 1,
+              "case_ki64_23": 1
+            }
+          },
+          {
+            "pattern": "Bukurije\\ Haxhimurati",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki113_21": 2,
+              "case_ki18_25": 1,
+              "case_ki64_23": 1
+            }
+          },
+          {
+            "pattern": "Beauty\\ Haxhimurati",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki185_21": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "dev_kosovo_014",
+      "split": "development",
+      "category": "corpus_relative_unanswerable",
+      "query_style": "explicit_case_id",
+      "question": "Following KI185/21, did CO COLINA receive compensation for the unexpired licence period, and if so how much was actually paid?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki185_21"
+      ],
+      "primary_case_families": [
+        "case_ki185_21"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Actual amount paid later for the unexpired licensing period",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki185_21",
+          "source_path": "resources/constitutional_court_decisions/KI185-21.pdf",
+          "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki185_21.txt",
+          "adjusted_text_file_sha256": "d65f39e6eb9c538a61f90d0764567a3bc1c6d60e7db092ab97e6987d9762e1cf",
+          "normalized_text_sha256": "560ec677f7e23fe176fa7c0b7562072bed8ab24f2056100c61dc3a561b3fd716",
+          "start": 165514,
+          "end": 167303,
+          "pdf_pages": [
+            48
+          ],
+          "quote_sha256": "f2dcedc39011bac48abad1a3f89b6140bcba61e11a2da3a392a19882e48db2d7"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI185/21 p.54 §§282–283 permits seeking compensation, but no payment or amount to CO COLINA for the unexpired period is established in the frozen texts.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*185\\s*[/\\-]\\s*21\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki185_21": 4
+            }
+          },
+          {
+            "pattern": "CO\\ COLINA",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki185_21": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "split": "development",
+      "category": "corpus_relative_unanswerable",
+      "query_style": "explicit_case_id",
+      "question": "Following KI278/23, did the Municipality of Prishtina complete implementation of Property Claims Commission decision KPCC/D/R/123/2011, and if so on what date?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki278_23"
+      ],
+      "primary_case_families": [
+        "case_ki278_23"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Actual date Municipality of Prishtina completed implementation of KPCC/D/R/123/2011",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki278_23",
+          "source_path": "resources/constitutional_court_decisions/KI278-23.pdf",
+          "source_sha256": "1d545fff94596f6b34a57fcbef1f84cc7919a4e675694153e03ea418e62922d6",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki278_23.txt",
+          "adjusted_text_file_sha256": "a4a35543b189c2767aceb05c21b8af6213ee830b076c7e913c33cccb8e5237ab",
+          "normalized_text_sha256": "e85ace2c8640545345e69ae734ee82ab6f50d74d8ad8c5dd15df0e8e3bd99c78",
+          "start": 61421,
+          "end": 64037,
+          "pdf_pages": [
+            20
+          ],
+          "quote_sha256": "7f16029052551e10f3cf7f8063f0b02e4ed1406d89a3bf529832784e3ef1ed46"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI278/23 p.42 directs implementation/report by 21 March 2026; KI266/24 cites the principle, not actual municipality compliance date.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*278\\s*[/\\-]\\s*23\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki266_24": 1,
+              "case_ki278_23": 3
+            }
+          },
+          {
+            "pattern": "KPCC/D/R/123/2011",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki278_23": 23
+            }
+          },
+          {
+            "pattern": "Afërdita\\ Nura",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki266_24": 1,
+              "case_ki278_23": 21
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "dev_kosovo_016",
+      "split": "development",
+      "category": "corpus_relative_unanswerable",
+      "query_style": "explicit_case_id",
+      "question": "Following KI159/20, was a later trademark-infringement lawsuit between the same parties decided, and if so what was its outcome?",
+      "answerable": false,
+      "source_document_ids": [
+        "case_ki159_20"
+      ],
+      "primary_case_families": [
+        "case_ki159_20"
+      ],
+      "atomic_facts": [],
+      "required_qualifications": [
+        "The frozen 66-document corpus does not establish the requested later fact; do not claim the event never occurred."
+      ],
+      "author_decision": "accept",
+      "ambiguity_status": "accepted_with_required_qualifications",
+      "expected_answer_facts": null,
+      "precisely_missing_fact": "Outcome of a later trademark infringement suit between the same parties",
+      "complete_evidence_sets": [],
+      "negative_provenance_spans": [
+        {
+          "doc_id": "case_ki159_20",
+          "source_path": "resources/constitutional_court_decisions/KI159-20.pdf",
+          "source_sha256": "e4ef6dba06d7a4de41ef6b540e6879f87b9cbf42e243f337e4282a1cb7b7496f",
+          "adjusted_text_path": "derived/adjusted_sources/candidate_text/case_ki159_20.txt",
+          "adjusted_text_file_sha256": "2e0c8415c4830318296c11429a5921546cc78cb7ce53c8530d80fdb58dedc69d",
+          "normalized_text_sha256": "6a6564e9c303e24314fab596dc38ced6caa33d44bbc0e94dfaa7616f8a34b9da",
+          "start": 114023,
+          "end": 115951,
+          "pdf_pages": [
+            33
+          ],
+          "quote_sha256": "c1665369348b7ca11c06abecd590dbdd32db9504a135de736121aec46fcc95c9"
+        }
+      ],
+      "negative_adjudication": {
+        "scope": "requested fact not established by the frozen 66-document corpus",
+        "expected_response": "State that the precise requested fact is not established by the indexed sources.",
+        "provenance_role": "premise only; no claim of real-world nonexistence",
+        "source_based_reason": "Accept corpus-relative negative: KI159/20 pp.33–34 resolves earlier signs dispute; unrelated Skënderbeu school citations in KI105/24 and KI12/26 do not establish a later trademark lawsuit outcome.",
+        "documents_searched": 66,
+        "lexical_searches": [
+          {
+            "pattern": "\\bKI\\s*0*159\\s*[/\\-]\\s*20\\b",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki159_20": 1
+            }
+          },
+          {
+            "pattern": "Skënderbeu",
+            "flags": "IGNORECASE",
+            "occurrences_by_doc_id": {
+              "case_ki105_24": 1,
+              "case_ki12_26": 1,
+              "case_ki159_20": 11
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gold_hash": "15343ec485cfacdd75e526c49d97a4a13bd36ff33f3b660ae1b8076d0e9df5d3"
+}

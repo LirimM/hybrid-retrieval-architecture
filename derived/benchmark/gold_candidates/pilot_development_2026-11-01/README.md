@@ -1,10 +1,11 @@
-# Pilot/development gold proposals — author approval pending
+# Historical pilot/development gold preparation
 
-**Historical preparation snapshot:** the later review records 38 accepts and
-two requested revisions, now applied. Use the [current two-record follow-up](../pilot_development_reviewed_2026-11-01/README.md)
-and [active gold-decision ledger](../../pilot_development_gold_author_decisions.csv).
-Only the two amended records await confirmation. The pending fields below
-describe this earlier preparation stage.
+**Historical preparation snapshot:** all 40 records are now accepted and
+frozen in [current gold](../../pilot_development_gold.json), with the
+[final decision ledger](../../pilot_development_gold_final_author_decisions.csv)
+and [status report](../../pilot_development_gold_status.md). The pending fields
+and preparation instructions below describe this earlier stage; no further
+sign-off is needed here.
 
 Start with [focused_author_review.md](focused_author_review.md), read the
 [40-row review sheet](pilot_development_gold_review_40_repository_checked.csv),

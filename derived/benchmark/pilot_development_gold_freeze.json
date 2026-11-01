@@ -1,0 +1,31 @@
+{
+  "schema": "pilot_development_gold_freeze_v1",
+  "status": "frozen",
+  "gold_file": "pilot_development_gold.json",
+  "gold_hash": "15343ec485cfacdd75e526c49d97a4a13bd36ff33f3b660ae1b8076d0e9df5d3",
+  "gold_file_text_sha256": "289e074660040a74442b78854fd4f488b8226cfa87643f704c8e823d47581984",
+  "text_hash_semantics": "UTF-8 after universal newline normalization",
+  "author_decision_ledger_text_sha256": "caed4a7bbbe73c4e08633e0c82603c9cdc26ee7cef67ba35e9309d6db870a2e1",
+  "scoring_rubric_text_sha256": "1a42260ca1328b1877f54d5d8a7629af9de485755cb89dcf9408162f6187ff8d",
+  "review_hash": "3133a97b0746ac771fcb316c443b6d5f08970ca42d8451b39b2c569ff880569f",
+  "final_test_gold_hash": "b89b4b63be9f1bf0397fc8f12e0a4a556da35f3118b73b2efc65f3e96dd57ce2",
+  "counts": {
+    "questions": 40,
+    "pilot": 20,
+    "development": 20,
+    "answerable": 32,
+    "corpus_relative_negatives": 8,
+    "complete_evidence_sets": 32,
+    "answerable_spans": 87,
+    "negative_provenance_spans": 8,
+    "mandatory_fact_atoms": 78
+  },
+  "inputs_text_sha256": {
+    "derived/benchmark/review_inputs/pilot_development_gold_author_2026-11-01/final_revision_confirmation.json": "25577743d24f508c12a4ab6844042036c53e6d5038aacb16b5357914e6d52891",
+    "derived/benchmark/gold_candidates/pilot_development_reviewed_2026-11-01/pilot_development_gold_reviewed_40.json": "ee628709f119f9ef81bade9111d3741c7e9bf5d8a838389bb78abaee40f55f93",
+    "derived/benchmark/review_inputs/pilot_development_gold_reviewed_2026-11-01/import_manifest.json": "9ccd97ab6697fba9488e455d442a8fcd89366bb39b23c167af89044351bc8222",
+    "derived/benchmark/gold_candidates/pilot_development_reviewed_2026-11-01/span_review_checks.csv": "96fcec88304370a68f01fca12f22b03cc1d4059f9b5f389768c905606a686d1b",
+    "derived/benchmark/final_test_gold_freeze.json": "1c9695d65ca956557bbdf0534e3b305905d5c21a4ebeec7484b9c038160d2f56"
+  },
+  "freeze_hash": "49654fa9025d24f327f4c18803d5e116940bb7e176cec37d4f9ed3fb5174e564"
+}

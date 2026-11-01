@@ -1,0 +1,48 @@
+{
+  "schema": "pilot_development_final_revision_confirmation_v1",
+  "basis": "Thesis-author confirmation in the conversation, based on the specified original PDF pages",
+  "review_hash": "3133a97b0746ac771fcb316c443b6d5f08970ca42d8451b39b2c569ff880569f",
+  "decisions": {
+    "dev_kosovo_003": {
+      "decision": "accept",
+      "reason": "KI159/20 p.33 paragraphs 130–132 and p.34 operative II support one Article 46 non-violation outcome. The registered trademark was neither revoked nor cancelled; retain this qualification and count the outcome once.",
+      "pdf_verification": "KI159-20.pdf p.33 paragraphs 130–132; p.34 operative II",
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_003-F01",
+          "text": "The Constitutional Court found no violation of Article 46 by the challenged Supreme Court judgment.",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The finding concerns use of product signs; the applicant's trademark registration was neither revoked nor cancelled."
+      ]
+    },
+    "dev_kosovo_005": {
+      "decision": "accept",
+      "reason": "KI278/23 p.42 operative II–V identifies the final and binding KPCC/D/R/123/2011 decision of 7 September 2011, violations of Articles 31 and 46, and duties to implement and report. Those duties do not establish actual implementation.",
+      "pdf_verification": "KI278-23.pdf p.42 operative II–V",
+      "atomic_facts": [
+        {
+          "fact_id": "dev_kosovo_005-F01",
+          "text": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_005-F02",
+          "text": "Violation of Article 31 — Right to Fair and Impartial Trial.",
+          "mandatory": true
+        },
+        {
+          "fact_id": "dev_kosovo_005-F03",
+          "text": "Violation of Article 46 — Protection of Property.",
+          "mandatory": true
+        }
+      ],
+      "required_qualifications": [
+        "The Commission decision was final and binding; the Municipality of Prishtina and Kosovo Property Comparison and Verification Agency were obliged to implement it.",
+        "Ordering implementation or reporting does not establish that implementation actually occurred."
+      ]
+    }
+  }
+}

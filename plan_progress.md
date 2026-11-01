@@ -1,6 +1,6 @@
 # Plan progress — 1 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, author-reviewed selected-issue graph, and 80 final-test gold records are frozen; pilot/development gold and final evaluation remain separate.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, author-reviewed selected-issue graph, and all 120 reference/evidence gold records are frozen; scoring implementation and final evaluation remain.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -31,31 +31,35 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Graph entry author review | `██████████` 100% | 63 finding entries with PDF verification notes and 28 citation/mention entries accepted; admitted graph frozen separately |
 | Reviewed full-cohort graph admission | `██████████` 100% | 91/91 author entries accepted; 46 judgments, 63 assessments, 25 Court citation occurrences; bounded operative-article audit, SHACL, and fingerprinted freeze passed; candidate D enabled |
 | Reviewed-graph D integration smoke | `██████████` 100% | All 11 development D answers saved under the reviewed graph; complete draft context 11/11; answer texts and evidence IDs match the earlier D run exactly; no final accuracy claim |
-| Pilot question draft quota | `██████████` 100% | 20/20 pilot questions: 16 Kosovo, four comparative; four corpus-relative negatives reviewed; no frozen gold |
+| Pilot question draft quota | `██████████` 100% | 20/20 pilot questions: 16 Kosovo, four comparative; four corpus-relative negatives accepted; gold frozen separately |
 | Development question draft quota | `██████████` 100% | 20/20 development questions: 16 Kosovo, four comparative; four corpus-relative negatives reviewed; 41 original-PDF-checked evidence spans |
-| Proposed benchmark question text coverage | `██████████` 100% | All 120 wordings accepted; 80 final-test reference/evidence records frozen; 40 pilot/development gold records remain |
+| Proposed benchmark question text coverage | `██████████` 100% | All 120 wordings and reference/evidence records accepted and frozen; 20 pilot, 20 development, 80 final test |
 | Final-test candidate text coverage | `██████████` 100% | All 80 final-test wordings accepted and preserved in the separate gold freeze |
 | Final-test register consolidation | `██████████` 100% | Reproducible 80-slot candidate register; accepted reference/evidence records promoted to separate gold JSON and ledger |
 | Final-test author decision pass | `██████████` 100% | All 80 final reference/evidence decisions accepted, including the resolved Italy offset and 16 corpus-relative negatives |
-| Author review handoff preparation | `██████████` 100% | 40-question review sheet and decision ledger; follow-up review accepts all ten corrections, yielding 40 accept; gold remains pending |
+| Author review handoff preparation | `██████████` 100% | 40-question review sheet and decision ledger; follow-up review accepts all ten corrections, yielding 40 accept; reference/evidence gold now frozen separately |
 | Evaluation question protocol | `██████████` 100% | Versioned pre-test design locks 80-test composition, D–C primary endpoint, gold rules, controls, scoring, and freeze procedure |
 | Forty-draft technical review | `██████████` 100% | 32 answerable source links pass; eight negatives accepted as corpus-relative under the recorded 66-document audit; the licence-date item asks about the supported compensation route |
 | Final-test gold evidence preparation | `██████████` 100% | 155 answerable and 27 negative provenance spans checked against adjusted text and full PDF extraction; all 80 reference/evidence records accepted |
 | Final-test source-review reconciliation | `██████████` 100% | Earlier 79-accept/one-revise proposals superseded by 80 final accepts; 78 negative-search patterns and 76 evidence-set packing estimates checked |
 | Final-test gold freeze | `██████████` 100% | Immutable 80-record JSON, accepted ledger, source/graph/protocol hashes, exact offsets, OR/AND complete sets, and mutation guards |
-| Pilot/development gold review preparation | `██████████` 100% | 38 accepted and two requested revisions applied; 87 reviewed page-bounded answerable spans, eight accepted negatives, unchanged rubric approved |
-| Gold record approval | `█████████▊` 98% | 118/120 reference/evidence records accepted; two amended development records await confirmation |
-| Gold snapshot freeze | `██████▋░░░` 67% | Final-test 80/120 frozen; the pilot/development 40-record freeze waits for two confirmations |
-| Draft query-cue audit and stratification | `██████████` 100% | 11/24 answerable Kosovo prompts now fact-described; 13 retain case IDs; cue validator and paired explicit variants added; uniqueness awaits author review |
+| Pilot/development gold review preparation | `██████████` 100% | 40 accepted including two confirmed amendments; 87 answerable spans, eight accepted negatives, 78 fact atoms, rubric approved |
+| Gold record approval | `██████████` 100% | 120/120 reference/evidence records accepted; both amended development records explicitly confirmed |
+| Gold snapshot freeze | `██████████` 100% | 120/120 frozen; combined inventory pins both snapshots and 20/20/80 membership; 96 answerable, 24 negatives |
+| Draft query-cue audit and stratification | `██████████` 100% | 11/24 answerable Kosovo prompts fact-described; 13 retain case IDs; cue validator and paired explicit variants added; wording review accepted |
 | Initial fact-described question smoke | `██████████` 100% | 11 B/C/D retrieval screens and all 44 A–D answers saved; provisional graph anchors overlap draft evidence, so no benchmark claim |
 | Assessment-scoped graph A–D rerun | `██████████` 100% | All 11 retrieval screens and 44 generated answers saved under graph v3; exact-answer review and failure analysis recorded |
 | Development D assessment-bundle packing | `██████████` 100% | Same eight-span/3,000-token budget; corrected five-span `_011` set now fits; full D context coverage 11/11, answer still omits its time limit |
 | Development context diagnostic | `██████████` 100% | Reproducible 44-row mechanical A–D CSV, exact corrected D answers, source-complete graph verification, and separate API/generator timing |
 | Fresh common-configuration A–D development rerun | `██████████` 100% | 44 fresh answers saved from the same corpus, graph and model configuration; draft complete-context coverage A 0/11, B 2/11, C 2/11, D 11/11; provisional core facts A 0/10, B 5/10, C 7/10, D 9/10 with the disputed date excluded |
 | Final thesis corpus freeze | `██████████` 100% | All 66 included sources and vector content pinned separately from legal annotations; unknown Gazette and constitution dates remain explicit |
-| Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after remaining gold/evaluator/configuration gates; 80 held-out gold records frozen; no final-test results yet |
+| Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after scoring/evaluator/configuration gates; all reference/evidence gold frozen; no final-test results yet |
 
 ## Completed in this milestone
+
+Entries below preserve the sequence of implementation rounds. Earlier pending
+states are superseded by later acceptances and freezes; the table above records
+current status.
 
 - [x] Kept adjusted text and generated data under `derived/`; the pipeline does not edit `resources/`. The author later replaced the malformed Italy source PDF with a complete court PDF.
 - [x] Audited 47 judgment and 20 constitution PDFs. Identified the byte-identical KI184/23–KI185/23 pair, visually blank pages, and the then-defective Italy PDF. Saved a separate Italy structured-text candidate with provenance; it was later retired when the author replaced the PDF.
@@ -134,9 +138,11 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Archived attribution-cleaned copies of both supplied final-test gold-review preparation ZIPs and validated their combined 80 proposed records against the frozen repository. All 155 answerable evidence spans and 27 negative provenance spans now have repository character offsets, source-byte hashes, and full PDF-extraction matches. Resolved Italy Article 24 from the local adjusted text, reanchored six substantively shifted/missing spans, and corrected eight page lists. Preserved all 80 pending author gold decisions; no question wording, vector, graph, or frozen source changed. See `derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_repository_check.md`.
 - [x] Reconciled the supplied 80-row evidence review without importing attribution or review-date columns. Its 79 accept proposals stand as source-review input; FT-B2-16's sole revision requested an Italy indexed-text offset already certified in the repository. Reproduced 78 negative-search patterns, identified seven older page labels in the supplemental page audit, and verified all 76 answerable evidence sets fit the project's eight-span/3,000-token packing estimate. All gold decisions remain pending thesis-author adjudication. See `derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_all80_followup_reanalysis.md`.
 
+- [x] Recorded explicit acceptance of dev_kosovo_003 and dev_kosovo_005 against the specified PDF pages. Frozen all 40 pilot/development records, preserving one Article 46 outcome for the trademark case and three distinct property-case facts with qualification guards. The combined manifest pins 120 accepted reference/evidence records: 20 pilot, 20 development, 80 final test; 96 answerable and 24 corpus-relative negatives. Pilot/development gold hash: `15343ec485cfacdd75e526c49d97a4a13bd36ff33f3b660ae1b8076d0e9df5d3`. Reproducibility verification and three freeze/mutation tests passed. The source corpus, vectors, graph, and final-test gold are unchanged.
+
 ## Open gates before final experiments
 
-- [x] Reanalyze and record the supplied 38 pilot/development accepts, eight accepted corpus-relative negatives, and unchanged rubric approval. Apply the two requested corrections without altering other question wording: merge the duplicate dev_kosovo_003 Article 46 outcome and add Article 46 plus plural rights to dev_kosovo_005. Keep the trademark-registration qualification separate and preserve the order-versus-implementation guard. The reviewed 87 answerable spans are exact source-verified subsets of prior PDF-checked ranges; all E1 sets remain within budget. Only `revision_confirmation_2.csv` remains for this source-review gate.
+- [x] Reanalyze and record the supplied 38 pilot/development accepts, eight accepted corpus-relative negatives, and unchanged rubric approval. Apply the two requested corrections without altering other question wording: merge the duplicate dev_kosovo_003 Article 46 outcome and add Article 46 plus plural rights to dev_kosovo_005. Keep the trademark-registration qualification separate and preserve the order-versus-implementation guard. The reviewed 87 answerable spans are exact source-verified subsets of prior PDF-checked ranges; all E1 sets remain within budget. The later explicit acceptance resolves both amendments; the original blank template remains historical.
 
 - [x] Import and reanalyze the five supplied pilot/development gold-preparation files. All 40 sign-offs are pending, so none is promoted to accepted gold. Validate local source hashes/offsets and complete PDF spans; restore accepted qualification guards and fact boundaries, normalize source document IDs, and prepare a clean focused review and scoring rubric. Retain the accepted exploratory negative wording as a documented cue limitation. The rubric separates positive answer requirements, prohibited inferences, evaluator notes, and A's non-applicable citation/retrieval scores.
 
@@ -146,16 +152,16 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 - [x] Review the scoped legal findings and attribution actually used by the Kosovo graph. The 91 author decisions are admitted to a separate frozen graph; benchmark gold still needs independent review. The legacy 158 per-document annotation checks remain a diagnostic.
 - [x] Admit the author-reviewed 46-judgment graph and enable System D on the candidate profile. The coverage audit verifies operative constitutional article links, but not exhaustive legal issues. The API reports the graph hash and reviewed status.
 - [x] Reconcile the KI113/21 applicant-name inconsistency by checking the KI185/21 citation against KI113/21's case number, judgment date, and paragraph 148; preserve the discrepant names as printed in their PDFs.
-- [ ] Confirm the two applied pilot/development gold corrections. Source/evidence review is accepted for the other 38 records and all 80 final-test records. The broader 461-transition numbering queue remains diagnostic and does not require exhaustive annotation for this benchmark.
+- [x] Confirm both applied pilot/development gold corrections against the specified original PDF pages. Source/evidence review is accepted for all 120 records. The broader 461-transition numbering queue remains diagnostic and does not require exhaustive annotation for this benchmark.
 - [x] Improve development D final-context selection so issue and operative/outcome spans survive reranking and the eight-span/3,000-token budget. All eleven draft evidence sets now fit; `_008`, `_010`, and `_011` were rerun. Independently annotated questions are still needed to test generalization.
 - [ ] Resolve answer synthesis and citation support where complete context is still insufficient in practice, starting with `_011`'s omitted unexpired-licence limit and unaligned global citations. The answer now states the compensation/transition reason. Do not tune on future final-test questions.
-- [ ] Freeze the full pilot/development gold set after the two amended records are confirmed. Exact page-bounded complete sets and the rubric are reviewed; the accepted exploratory `if so` cue remains disclosed. Use development questions for retrieval/answer diagnostics while keeping frozen final-test gold out of tuning.
+- [x] Freeze the full pilot/development gold set after explicit confirmation of both amendments. Exact page-bounded complete sets and the rubric are reviewed; the accepted exploratory `if so` cue remains disclosed. Use development questions for retrieval/answer diagnostics while keeping frozen final-test gold out of tuning.
 - [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.
 - [ ] Freeze system settings and run the planned A–D retrieval, answer-quality, latency, and ablation evaluation. The smoke tests establish execution, not accuracy.
 
 ## Remaining implementation sequence
 
-1. Confirm the two applied pilot/development corrections and freeze the full 40-record gold set. The other 38 records and rubric are already accepted in the supplied review. Finish the answer-scoring/evaluator units before measurement. The 80 held-out final-test reference/evidence records are already frozen and must not guide tuning.
+1. Implement the evaluator and final-test atomic scoring units/rubric using the accepted reference facts. All 120 reference/evidence records and the pilot/development rubric are frozen. The 80 held-out final-test records must not guide tuning.
 2. Use independently reviewed development questions to validate D packing and resolve answer-synthesis misses, then implement the frozen evaluator and controls: complete evidence sets, answer facts and citation support, latency, flattened semantic-metadata control, and graph ablations.
 3. Lock configurations, run A–D and controls on the frozen test, audit errors, and export reproducible tables, figures, and run manifests for the thesis.
 
