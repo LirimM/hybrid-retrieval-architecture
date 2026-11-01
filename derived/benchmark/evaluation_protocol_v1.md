@@ -14,7 +14,7 @@ The current 40 pilot/development drafts and the eleven graph-overlapping smoke q
 
 ## Annotation and freeze gate
 
-First, independently inspect the PDF page, wording, legal scope, complete evidence sets, and possible alternative cases. Record `accept`, `revise`, or `reject` with a date. A source quote at the right offset proves provenance only; it does not prove the expected answer is complete. For negatives, search case numbers, party aliases, proceeding identifiers, and outcome terms throughout all 66 texts, inspect plausible hits and later judgments, and state the corpus-relative conclusion. Absence of a case-number mention alone is insufficient.
+First, independently inspect the PDF page, wording, legal scope, complete evidence sets, and possible alternative cases. Record `accept`, `revise`, or `reject` with a source-based reason. A source quote at the right offset proves provenance only; it does not prove the expected answer is complete. For negatives, search case numbers, party aliases, proceeding identifiers, and outcome terms throughout all 66 texts, inspect plausible hits and later judgments, and state the corpus-relative conclusion. Absence of a case-number mention alone is insufficient.
 
 The thesis author reviews and adjudicates each question against the source PDFs and frozen adjusted text. Record source-based corrections and resolve open `revise` decisions before freezing question text, answer facts, qualifications, source offsets, evidence-set alternatives, and split membership. An optional repeat review may help catch errors, but no second pass or waiting period is a freeze requirement. Report the single-reviewer design as a limitation; do not describe it as inter-annotator agreement. Hash the final question/gold artifact and the frozen corpus and graph references. No question-specific graph addition or question edit follows the final freeze. If a source defect makes a question invalid after freeze, log a predeclared exclusion with evidence and report both original and eligible denominators; do not replace it after seeing outputs.
 
@@ -33,6 +33,10 @@ The first final-test negative audit proposed a fixed corpus-scope phrase only fo
 ### Amendment 4 — 31 October 2026: common presupposition guard
 
 Before gold freeze or the final A–D run, a repeated targeted review highlighted that direct negative stems can imply an undocumented later event. Apply the same instruction to every A–D prompt and every question: “Do not infer that an event occurred solely because the question asks about it.” Keep A's no-document condition and B–D's evidence requirement. This makes the existing abstention rule explicit without creating a negative-only wording cue. Record prompt hashes with the run; earlier development outputs used different prompt hashes and do not substitute for the common run.
+
+### Amendment 5 — 1 November 2026: minimal review ledger fields
+
+The thesis author removed redundant identity and review-date fields from benchmark review ledgers. The annotation gate records the decision and source-based rationale; the final artifact hash and Git history provide version provenance. This administrative change does not alter question composition, evidence requirements, scoring, or the author approval gate.
 
 ## Systems and primary comparison
 

@@ -1949,7 +1949,7 @@
       "qualifications": "Do not infer that the event or law does not exist outside the frozen corpus; state that the requested fact is not established by indexed sources.",
       "original_candidate_source_citation": "Italy, p.10, Article 24",
       "proposed_decision": "accept_corpus_relative_with_provenance_limit",
-      "evidence_review_note": "Correct canonical Italy PDF SHA = ccff9bad..., 51 pages, Art24 on PDF p.10; 9-page similarly-named Italy.pdf is WRONG snapshot. Italy adjusted-text file unavailable; PDF Art24 establishes no annual legal-aid income ceiling. Author should confirm dated implementing-law fact is intentionally out-of-corpus.",
+      "evidence_review_note": "Correct canonical Italy PDF SHA = ccff9bad..., 51 pages, Art24 on PDF p.10; 9-page similarly-named Italy.pdf is WRONG snapshot. Italy adjusted-text span resolved in repository. PDF Art24 establishes no annual legal-aid income ceiling. Author should confirm dated implementing-law fact is intentionally out-of-corpus.",
       "author_approval_required": true,
       "question_wording_unchanged": true,
       "candidate_not_frozen_gold": true,
@@ -3417,7 +3417,7 @@
       "expected_or_missing": "Italy: all persons may bring legal action to protect individual rights and legitimate interests; defence is inviolable throughout proceedings; appropriate means are assured to indigent persons. Germany Article 19(4): recourse to courts when public authorities violate rights, before ordinary courts if no other jurisdiction is established.",
       "qualifications": "Do not equate the provisions' scope or infer Germany lacks legal aid. Germany Article 19(4) has an Article 10(2) reservation. Italy's judicial-error clause is outside the requested facts.",
       "proposed_decision": "accept_provisional",
-      "evidence_review_note": "Italy Article24 covers judicial action, defence and means for indigent; German Article19(4) recourse against public authority includes Article10(2) reservation. Italy adjusted-text unavailable; PDF page span only.",
+      "evidence_review_note": "Italy Article24 covers judicial action, defence and means for indigent; German Article19(4) recourse against public authority includes Article10(2) reservation. Italy adjusted-text span resolved in repository.",
       "original_source_citation": "Italy.pdf p.10 Article 24; Germany.pdf p.12 Article 19(4)",
       "candidate_pdf_sha256_verified": {
         "Italy.pdf": "ccff9bad266beeee658e2197143aa97cf79d4e931bccfc798f71f9a89a4b601b",

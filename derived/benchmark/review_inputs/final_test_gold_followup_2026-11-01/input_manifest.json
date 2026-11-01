@@ -1,0 +1,17 @@
+{
+  "status": "supplied_review_inputs_not_gold",
+  "source_sha256": {
+    "negative_corpus_query_audit.csv": "8b3cd1bfdbf20f9889b4233e8697ba77c51b844e03895134597b0bae33dffd6d",
+    "page_text_crosscheck.csv": "66bfa8215995a4ebdcc06a405ecc0528556f3f9d4fe3cd27fecd8efcf27d9815",
+    "final_test_all80_accept_revise_decisions.csv": "49dc570ea619acc7385444d6aa28741d02a664051990d2a35c1356f270595243",
+    "final_test_all80_repository_review_decided.csv": "269cb53dfa829214964e32d57a27c4ee79140603e348ba18014d5aa0f71a8bdc",
+    "review_summary.md": "feb4f16e96325bcb9db1881a47750ac00d13522272e6d95fa38cb7dfe918ee3d"
+  },
+  "stored_sha256": {
+    "negative_corpus_query_audit.csv": "8b3cd1bfdbf20f9889b4233e8697ba77c51b844e03895134597b0bae33dffd6d",
+    "page_text_crosscheck.csv": "66bfa8215995a4ebdcc06a405ecc0528556f3f9d4fe3cd27fecd8efcf27d9815",
+    "final_test_all80_accept_revise_decisions.csv": "49dc570ea619acc7385444d6aa28741d02a664051990d2a35c1356f270595243",
+    "final_test_all80_repository_review_decided.csv": "04e9da7341dd390b459ba225f71f89fa884b194751510630dbd766d78a767992"
+  },
+  "summary_handling": "Source summary retained by original checksum only; its Italy-text limitation is corrected in the repository reanalysis."
+}

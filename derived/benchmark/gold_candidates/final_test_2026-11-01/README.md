@@ -1,5 +1,13 @@
 # Final-test evidence leads — not gold
 
+**Follow-up review:** The supplied 80-row source review recommends 79 accepts
+and one revision. The revision for FT-B2-16 asked for Italy's indexed-text
+offset; the repository check already supplies it, so that technical condition
+is resolved. See the [reanalysis](final_test_all80_followup_reanalysis.md) and
+[per-question reconciliation](final_test_all80_followup_reconciliation.csv).
+All 80 thesis-author gold decisions remain pending. The 16 negative conclusions
+remain limited to the frozen corpus.
+
 **Repository-side update:** Both supplied preparation ZIPs are archived under
 `../../review_inputs/final_test_gold_prepared_2026-11-01/`. The combined
 [repository-checked JSON](final_test_all80_repository_checked.json),

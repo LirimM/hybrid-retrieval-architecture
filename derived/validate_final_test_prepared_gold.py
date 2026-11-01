@@ -250,6 +250,13 @@ def prepare() -> tuple[dict[Path, bytes], dict]:
             question["repository_note"] = (
                 "Italy Article 24 adjusted-text span [9151,9539) is now resolved "
                 "against the frozen 51-page repository PDF and canonical text.")
+            question["evidence_review_note"] = question["evidence_review_note"].replace(
+                "Italy adjusted-text file unavailable; PDF page span only.",
+                "Italy adjusted-text span resolved in repository.").replace(
+                "Italy adjusted-text unavailable; PDF page span only.",
+                "Italy adjusted-text span resolved in repository.").replace(
+                "Italy adjusted-text file unavailable;",
+                "Italy adjusted-text span resolved in repository.")
         if question["type"] != "answerable":
             question["negative_scope"] = "not established in frozen 66-document corpus; no wider-world absence claim"
 
