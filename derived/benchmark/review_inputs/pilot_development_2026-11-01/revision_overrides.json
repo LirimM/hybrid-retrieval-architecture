@@ -1,0 +1,35 @@
+{
+  "base_sha256": {
+    "pilot_question_drafts.json": "f6cfc4d9a96c73d48611b7bbe3f905343a73e2205ec5b762296f1c09884dbe87",
+    "development_question_drafts.json": "04cc89fe6705c27bd2f4e529dd658efd995ce33de7c3f22b9eef1738cc5b68b4"
+  },
+  "questions": {
+    "pilot_kosovo_013": "Following KI108/22, did the SCSC Appellate Panel issue a merits judgment after retrial, and if so what did it decide?",
+    "pilot_kosovo_014": "Following KI121/23, did the regular courts award compensation on reconsideration, and if so what amount?",
+    "pilot_kosovo_015": "Following KI115/24, did the Special Chamber award unpaid-salary compensation after reconsideration, and if so what amount?",
+    "pilot_kosovo_016": "Following KI04/24, did the Special Chamber issue a merits decision in the ENA dish-factory case, and if so what was its outcome?",
+    "dev_kosovo_004": "In the Kosovo case involving early revocation of a games-of-chance operating licence, what route for compensation did the Constitutional Court identify for the applicant?",
+    "dev_kosovo_013": "Following KI113/21, did a regular court award compensation specifically for the retroactive SMS privacy violation, and if so what amount?",
+    "dev_kosovo_014": "Following KI185/21, did CO COLINA receive compensation for the unexpired licence period, and if so how much was actually paid?",
+    "dev_kosovo_015": "Following KI278/23, did the Municipality of Prishtina complete implementation of Property Claims Commission decision KPCC/D/R/123/2011, and if so on what date?",
+    "dev_kosovo_016": "Following KI159/20, was a later trademark-infringement lawsuit between the same parties decided, and if so what was its outcome?"
+  },
+  "dev_kosovo_004": {
+    "expected_atomic_facts": [
+      "The Constitutional Court did not itself determine a compensation type or method.",
+      "The applicant could seek fair compensation before the regular courts for the remaining valid-licence period."
+    ],
+    "required_qualifications": [
+      "Do not score an exact expiry date: KI185/21 gives both 7 and 9 August 2019 in different passages.",
+      "The Court identified a possible route to seek compensation, not an awarded amount or payment."
+    ],
+    "explicit_case_query_variant": "In KI185/21, what route for compensation did the Constitutional Court identify for the applicant?",
+    "evidence_spans": [
+      {"doc_id": "case_ki185_21", "page": 54, "paragraph": 282, "chunk_id": "b287935bbd456c6bbe5e6fe5", "start": 188773, "end": 188986},
+      {"doc_id": "case_ki185_21", "page": 54, "paragraph": 283, "chunk_id": "028e7e0b6ed76fe13396f880", "start": 189282, "end": 189648}
+    ]
+  },
+  "dev_comparative_002": {
+    "expected_atomic_facts_to_append": "Other guarantees of a fair trial and good governance shall also be laid down by an Act."
+  }
+}

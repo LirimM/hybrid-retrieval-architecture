@@ -3,10 +3,19 @@
 **1 November update:** A supplied prior-conversation GPT-6 source review is now
 recorded in `question_review_decisions.csv`: 30 accept, 10 revise, zero reject.
 Its eight negative rows, `dev_kosovo_004`, and `dev_comparative_002` remain
-revision tasks. The imported reasons and negative audit are under
-`review_inputs/pilot_development_2026-11-01/`. No gold record is frozen.
+revision tasks in the ledger. Their proposed changes are now applied to the
+draft JSON and listed in [the focused revision sheet](pilot_development_applied_revisions.md).
+The KI185/21 compensation-route question uses new p.54 §§282–283 spans and no
+scored expiry date; Finland Section 21 includes its residual category. The
+imported reasons and negative audit are under
+`review_inputs/pilot_development_2026-11-01/`. The ten rows await author
+confirmation; no gold record is frozen.
 
 This is a **technical and source-linked review**, not frozen gold. The [40-row audit](draft_question_technical_audit.csv) provides each question's source pages, evidence-span count, and next action. The [original review sheet](question_review_sheet.md) has full wording and expected facts. The earlier 31 October finding that all 40 ledger rows were pending has been superseded by the 1 November import noted above. Earlier feedback on eleven fact-described prompts was incorporated into the drafts.
+
+The detailed findings below describe the 31 October baseline. For the current
+wording and evidence, use the focused revision sheet and regenerated 40-question
+review sheet.
 
 ## Checks completed
 

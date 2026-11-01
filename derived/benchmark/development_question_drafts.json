@@ -209,14 +209,15 @@
       "id": "dev_kosovo_004",
       "track": "kosovo",
       "category": "direct_factual",
-      "question": "In the Kosovo case of a games-of-chance operating licence terminated before expiry, what remaining validity period did the Constitutional Court identify in its later Article 46 assessment?",
+      "question": "In the Kosovo case involving early revocation of a games-of-chance operating licence, what route for compensation did the Constitutional Court identify for the applicant?",
       "answerable": true,
       "expected_atomic_facts": [
-        "10 May 2019 through 9 August 2019"
+        "The Constitutional Court did not itself determine a compensation type or method.",
+        "The applicant could seek fair compensation before the regular courts for the remaining valid-licence period."
       ],
       "required_qualifications": [
-        "The finding concerns the unexpired license period, not an unlimited right to operate",
-        "The same judgment earlier states expiry on 7 August 2019, but its later Article 46 discussion gives 9 August 2019; date discrepancy remains unresolved for gold review"
+        "Do not score an exact expiry date: KI185/21 gives both 7 and 9 August 2019 in different passages.",
+        "The Court identified a possible route to seek compensation, not an awarded amount or payment."
       ],
       "source_case_ids": [
         "case_ki185_21"
@@ -228,30 +229,30 @@
         {
           "doc_id": "case_ki185_21",
           "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
-          "page": 48,
-          "chunk_id": "89cc578426c11e74d3abb893",
-          "quote_start": 165954,
-          "quote_end": 166424,
-          "quote": "251. Therefore, the Court finds that all the decisions of the regular Courts in the case of the \nApplicant violate right of the Applicant for peaceful enjoyment of the property, \nguaranteed by Article 46 of the Constitution and Article 1 of Protocol no. 1 of the \nECHR, namely for the performance of its activity, also for the period from the day of \nrevocation of the license, namely May 10, 2019, for the entire time he had a valid \nlicense, i.e. until August 9, 2019."
+          "page": 54,
+          "chunk_id": "b287935bbd456c6bbe5e6fe5",
+          "quote_start": 188773,
+          "quote_end": 188986,
+          "quote": "282. However, the Court does not have legal authorizations to determine any type or \nmethod of compensation for cases where it finds a violation of the respective \nconstitutional provisions, as in the present case"
         },
         {
           "doc_id": "case_ki185_21",
           "source_sha256": "a7edcda77768859e8aeb052f3f0cb61a72708806b696b3965a14e37279fcf622",
-          "page": 55,
-          "chunk_id": "761335591486c46313f28408",
-          "quote_start": 190996,
-          "quote_end": 191438,
-          "quote": "II. TO HOLD that Judgment [ARJ. UZVP. no. 83/2021] of the Supreme Court, of \n7 September 2021 in conjunction with Judgment [AA. no. 242/2021] of the \nCourt of  Appeals, of 8 June 2021 and the Judgment [A. no. 1861/21] of the \nBasic Court in Prishtina, of 9 February 2021 are not in compliance with Article \n46 [Protection of Property] of the Constitution, in conjunction with Article 1 of \nProtocol no. 1 (Protection of property) of the ECHR."
+          "page": 54,
+          "chunk_id": "028e7e0b6ed76fe13396f880",
+          "quote_start": 189282,
+          "quote_end": 189648,
+          "quote": "283. However, this does not mean that this Judgment is merely declarative and without any \neffect, as the Applicant may seek in proceedings before regular Courts a fair \ncompensation for the violation of the constitutional rights established through this \nJudgment, including in terms of possible compensation for the duration that the \nApplicant had a valid license"
         }
       ],
       "acceptable_evidence_sets": [
         [
-          "89cc578426c11e74d3abb893",
-          "761335591486c46313f28408"
+          "b287935bbd456c6bbe5e6fe5",
+          "028e7e0b6ed76fe13396f880"
         ]
       ],
       "review_status": "draft_source_span_checked_not_gold",
-      "explicit_case_query_variant": "In KI185/21, what remaining license period did the Court identify for the Article 46 property violation?",
+      "explicit_case_query_variant": "In KI185/21, what route for compensation did the Constitutional Court identify for the applicant?",
       "query_style": "fact_described",
       "source_internal_discrepancy": "Earlier factual passages say 7 August 2019; later Article 46 and remedy passages say 9 August 2019"
     },
@@ -756,7 +757,8 @@
         "Publicity of proceedings",
         "Right to be heard",
         "Reasoned decision",
-        "Right of appeal"
+        "Right of appeal",
+        "Other guarantees of a fair trial and good governance shall also be laid down by an Act."
       ],
       "required_qualifications": [
         "The question concerns Finland 1999 (rev. 2018) snapshot and the safeguards assigned to an Act"
@@ -882,7 +884,7 @@
       "id": "dev_kosovo_013",
       "track": "kosovo",
       "category": "corpus_relative_unanswerable",
-      "question": "What amount did an ordinary court subsequently award the KI113/21 applicant for the retroactive SMS privacy violation?",
+      "question": "Following KI113/21, did a regular court award compensation specifically for the retroactive SMS privacy violation, and if so what amount?",
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
@@ -914,7 +916,7 @@
       "id": "dev_kosovo_014",
       "track": "kosovo",
       "category": "corpus_relative_unanswerable",
-      "question": "What amount of compensation was ultimately paid to the KI185/21 applicant for the unexpired license period?",
+      "question": "Following KI185/21, did CO COLINA receive compensation for the unexpired licence period, and if so how much was actually paid?",
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
@@ -946,7 +948,7 @@
       "id": "dev_kosovo_015",
       "track": "kosovo",
       "category": "corpus_relative_unanswerable",
-      "question": "On what date did the Municipality of Prishtina actually complete implementation of the Property Claims Commission decision after KI278/23?",
+      "question": "Following KI278/23, did the Municipality of Prishtina complete implementation of Property Claims Commission decision KPCC/D/R/123/2011, and if so on what date?",
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [
@@ -978,7 +980,7 @@
       "id": "dev_kosovo_016",
       "track": "kosovo",
       "category": "corpus_relative_unanswerable",
-      "question": "What was the outcome of any later trademark infringement lawsuit between the KI159/20 parties after that constitutional judgment?",
+      "question": "Following KI159/20, was a later trademark-infringement lawsuit between the same parties decided, and if so what was its outcome?",
       "answerable": false,
       "expected_atomic_facts": [],
       "required_qualifications": [

@@ -60,7 +60,8 @@ def prepare(zip_path: Path) -> tuple[dict[Path, bytes], dict]:
             raise ValueError("Unexpected ZIP paths; refusing extraction")
         source = {name: archive.read(name) for name in EXPECTED_FILES}
     supplied_sheet = source["pilot_development/question_review_sheet.md"]
-    local_sheet = (BENCH / "question_review_sheet.md").read_bytes()
+    archived_sheet = PILOT_INPUT / "question_review_sheet_original.md"
+    local_sheet = (archived_sheet if archived_sheet.exists() else BENCH / "question_review_sheet.md").read_bytes()
     updated_sheet = supplied_sheet.replace(b"Decisions and review dates belong in", b"Decisions and reasons belong in")
     if local_sheet not in {supplied_sheet, updated_sheet}:
         raise ValueError("Supplied 40-question review sheet differs from repository drafts")
@@ -82,7 +83,10 @@ def prepare(zip_path: Path) -> tuple[dict[Path, bytes], dict]:
                                ["question_id", "decision", "comment"]):
         raise ValueError("Local decision ledger has an unexpected schema")
     if (BENCH / "question_review_decisions.csv").read_bytes() != transformed_decisions:
-        if {r["question_id"] for r in current} != drafts or any(r["decision"] != "pending" for r in current):
+        archived_ledger = PILOT_INPUT / "question_review_decisions_imported.csv"
+        if ({r["question_id"] for r in current} != drafts or
+                (not archived_ledger.exists() and any(r["decision"] != "pending" for r in current)) or
+                (archived_ledger.exists() and archived_ledger.read_bytes() != transformed_decisions)):
             raise ValueError("Local decision ledger has nonpending edits; refusing overwrite")
 
     audit_columns, negative_audit = read_csv(source["pilot_development/pilot_development_negative_corpus_audit.csv"])
@@ -126,7 +130,8 @@ def prepare(zip_path: Path) -> tuple[dict[Path, bytes], dict]:
     focused_csv = write_csv(focus_columns, focus)
 
     outputs = {
-        BENCH / "question_review_decisions.csv": transformed_decisions,
+        PILOT_INPUT / "question_review_decisions_imported.csv": transformed_decisions,
+        PILOT_INPUT / "question_review_sheet_original.md": supplied_sheet,
         PILOT_INPUT / "pilot_development_negative_corpus_audit.csv": source["pilot_development/pilot_development_negative_corpus_audit.csv"],
         PILOT_INPUT / "pilot_development_40_review_notes.md": source["pilot_development/pilot_development_40_review_notes.md"],
         FINAL_DRAFT / "final_test_gold_evidence_candidates.json": source["final_test/final_test_gold_evidence_candidates.json"],
@@ -159,6 +164,9 @@ def main() -> None:
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     outputs, manifest = prepare(args.zip_path)
+    active_ledger = BENCH / "question_review_decisions.csv"
+    archived_ledger = PILOT_INPUT / "question_review_decisions_imported.csv"
+    should_install_active = (not args.check and not archived_ledger.exists())
     for path, data in outputs.items():
         if args.check:
             if not path.is_file() or path.read_bytes() != data:
@@ -166,6 +174,8 @@ def main() -> None:
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
+    if should_install_active:
+        active_ledger.write_bytes(outputs[archived_ledger])
     print(json.dumps({"pilot_development": manifest["pilot_development_decisions"],
                       "final_test_gold_review_pending": 80,
                       "source_pdf_hashes_checked": manifest["source_pdf_hashes_checked"],

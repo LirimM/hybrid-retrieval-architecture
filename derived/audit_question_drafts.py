@@ -122,8 +122,12 @@ def prepare() -> tuple[bytes, bytes]:
                 result, priority, action = ("source_anchor_valid_negative_unconfirmed", "high",
                                             "inspect_all_plausible_hits_and_adjudicate")
             elif qid == "dev_kosovo_004":
-                result, priority, action = ("source_spans_valid_conflicting_expiry_dates", "critical",
-                                            "revise_or_exclude_before_gold")
+                if any("August 2019" in fact for fact in question["expected_atomic_facts"]):
+                    result, priority, action = ("source_spans_valid_conflicting_expiry_dates", "critical",
+                                                "revise_or_exclude_before_gold")
+                else:
+                    result, priority, action = ("source_spans_valid_compensation_route", "medium",
+                                                "confirm_revised_compensation_facts_without_expiry_date")
             elif question["query_style"] == "fact_described":
                 result, priority, action = ("source_spans_valid_uniqueness_unconfirmed", "medium",
                                             "confirm_unique_case_and_gold_facts")

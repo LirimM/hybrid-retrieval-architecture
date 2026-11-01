@@ -22,7 +22,7 @@ pilot_kosovo_016,pilot,kosovo,attribution_and_outcome,explicit_case_id,false,cas
 dev_kosovo_001,development,kosovo,attribution_and_outcome,fact_described,true,"case_ki113_21 p.30, case_ki113_21 p.40, case_ki113_21 p.42, case_ki113_21 p.43",4,source_spans_valid_uniqueness_unconfirmed,medium,confirm_unique_case_and_gold_facts,,
 dev_kosovo_002,development,kosovo,attribution_and_outcome,explicit_case_id,true,"case_ki156_20 p.55, case_ki156_20 p.56",3,source_spans_valid_gold_unconfirmed,standard,confirm_wording_gold_facts_and_qualifications,,
 dev_kosovo_003,development,kosovo,linked_case_provision,fact_described,true,"case_ki159_20 p.33, case_ki159_20 p.34",2,source_spans_valid_uniqueness_unconfirmed,medium,confirm_unique_case_and_gold_facts,,
-dev_kosovo_004,development,kosovo,direct_factual,fact_described,true,"case_ki185_21 p.48, case_ki185_21 p.55",2,source_spans_valid_conflicting_expiry_dates,critical,revise_or_exclude_before_gold,,
+dev_kosovo_004,development,kosovo,direct_factual,fact_described,true,case_ki185_21 p.54,2,source_spans_valid_compensation_route,medium,confirm_revised_compensation_facts_without_expiry_date,,
 dev_kosovo_005,development,kosovo,linked_case_provision,fact_described,true,"case_ki278_23 p.20, case_ki278_23 p.42",2,source_spans_valid_uniqueness_unconfirmed,medium,confirm_unique_case_and_gold_facts,,
 dev_kosovo_006,development,kosovo,attribution_and_outcome,fact_described,true,case_ki278_23 p.40,1,source_spans_valid_uniqueness_unconfirmed,medium,confirm_unique_case_and_gold_facts,,
 dev_kosovo_007,development,kosovo,attribution_and_outcome,explicit_case_id,true,"case_ki159_25 p.28, case_ki159_25 p.29, case_ki159_25 p.30",3,source_spans_valid_gold_unconfirmed,standard,confirm_wording_gold_facts_and_qualifications,,
