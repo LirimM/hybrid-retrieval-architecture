@@ -63,7 +63,7 @@ def generate() -> bytes:
                 "; ".join(row["required_qualifications"]),
                 source_pages(row, assessments))) + " |")
         lines += ["", ""]
-    lines += ["Decisions and review dates belong in `question_review_decisions.csv`. Resolve revisions and validate source evidence before freezing gold; no timed second pass is required (evaluation protocol Amendment 1).", ""]
+    lines += ["Decisions and reasons belong in `question_review_decisions.csv`. Resolve revisions and validate source evidence before freezing gold; no timed second pass is required (evaluation protocol Amendment 1).", ""]
     return ("\n".join(lines)).encode("utf-8")
 
 

@@ -376,14 +376,14 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
     canonical = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     payload["candidate_register_sha256"] = hashlib.sha256(canonical).hexdigest()
     ledger_path = OUT / "final_test_author_decisions.csv"
-    ledger_columns = ["slot_id", "candidate_id", "decision", "correction", "reviewed_on", "candidate_register_sha256"]
+    ledger_columns = ["slot_id", "candidate_id", "decision", "correction", "candidate_register_sha256"]
     if not ledger_path.exists():
         with ledger_path.open("w", encoding="utf-8", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
             writer.writeheader()
             for row in slots:
                 writer.writerow({"slot_id": row["slot_id"], "candidate_id": row["candidate_id"],
-                                 "decision": "pending", "correction": "", "reviewed_on": "",
+                                 "decision": "pending", "correction": "",
                                  "candidate_register_sha256": payload["candidate_register_sha256"]})
     else:
         decisions = csv_rows(ledger_path)
@@ -421,7 +421,6 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
                     decision["candidate_register_sha256"] = payload["candidate_register_sha256"]
                     if decision["slot_id"] in BALANCED_NEGATIVE_SLOTS:
                         decision["decision"] = "accept"
-                        decision["reviewed_on"] = review["reviewed_on"]
                 with ledger_path.open("w", encoding="utf-8", newline="") as handle:
                     writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
                     writer.writeheader()
@@ -452,7 +451,7 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
                     writer.writeheader()
                     writer.writerows(decisions)
             else:
-                assert rebase_empty_ledger and all(r["decision"] == "pending" and not r["correction"] and not r["reviewed_on"] for r in decisions), "Candidate wording changed; nonempty author decisions cannot be silently rebased"
+                assert rebase_empty_ledger and all(r["decision"] == "pending" and not r["correction"] for r in decisions), "Candidate wording changed; nonempty author decisions cannot be silently rebased"
                 with ledger_path.open("w", encoding="utf-8", newline="") as handle:
                     writer = csv.DictWriter(handle, fieldnames=ledger_columns, lineterminator="\n")
                     writer.writeheader()
@@ -533,7 +532,7 @@ def main(rebase_empty_ledger: bool = False, migrate_author_revisions: bool = Fal
             f"- **Missing fact:** {item['missing_fact']}",
             f"- **Source pages:** {item['minimal_pdf_passages']}",
             f"- **Original author correction:** {decisions_by_slot[slot_id]['correction']}",
-            f"- **Final author decision:** {decisions_by_slot[slot_id]['decision']} ({decisions_by_slot[slot_id]['reviewed_on']})",
+            f"- **Final author decision:** {decisions_by_slot[slot_id]['decision']}",
             f"- **Final review note:** {final_reason}",
             "",
         ]

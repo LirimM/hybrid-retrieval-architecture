@@ -19,7 +19,6 @@ NOTES = (
 )
 LEDGER = REVIEW / "final_test_author_decisions.csv"
 REGISTER = REVIEW / "final_test_candidate_register.json"
-REVIEW_DATE = "2026-10-31"
 
 
 def read_notes() -> dict[str, tuple[str, str, str | None]]:
@@ -70,7 +69,7 @@ def main() -> None:
         reader = csv.DictReader(stream)
         fields = reader.fieldnames
         rows = list(reader)
-    expected_fields = ["slot_id", "candidate_id", "decision", "correction", "reviewed_on",
+    expected_fields = ["slot_id", "candidate_id", "decision", "correction",
                        "candidate_register_sha256"]
     if fields != expected_fields or len(rows) != 80 or set(slots) != set(notes):
         raise ValueError("Ledger schema, row count, or note/register slot IDs differ")
@@ -86,23 +85,21 @@ def main() -> None:
         correction = reason if decision == "revise" else ""
         expected_decision = ("accept" if finalized else
                              decision if not migrated or candidate_id.startswith("NEG-K") else "accept")
-        expected_date = (final_review["reviewed_on"] if finalized and candidate_id.startswith("NEG-K")
-                         else REVIEW_DATE)
-        expected = (expected_decision, correction, expected_date)
-        present = (row["decision"], row["correction"], row["reviewed_on"])
+        expected = (expected_decision, correction)
+        present = (row["decision"], row["correction"])
         if present != expected:
             if (args.reopen_balanced_negatives and migrated and not finalized and candidate_id.startswith("NEG-K")
-                    and present == ("accept", correction, REVIEW_DATE)):
+                    and present == ("accept", correction)):
                 row["decision"] = "revise"
                 changed = True
                 continue
             if migrated:
                 raise ValueError(f"Migrated author decision differs: {slot_id}")
-            if present != ("pending", "", ""):
+            if present != ("pending", ""):
                 raise ValueError(f"Existing author decision differs: {slot_id}")
             if args.check:
                 raise ValueError(f"Unapplied author decision: {slot_id}")
-            row["decision"], row["correction"], row["reviewed_on"] = expected
+            row["decision"], row["correction"] = expected
             changed = True
     if changed:
         temp = LEDGER.with_suffix(".csv.tmp")

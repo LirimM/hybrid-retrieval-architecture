@@ -58,4 +58,4 @@ Record `accept`, `revise`, or `reject` and comments in the separate `question_re
 | dev_kosovo_016 | explicit_case_id | What was the outcome of any later trademark infringement lawsuit between the KI159/20 parties after that constitutional judgment? | Unanswerability unconfirmed — search and adjudicate the frozen corpus | Do not infer a later event or amount from the judgment itself | case_ki159_20: corpus-wide adjudication needed |
 
 
-Decisions and review dates belong in `question_review_decisions.csv`. Resolve revisions and validate source evidence before freezing gold; no timed second pass is required (evaluation protocol Amendment 1).
+Decisions and reasons belong in `question_review_decisions.csv`. Resolve revisions and validate source evidence before freezing gold; no timed second pass is required (evaluation protocol Amendment 1).

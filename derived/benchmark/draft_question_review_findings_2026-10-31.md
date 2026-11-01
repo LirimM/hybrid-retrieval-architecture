@@ -1,6 +1,12 @@
 # Review of the 40 pilot and development drafts — 31 October 2026
 
-This is a **technical and source-linked review**, not author approval or frozen gold. The [40-row audit](draft_question_technical_audit.csv) provides each question's source pages, evidence-span count, and next action. The [original review sheet](question_review_sheet.md) has full wording and expected facts; enter final `accept`/`revise`/`reject` decisions in [the author ledger](question_review_decisions.csv). All 40 ledger rows remain pending. Earlier feedback on eleven fact-described prompts was incorporated into the drafts, but the revised wording has not been formally approved in that ledger.
+**1 November update:** A supplied prior-conversation GPT-6 source review is now
+recorded in `question_review_decisions.csv`: 30 accept, 10 revise, zero reject.
+Its eight negative rows, `dev_kosovo_004`, and `dev_comparative_002` remain
+revision tasks. The imported reasons and negative audit are under
+`review_inputs/pilot_development_2026-11-01/`. No gold record is frozen.
+
+This is a **technical and source-linked review**, not frozen gold. The [40-row audit](draft_question_technical_audit.csv) provides each question's source pages, evidence-span count, and next action. The [original review sheet](question_review_sheet.md) has full wording and expected facts. The earlier 31 October finding that all 40 ledger rows were pending has been superseded by the 1 November import noted above. Earlier feedback on eleven fact-described prompts was incorporated into the drafts.
 
 ## Checks completed
 

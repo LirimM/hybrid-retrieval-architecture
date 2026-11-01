@@ -1,0 +1,35 @@
+{
+  "status": "imported_review_and_draft_gold_not_frozen",
+  "source_zip_name": "hybrid_benchmark_review_2026-11-01.zip",
+  "source_zip_sha256": "f343162d3aee86f365431e7130cccdb3713689cda6eabf1cb63db2d8f4ba373f",
+  "source_member_sha256": {
+    "README.md": "466564b99c85061beaef4b7b70fc77edf2e6010a3705f8cde57b1e1e484c0e8e",
+    "final_test/final_test_gold_evidence_candidates.json": "0770c4aefd694f158dddcde38f72710ba9d8ef1399529836b7c5a7a27fccdecf",
+    "final_test/final_test_gold_focus_review.csv": "d28b63c32cba80a8b405733b60b27de5ed01fadb4f7900c996b11560b4afe949",
+    "final_test/final_test_gold_focused_review_sheet.md": "3ae23dd62932ce070496a0b7c7a08f306431d68be6d215dc2eb2403096db632b",
+    "pilot_development/pilot_development_40_review_notes.md": "ab5a2a8f852ae8f187fea775421ace0a3e9bd06cf282f021977dada376bb0d5a",
+    "pilot_development/pilot_development_negative_corpus_audit.csv": "aef487fa8cf0bdf2e11444af342df0417dfba836e55cd71ee1f76fbff332aa98",
+    "pilot_development/question_review_decisions.csv": "61b53923f1a9fda5ee737c7d468a4c886068c38c5a3834683830fcf9d3f66696",
+    "pilot_development/question_review_sheet.md": "72e3b8ec9c10340d688bab6640fa3df038fbcafc42dc8d74a3f588404e55e24f"
+  },
+  "candidate_register_sha256": "2e4d74e32b74107f1bfee3123f5d2193946737e70fd79ecbd6cc11edb09a06bb",
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "pilot_development_decisions": {
+    "accept": 30,
+    "revise": 10,
+    "reject": 0
+  },
+  "final_test_gold_review_pending": 80,
+  "final_test_exact_offsets_certified": 0,
+  "source_pdf_hashes_checked": 54,
+  "page_text_hashes_independently_verified": false,
+  "review_provenance": "Supplied by thesis author from a prior GPT-6 source review; decisions are review inputs, not independent human or frozen gold adjudication.",
+  "local_output_sha256": {
+    "derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_gold_evidence_candidates.json": "0770c4aefd694f158dddcde38f72710ba9d8ef1399529836b7c5a7a27fccdecf",
+    "derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_gold_focus_review.csv": "df712b20c94d13b6189b0a3b5d5f44f5670e6e300ec720139ca5bf0c59980ad2",
+    "derived/benchmark/gold_candidates/final_test_2026-11-01/final_test_gold_focused_review_sheet.md": "3ae23dd62932ce070496a0b7c7a08f306431d68be6d215dc2eb2403096db632b",
+    "derived/benchmark/question_review_decisions.csv": "12eac66b8fa539529a7b66035c25ad8f92c371f58ef5852d8c26cbd070979a3d",
+    "derived/benchmark/review_inputs/pilot_development_2026-11-01/pilot_development_40_review_notes.md": "ab5a2a8f852ae8f187fea775421ace0a3e9bd06cf282f021977dada376bb0d5a",
+    "derived/benchmark/review_inputs/pilot_development_2026-11-01/pilot_development_negative_corpus_audit.csv": "aef487fa8cf0bdf2e11444af342df0417dfba836e55cd71ee1f76fbff332aa98"
+  }
+}
