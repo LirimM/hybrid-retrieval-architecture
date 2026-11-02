@@ -22,6 +22,7 @@ from evidence_packing import POLICY as ASSESSMENT_PACKING_POLICY, pack_assessmen
 from pipeline import HERE, api, embed, model_digest
 from local_http import enable_local_tcp_fallback
 from reranker import Reranker
+from evaluation_traces import capture as capture_trace
 
 PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
 if PROFILE not in {"pilot", "candidate"}:
@@ -91,11 +92,20 @@ def startup():
                  "author_reviewed" if isinstance(graph, CandidateReviewedGraph) else
                  "pilot_verified" if PROFILE == "pilot" else "disabled",
                  reranker=Reranker())
+    state["runtime_fingerprint"] = runtime_fingerprint()
+
+
+def runtime_fingerprint():
+    files = ("search_api.py", "graph_retrieval.py", "evidence_packing.py",
+             "reranker.py", "pipeline.py", "model_lock.json", "evaluation_traces.py")
+    return {name: hashlib.sha256((HERE / name).read_bytes()).hexdigest() for name in files}
 
 
 @app.get("/health")
 def health():
     return {"status": "ready", "corpus_hash": state["info"]["corpus_hash"],
+            "evidence_trace_schema": "evidence_trace_v1",
+            "runtime_fingerprint": state.get("runtime_fingerprint"),
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
             "graph_retrieval_policy": getattr(state["graph"], "retrieval_policy", "pilot-two-hop-v1") if state["graph"] else None,
@@ -114,6 +124,7 @@ def eligible_ids(jurisdiction: str | None, version: str | None) -> set[str]:
 def maybe_rerank(result: dict, query: str, enabled: bool) -> dict:
     if enabled:
         result["results"], result["reranker_status"] = state["reranker"].rerank(query, result["results"])
+    result.setdefault("stage_ids", {})["reranked_candidates"] = [x["id"] for x in result["results"]]
     return result
 
 
@@ -141,7 +152,8 @@ def search(req: SearchRequest):
         raise HTTPException(409, "Corpus fingerprint mismatch")
     eligible = eligible_ids(req.jurisdiction, req.version)
     if not eligible:
-        return {"results": [], "corpus_hash": state["info"]["corpus_hash"]}
+        return {"results": [], "corpus_hash": state["info"]["corpus_hash"],
+                "stage_ids": {name: [] for name in ("retrieval_pool", "fusion_candidates", "reranked_candidates")}}
     if req.mode == "graph":
         if state["graph"] is None:
             raise HTTPException(503, "Graph is not built for the candidate corpus")
@@ -156,7 +168,15 @@ def search(req: SearchRequest):
                 item["score"] += 1 / (60 + rank)
                 item["methods"].append(method)
         ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
+        stages = {"baseline_" + key: value for key, value in baseline["stage_ids"].items()}
+        stages["graph_expansion"] = [x["id"] for x in expanded["candidates"]]
+        stages["bundle_pool"] = list(dict.fromkeys(key for bundle in expanded.get("assessment_bundles", [])
+                                                   for key in bundle["support_chunks"]))
+        stages["retrieval_pool"] = list(dict.fromkeys(baseline["stage_ids"]["retrieval_pool"] +
+                                                       stages["graph_expansion"] + stages["bundle_pool"]))
+        stages["fusion_candidates"] = ordered
         return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
+                "stage_ids": stages,
                 "graph_hash": expanded["graph_hash"], "graph_paths": expanded["paths"],
                 "assessment_bundles": expanded.get("assessment_bundles", []),
                 "graph_retrieval_policy": expanded.get("retrieval_policy", "pilot-two-hop-v1"),
@@ -196,6 +216,9 @@ def search(req: SearchRequest):
             record["methods"].append(method)
     ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
     return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
+            "stage_ids": {"dense_candidates": dense, "bm25_candidates": lexical,
+                          "structure_candidates": structure if req.mode == "hybrid" else [],
+                          "retrieval_pool": list(ranks), "fusion_candidates": ordered},
             "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
 
 
@@ -232,6 +255,10 @@ def answer(req: AnswerRequest):
         evidence_policy = ASSESSMENT_PACKING_POLICY if selected_assessments else "ranked"
     else:
         evidence, used = pack_ranked(candidates)
+    stages = dict(retrieved["stage_ids"]) if retrieved else {}
+    stages["packing_candidates"] = [x["id"] for x in candidates]
+    stages["final_context"] = [x["id"] for x in evidence]
+    evidence_trace = capture_trace(stages, state["by_id"])
     parts = [f'[E{i}] {x["path"]} {x["source_location"]} span={x["id"]}\n{x["text"]}'
              for i, x in enumerate(evidence, 1)]
     if req.system == "A":
@@ -264,14 +291,25 @@ def answer(req: AnswerRequest):
         payload["think"] = False
     started = time.perf_counter()
     result = api("/api/generate", payload)
+    parse_error = False
     try:
         parsed = json.loads(result["response"])
+        if not isinstance(parsed, dict):
+            raise ValueError("Generator response is not an object")
     except (ValueError, KeyError):
+        parse_error = True
         parsed = {"answer": result.get("response", ""), "abstained": False,
                   "claims": [], "citations": []}
     valid_citations = {f"E{i}" for i in range(1, len(evidence) + 1)}
-    citations = [] if bool(parsed.get("abstained", False)) else [x for x in parsed.get("citations", []) if x in valid_citations]
+    emitted = parsed.get("citations", [])
+    citations = [] if bool(parsed.get("abstained", False)) else [
+        x for x in (emitted if isinstance(emitted, list) else []) if isinstance(x, str) and x in valid_citations]
     run = {"run_id": uuid.uuid4().hex, "system": req.system, "question": req.question,
+           "evidence_trace": evidence_trace,
+           "raw_response": result.get("response", ""), "generation_parse_error": parse_error,
+           "raw_citations": parsed.get("citations", []),
+           "request_filters": {"jurisdiction": req.jurisdiction, "version": req.version},
+           "runtime_fingerprint": state.get("runtime_fingerprint") or runtime_fingerprint(),
            "answer": str(parsed.get("answer", "")), "abstained": bool(parsed.get("abstained", False)),
            "claims": parsed.get("claims", []), "citations": citations,
            "cited_passages": [{"citation": key, "span_id": evidence[int(key[1:]) - 1]["id"],

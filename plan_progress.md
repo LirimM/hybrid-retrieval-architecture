@@ -1,6 +1,6 @@
-# Plan progress — 1 November 2026
+# Plan progress — 3 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, author-reviewed selected-issue graph, and all 120 reference/evidence gold records are frozen; scoring implementation and final evaluation remain.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, author-reviewed selected-issue graph, and all 120 reference/evidence gold records are frozen; the evaluator is implemented and validated on exploratory data; final-test fact units, experiment configuration, and final measurement remain.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -53,7 +53,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Development context diagnostic | `██████████` 100% | Reproducible 44-row mechanical A–D CSV, exact corrected D answers, source-complete graph verification, and separate API/generator timing |
 | Fresh common-configuration A–D development rerun | `██████████` 100% | 44 fresh answers saved from the same corpus, graph and model configuration; draft complete-context coverage A 0/11, B 2/11, C 2/11, D 11/11; provisional core facts A 0/10, B 5/10, C 7/10, D 9/10 with the disputed date excluded |
 | Final thesis corpus freeze | `██████████` 100% | All 66 included sources and vector content pinned separately from legal annotations; unknown Gazette and constitution dates remain explicit |
-| Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after scoring/evaluator/configuration gates; all reference/evidence gold frozen; no final-test results yet |
+| Evaluator implementation and software validation | `██████████` 100% | Exact source coverage, secondary context labels, staged traces, separate correctness/grounding, macro/micro scores, blinded packets, pooled nDCG, paired uncertainty; 15 tests passed |
+| Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after final-test scoring-unit/configuration gates; all reference/evidence gold frozen; no final-test results yet |
 
 ## Completed in this milestone
 
@@ -142,6 +143,8 @@ current status.
 
 ## Open gates before final experiments
 
+- [x] Implement evaluator v1 and a separate versioned supplement without changing frozen artifacts. Validate all 32 answerable pilot/development evidence sets, 87 single-span omissions, eight negative N/A cases, and 15 unit/integration tests. Replayed nine compatible historical D responses; excluded two changed questions and rejected the older A-D corpus. Prepared blinded working packets under ignored artifacts. Semantic judgments remain pending; no new model answers or final-test outputs were used.
+
 - [x] Reanalyze and record the supplied 38 pilot/development accepts, eight accepted corpus-relative negatives, and unchanged rubric approval. Apply the two requested corrections without altering other question wording: merge the duplicate dev_kosovo_003 Article 46 outcome and add Article 46 plus plural rights to dev_kosovo_005. Keep the trademark-registration qualification separate and preserve the order-versus-implementation guard. The reviewed 87 answerable spans are exact source-verified subsets of prior PDF-checked ranges; all E1 sets remain within budget. The later explicit acceptance resolves both amendments; the original blank template remains historical.
 
 - [x] Import and reanalyze the five supplied pilot/development gold-preparation files. All 40 sign-offs are pending, so none is promoted to accepted gold. Validate local source hashes/offsets and complete PDF spans; restore accepted qualification guards and fact boundaries, normalize source document IDs, and prepare a clean focused review and scoring rubric. Retain the accepted exploratory negative wording as a documented cue limitation. The rubric separates positive answer requirements, prohibited inferences, evaluator notes, and A's non-applicable citation/retrieval scores.
@@ -161,8 +164,8 @@ current status.
 
 ## Remaining implementation sequence
 
-1. Implement the evaluator and final-test atomic scoring units/rubric using the accepted reference facts. All 120 reference/evidence records and the pilot/development rubric are frozen. The 80 held-out final-test records must not guide tuning.
-2. Use independently reviewed development questions to validate D packing and resolve answer-synthesis misses, then implement the frozen evaluator and controls: complete evidence sets, answer facts and citation support, latency, flattened semantic-metadata control, and graph ablations.
+1. Prepare and approve the separate final-test atomic scoring sidecar from the already accepted reference facts. The evaluator and versioned supplement are implemented; all 120 reference/evidence records and the pilot/development rubric remain frozen.
+2. Collect fresh pilot/development A-D outputs with the new native traces and calibrate blinded answer/context scoring. Finish the common experiment runner, configuration lock, timing/repeat schedule, flattened semantic-metadata control, gold-context control, and graph ablations. Final-test outputs must not guide tuning.
 3. Lock configurations, run A–D and controls on the frozen test, audit errors, and export reproducible tables, figures, and run manifests for the thesis.
 
 ## Reproduce
