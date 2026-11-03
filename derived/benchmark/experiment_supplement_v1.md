@@ -5,6 +5,12 @@ does not change frozen questions, references, source evidence, corpus, graph or
 the primary D–C AllEvidence@3000 endpoint on 52 answerable Kosovo final questions.
 Final-test outputs have not been collected to choose these settings.
 
+The scoring-unit gate below was subsequently resolved by the [v2 approved
+sidecar](final_test_atomic_units_v2.status.md), with 239 units. The original
+238-unit preparation description is retained for provenance. Apply the
+[review clarification](evaluation_supplement_v2.md) for current qualification and
+annotation rules, and use the v2 sidecar in the main lock.
+
 ## Fresh runs and fixed configuration
 
 The new experiment starts without any earlier responses. Historical development
@@ -135,18 +141,15 @@ make a topology-specific causal claim from A–D alone.
 ## Commands (PowerShell, repository root)
 
 ```powershell
-# Reproduce/validate scoring candidates; does not approve them.
-.\derived\.venv\Scripts\python.exe derived/prepare_final_scoring_units.py check
-
-# Only after the 64 scoring-unit decisions have been accepted:
-.\derived\.venv\Scripts\python.exe derived/prepare_final_scoring_units.py approve
+# Validate the reconciled, approved 239-unit sidecar and calibration import.
+.\derived\.venv\Scripts\python.exe derived/reconcile_benchmark_review.py check
 
 # Fresh main lock; this refuses pending or missing final units.
-.\derived\.venv\Scripts\python.exe derived/run_experiment.py lock --scope main --experiment derived/artifacts/candidate/experiments/main_v1 --units derived/benchmark/final_test_atomic_units_v1.approved.json
-.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment derived/artifacts/candidate/experiments/main_v1 --units derived/benchmark/final_test_atomic_units_v1.approved.json
+.\derived\.venv\Scripts\python.exe derived/run_experiment.py lock --scope main --experiment derived/artifacts/candidate/experiments/main_v1 --units derived/benchmark/final_test_atomic_units_v2.approved.json
+.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment derived/artifacts/candidate/experiments/main_v1 --units derived/benchmark/final_test_atomic_units_v2.approved.json
 
 # Repeat N = 1, 2, 3, after the main collection, each with the same lock.
-.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment derived/artifacts/candidate/experiments/main_v1 --units derived/benchmark/final_test_atomic_units_v1.approved.json --repetition 1
+.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment derived/artifacts/candidate/experiments/main_v1 --units derived/benchmark/final_test_atomic_units_v2.approved.json --repetition 1
 ```
 
 Fresh-calibration results, exact answers, and review instructions are linked from

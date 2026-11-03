@@ -1,0 +1,24 @@
+{
+  "sample_id": "S00ca1373be6d59c4",
+  "claim": "No Article 24 violation because the allegation lacked substantiation",
+  "source_correctness": "correct",
+  "supplied_context_grounding": "supported",
+  "supporting_label": "E4",
+  "source_span": {
+    "doc_id": "case_ki278_23",
+    "start": 139839,
+    "end": 142554,
+    "page": 40,
+    "text_sha256": "7bc1caaaefe688b4ed218fbcec81b728665c196ff1a1bf735f9fd5b61da417d4"
+  },
+  "emitted_labels": [
+    "E1",
+    "E2",
+    "E3",
+    "E5",
+    "E6",
+    "E7"
+  ],
+  "citation_gap": true,
+  "qualification": "Citation-gap judgment also checks the cited passages; E4 omission alone would not prove a gap if another emitted passage supplied the same finding."
+}

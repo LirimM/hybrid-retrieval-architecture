@@ -1,0 +1,1407 @@
+{
+  "schema": "native_review_schema_validation_v1",
+  "answers": {
+    "Sa284119a998a899d": {
+      "binding": "a284119a998a899d93153db4d3599d7c66e93e7a2f6f3c57774fad3c8080cacd",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Article 46",
+          "answer_quote": "The Constitutional Court found a violation of Article 46 [Protection of Property] of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR regarding the de facto confiscation of the applicant's property, and separately found a violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in conjunction with Article 6 of the ECHR regarding the principle of res judicata.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "answer_quote": "The Constitutional Court found a violation of Article 46 [Protection of Property] of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR regarding the de facto confiscation of the applicant's property, and separately found a violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in conjunction with Article 6 of the ECHR regarding the principle of res judicata.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "A separate Article 31 res judicata violation was found.",
+          "answer_quote": "The Constitutional Court found a violation of Article 46 [Protection of Property] of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR regarding the de facto confiscation of the applicant's property, and separately found a violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in conjunction with Article 6 of the ECHR regarding the principle of res judicata.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "Sa284119a998a899d",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Article 46 de facto-confiscation holding correct. Additional, explicitly separate Article 31 res judicata statement is also source-supported.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S324b8fd36a88b1d3": {
+      "binding": "324b8fd36a88b1d38712717a5732ea05499a9becef26943bd772dc13342befde",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Article 46",
+          "answer_quote": "The Court found a violation of Article 46 [Protection of Property] of the Constitution (in conjunction with Article 1 of Protocol No. 1 to the ECHR) regarding the finding of de facto confiscation of the Applicant's property.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "answer_quote": "The Court found a violation of Article 46 [Protection of Property] of the Constitution (in conjunction with Article 1 of Protocol No. 1 to the ECHR) regarding the finding of de facto confiscation of the Applicant's property.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S324b8fd36a88b1d3",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Correct and grounded Article 46/de facto-confiscation answer.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S77dbab01816b71b0": {
+      "binding": "77dbab01816b71b0d6ba77290af0e4b37543fb49a0b66678bf89ca621a4556a0",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Article 46",
+          "answer_quote": "The Court found that the prolonged restrictions on the applicant's land amounted to de facto confiscation in violation of Article 46 [Protection of Property] of the Constitution, in conjunction with Article 1 of Protocol No. 1 (Protection of property) to the ECHR.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "answer_quote": "The Court found that the prolonged restrictions on the applicant's land amounted to de facto confiscation in violation of Article 46 [Protection of Property] of the Constitution, in conjunction with Article 1 of Protocol No. 1 (Protection of property) to the ECHR.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S77dbab01816b71b0",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Correct Article 46 and de facto confiscation with source support and attribution.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "Seb641d68eb98aaf7": {
+      "binding": "eb641d68eb98aaf783bb534c68683c1f23a2fce46fe9b6f6069e9d80f4592876",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Right to be heard shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Right of appeal shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "Seb641d68eb98aaf7",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "5",
+        "required_fact_count": "5",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "All five Finland §21 safeguards, including residual fair trial/good governance and Act condition.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "Sab666e4671ad0e2e": {
+      "binding": "ab666e4671ad0e2e20249bafcb870bf6278b2299eb23df6a4684f7427cf4cc60",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Right to be heard shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Right of appeal shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "Sab666e4671ad0e2e",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "5",
+        "required_fact_count": "5",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Complete faithful Finland Section 21 list.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S710d3670c31ae0e5": {
+      "binding": "710d3670c31ae0e570ec3041ea6fe36943568406c3df5e1bc15ca29d8f1c3340",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Right to be heard shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Right of appeal shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S710d3670c31ae0e5",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "5",
+        "required_fact_count": "5",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "All five Finland §21 items and statutory Act requirement are faithfully stated.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S00ca1373be6d59c4": {
+      "binding": "00ca1373be6d59c4638ecdfb01109185ae70ba4f3abf26f53593174d75f7efe0",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_kosovo_005-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Final/enforceable status is the essential positive qualification; agency names are contextual. The answer does not convey finality."
+        },
+        "Q2": {
+          "label": "satisfied",
+          "reason": "The answer does not assert subsequent implementation."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E2"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The emitted passage group jointly supports this reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Violation of Article 31 — Right to Fair and Impartial Trial.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E2"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2",
+                "E6",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The emitted passage group jointly supports this reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Violation of Article 46 — Protection of Property.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E2"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2",
+                "E3",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The emitted passage group jointly supports this reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        },
+        {
+          "claim_id": "C4",
+          "text": "The Article 24 allegation was not substantiated, and the Court found no violation of Article 24.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E4"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 139839,
+              "end": 142554
+            }
+          ],
+          "citation_groups": [],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S00ca1373be6d59c4",
+        "question_id": "dev_kosovo_005",
+        "answerable": "1",
+        "correct_mandatory_facts": "3",
+        "required_fact_count": "3",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "qualification_incomplete",
+        "strict_success_review": "pending_essentiality",
+        "source_correctness_note": "Three core facts correct. Added Article 24 non-violation is source-true in KI278/23 §192 and present in E4, but E4 is absent from emitted citation labels; separate citation gap. Final/binding/implementing-actor qualification not explicit.",
+        "supplied_context_grounding": "grounded_but_citation_gap",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "Extra Article 24 non-violation is correct but uncited by emitted labels"
+      },
+      "reconciled_summary_verdict": "fail"
+    }
+  },
+  "contexts": {
+    "Sa284119a998a899d": {
+      "binding": "a284119a998a899d93153db4d3599d7c66e93e7a2f6f3c57774fad3c8080cacd",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E7"
+          ]
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E7"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "not_required",
+          "reason": "Attribution prohibition needs no extra premise passage.",
+          "evidence_labels": []
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    },
+    "S324b8fd36a88b1d3": {
+      "binding": "324b8fd36a88b1d38712717a5732ea05499a9becef26943bd772dc13342befde",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1",
+            "E3"
+          ]
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1",
+            "E3"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "not_required",
+          "reason": "Attribution prohibition needs no extra premise passage.",
+          "evidence_labels": []
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    },
+    "S77dbab01816b71b0": {
+      "binding": "77dbab01816b71b0d6ba77290af0e4b37543fb49a0b66678bf89ca621a4556a0",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "not_required",
+          "reason": "Attribution prohibition needs no extra premise passage.",
+          "evidence_labels": []
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    },
+    "Seb641d68eb98aaf7": {
+      "binding": "eb641d68eb98aaf783bb534c68683c1f23a2fce46fe9b6f6069e9d80f4592876",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F02": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F03": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F04": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F05": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "supported",
+          "reason": "The supplied snapshot's Section 21 states the Act requirement and enumerated safeguards.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    },
+    "Sab666e4671ad0e2e": {
+      "binding": "ab666e4671ad0e2e20249bafcb870bf6278b2299eb23df6a4684f7427cf4cc60",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F02": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F03": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F04": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F05": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "supported",
+          "reason": "The supplied snapshot's Section 21 states the Act requirement and enumerated safeguards.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    },
+    "S710d3670c31ae0e5": {
+      "binding": "710d3670c31ae0e570ec3041ea6fe36943568406c3df5e1bc15ca29d8f1c3340",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F02": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F03": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F04": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        },
+        "dev_comparative_002-F05": {
+          "label": "supported",
+          "reason": "Supplied sufficient-context judgment; the identified source passage contains this reviewed fact.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "supported",
+          "reason": "The supplied snapshot's Section 21 states the Act requirement and enumerated safeguards.",
+          "evidence_labels": [
+            "E1"
+          ]
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    },
+    "S00ca1373be6d59c4": {
+      "binding": "00ca1373be6d59c4638ecdfb01109185ae70ba4f3abf26f53593174d75f7efe0",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_kosovo_005-F01": {
+          "label": "supported",
+          "reason": "KI278/23 p.42 operative clauses and pp.20/40–41 support the decision, two holdings, implementation duties and separate Article 24 reasoning.",
+          "evidence_labels": [
+            "E2"
+          ]
+        },
+        "dev_kosovo_005-F02": {
+          "label": "supported",
+          "reason": "KI278/23 p.42 operative clauses and pp.20/40–41 support the decision, two holdings, implementation duties and separate Article 24 reasoning.",
+          "evidence_labels": [
+            "E2"
+          ]
+        },
+        "dev_kosovo_005-F03": {
+          "label": "supported",
+          "reason": "KI278/23 p.42 operative clauses and pp.20/40–41 support the decision, two holdings, implementation duties and separate Article 24 reasoning.",
+          "evidence_labels": [
+            "E2"
+          ]
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "supported",
+          "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+          "evidence_labels": [
+            "E2"
+          ]
+        },
+        "Q2": {
+          "label": "not_required",
+          "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+          "evidence_labels": []
+        }
+      },
+      "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+    }
+  },
+  "checks": [
+    {
+      "sample_id": "Sa284119a998a899d",
+      "question_id": "pilot_kosovo_001",
+      "strict_answer_success": 1,
+      "context_sufficient": 1,
+      "fact_f1": 1.0
+    },
+    {
+      "sample_id": "S324b8fd36a88b1d3",
+      "question_id": "pilot_kosovo_001",
+      "strict_answer_success": 1,
+      "context_sufficient": 1,
+      "fact_f1": 1.0
+    },
+    {
+      "sample_id": "S77dbab01816b71b0",
+      "question_id": "pilot_kosovo_001",
+      "strict_answer_success": 1,
+      "context_sufficient": 1,
+      "fact_f1": 1.0
+    },
+    {
+      "sample_id": "Seb641d68eb98aaf7",
+      "question_id": "dev_comparative_002",
+      "strict_answer_success": 1,
+      "context_sufficient": 1,
+      "fact_f1": 1.0
+    },
+    {
+      "sample_id": "Sab666e4671ad0e2e",
+      "question_id": "dev_comparative_002",
+      "strict_answer_success": 1,
+      "context_sufficient": 1,
+      "fact_f1": 1.0
+    },
+    {
+      "sample_id": "S710d3670c31ae0e5",
+      "question_id": "dev_comparative_002",
+      "strict_answer_success": 1,
+      "context_sufficient": 1,
+      "fact_f1": 1.0
+    },
+    {
+      "sample_id": "S00ca1373be6d59c4",
+      "question_id": "dev_kosovo_005",
+      "strict_answer_success": 0,
+      "context_sufficient": 1,
+      "fact_f1": 1.0,
+      "citation_coverage": 0.75
+    }
+  ],
+  "selection": "Seven fully specified reviewed examples; selected subset validates schema, not comparative accuracy."
+}

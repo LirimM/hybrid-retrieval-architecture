@@ -1,0 +1,17 @@
+{
+  "schema": "review_reconciliation_validation_v1",
+  "tests_passed": 35,
+  "command": "cd derived; .venv/Scripts/python.exe -m unittest test_review_reconciliation test_benchmark_evaluator test_experiment_runner test_article_scope",
+  "new_test_file_sha256": "d3ea9affaa1140c4a616be64db52fe0717b8aee3d4986c7cab911b1e364341e0",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "approved_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "frozen_gold_check": "passed",
+  "native_answer_review_counts": {
+    "pending": 17,
+    "complete": 7
+  },
+  "native_context_reviews_complete": 15,
+  "draft_claim_inventories_pending": 17,
+  "source_reconstruction": "All revised reference intervals reconstruct the original approved references; question hashes unchanged",
+  "final_test_model_responses": 0
+}

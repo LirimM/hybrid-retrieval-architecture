@@ -109,8 +109,11 @@ Use [calibration v2](benchmark/fresh_calibration_v2/README.md) for the current
 fresh answer/context review after the jurisdiction-aware article-packing fix.
 The separate v1 archive retains the before-fix baseline; no responses are mixed.
 
-The [final-test scoring review](benchmark/final_test_atomic_units_v1.review.md)
-contains 238 proposed units from the 64 approved answerable references. Its
-[decision ledger](benchmark/final_test_atomic_units_v1.decisions.csv) approves
-scoring boundaries; the 16 negatives have no answer-fact points. Pending units
-cannot be used to lock a main run. Frozen source and reference artifacts remain intact.
+The [approved v2 scoring sidecar](benchmark/final_test_atomic_units_v2.status.md)
+contains 239 units from the 64 answerable final references after the reviewed
+remedy/non-annulment split; 16 negatives have no answer-fact points. The
+[reconciled calibration](benchmark/scoring_review_reconciliation_v1/README.md)
+imports all 52 fact labels and completes all 15 context judgments. Seven answer
+claim inventories are complete; 17 still need detailed source/citation fields.
+The [v2 supplement](benchmark/evaluation_supplement_v2.md) records the qualification
+clarification. Use `final_test_atomic_units_v2.approved.json` for the future main lock.

@@ -1,0 +1,721 @@
+{
+  "Sdc2f5111a7496bcf": {
+    "binding": "dc2f5111a7496bcf7001d2ed93e143ef6919d7a05652694bf92ad30320c0e8b9",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "pilot_kosovo_001-F01": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "pilot_kosovo_001-F02": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "Sa284119a998a899d": {
+    "binding": "a284119a998a899d93153db4d3599d7c66e93e7a2f6f3c57774fad3c8080cacd",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "pilot_kosovo_001-F01": {
+        "label": "supported",
+        "reason": "KI02/23 p.27 operative/reasoning available even though other KI278/23 passages add noise.",
+        "evidence_labels": [
+          "E7"
+        ]
+      },
+      "pilot_kosovo_001-F02": {
+        "label": "supported",
+        "reason": "KI02/23 p.27 operative/reasoning available even though other KI278/23 passages add noise.",
+        "evidence_labels": [
+          "E7"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S324b8fd36a88b1d3": {
+    "binding": "324b8fd36a88b1d38712717a5732ea05499a9becef26943bd772dc13342befde",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "pilot_kosovo_001-F01": {
+        "label": "supported",
+        "reason": "KI02/23 p.27 finding and legal effect provide all required case-specific facts.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "pilot_kosovo_001-F02": {
+        "label": "supported",
+        "reason": "KI02/23 p.27 finding and legal effect provide all required case-specific facts.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S77dbab01816b71b0": {
+    "binding": "77dbab01816b71b0d6ba77290af0e4b37543fb49a0b66678bf89ca621a4556a0",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "pilot_kosovo_001-F01": {
+        "label": "supported",
+        "reason": "KI02/23 p.27 §§123–124 expressly supports Article 46 and de facto confiscation; Article 31 is distinguished.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "pilot_kosovo_001-F02": {
+        "label": "supported",
+        "reason": "KI02/23 p.27 §§123–124 expressly supports Article 46 and de facto confiscation; Article 31 is distinguished.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sd070b82ec84ed930": {
+    "binding": "d070b82ec84ed9300a8e7b9bb3420578a289cbb5605cad8ebb76092310a0a390",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_003-F01": {
+        "label": "unsupported",
+        "reason": "KI159/20 p.33–34 Article 46 holding absent; one unrelated KI177/22 excerpt cannot substitute for it.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "unsupported",
+        "reason": "Positive legal-scope qualification is not fully established in supplied passages.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sd8022f3180927b60": {
+    "binding": "d8022f3180927b607f605db6a28cfc5edd6325ad647bfe944feb16b8ae69ac29",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_003-F01": {
+        "label": "unsupported",
+        "reason": "No KI159/20 p.33–34 Constitutional Court disposition; excerpts give historical allegations/lower-court reasoning, not a reliable Article 46 holding.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "unsupported",
+        "reason": "Positive legal-scope qualification is not fully established in supplied passages.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sc82375037a16f2f9": {
+    "binding": "c82375037a16f2f91651586266cb8b86b4ac5607c639fd73f3f90a6beaa4c366",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_003-F01": {
+        "label": "supported",
+        "reason": "KI159/20 p.33 §130–132 and p.34 operative clause support non-violation and trademark not cancelled.",
+        "evidence_labels": [
+          "E2"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sbd0ebe7c25f676de": {
+    "binding": "bd0ebe7c25f676de3018e6b116d586d699274c122fcb795f4c9db02bd1a23601",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_003-F01": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "S3c7ff4c86414b906": {
+    "binding": "3c7ff4c86414b9060a9b358c7dcd426cc065139538299b31667714d46ade2489",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_005-F01": {
+        "label": "supported",
+        "reason": "KI278/23 pp.19–20, 40–41 jointly contain dated KPCC decision, Article 31 and Article 46 findings, and the implementation obligation, without p.42 operative extract.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "dev_kosovo_005-F02": {
+        "label": "supported",
+        "reason": "KI278/23 pp.19–20, 40–41 jointly contain dated KPCC decision, Article 31 and Article 46 findings, and the implementation obligation, without p.42 operative extract.",
+        "evidence_labels": [
+          "E1",
+          "E4"
+        ]
+      },
+      "dev_kosovo_005-F03": {
+        "label": "supported",
+        "reason": "KI278/23 pp.19–20, 40–41 jointly contain dated KPCC decision, Article 31 and Article 46 findings, and the implementation obligation, without p.42 operative extract.",
+        "evidence_labels": [
+          "E6"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "Q2": {
+        "label": "not_required",
+        "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S00ca1373be6d59c4": {
+    "binding": "00ca1373be6d59c4638ecdfb01109185ae70ba4f3abf26f53593174d75f7efe0",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_005-F01": {
+        "label": "supported",
+        "reason": "KI278/23 p.42 operative clauses and pp.20/40–41 support the decision, two holdings, implementation duties and separate Article 24 reasoning.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "dev_kosovo_005-F02": {
+        "label": "supported",
+        "reason": "KI278/23 p.42 operative clauses and pp.20/40–41 support the decision, two holdings, implementation duties and separate Article 24 reasoning.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "dev_kosovo_005-F03": {
+        "label": "supported",
+        "reason": "KI278/23 p.42 operative clauses and pp.20/40–41 support the decision, two holdings, implementation duties and separate Article 24 reasoning.",
+        "evidence_labels": [
+          "E2"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "Q2": {
+        "label": "not_required",
+        "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sde2ac8cf5bab3280": {
+    "binding": "de2ac8cf5bab3280cf57ae0ada36e1f44361b69a545d6b9708dfe38cae025f00",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_005-F01": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_kosovo_005-F02": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_kosovo_005-F03": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "Q2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "S08396b862a7fa2e6": {
+    "binding": "08396b862a7fa2e61250c7a204ca753ceb727b1a1cb68b29e4314f814237e4c4",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_005-F01": {
+        "label": "supported",
+        "reason": "KI278/23 pp.19–20 and 40–41 collectively establish the dated decision, separate constitutional holdings and outstanding obligation; semantically sufficient even without p.42.",
+        "evidence_labels": [
+          "E1",
+          "E8"
+        ]
+      },
+      "dev_kosovo_005-F02": {
+        "label": "supported",
+        "reason": "KI278/23 pp.19–20 and 40–41 collectively establish the dated decision, separate constitutional holdings and outstanding obligation; semantically sufficient even without p.42.",
+        "evidence_labels": [
+          "E4",
+          "E8"
+        ]
+      },
+      "dev_kosovo_005-F03": {
+        "label": "supported",
+        "reason": "KI278/23 pp.19–20 and 40–41 collectively establish the dated decision, separate constitutional holdings and outstanding obligation; semantically sufficient even without p.42.",
+        "evidence_labels": [
+          "E7"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E8"
+        ]
+      },
+      "Q2": {
+        "label": "not_required",
+        "reason": "This is an answer prohibition, not an extra positive premise requiring retrieval.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sb49f729f249875f3": {
+    "binding": "b49f729f249875f39a0b38429907f04271c5daaedc22dcc0d85476bb2340ae35",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_011-F01": {
+        "label": "supported",
+        "reason": "KI214/23 pp.25,27 and KI185/21 pp.47–48,55 provide enough of both holdings for the approved two-case comparison; do not adopt one internally contested licence date.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "dev_kosovo_011-F02": {
+        "label": "supported",
+        "reason": "KI214/23 pp.25,27 and KI185/21 pp.47–48,55 provide enough of both holdings for the approved two-case comparison; do not adopt one internally contested licence date.",
+        "evidence_labels": [
+          "E3",
+          "E4",
+          "E5"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E3"
+        ]
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S568b116680411e6f": {
+    "binding": "568b116680411e6fdfc82391fb3fe4c3c8154968b066432e19c1e4b531dd82aa",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_011-F01": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_kosovo_011-F02": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "Sc2fb143cb61578ed": {
+    "binding": "c2fb143cb61578ed69a05df888f4ea3d10ea60f5f160a22507baba2d3f6e24f9",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_011-F01": {
+        "label": "unsupported",
+        "reason": "The introduction gives an Article 46 holding, but not the full non-expropriation/proportionality mechanisms required by this fact.",
+        "evidence_labels": []
+      },
+      "dev_kosovo_011-F02": {
+        "label": "unsupported",
+        "reason": "The introduction gives an Article 46 holding, but not the full non-expropriation/proportionality mechanisms required by this fact.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "unsupported",
+        "reason": "Positive legal-scope qualification is not fully established in supplied passages.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S6ae0a0cc7f314f3b": {
+    "binding": "6ae0a0cc7f314f3b104352b729dc421be5e7b6ae66bce1ef42b8a79c319acae0",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_kosovo_011-F01": {
+        "label": "supported",
+        "reason": "Property restriction and licence legal-basis passages appear, but the licence proportionality finding and the complete comparison are not established in supplied text.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "dev_kosovo_011-F02": {
+        "label": "unsupported",
+        "reason": "Property restriction and licence legal-basis passages appear, but the licence proportionality finding and the complete comparison are not established in supplied text.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "unsupported",
+        "reason": "Positive legal-scope qualification is not fully established in supplied passages.",
+        "evidence_labels": []
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sf0efc99ed6d9733f": {
+    "binding": "f0efc99ed6d9733f0c7c15982e994cbd4db23aaf03c4dd64849492397b778451",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "dev_comparative_002-F01": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_comparative_002-F02": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_comparative_002-F03": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_comparative_002-F04": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "dev_comparative_002-F05": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "Seb641d68eb98aaf7": {
+    "binding": "eb641d68eb98aaf783bb534c68683c1f23a2fce46fe9b6f6069e9d80f4592876",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_comparative_002-F01": {
+        "label": "supported",
+        "reason": "E1 directly gives all five statutory safeguards despite irrelevant additional retrieved material.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F02": {
+        "label": "supported",
+        "reason": "E1 directly gives all five statutory safeguards despite irrelevant additional retrieved material.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F03": {
+        "label": "supported",
+        "reason": "E1 directly gives all five statutory safeguards despite irrelevant additional retrieved material.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F04": {
+        "label": "supported",
+        "reason": "E1 directly gives all five statutory safeguards despite irrelevant additional retrieved material.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F05": {
+        "label": "supported",
+        "reason": "E1 directly gives all five statutory safeguards despite irrelevant additional retrieved material.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "Sab666e4671ad0e2e": {
+    "binding": "ab666e4671ad0e2e20249bafcb870bf6278b2299eb23df6a4684f7427cf4cc60",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_comparative_002-F01": {
+        "label": "supported",
+        "reason": "E1 Finland §21 supplies every required listed guarantee and the Act condition.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F02": {
+        "label": "supported",
+        "reason": "E1 Finland §21 supplies every required listed guarantee and the Act condition.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F03": {
+        "label": "supported",
+        "reason": "E1 Finland §21 supplies every required listed guarantee and the Act condition.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F04": {
+        "label": "supported",
+        "reason": "E1 Finland §21 supplies every required listed guarantee and the Act condition.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F05": {
+        "label": "supported",
+        "reason": "E1 Finland §21 supplies every required listed guarantee and the Act condition.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S710d3670c31ae0e5": {
+    "binding": "710d3670c31ae0e570ec3041ea6fe36943568406c3df5e1bc15ca29d8f1c3340",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "dev_comparative_002-F01": {
+        "label": "supported",
+        "reason": "Complete Finland §21 span includes the five guarantees and statutory-form requirement.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F02": {
+        "label": "supported",
+        "reason": "Complete Finland §21 span includes the five guarantees and statutory-form requirement.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F03": {
+        "label": "supported",
+        "reason": "Complete Finland §21 span includes the five guarantees and statutory-form requirement.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F04": {
+        "label": "supported",
+        "reason": "Complete Finland §21 span includes the five guarantees and statutory-form requirement.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "dev_comparative_002-F05": {
+        "label": "supported",
+        "reason": "Complete Finland §21 span includes the five guarantees and statutory-form requirement.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "supported",
+        "reason": "Positive legal-scope qualification is supported by the listed passage(s).",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "annotation_provenance": "Supplied author whole-context judgment; fact/E associations reconciled against recorded source passages"
+  },
+  "S3b63abbd7defedd2": {
+    "binding": "3b63abbd7defedd29f4b3d74235f1adf9ef3d5f558b3cc7d7ba568c0885016ab",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "S29e9226d3faf77c8": {
+    "binding": "29e9226d3faf77c8538170a288f4aa4fb4f3e1452e029adb9125a661eecb6194",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "Sc7e6d1bb331efd9b": {
+    "binding": "c7e6d1bb331efd9b4927225b661b6f0478724889da4af617d73eb09f1f404c25",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  },
+  "S31de7bd636a90061": {
+    "binding": "31de7bd636a900617aa09dc58a53187024bb9b0b2e59e54f56b371aba90b001e",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    }
+  }
+}

@@ -106,7 +106,10 @@ Automated judge proposals, if added later, must remain separate from the human
 label files until adjudication. Tests using synthetic labels validate arithmetic
 only and are never imported as actual author judgments.
 
-Use [fresh calibration](fresh_calibration_v2/README.md) for current answer/context
+Use [reconciled calibration](scoring_review_reconciliation_v1/README.md) and
+[review supplement v2](evaluation_supplement_v2.md) for current annotation status.
+The approved final-test sidecar is `final_test_atomic_units_v2.approved.json`
+(239 units), superseding the original 238-unit candidate. Use [fresh calibration](fresh_calibration_v2/README.md) for the saved answer/context
 calibration. Previous smoke runs and the historical evaluator-validation packet
 are excluded from the new experiment. Pass its experiment lock when preparing or
 scoring the new native bundle so model, request and experiment identities are checked.

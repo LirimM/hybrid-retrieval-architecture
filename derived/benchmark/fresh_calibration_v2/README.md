@@ -1,5 +1,11 @@
 # Fresh A–D calibration v2 — current configuration
 
+**Review received and reconciled.** See [current reviewed metrics and remaining
+annotation detail](../scoring_review_reconciliation_v1/README.md). The original
+collection files and pending-template metrics below remain archived unchanged.
+All 52 fact labels and 15 context judgments are now imported; seven native answer
+inventories are complete and 17 retain summaries while awaiting claim detail.
+
 The C/D named-article packer now respects the country explicitly named in a question. Unknown or multiple-country scope retains ordinary ranking. This entire six-question A–D batch is freshly generated under a new lock. No answers are reused from v1 or historical runs; no final-test questions are sent to the model.
 
 The [before-fix baseline](../fresh_calibration_v1/README.md) is preserved separately. Review this v2 batch only for current calibration.
