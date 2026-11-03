@@ -1,0 +1,30 @@
+{
+  "schema": "fresh_experiment_software_validation_v1",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "checks": [
+    {
+      "command": "derived/.venv/Scripts/python.exe -m unittest discover -s derived -p test_benchmark_evaluator.py",
+      "passed": 15
+    },
+    {
+      "command": "derived/.venv/Scripts/python.exe -m unittest discover -s derived -p test_experiment_runner.py",
+      "passed": 10
+    },
+    {
+      "command": "derived/.venv/Scripts/python.exe derived/prepare_final_scoring_units.py check",
+      "status": "passed",
+      "answerable_questions": 64,
+      "proposed_fact_units": 238
+    },
+    {
+      "command": "derived/.venv/Scripts/python.exe derived/freeze_pilot_development_gold.py check",
+      "status": "passed",
+      "frozen_questions": 120
+    }
+  ],
+  "test_files_sha256": {
+    "test_benchmark_evaluator.py": "3aea58a5611c1e7117d946303fadc3b09f291d68ed1ba86b43419c2d199c29a2",
+    "test_experiment_runner.py": "6cf5c1b9f9723089834d98f19ba124b4f2d56a59ddf7cb9ea6a238b102afaa65"
+  },
+  "synthetic_test_labels_are_not_human_reviews": true
+}

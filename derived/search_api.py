@@ -28,6 +28,7 @@ PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
 if PROFILE not in {"pilot", "candidate"}:
     raise RuntimeError(f"Unknown retrieval profile: {PROFILE}")
 PRESUPPOSITION_GUARD = "Do not infer that an event occurred solely because the question asks about it. "
+GENERATOR_OPTIONS = {"num_ctx": 8192, "num_predict": 768, "temperature": 0}
 ART = HERE / "artifacts" / ("candidate" if PROFILE == "candidate" else "")
 app = FastAPI(title=f"{PROFILE.capitalize()} hybrid retrieval", version="0.2")
 state = {}
@@ -51,6 +52,7 @@ class AnswerRequest(BaseModel):
     jurisdiction: str | None = None
     version: str | None = None
     corpus_hash: str | None = None
+    reset_query_caches: bool = False
 
 
 @app.on_event("startup")
@@ -97,7 +99,7 @@ def startup():
 
 def runtime_fingerprint():
     files = ("search_api.py", "graph_retrieval.py", "evidence_packing.py",
-             "reranker.py", "pipeline.py", "model_lock.json", "evaluation_traces.py")
+             "reranker.py", "pipeline.py", "local_http.py", "model_lock.json", "evaluation_traces.py")
     return {name: hashlib.sha256((HERE / name).read_bytes()).hexdigest() for name in files}
 
 
@@ -106,6 +108,9 @@ def health():
     return {"status": "ready", "corpus_hash": state["info"]["corpus_hash"],
             "evidence_trace_schema": "evidence_trace_v1",
             "runtime_fingerprint": state.get("runtime_fingerprint"),
+            "model_digest": state["lock"]["generator"]["digest"],
+            "generator_options": GENERATOR_OPTIONS,
+            "generation_settings": {"think": False, "format": "json", "keep_alive": "30m"},
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
             "graph_retrieval_policy": getattr(state["graph"], "retrieval_policy", "pilot-two-hop-v1") if state["graph"] else None,
@@ -222,11 +227,30 @@ def search(req: SearchRequest):
             "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
 
 
+def named_article_jurisdiction(question, jurisdictions, request_jurisdiction=None):
+    """Resolve explicit country scope from the question, never from benchmark gold.
+
+    A single-article shortcut is inappropriate when country scope is absent or
+    spans multiple countries. In those cases retain the normal ranked packer.
+    """
+    mentioned = {country for country in jurisdictions if re.search(
+        r"(?<!\w)" + re.escape(country) + r"(?!\w)", question, re.I)}
+    if len(mentioned) > 1:
+        return None
+    if mentioned:
+        country = next(iter(mentioned))
+        return country if request_jurisdiction in (None, country) else None
+    return request_jurisdiction
+
+
 @app.post("/answer")
 def answer(req: AnswerRequest):
     total_started = time.perf_counter()
     if req.corpus_hash and req.corpus_hash != state["info"]["corpus_hash"]:
         raise HTTPException(409, "Corpus fingerprint mismatch")
+    if req.reset_query_caches:
+        query_embedding.cache_clear()
+        state["reranker"].score_cache.clear()
     modes = {"A": None, "B": "dense", "C": "hybrid", "D": "graph"}
     if req.system == "D" and state["graph"] is None:
         raise HTTPException(503, "System D requires a graph built for this corpus")
@@ -240,8 +264,12 @@ def answer(req: AnswerRequest):
     case_named = bool(re.search(r"\bKI\s*\d{1,3}\s*[/\-]\s*\d{2}\b", req.question, re.I))
     comparative = bool(re.search(r"\b(compare|versus|vs\.?|between|alongside|relation to)\b", req.question, re.I))
     judgment_query = bool(re.search(r"\b(?:court|judgment|case|dispute|applicant|municipality|proceedings|claim|licen[cs]e)\b", req.question, re.I))
-    if req.system in "CD" and len(named_articles) == 1 and not case_named and not comparative and not judgment_query:
+    article_jurisdiction = named_article_jurisdiction(
+        req.question, {x["jurisdiction"] for x in state["items"]}, req.jurisdiction)
+    if (req.system in "CD" and len(named_articles) == 1 and not case_named and
+            not comparative and not judgment_query and article_jurisdiction is not None):
         targeted = [x for x in candidates if x["kind"] == "constitution" and
+                    x["jurisdiction"] == article_jurisdiction and
                     x["label"] in {prefix + next(iter(named_articles))
                                    for prefix in ("article_", "art_", "section_")}]
         if targeted:
@@ -284,9 +312,9 @@ def answer(req: AnswerRequest):
     model = state["lock"]["generator"]["name"]
     if models.get(model) != state["lock"]["generator"]["digest"]:
         raise HTTPException(503, "Pinned generator model is unavailable or changed")
-    options = {"num_ctx": 8192, "num_predict": 768, "temperature": 0}
+    options = dict(GENERATOR_OPTIONS)
     payload = {"model": model, "prompt": prompt, "stream": False, "format": "json",
-               "options": options}
+               "options": options, "keep_alive": "30m"}
     if model.startswith("qwen3.5"):
         payload["think"] = False
     started = time.perf_counter()
@@ -309,6 +337,11 @@ def answer(req: AnswerRequest):
            "raw_response": result.get("response", ""), "generation_parse_error": parse_error,
            "raw_citations": parsed.get("citations", []),
            "request_filters": {"jurisdiction": req.jurisdiction, "version": req.version},
+           "query_cache_policy": "cleared_per_request" if req.reset_query_caches else "shared",
+           "generation_settings": {"think": payload.get("think"), "format": "json", "keep_alive": "30m"},
+           "ollama_timings": {key: result.get(key) for key in (
+               "total_duration", "load_duration", "prompt_eval_count", "prompt_eval_duration",
+               "eval_count", "eval_duration", "done_reason")},
            "runtime_fingerprint": state.get("runtime_fingerprint") or runtime_fingerprint(),
            "answer": str(parsed.get("answer", "")), "abstained": bool(parsed.get("abstained", False)),
            "claims": parsed.get("claims", []), "citations": citations,
@@ -318,6 +351,7 @@ def answer(req: AnswerRequest):
            "evidence": [{"id": x["id"], "doc_id": x["doc_id"], "page": x["page"]} for x in evidence],
            "retrieval_mode": mode, "reranker": retrieved.get("reranker_status") if retrieved else None,
            "evidence_policy": evidence_policy,
+           "named_article_jurisdiction": article_jurisdiction if evidence_policy == "single_named_article" else None,
            "selected_assessments": selected_assessments,
            "model": model, "model_digest": models[model],
            "generator_options": options, "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),

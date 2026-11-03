@@ -1,6 +1,12 @@
-# Thesis-author review handoff — updated 1 November 2026
+# Thesis-author review handoff — current evaluation stage
 
 The 66-document source corpus, chronology, Chroma content, selected-issue Kosovo graph, and all 120 reference/evidence gold records are frozen in separate manifests. The [combined inventory](../benchmark/benchmark_gold_120_manifest.json) pins 20 pilot, 20 development, and 80 final-test questions: 96 answerable and 24 corpus-relative negatives. Source/evidence review is complete; no further confirmation of these amendments is needed.
+
+## Start here now
+
+1. Read [final-test scoring units](../benchmark/final_test_atomic_units_v1.review.md), focusing first on its 15 highlighted judgments. The 238 units partition the already accepted references for 64 answerable questions. Approve/correct the point boundaries in the [decision ledger](../benchmark/final_test_atomic_units_v1.decisions.csv). This does not reopen every PDF or change question wording.
+2. Review the fresh six-question A–D calibration: context sufficiency first, generated answers second, then pooled relevance if reporting nDCG. Use [the current calibration handoff](../benchmark/fresh_calibration_v2/README.md) for files and question-specific judgments. The before-fix v1 batch and earlier historical experiments remain separate and contribute no answers to v2.
+3. After unit approval and calibration, freeze the new main configuration and collect all 480 main answers afresh. Control adapters and dedicated performance measurements remain implementation work. See [execution supplement](../benchmark/experiment_supplement_v1.md).
 
 Use the [accepted gold decision ledger](../benchmark/final_test_gold_author_decisions.csv), [gold JSON](../benchmark/final_test_gold.json), and [status report](../benchmark/final_test_gold_status.md) for current final-test records. The freeze pins 76 complete evidence sets, 155 answerable spans, 27 negative premise spans, source hashes, and exact character offsets. Verify with `derived/.venv/Scripts/python.exe derived/freeze_final_test_gold.py check`. The Italy Article 24 offset issue is resolved.
 
@@ -26,4 +32,4 @@ Current checked counts among 66 included sources: filename/country identifiers *
 
 The selected-issue graph already contains 63 author-reviewed findings and 25 Court-reasoning citation occurrences; three applicant-attributed mentions remain excluded from Court citation edges. The [graph review ledger](graph_review_decisions.csv) is frozen provenance for that graph. Its date column is retained because the graph hash depends on the ledger bytes and author-review dates are embedded in the RDF. Changing that historical ledger would require an explicit new graph version. Full-cohort coverage does not certify exhaustive issue annotation.
 
-Next prepare the final-test atomic scoring sidecar, collect fresh exploratory A-D answers for scoring calibration, lock system settings, and run all 120 questions through A–D with split-specific reporting. See [the evaluator guide](../benchmark/evaluator_v1.md) and [supplement](../benchmark/evaluation_supplement_v1.md). The prepared historical nine-response packet is optional calibration material, not another source/gold approval gate. Generated answer claims and citation support will need adjudication after the common runs. Keep benchmark gold outside Chroma and graph-construction inputs.
+The final-test atomic sidecar is now prepared for boundary approval, and the common runner collects a new exploratory A–D calibration batch under its own lock. See [the evaluator guide](../benchmark/evaluator_v1.md), [scoring supplement](../benchmark/evaluation_supplement_v1.md), and [execution supplement](../benchmark/experiment_supplement_v1.md). The historical nine-response packet is excluded from the new experiment. Generated answer claims and citation support need adjudication on the fresh outputs. Keep benchmark gold outside Chroma and graph-construction inputs.

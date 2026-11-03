@@ -37,6 +37,27 @@ def validate_bundle(gold, bundle, lock=None):
         raise ValueError("Empty or duplicate question/system rows; repeats need separate run bundles")
     for record in records:
         validate_run(gold, record)
+    if lock:
+        verify_hash(lock, "lock_hash")
+        if (lock.get("status") != "frozen" or lock["inventory_hash"] != bundle["inventory_hash"] or
+                lock["supplement_sha256"] != sha(SUPPLEMENT.read_text(encoding="utf-8").encode())):
+            raise ValueError("Experiment lock differs from gold or scoring supplement")
+        for name, digest in lock["evaluator_files_sha256"].items():
+            if digest != sha((ROOT / "derived" / name).read_bytes()):
+                raise ValueError("Experiment code changed after lock")
+        for record in records:
+            run = record["run"]
+            if ({k: run[k] for k in ("model_digest", "generator_options", "runtime_fingerprint", "corpus_hash")}
+                    != lock["configuration"]):
+                raise ValueError("Run configuration differs from experiment lock")
+            if lock.get("schema") == "benchmark_experiment_lock_v1":
+                if (record.get("experiment_id") != lock["experiment_id"] or
+                        record.get("lock_hash") != lock["lock_hash"] or
+                        record.get("provenance") != "native_trace" or
+                        run.get("generation_settings") != lock["generation_settings"] or
+                        run.get("request_filters") != lock["request_filters"] or
+                        run.get("query_cache_policy") != lock["query_cache_policy"]):
+                    raise ValueError("Response is not from the locked fresh experiment")
     if bundle["purpose"] == "development_validation":
         if any(gold.questions[r["question_id"]]["split"] == "final_test" for r in records):
             raise ValueError("Development validation must not consume final-test outputs")

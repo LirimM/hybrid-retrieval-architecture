@@ -1,0 +1,2716 @@
+{
+  "schema": "final_test_atomic_units_v1",
+  "status": "pending_author_unit_approval",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "policy": "Equal credit per mandatory fact within a question; macro question means primary for answer scores; micro pooled counts explicit. Compound identity, condition and enumerated scope remain together when they express one proposition. Qualifiers remain separate and are not additional fact points. Whole approved reference governs fragment interpretation.",
+  "negative_question_ids": [
+    "FT-B1-17",
+    "FT-B1-18",
+    "FT-B1-19",
+    "FT-B1-20",
+    "FT-B2-17",
+    "FT-B2-18",
+    "FT-B2-19",
+    "FT-B2-20",
+    "FT-B3-17",
+    "FT-B3-18",
+    "FT-B3-19",
+    "FT-B3-20",
+    "FT-B4-17",
+    "FT-B4-18",
+    "FT-B4-19",
+    "FT-B4-20"
+  ],
+  "questions": {
+    "FT-B1-01": {
+      "question_hash": "1cb1e6678c783f1bded54d795c2401277d2b114a72571773c4b75c54baa96a57",
+      "question": "In KI196/21, what successive judicial roles raised the objective-impartiality issue and which judgment was affected?",
+      "approved_reference": "A judge previously participated in appellate proceedings and later on the Supreme Court panel in the same matter; the Court found objectively justified doubts about impartiality; challenged Supreme Court judgment was invalidated.",
+      "required_qualifications": "Do not assert guilt or decide the underlying merits; separate reasoning allegation need not be scored.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "A judge previously participated in appellate proceedings and later on the Supreme Court panel in the same matter",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 114,
+          "reference_quote": "A judge previously participated in appellate proceedings and later on the Supreme Court panel in the same matter; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "the Court found objectively justified doubts about impartiality",
+          "mandatory": true,
+          "reference_start": 114,
+          "reference_end": 179,
+          "reference_quote": "the Court found objectively justified doubts about impartiality; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "challenged Supreme Court judgment was invalidated",
+          "mandatory": true,
+          "reference_start": 179,
+          "reference_end": 229,
+          "reference_quote": "challenged Supreme Court judgment was invalidated."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-02": {
+      "question_hash": "9f03f9df03eb5484f34d50e037d6af255c99b309cb816ed09358a424ba45ccf4",
+      "question": "In the Special Chamber unpaid-salaries claim concerning the deceased employee Fazli Ademi, which disputed employment fact required a hearing, and what happened to the appellate judgment?",
+      "approved_reference": "Employment itself was not contested; beginning and duration of employment needed clarification at a hearing with applicant and Liquidation Authority; no hearing violated Article 31; appellate judgment invalidated and remanded.",
+      "required_qualifications": "€12,016.90 was a claimed, not awarded, salary amount; a separate €1,000.74 employment-termination amount is not the award sought here.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Employment itself was not contested",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 37,
+          "reference_quote": "Employment itself was not contested; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "beginning and duration of employment needed clarification at a hearing with applicant and Liquidation Authority",
+          "mandatory": true,
+          "reference_start": 37,
+          "reference_end": 150,
+          "reference_quote": "beginning and duration of employment needed clarification at a hearing with applicant and Liquidation Authority; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "no hearing violated Article 31",
+          "mandatory": true,
+          "reference_start": 150,
+          "reference_end": 182,
+          "reference_quote": "no hearing violated Article 31; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "appellate judgment invalidated",
+          "mandatory": true,
+          "reference_start": 182,
+          "reference_end": 213,
+          "reference_quote": "appellate judgment invalidated "
+        },
+        {
+          "fact_id": "F5",
+          "text": "The appellate judgment was remanded for reconsideration.",
+          "mandatory": true,
+          "reference_start": 213,
+          "reference_end": 226,
+          "reference_quote": "and remanded."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-03": {
+      "question_hash": "6f737453c1247b8dbb2b2a26fb773aa07366fb409415906db3c9603a681ddfc8",
+      "question": "In KI241/23, how did the Court decide the applicant’s non-disclosure-of-identity request, and how did that differ from its treatment of the Supreme Court decision?",
+      "approved_reference": "Non-disclosure was rejected for insufficient exceptional justification; Court found Article 31 access-to-court violation; Supreme Court revision decision invalidated and remanded.",
+      "required_qualifications": "No adjudication of the property title; anonymity rejection is independent of successful access-to-court complaint.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Non-disclosure was rejected for insufficient exceptional justification",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 72,
+          "reference_quote": "Non-disclosure was rejected for insufficient exceptional justification; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Court found Article 31 access-to-court violation",
+          "mandatory": true,
+          "reference_start": 72,
+          "reference_end": 122,
+          "reference_quote": "Court found Article 31 access-to-court violation; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Supreme Court revision decision invalidated",
+          "mandatory": true,
+          "reference_start": 122,
+          "reference_end": 166,
+          "reference_quote": "Supreme Court revision decision invalidated "
+        },
+        {
+          "fact_id": "F4",
+          "text": "The Supreme Court revision decision was remanded for reconsideration.",
+          "mandatory": true,
+          "reference_start": 166,
+          "reference_end": 179,
+          "reference_quote": "and remanded."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-04": {
+      "question_hash": "e3a4b997e5387909530c1cc39a04e01c455fd863f60cfda1794fbc8be3ba7cb8",
+      "question": "In the dispute over an individual business’s transition from universal electricity supply to the liberalized market, how did the Constitutional Court assess the Supreme Court’s treatment of the disputed guidelines, and which constitutional guarantee was affected?",
+      "approved_reference": "Supreme Court failed to assess the contested guidelines against the substantive legal requirements (including Electricity Law Article 37(2)); that failure denied substantive judicial review/access to court under Article 31.",
+      "required_qualifications": "The Constitutional Court did not decide whether the guidelines were lawful or assess damages.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Supreme Court failed to assess the contested guidelines against the substantive legal requirements (including Electricity Law Article 37(2))",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 142,
+          "reference_quote": "Supreme Court failed to assess the contested guidelines against the substantive legal requirements (including Electricity Law Article 37(2)); "
+        },
+        {
+          "fact_id": "F2",
+          "text": "that failure denied substantive judicial review/access to court under Article 31",
+          "mandatory": true,
+          "reference_start": 142,
+          "reference_end": 223,
+          "reference_quote": "that failure denied substantive judicial review/access to court under Article 31."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-05": {
+      "question_hash": "7b7e16cbf2dd6e573b0ce0134ac556c8bffa0587d12189fbc89d74e785edfad4",
+      "question": "In KI41/22, how did the Constitutional Court assess the conditional hearing request and the SCSC Appellate Panel’s justification for deciding without a hearing?",
+      "approved_reference": "Conditional request was a real request, not waiver; no hearing at either instance; factual and legal matters were at issue; appellate panel omitted a sufficient justification and failed to address request; Article 31 violation.",
+      "required_qualifications": "No categorical right to oral hearing in every appeal; property/settlement merits not decided.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Conditional request was a real request, not waiver",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 52,
+          "reference_quote": "Conditional request was a real request, not waiver; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "no hearing at either instance",
+          "mandatory": true,
+          "reference_start": 52,
+          "reference_end": 83,
+          "reference_quote": "no hearing at either instance; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "factual and legal matters were at issue",
+          "mandatory": true,
+          "reference_start": 83,
+          "reference_end": 124,
+          "reference_quote": "factual and legal matters were at issue; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "appellate panel omitted a sufficient justification and failed to address request",
+          "mandatory": true,
+          "reference_start": 124,
+          "reference_end": 206,
+          "reference_quote": "appellate panel omitted a sufficient justification and failed to address request; "
+        },
+        {
+          "fact_id": "F5",
+          "text": "Article 31 violation",
+          "mandatory": true,
+          "reference_start": 206,
+          "reference_end": 227,
+          "reference_quote": "Article 31 violation."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-06": {
+      "question_hash": "91e02621e5271e604ac396bc41a7b368fa0db78635805463b83bc0e6e16c5a1d",
+      "question": "In KI49/20, what earlier constitutional reasoning requirement had the Court of Appeals failed to satisfy, and which additional constitutional complaint did the Court not examine separately?",
+      "approved_reference": "Court of Appeals failed to respond adequately to KI145/18 reasoning instructions regarding differing judicial case law; Article 31 violation; the Article 24 complaint was not examined separately.",
+      "required_qualifications": "Article 24 non-examination is not a ruling of non-violation; underlying salary/right claim not adjudicated.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Court of Appeals failed to respond adequately to KI145/18 reasoning instructions regarding differing judicial case law",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 120,
+          "reference_quote": "Court of Appeals failed to respond adequately to KI145/18 reasoning instructions regarding differing judicial case law; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Article 31 violation",
+          "mandatory": true,
+          "reference_start": 120,
+          "reference_end": 142,
+          "reference_quote": "Article 31 violation; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "the Article 24 complaint was not examined separately",
+          "mandatory": true,
+          "reference_start": 142,
+          "reference_end": 195,
+          "reference_quote": "the Article 24 complaint was not examined separately."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-07": {
+      "question_hash": "cdf5b2ee256554c380b5db9303e0e5584b9decc53c6bedb34992b87ab7485706",
+      "question": "In the complaint over a patient’s death after a urinary-bladder intervention, how did the Court assess the unavailable autopsy and contested expert evidence, and what was its Article 25 conclusion?",
+      "approved_reference": "An autopsy could not be performed in the circumstances; alternative expert/witness evidence was evaluated and the parties could challenge expert material; the challenged appellate prosecution decision was not contrary to Article 25.",
+      "required_qualifications": "No Constitutional Court medical-causation or negligence determination; do not generalize to all prosecution decisions.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "An autopsy could not be performed in the circumstances",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 56,
+          "reference_quote": "An autopsy could not be performed in the circumstances; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "alternative expert/witness evidence was evaluated",
+          "mandatory": true,
+          "reference_start": 56,
+          "reference_end": 106,
+          "reference_quote": "alternative expert/witness evidence was evaluated "
+        },
+        {
+          "fact_id": "F3",
+          "text": "and the parties could challenge expert material",
+          "mandatory": true,
+          "reference_start": 106,
+          "reference_end": 155,
+          "reference_quote": "and the parties could challenge expert material; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "the challenged appellate prosecution decision was not contrary to Article 25",
+          "mandatory": true,
+          "reference_start": 155,
+          "reference_end": 232,
+          "reference_quote": "the challenged appellate prosecution decision was not contrary to Article 25."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-08": {
+      "question_hash": "c84a5f29dbddad9120d9e11ee6e885a3b0ab9d392b1446a851c8a286cc0cfb14",
+      "question": "How did the reasonable-time findings in KI64/23 and KI73/24 differ, and which facts about judicial activity explain the distinct outcomes?",
+      "approved_reference": "KI64/23: roughly fourteen years without first-instance merits judgment, inactivity and procedural failings; Article 31 violation. KI73/24: active management of procedurally complex tax proceedings with multiple decisions; no substantiated reasonable-time violation. Contrast rests on court conduct and proceedings, not the subject matter alone.",
+      "required_qualifications": "No general rule that property proceedings are slow or taxes timely; neither judgment decides tax/property merits.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI64/23: roughly fourteen years without first-instance merits judgment, inactivity and procedural failings",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 108,
+          "reference_quote": "KI64/23: roughly fourteen years without first-instance merits judgment, inactivity and procedural failings; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI64/23: Article 31 violation",
+          "mandatory": true,
+          "reference_start": 108,
+          "reference_end": 130,
+          "reference_quote": "Article 31 violation. "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI73/24: active management of procedurally complex tax proceedings with multiple decisions",
+          "mandatory": true,
+          "reference_start": 130,
+          "reference_end": 222,
+          "reference_quote": "KI73/24: active management of procedurally complex tax proceedings with multiple decisions; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI73/24: no substantiated reasonable-time violation",
+          "mandatory": true,
+          "reference_start": 222,
+          "reference_end": 266,
+          "reference_quote": "no substantiated reasonable-time violation. "
+        },
+        {
+          "fact_id": "F5",
+          "text": "Both cases: Contrast rests on court conduct and proceedings, not the subject matter alone",
+          "mandatory": true,
+          "reference_start": 266,
+          "reference_end": 344,
+          "reference_quote": "Contrast rests on court conduct and proceedings, not the subject matter alone."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-09": {
+      "question_hash": "4fa4846b55e1b85039f215d8ea101603357ca55598cffebbacf71302f1d781f6",
+      "question": "In a Kosovo tax dispute in which a party requested Serbian-language documents and proceedings, how did the authorities respond to that request and what did the Constitutional Court decide?",
+      "approved_reference": "After the applicant's 17 July 2023 request, TAK emailed a Serbian translation of the draft audit report on 21 July 2023. The later audit report, appeal decision, and judicial proceedings did not respect the chosen Serbian official language, and the applicant had not expressly waived it. The Constitutional Court found violations of Articles 5 and 31.",
+      "required_qualifications": "Do not claim that TAK never translated any document. Distinguish the translated draft audit report from the later audit report, appeal decision, and judicial proceedings; do not infer postjudgment compliance.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "After the applicant's 17 July 2023 request, TAK emailed a Serbian translation of the draft audit report on 21 July 2023",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 121,
+          "reference_quote": "After the applicant's 17 July 2023 request, TAK emailed a Serbian translation of the draft audit report on 21 July 2023. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "The later audit report, appeal decision, and judicial proceedings did not respect the chosen Serbian official language",
+          "mandatory": true,
+          "reference_start": 121,
+          "reference_end": 241,
+          "reference_quote": "The later audit report, appeal decision, and judicial proceedings did not respect the chosen Serbian official language, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "and the applicant had not expressly waived it",
+          "mandatory": true,
+          "reference_start": 241,
+          "reference_end": 288,
+          "reference_quote": "and the applicant had not expressly waived it. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "The Constitutional Court found a violation of Article 5.",
+          "mandatory": true,
+          "reference_start": 288,
+          "reference_end": 344,
+          "reference_quote": "The Constitutional Court found violations of Articles 5 "
+        },
+        {
+          "fact_id": "F5",
+          "text": "The Constitutional Court found a violation of Article 31.",
+          "mandatory": true,
+          "reference_start": 344,
+          "reference_end": 351,
+          "reference_quote": "and 31."
+        }
+      ],
+      "focused_judgment": "Articles 5 and 31 earn separate credit; draft-report translation must not imply later judicial compliance."
+    },
+    "FT-B1-10": {
+      "question_hash": "00053427679bac9b64516edded33c107e36e7570ddc4dec29d703855d3a84a17",
+      "question": "In a case where a detention order expired before Supreme Court consideration, what did the Constitutional Court say about the ability to obtain judicial review despite expiration?",
+      "approved_reference": "Expiry does not erase the right to retrospective judicial review of detention legality; dismissal as moot infringed Articles 29(4) and 32.",
+      "required_qualifications": "The Court did not itself establish whether the original detention had been lawful.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Expiry does not erase the right to retrospective judicial review of detention legality",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 88,
+          "reference_quote": "Expiry does not erase the right to retrospective judicial review of detention legality; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Dismissal as moot infringed Article 29(4).",
+          "mandatory": true,
+          "reference_start": 88,
+          "reference_end": 131,
+          "reference_quote": "dismissal as moot infringed Articles 29(4) "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Dismissal as moot infringed Article 32.",
+          "mandatory": true,
+          "reference_start": 131,
+          "reference_end": 138,
+          "reference_quote": "and 32."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-11": {
+      "question_hash": "42b9b08632d91e7f88af1391f8b419118ae8af576be2b34d0f7b630548f8ccf7",
+      "question": "In an appeal rejected as late by an appellate prosecution office, what submission evidence did the Constitutional Court assess, how did the deadline apply, and which right was infringed?",
+      "approved_reference": "Postal evidence showed submission on 23 October 2023 within the eight-day deadline; postal submission controlled, not later receipt/registration; rejection infringed Article 32.",
+      "required_qualifications": "An actual internal clerical error was not conclusively established; no merits finding on prosecutorial complaint.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Postal evidence showed submission on 23 October 2023 within the eight-day deadline",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 84,
+          "reference_quote": "Postal evidence showed submission on 23 October 2023 within the eight-day deadline; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "postal submission controlled, not later receipt/registration",
+          "mandatory": true,
+          "reference_start": 84,
+          "reference_end": 146,
+          "reference_quote": "postal submission controlled, not later receipt/registration; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "rejection infringed Article 32",
+          "mandatory": true,
+          "reference_start": 146,
+          "reference_end": 177,
+          "reference_quote": "rejection infringed Article 32."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-12": {
+      "question_hash": "fb73ee27060cacd8fa209002119914e9bf39327fe3c48d9b68bfbf066c56e749",
+      "question": "In KI106/25 and KI121/23, how did the Constitutional Court assess the Supreme Court's exercise of revision powers under Article 224 of the Law on Contested Procedure, and why did its Article 31 conclusions differ?",
+      "approved_reference": "KI106/25: Supreme Court used facts established by lower courts, corrected the application of substantive law under Article 224(1), and acted within its powers; no Article 31 violation. KI121/23: Constitutional Court interpreted the Supreme Court's reasoning as involving an incorrectly established factual situation following erroneous substantive-law application. Under Article 224(2), remand was required or an adequate explanation for not remanding; exercising merits-decision powers without that justification violated Article 31.",
+      "required_qualifications": "Do not assert the Supreme Court expressly admitted the facts were incomplete in those words. Do not say revision courts can never modify judgments. Neither underlying employment/compensation claim was determined by the Constitutional Court.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI106/25: Supreme Court used facts established by lower courts",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 64,
+          "reference_quote": "KI106/25: Supreme Court used facts established by lower courts, "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI106/25: corrected the application of substantive law under Article 224(1)",
+          "mandatory": true,
+          "reference_start": 64,
+          "reference_end": 131,
+          "reference_quote": "corrected the application of substantive law under Article 224(1), "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI106/25: and acted within its powers",
+          "mandatory": true,
+          "reference_start": 131,
+          "reference_end": 160,
+          "reference_quote": "and acted within its powers; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI106/25: no Article 31 violation",
+          "mandatory": true,
+          "reference_start": 160,
+          "reference_end": 185,
+          "reference_quote": "no Article 31 violation. "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI121/23: Constitutional Court interpreted the Supreme Court's reasoning as involving an incorrectly established factual situation following erroneous substantive-law application",
+          "mandatory": true,
+          "reference_start": 185,
+          "reference_end": 365,
+          "reference_quote": "KI121/23: Constitutional Court interpreted the Supreme Court's reasoning as involving an incorrectly established factual situation following erroneous substantive-law application. "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI121/23: Under Article 224(2), remand was required or an adequate explanation for not remanding",
+          "mandatory": true,
+          "reference_start": 365,
+          "reference_end": 453,
+          "reference_quote": "Under Article 224(2), remand was required or an adequate explanation for not remanding; "
+        },
+        {
+          "fact_id": "F7",
+          "text": "KI121/23: exercising merits-decision powers without that justification violated Article 31",
+          "mandatory": true,
+          "reference_start": 453,
+          "reference_end": 534,
+          "reference_quote": "exercising merits-decision powers without that justification violated Article 31."
+        }
+      ],
+      "focused_judgment": "Keep each case's fact/law reasoning, power and outcome attributed correctly; no Supreme Court admission is implied."
+    },
+    "FT-B1-13": {
+      "question_hash": "2b2d33709100c749488f58ab7fa8bc01f9cd5d74875a632271a40f5c45dc7ac5",
+      "question": "How did the Constitutional Court's assessment of investigative obligations under Article 25 differ between the illness-related death of a prisoner whose sentence had been temporarily suspended and the death investigated following a urinary-bladder operation?",
+      "approved_reference": "KI111/25: Deceased was no longer under de facto state custody during the sentence suspension; state authorities had provided medical services, the fatal illness and cause of death were known, and the Court found that the alleged independent-investigation obligation was not triggered in these circumstances. KI19/26: Prosecutors actually investigated suspected medical negligence, obtained further expert evidence, and allowed evidentiary challenges. An autopsy was impossible, but other evidence was available. The Court found no institutional failure to investigate responsibility and no substantiated Article 25 violation.",
+      "required_qualifications": "No categorical rule that death outside custody excludes investigative obligations. No determination of civil medical liability or a universal requirement that an autopsy be performed.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI111/25: Deceased was no longer under de facto state custody during the sentence suspension",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 94,
+          "reference_quote": "KI111/25: Deceased was no longer under de facto state custody during the sentence suspension; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI111/25: state authorities had provided medical services",
+          "mandatory": true,
+          "reference_start": 94,
+          "reference_end": 143,
+          "reference_quote": "state authorities had provided medical services, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI111/25: the fatal illness and cause of death were known",
+          "mandatory": true,
+          "reference_start": 143,
+          "reference_end": 192,
+          "reference_quote": "the fatal illness and cause of death were known, "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI111/25: and the Court found that the alleged independent-investigation obligation was not triggered in these circumstances",
+          "mandatory": true,
+          "reference_start": 192,
+          "reference_end": 308,
+          "reference_quote": "and the Court found that the alleged independent-investigation obligation was not triggered in these circumstances. "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI19/26: Prosecutors actually investigated suspected medical negligence",
+          "mandatory": true,
+          "reference_start": 308,
+          "reference_end": 381,
+          "reference_quote": "KI19/26: Prosecutors actually investigated suspected medical negligence, "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI19/26: obtained further expert evidence",
+          "mandatory": true,
+          "reference_start": 381,
+          "reference_end": 415,
+          "reference_quote": "obtained further expert evidence, "
+        },
+        {
+          "fact_id": "F7",
+          "text": "KI19/26: and allowed evidentiary challenges",
+          "mandatory": true,
+          "reference_start": 415,
+          "reference_end": 451,
+          "reference_quote": "and allowed evidentiary challenges. "
+        },
+        {
+          "fact_id": "F8",
+          "text": "KI19/26: An autopsy was impossible",
+          "mandatory": true,
+          "reference_start": 451,
+          "reference_end": 478,
+          "reference_quote": "An autopsy was impossible, "
+        },
+        {
+          "fact_id": "F9",
+          "text": "KI19/26: but other evidence was available",
+          "mandatory": true,
+          "reference_start": 478,
+          "reference_end": 512,
+          "reference_quote": "but other evidence was available. "
+        },
+        {
+          "fact_id": "F10",
+          "text": "KI19/26: The Court found no institutional failure to investigate responsibility",
+          "mandatory": true,
+          "reference_start": 512,
+          "reference_end": 583,
+          "reference_quote": "The Court found no institutional failure to investigate responsibility "
+        },
+        {
+          "fact_id": "F11",
+          "text": "KI19/26: and no substantiated Article 25 violation",
+          "mandatory": true,
+          "reference_start": 583,
+          "reference_end": 625,
+          "reference_quote": "and no substantiated Article 25 violation."
+        }
+      ],
+      "focused_judgment": "Separate actual investigative steps from the circumstance-specific obligation/outcome; no general outside-custody exemption."
+    },
+    "FT-B1-14": {
+      "question_hash": "4bc9fa482bca906f46acde18b016cb64c815a26f87ba09a0ec460b85f221927b",
+      "question": "In the indexed Austria 2013-revision constitution snapshot, what equality guarantees and public commitments does Article 7(1) contain?",
+      "approved_reference": "Nationals equal before law; privileges on birth, sex, estate, class, religion excluded; disability discrimination prohibited; Federation, Länder and municipalities commit to equal treatment of disabled and nondisabled persons in everyday life.",
+      "required_qualifications": "Do not include Article 7(2) separate gender promotion obligations or current-law changes.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Nationals equal before law",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 28,
+          "reference_quote": "Nationals equal before law; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "privileges on birth, sex, estate, class, religion excluded",
+          "mandatory": true,
+          "reference_start": 28,
+          "reference_end": 88,
+          "reference_quote": "privileges on birth, sex, estate, class, religion excluded; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "disability discrimination prohibited",
+          "mandatory": true,
+          "reference_start": 88,
+          "reference_end": 126,
+          "reference_quote": "disability discrimination prohibited; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Federation, Länder and municipalities commit to equal treatment of disabled and nondisabled persons in everyday life",
+          "mandatory": true,
+          "reference_start": 126,
+          "reference_end": 243,
+          "reference_quote": "Federation, Länder and municipalities commit to equal treatment of disabled and nondisabled persons in everyday life."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-15": {
+      "question_hash": "cf8df69ba411cb6bc3ae4c888ac55613f88b51aa323c32b2b7458cb90143a6f6",
+      "question": "How do Article 10 of Belgium’s indexed constitution and Articles 10bis and 11(2) of Luxembourg’s indexed constitution formulate equality before the law, eligibility for public employment, and women–men equality?",
+      "approved_reference": "Belgium: Belgians equal before law, conditional civil/military service eligibility, women–men equality guaranteed. Luxembourg: Luxembourgers equal before law, law specifies non-Luxembourger employment eligibility, women–men rights/duties equality and state action to remove obstacles.",
+      "required_qualifications": "Do not make real-world/effectiveness or broad nationality-rights claims; Belgium Article 11 not needed.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Belgium: Belgians equal before law",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 36,
+          "reference_quote": "Belgium: Belgians equal before law, "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Belgium: conditional civil/military service eligibility",
+          "mandatory": true,
+          "reference_start": 36,
+          "reference_end": 84,
+          "reference_quote": "conditional civil/military service eligibility, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Belgium: women–men equality guaranteed",
+          "mandatory": true,
+          "reference_start": 84,
+          "reference_end": 115,
+          "reference_quote": "women–men equality guaranteed. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Luxembourg: Luxembourgers equal before law",
+          "mandatory": true,
+          "reference_start": 115,
+          "reference_end": 159,
+          "reference_quote": "Luxembourg: Luxembourgers equal before law, "
+        },
+        {
+          "fact_id": "F5",
+          "text": "Luxembourg: law specifies non-Luxembourger employment eligibility",
+          "mandatory": true,
+          "reference_start": 159,
+          "reference_end": 214,
+          "reference_quote": "law specifies non-Luxembourger employment eligibility, "
+        },
+        {
+          "fact_id": "F6",
+          "text": "Luxembourg: women–men rights/duties equality",
+          "mandatory": true,
+          "reference_start": 214,
+          "reference_end": 247,
+          "reference_quote": "women–men rights/duties equality "
+        },
+        {
+          "fact_id": "F7",
+          "text": "Luxembourg: and state action to remove obstacles",
+          "mandatory": true,
+          "reference_start": 247,
+          "reference_end": 284,
+          "reference_quote": "and state action to remove obstacles."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B1-16": {
+      "question_hash": "a3d71f8a306dca4650cd78334369645cfbcdc9bf02bff27895e2489408451b48",
+      "question": "In the indexed Hungary Fundamental Law snapshot, which procedural guarantees does Article XXIV(1) require from public authorities?",
+      "approved_reference": "Impartial, fair treatment of matters within a reasonable time; decisions accompanied by reasons as provided by Act.",
+      "required_qualifications": "Do not import judicial trial guarantees of Article XXVIII or compensation in XXIV(2).",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Impartial, fair treatment of matters within a reasonable time",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 63,
+          "reference_quote": "Impartial, fair treatment of matters within a reasonable time; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "decisions accompanied by reasons as provided by Act",
+          "mandatory": true,
+          "reference_start": 63,
+          "reference_end": 115,
+          "reference_quote": "decisions accompanied by reasons as provided by Act."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-01": {
+      "question_hash": "fe6d4122eee083a08874981c037bddd18b50d5d00fcb75d8e68d2c61b993533e",
+      "question": "In the employment-dismissal dispute involving a jurisdictional conflict between the Basic Court and Commercial Court, which institution should have resolved that conflict?",
+      "approved_reference": "The Court of Appeals was required to refer the conflict for resolution by the Supreme Court; it could not determine the allocation itself.",
+      "required_qualifications": "The Constitutional Court did not decide employment entitlement; Article 31 established-by-law violation is background, not additional requested fact.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "The Court of Appeals was required to refer the conflict for resolution by the Supreme Court; it could not determine the allocation itself",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 138,
+          "reference_quote": "The Court of Appeals was required to refer the conflict for resolution by the Supreme Court; it could not determine the allocation itself."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-02": {
+      "question_hash": "4f6876e85d87d9e910b82abf4c1ef74abbfd93b0baadaf2ff633b54ac705003a",
+      "question": "In KI121/24, what error did the Supreme Court make when applying Labour Law time limits to the applicant’s court claim?",
+      "approved_reference": "Employer had 15 days to answer internal appeal; court filing on 5 May 2016 was within the follow-up 30 days; Supreme Court’s contrary calculation improperly denied Article 31 access to court.",
+      "required_qualifications": "No underlying salary entitlement adjudicated.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Employer had 15 days to answer internal appeal",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 48,
+          "reference_quote": "Employer had 15 days to answer internal appeal; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "court filing on 5 May 2016 was within the follow-up 30 days",
+          "mandatory": true,
+          "reference_start": 48,
+          "reference_end": 109,
+          "reference_quote": "court filing on 5 May 2016 was within the follow-up 30 days; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Supreme Court’s contrary calculation improperly denied Article 31 access to court",
+          "mandatory": true,
+          "reference_start": 109,
+          "reference_end": 191,
+          "reference_quote": "Supreme Court’s contrary calculation improperly denied Article 31 access to court."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-03": {
+      "question_hash": "49192ce95f7bc3275bd5f696be0005fd6ffccc59f2fd85e51314fe9d6266d455",
+      "question": "In the criminal trial involving evidence given by a minor witness, how did the Constitutional Court assess that testimony alongside the remaining inculpatory evidence, and what effect did that have on its remedy?",
+      "approved_reference": "Minor A.S. testimony unlawfully obtained; evidence also included guilty plea, border/video record and interceptions; testimony not sole or decisive; Court found Article 31 procedural noncompliance but gave a declaratory finding without annulling criminal judgment.",
+      "required_qualifications": "Do not state that evidence was legally permissible or that a retrial was required; Constitutional Court did not retry criminal merits.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Minor A.S. testimony unlawfully obtained",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 42,
+          "reference_quote": "Minor A.S. testimony unlawfully obtained; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "evidence also included guilty plea, border/video record and interceptions",
+          "mandatory": true,
+          "reference_start": 42,
+          "reference_end": 117,
+          "reference_quote": "evidence also included guilty plea, border/video record and interceptions; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "testimony not sole or decisive",
+          "mandatory": true,
+          "reference_start": 117,
+          "reference_end": 149,
+          "reference_quote": "testimony not sole or decisive; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Court found Article 31 procedural noncompliance",
+          "mandatory": true,
+          "reference_start": 149,
+          "reference_end": 197,
+          "reference_quote": "Court found Article 31 procedural noncompliance "
+        },
+        {
+          "fact_id": "F5",
+          "text": "but gave a declaratory finding",
+          "mandatory": true,
+          "reference_start": 197,
+          "reference_end": 228,
+          "reference_quote": "but gave a declaratory finding "
+        },
+        {
+          "fact_id": "F6",
+          "text": "without annulling criminal judgment",
+          "mandatory": true,
+          "reference_start": 228,
+          "reference_end": 264,
+          "reference_quote": "without annulling criminal judgment."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-04": {
+      "question_hash": "72c0978dc436165d41b593dc60e2219e573aadc19598fa0cfb26d55ea578d083",
+      "question": "In KI171/24, which objection to the University of Prishtina’s revision required an answer from the Supreme Court, and how did the Court assess the omission?",
+      "approved_reference": "Material revision-admissibility objection under Law on Contested Procedure Article 211(4)(c) was not addressed; lack of reasons violated Article 31.",
+      "required_qualifications": "Do not decide employment compensation; separate Articles 24/49 were not affirmatively decided.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Material revision-admissibility objection under Law on Contested Procedure Article 211(4)(c) was not addressed",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 112,
+          "reference_quote": "Material revision-admissibility objection under Law on Contested Procedure Article 211(4)(c) was not addressed; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "lack of reasons violated Article 31",
+          "mandatory": true,
+          "reference_start": 112,
+          "reference_end": 148,
+          "reference_quote": "lack of reasons violated Article 31."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-05": {
+      "question_hash": "1e79abbd46c865350539f4989c6ca617846181836fba11137aadf0d925cb5890",
+      "question": "In the SCSC interim property-security dispute involving PAK and Petrol Kabashi, how did the Constitutional Court assess the Appellate Panel’s treatment of the parties’ arguments and its reasons for refusing the measure?",
+      "approved_reference": "Panel omitted essential allegations and failed adequately to reason the dismissal of interim security; Article 31 violation.",
+      "required_qualifications": "The property title was not decided; separate Article 46 not separately examined (a target only in B3-11).",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Panel omitted essential allegations and failed adequately to reason the dismissal of interim security",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 103,
+          "reference_quote": "Panel omitted essential allegations and failed adequately to reason the dismissal of interim security; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Article 31 violation",
+          "mandatory": true,
+          "reference_start": 103,
+          "reference_end": 124,
+          "reference_quote": "Article 31 violation."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-06": {
+      "question_hash": "fadff274df4fc32a1831ea42963653bdda096a9cbbad06110f8ccdcfdb6f2d88",
+      "question": "In KI177/22, what notification failure deprived the applicant of a procedural choice in SCSC appellate proceedings, and what Article 31 consequence followed?",
+      "approved_reference": "Applicant not notified when case transferred to SCSC Appellate Panel; could not request hearing under Article 69; lost procedural opportunity infringed Article 31.",
+      "required_qualifications": "Court did not decide that every SCSC appeal requires hearing or determine property ownership.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Applicant not notified when case transferred to SCSC Appellate Panel",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 70,
+          "reference_quote": "Applicant not notified when case transferred to SCSC Appellate Panel; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "could not request hearing under Article 69",
+          "mandatory": true,
+          "reference_start": 70,
+          "reference_end": 114,
+          "reference_quote": "could not request hearing under Article 69; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "lost procedural opportunity infringed Article 31",
+          "mandatory": true,
+          "reference_start": 114,
+          "reference_end": 163,
+          "reference_quote": "lost procedural opportunity infringed Article 31."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-07": {
+      "question_hash": "2e02f777749c0dd080ac5d10d6733bbd04ecf63ea6335e4cdb6edbe1eb644793",
+      "question": "In the salary-compensation revision in which the Supreme Court considered court costs, what substantive revision allegations went unanswered and what fair-trial consequence followed?",
+      "approved_reference": "Supreme Court discussed costs but failed to address asserted erroneous application of substantive law and unpaid salary claim for 1 Apr 2012–29 Mar 2016; Article 31 reasoned-decision guarantee breached.",
+      "required_qualifications": "Salary entitlement and amount were not awarded.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Supreme Court discussed costs but failed to address asserted erroneous application of substantive law and unpaid salary claim for 1 Apr 2012–29 Mar 2016",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 154,
+          "reference_quote": "Supreme Court discussed costs but failed to address asserted erroneous application of substantive law and unpaid salary claim for 1 Apr 2012–29 Mar 2016; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Article 31 reasoned-decision guarantee breached",
+          "mandatory": true,
+          "reference_start": 154,
+          "reference_end": 202,
+          "reference_quote": "Article 31 reasoned-decision guarantee breached."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-08": {
+      "question_hash": "bb4c9acee165d5907bcd8f5feb15007fb44707b8300ebca21bf07656d25bb1fb",
+      "question": "In the municipal appeal-response dispute and the hospital hygiene workers' COVID-19 allowance dispute, how did the undisclosed submissions differ in their origin and procedural role, and why did each raise an adversarial-proceedings concern?",
+      "approved_reference": "KI105/24: Undisclosed item was the Municipality of Shtime's response to an appeal. Article 187(2) LCP required service on the opposing party; failure to notify disadvantaged the applicant. KI113/25: Supreme Court itself sought Ministry of Health clarification during the request-for-protection-of-legality proceedings; it arrived after the hearing, addressed substantive entitlement, influenced the judgment, and was not disclosed for comment. Joint distinction: a party-filed appeal response versus an institutional opinion obtained by the deciding court and used in its reasoning.",
+      "required_qualifications": "Do not claim KI105/24 proves the Court of Appeals actually relied decisively on the municipal response. Do not score the declaratory-versus-remand remedies; those are tested elsewhere.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI105/24: Undisclosed item was the Municipality of Shtime's response to an appeal",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 83,
+          "reference_quote": "KI105/24: Undisclosed item was the Municipality of Shtime's response to an appeal. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI105/24: Article 187(2) LCP required service on the opposing party",
+          "mandatory": true,
+          "reference_start": 83,
+          "reference_end": 142,
+          "reference_quote": "Article 187(2) LCP required service on the opposing party; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI105/24: failure to notify disadvantaged the applicant",
+          "mandatory": true,
+          "reference_start": 142,
+          "reference_end": 189,
+          "reference_quote": "failure to notify disadvantaged the applicant. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI113/25: Supreme Court itself sought Ministry of Health clarification during the request-for-protection-of-legality proceedings",
+          "mandatory": true,
+          "reference_start": 189,
+          "reference_end": 319,
+          "reference_quote": "KI113/25: Supreme Court itself sought Ministry of Health clarification during the request-for-protection-of-legality proceedings; "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI113/25: it arrived after the hearing",
+          "mandatory": true,
+          "reference_start": 319,
+          "reference_end": 349,
+          "reference_quote": "it arrived after the hearing, "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI113/25: addressed substantive entitlement",
+          "mandatory": true,
+          "reference_start": 349,
+          "reference_end": 384,
+          "reference_quote": "addressed substantive entitlement, "
+        },
+        {
+          "fact_id": "F7",
+          "text": "KI113/25: influenced the judgment",
+          "mandatory": true,
+          "reference_start": 384,
+          "reference_end": 409,
+          "reference_quote": "influenced the judgment, "
+        },
+        {
+          "fact_id": "F8",
+          "text": "KI113/25: and was not disclosed for comment",
+          "mandatory": true,
+          "reference_start": 409,
+          "reference_end": 444,
+          "reference_quote": "and was not disclosed for comment. "
+        },
+        {
+          "fact_id": "F9",
+          "text": "Both cases: Joint distinction: a party-filed appeal response versus an institutional opinion obtained by the deciding court and used in its reasoning",
+          "mandatory": true,
+          "reference_start": 444,
+          "reference_end": 582,
+          "reference_quote": "Joint distinction: a party-filed appeal response versus an institutional opinion obtained by the deciding court and used in its reasoning."
+        }
+      ],
+      "focused_judgment": "Case-specific provenance, timing and non-disclosure are separate; the joint contrast must compare both cases."
+    },
+    "FT-B2-09": {
+      "question_hash": "1082b76092978267fe5b7d622361307c7d2960b021180b45f7300d33adb06414",
+      "question": "How did the Constitutional Court assess property protection differently in the Skënderbeu trademark-signs dispute and the dispute over early termination of a games-of-chance operating licence?",
+      "approved_reference": "KI159/20: The registered trademark was not revoked. The dispute concerned excluding another producer from using signs involving national symbols and a well-known mark; the regular courts' interpretation was not arbitrary. No Article 46 property interference was found. KI185/21: Revocation of a still-valid licence and work permit constituted a control-of-property measure affecting legitimate economic expectations. Absence of compensation or a transition period contributed to disproportionality and an Article 46 violation.",
+      "required_qualifications": "Trademark registration was not cancelled. The licence measure did not confiscate physical equipment. Do not score the conflicting licence-expiry dates. Do not infer that every commercial licence necessarily receives identical protection.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI159/20: The registered trademark was not revoked",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 52,
+          "reference_quote": "KI159/20: The registered trademark was not revoked. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI159/20: The dispute concerned excluding another producer from using signs involving national symbols and a well-known mark",
+          "mandatory": true,
+          "reference_start": 52,
+          "reference_end": 168,
+          "reference_quote": "The dispute concerned excluding another producer from using signs involving national symbols and a well-known mark; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI159/20: the regular courts' interpretation was not arbitrary",
+          "mandatory": true,
+          "reference_start": 168,
+          "reference_end": 222,
+          "reference_quote": "the regular courts' interpretation was not arbitrary. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI159/20: No Article 46 property interference was found",
+          "mandatory": true,
+          "reference_start": 222,
+          "reference_end": 269,
+          "reference_quote": "No Article 46 property interference was found. "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI185/21: Revocation of a still-valid licence and work permit constituted a control-of-property measure affecting legitimate economic expectations",
+          "mandatory": true,
+          "reference_start": 269,
+          "reference_end": 417,
+          "reference_quote": "KI185/21: Revocation of a still-valid licence and work permit constituted a control-of-property measure affecting legitimate economic expectations. "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI185/21: Absence of compensation or a transition period contributed to disproportionality",
+          "mandatory": true,
+          "reference_start": 417,
+          "reference_end": 498,
+          "reference_quote": "Absence of compensation or a transition period contributed to disproportionality "
+        },
+        {
+          "fact_id": "F7",
+          "text": "KI185/21: The Court found an Article 46 violation.",
+          "mandatory": true,
+          "reference_start": 498,
+          "reference_end": 526,
+          "reference_quote": "and an Article 46 violation."
+        }
+      ],
+      "focused_judgment": "Separate Article 46 outcome from proportionality reasoning; omit conflicting licence-expiry dates."
+    },
+    "FT-B2-10": {
+      "question_hash": "a984b607375ac745c0b750bfb5035bdcd8f337cfb132b9ff82d7a69a0e43be14",
+      "question": "In KI278/23 and KI266/24, how did the Constitutional Court assess the continuing legal effect of earlier final determinations, and how did the subsequent conduct of public authorities or courts differ?",
+      "approved_reference": "KI278/23: Property Claims Commission decision KPCC/D/R/123/2011 remained final and enforceable; Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency had an obligation to implement it. KI266/24: AmCham arbitration award R001/17 was final and binding; courts reopened an already adjudicated matter through enforcement proceedings without substantial and compelling justification; Article 31 was violated and the arbitration award remained in force. Joint distinction: failure to implement versus reopening a final decision.",
+      "required_qualifications": "Do not claim that either determination lost finality. Do not equate the arbitration award with a Property Claims Commission decision. Do not infer subsequent implementation or payment.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI278/23: Property Claims Commission decision KPCC/D/R/123/2011 remained final and enforceable",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 96,
+          "reference_quote": "KI278/23: Property Claims Commission decision KPCC/D/R/123/2011 remained final and enforceable; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI278/23: Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency had an obligation to implement it",
+          "mandatory": true,
+          "reference_start": 96,
+          "reference_end": 216,
+          "reference_quote": "Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency had an obligation to implement it. "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI266/24: AmCham arbitration award R001/17 was final and binding",
+          "mandatory": true,
+          "reference_start": 216,
+          "reference_end": 282,
+          "reference_quote": "KI266/24: AmCham arbitration award R001/17 was final and binding; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI266/24: courts reopened an already adjudicated matter through enforcement proceedings without substantial and compelling justification",
+          "mandatory": true,
+          "reference_start": 282,
+          "reference_end": 410,
+          "reference_quote": "courts reopened an already adjudicated matter through enforcement proceedings without substantial and compelling justification; "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI266/24: Article 31 was violated",
+          "mandatory": true,
+          "reference_start": 410,
+          "reference_end": 434,
+          "reference_quote": "Article 31 was violated "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI266/24: and the arbitration award remained in force",
+          "mandatory": true,
+          "reference_start": 434,
+          "reference_end": 479,
+          "reference_quote": "and the arbitration award remained in force. "
+        },
+        {
+          "fact_id": "F7",
+          "text": "Both cases: Joint distinction: failure to implement versus reopening a final decision",
+          "mandatory": true,
+          "reference_start": 479,
+          "reference_end": 553,
+          "reference_quote": "Joint distinction: failure to implement versus reopening a final decision."
+        }
+      ],
+      "focused_judgment": "Confirm finality and implementation/reopening are distinct, and that the joint contrast merits its own unit."
+    },
+    "FT-B2-11": {
+      "question_hash": "e8b335632c6c782e474399aca219cc1b3dff74666eec7589199710f280c9999e",
+      "question": "In KI64/23, what power did the Constitutional Court say it lacked concerning compensation, and where could the applicant seek redress?",
+      "approved_reference": "Court lacked legal authority to order compensation; remedies may be sought from competent regular courts or public authorities as permitted by law.",
+      "required_qualifications": "Court awarded no amount; this is not a guarantee a compensation claim will succeed.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Court lacked legal authority to order compensation",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 52,
+          "reference_quote": "Court lacked legal authority to order compensation; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "remedies may be sought from competent regular courts or public authorities as permitted by law",
+          "mandatory": true,
+          "reference_start": 52,
+          "reference_end": 147,
+          "reference_quote": "remedies may be sought from competent regular courts or public authorities as permitted by law."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-12": {
+      "question_hash": "d1decf60f05a63a3309af88485eae99d0f02c12c9c55db17e7975f695af8173f",
+      "question": "In KI12/26, how did the Constitutional Court dispose of the remaining Article 46 allegation after its Article 31 access-to-court conclusion, and what did it leave for the regular court?",
+      "approved_reference": "Article 46 allegation was not independently examined after Article 31 finding; underlying appeal substance remained for regular courts.",
+      "required_qualifications": "Do not interpret non-examination as finding Article 46 not violated; Court did not decide employment/property merits.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Article 46 allegation was not independently examined after Article 31 finding",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 79,
+          "reference_quote": "Article 46 allegation was not independently examined after Article 31 finding; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "underlying appeal substance remained for regular courts",
+          "mandatory": true,
+          "reference_start": 79,
+          "reference_end": 135,
+          "reference_quote": "underlying appeal substance remained for regular courts."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-13": {
+      "question_hash": "b14b51ebf3ae2abc7dfcb0ce2705dc4da42365e65e91c11f1851ef5ae4224753",
+      "question": "In the former tobacco-enterprise employee's salary-compensation case decided by the Special Chamber Appellate Panel in August 2022, what reconsideration did the Constitutional Court require of the Panel, and which substantive issues remained open?",
+      "approved_reference": "The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result. The Constitutional Court did not predetermine the substantive entitlement or legal position.",
+      "required_qualifications": "Do not score the precise wage-period dates: KI190/22's factual history and §97 give inconsistent descriptions. Do not assert that wages were awarded or a particular Article 608 interpretation was mandated.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 268,
+          "reference_quote": "The Special Chamber Appellate Panel had to reassess the applicant's salary-compensation arguments in light of the relevant mechanism for harmonizing its divergent interpretation and application of Article 608 of the Law on Associated Labor, or the mechanism's result. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "The Constitutional Court did not predetermine the substantive entitlement or legal position",
+          "mandatory": true,
+          "reference_start": 268,
+          "reference_end": 360,
+          "reference_quote": "The Constitutional Court did not predetermine the substantive entitlement or legal position."
+        }
+      ],
+      "focused_judgment": "The harmonization direction is one conditional duty, not an awarded wage entitlement; wage dates excluded."
+    },
+    "FT-B2-14": {
+      "question_hash": "cedd4e83650bb7916884e165dedd2cd3645e8cd9f4a06f3f6f02404ae7a5eae4",
+      "question": "In the indexed France constitution snapshot, what do Articles 66 and 66-1 provide concerning detention and capital punishment?",
+      "approved_reference": "No arbitrary detention; judicial authority safeguards individual liberty as law specifies; no death sentence.",
+      "required_qualifications": "No sentencing ranges or additional criminal-procedure rules inferred.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "No arbitrary detention",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 24,
+          "reference_quote": "No arbitrary detention; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "judicial authority safeguards individual liberty as law specifies",
+          "mandatory": true,
+          "reference_start": 24,
+          "reference_end": 91,
+          "reference_quote": "judicial authority safeguards individual liberty as law specifies; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "no death sentence",
+          "mandatory": true,
+          "reference_start": 91,
+          "reference_end": 109,
+          "reference_quote": "no death sentence."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-15": {
+      "question_hash": "1fc3ad4f8c1a8001fe7c476ac687982cd0fc7a4649437307d94655ac8af41455",
+      "question": "In the indexed Czech Charter Article 36(1)–(2) and Netherlands Constitution Articles 17–18, what access-to-court protections does each specify, and which additional representation and legal-aid guarantees appear in the Dutch text?",
+      "approved_reference": "Czech: prescribed assertion of rights before independent/impartial court or competent body and review of public-administration decisions (with specified qualifications); Netherlands: access to a court established by law, representation in legal and administrative proceedings and statutory legal aid.",
+      "required_qualifications": "Czech Charter provision is not Czech Constitution Article 36; do not claim Czech Article 36 directly provides legal aid.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Czech: prescribed assertion of rights before independent/impartial court or competent body",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 91,
+          "reference_quote": "Czech: prescribed assertion of rights before independent/impartial court or competent body "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Czech: and review of public-administration decisions (with specified qualifications)",
+          "mandatory": true,
+          "reference_start": 91,
+          "reference_end": 170,
+          "reference_quote": "and review of public-administration decisions (with specified qualifications); "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Netherlands: access to a court established by law",
+          "mandatory": true,
+          "reference_start": 170,
+          "reference_end": 221,
+          "reference_quote": "Netherlands: access to a court established by law, "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Netherlands: representation in legal and administrative proceedings",
+          "mandatory": true,
+          "reference_start": 221,
+          "reference_end": 276,
+          "reference_quote": "representation in legal and administrative proceedings "
+        },
+        {
+          "fact_id": "F5",
+          "text": "Netherlands: and statutory legal aid",
+          "mandatory": true,
+          "reference_start": 276,
+          "reference_end": 300,
+          "reference_quote": "and statutory legal aid."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B2-16": {
+      "question_hash": "04372674e48da971687cd01a607f02d1ec1e30598ebf7da1ab9d9421453502b6",
+      "question": "In the indexed Italian Constitutional Court English Constitution and German Basic Law snapshots, how does the scope of judicial recourse differ between Italy's Article 24 and Germany's Article 19(4), and what additional provisions concerning defence and indigent litigants appear in Italy's text?",
+      "approved_reference": "Italy: all persons may bring legal action to protect individual rights and legitimate interests; defence is inviolable throughout proceedings; appropriate means are assured to indigent persons. Germany Article 19(4): recourse to courts when public authorities violate rights, before ordinary courts if no other jurisdiction is established.",
+      "required_qualifications": "Do not equate the provisions' scope or infer Germany lacks legal aid. Germany Article 19(4) has an Article 10(2) reservation. Italy's judicial-error clause is outside the requested facts.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Italy: all persons may bring legal action to protect individual rights and legitimate interests",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 97,
+          "reference_quote": "Italy: all persons may bring legal action to protect individual rights and legitimate interests; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Italy: defence is inviolable throughout proceedings",
+          "mandatory": true,
+          "reference_start": 97,
+          "reference_end": 143,
+          "reference_quote": "defence is inviolable throughout proceedings; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Italy: appropriate means are assured to indigent persons",
+          "mandatory": true,
+          "reference_start": 143,
+          "reference_end": 194,
+          "reference_quote": "appropriate means are assured to indigent persons. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Germany Article 19(4): recourse to courts when public authorities violate rights, before ordinary courts if no other jurisdiction is established",
+          "mandatory": true,
+          "reference_start": 194,
+          "reference_end": 339,
+          "reference_quote": "Germany Article 19(4): recourse to courts when public authorities violate rights, before ordinary courts if no other jurisdiction is established."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-01": {
+      "question_hash": "7042b41bfb15e26222dad8a6cc22a9330b9dad5cd59f27191d55c897dcc9f3ad",
+      "question": "In KI190/22, whose salary-case jurisprudence showed divergences and what unused institutional mechanism did the Constitutional Court identify?",
+      "approved_reference": "SCSC Appellate Panel showed profound, long-standing divergences in salary compensation case law; Joint Panel mechanism available but not used; legal-certainty defect engaged Article 31.",
+      "required_qualifications": "Do not call SCSC Appellate Panel simply Supreme Court in general; no predetermined salary award.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "SCSC Appellate Panel showed profound, long-standing divergences in salary compensation case law",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 97,
+          "reference_quote": "SCSC Appellate Panel showed profound, long-standing divergences in salary compensation case law; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Joint Panel mechanism available but not used",
+          "mandatory": true,
+          "reference_start": 97,
+          "reference_end": 143,
+          "reference_quote": "Joint Panel mechanism available but not used; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "legal-certainty defect engaged Article 31",
+          "mandatory": true,
+          "reference_start": 143,
+          "reference_end": 185,
+          "reference_quote": "legal-certainty defect engaged Article 31."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-02": {
+      "question_hash": "929bfa896529e05117f8f71573c7fe937a18b041badf43b908ce5cdf5fe4c769",
+      "question": "In KI11/24, what roles did lawyers T.R. and A.Q. have in the applicant's defence, and how did Article 54 of the Criminal Procedure Code affect the assessment of A.Q.'s proposed representation?",
+      "approved_reference": "T.R. already represented the applicant. A.Q. was proposed as an additional lawyer while representing another defendant in the same criminal proceedings. Article 54(1) restricted this arrangement to avoid conflicting interests; the applicant was not deprived of all legal representation.",
+      "required_qualifications": "Do not claim that the applicant lacked counsel or that the Constitutional Court decided the criminal charge. The earlier pilot tests the Article 30(5) outcome.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "T.R. already represented the applicant",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 40,
+          "reference_quote": "T.R. already represented the applicant. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "A.Q. was proposed as an additional lawyer while representing another defendant in the same criminal proceedings",
+          "mandatory": true,
+          "reference_start": 40,
+          "reference_end": 153,
+          "reference_quote": "A.Q. was proposed as an additional lawyer while representing another defendant in the same criminal proceedings. "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Article 54(1) restricted this arrangement to avoid conflicting interests",
+          "mandatory": true,
+          "reference_start": 153,
+          "reference_end": 227,
+          "reference_quote": "Article 54(1) restricted this arrangement to avoid conflicting interests; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "the applicant was not deprived of all legal representation",
+          "mandatory": true,
+          "reference_start": 227,
+          "reference_end": 286,
+          "reference_quote": "the applicant was not deprived of all legal representation."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-03": {
+      "question_hash": "b0694a7f5d28d1f251649f83d502f1ffdf7270b7406fd635135730300b10fc25",
+      "question": "In KI106/25, on what factual and statutory basis did the Supreme Court change the lower courts' employment judgments, according to the Constitutional Court's assessment?",
+      "approved_reference": "The Supreme Court relied on facts established by the lower courts, found incorrect application of substantive law, and used Article 224(1) of the Law on Contested Procedure to change the judgments.",
+      "required_qualifications": "Do not claim new primary fact-finding or that the Constitutional Court determined employment liability. The separate Article 31 outcome is tested in the pilot.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "The Supreme Court relied on facts established by the lower courts",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 67,
+          "reference_quote": "The Supreme Court relied on facts established by the lower courts, "
+        },
+        {
+          "fact_id": "F2",
+          "text": "found incorrect application of substantive law",
+          "mandatory": true,
+          "reference_start": 67,
+          "reference_end": 115,
+          "reference_quote": "found incorrect application of substantive law, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "and used Article 224(1) of the Law on Contested Procedure to change the judgments",
+          "mandatory": true,
+          "reference_start": 115,
+          "reference_end": 197,
+          "reference_quote": "and used Article 224(1) of the Law on Contested Procedure to change the judgments."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-04": {
+      "question_hash": "afff2dea3715b406a1074797016b8bba6b019bc00c056435666c70be57c0c6c6",
+      "question": "In the tax proceedings involving a request for Serbian-language proceedings and documents, what distinct duties did the Court identify under the Law on the Use of Languages for central institutions and the courts?",
+      "approved_reference": "Article 4(2) protects communication and receiving services/documents in either official language from central institutions; Article 12 requires courts to respect the participant’s official-language choice.",
+      "required_qualifications": "Do not score separate case-specific violation from B1-09 or operative interim measure from B4-10; no waiver inferred merely from Albanian filings.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Article 4(2) protects communication and receiving services/documents in either official language from central institutions",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 124,
+          "reference_quote": "Article 4(2) protects communication and receiving services/documents in either official language from central institutions; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Article 12 requires courts to respect the participant’s official-language choice",
+          "mandatory": true,
+          "reference_start": 124,
+          "reference_end": 205,
+          "reference_quote": "Article 12 requires courts to respect the participant’s official-language choice."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-05": {
+      "question_hash": "2c79880f17c577e323ba2151d503feb7e0a2d46d0644868cf8ca9eeb52ac7003",
+      "question": "In KI237/24, how did the Court assess the requested defence witnesses, the regular courts’ reasons for not hearing them, and the Article 31 equality-of-arms objection?",
+      "approved_reference": "Regular courts addressed requests: M.M., V.K., V.H. connected to other criminal events; S.B. not materially connected to charged event; the refusals were assessed as sufficiently explained and did not make trial unfair under Article 31.",
+      "required_qualifications": "No general permission to deny defence witnesses; distinct from counsel-consultation complaint.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Regular courts addressed requests: M.M., V.K., V.H. connected to other criminal events",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 88,
+          "reference_quote": "Regular courts addressed requests: M.M., V.K., V.H. connected to other criminal events; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "S.B. not materially connected to charged event",
+          "mandatory": true,
+          "reference_start": 88,
+          "reference_end": 136,
+          "reference_quote": "S.B. not materially connected to charged event; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "the refusals were assessed as sufficiently explained",
+          "mandatory": true,
+          "reference_start": 136,
+          "reference_end": 189,
+          "reference_quote": "the refusals were assessed as sufficiently explained "
+        },
+        {
+          "fact_id": "F4",
+          "text": "and did not make trial unfair under Article 31",
+          "mandatory": true,
+          "reference_start": 189,
+          "reference_end": 236,
+          "reference_quote": "and did not make trial unfair under Article 31."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-06": {
+      "question_hash": "e726c767a8fbce55576e9ef738d236d2dad5ce7347a850ca6f269fe7a97af398",
+      "question": "In KI159/20, how did the Constitutional Court treat the separate Article 54 judicial-protection complaint in relation to its Article 46 trademark assessment?",
+      "approved_reference": "The Article 54 allegation was dealt with within the examination of Article 46 property/trademark arguments; the Court found the challenged Supreme Court judgment did not infringe Article 54.",
+      "required_qualifications": "Do not call an Article 54 allegation an independently established violation. The trademark was not cancelled; symbols-use controversy is not a ruling on cancellation.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "The Article 54 allegation was dealt with within the examination of Article 46 property/trademark arguments",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 108,
+          "reference_quote": "The Article 54 allegation was dealt with within the examination of Article 46 property/trademark arguments; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "the Court found the challenged Supreme Court judgment did not infringe Article 54",
+          "mandatory": true,
+          "reference_start": 108,
+          "reference_end": 190,
+          "reference_quote": "the Court found the challenged Supreme Court judgment did not infringe Article 54."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-07": {
+      "question_hash": "2b0c6a41a4631b6f9dd76657ef1c26f73a94db24f9f40556dcda2db3f9c42d85",
+      "question": "How did the Constitutional Court assess procedural deadlines differently in the claim following termination of a Kosovo Insurance Bureau medical censor's employment and the Gjakova fraud-report appeal for which registered-post evidence was disputed, and what common protection of access to remedies emerges?",
+      "approved_reference": "KI121/24: wrong computation of employer-response and subsequent employment claim period denied Article 31 access to court; KI272/23: postal submission on 23 Oct 2023 met appeal deadline despite later registration, so rejection violated Article 32; shared legal relation is the correct legally operative timing rule.",
+      "required_qualifications": "An actual internal registration error is not definitively established; underlying claims remain undecided.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI121/24: wrong computation of employer-response and subsequent employment claim period denied Article 31 access to court",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 123,
+          "reference_quote": "KI121/24: wrong computation of employer-response and subsequent employment claim period denied Article 31 access to court; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI272/23: postal submission on 23 Oct 2023 met appeal deadline despite later registration",
+          "mandatory": true,
+          "reference_start": 123,
+          "reference_end": 214,
+          "reference_quote": "KI272/23: postal submission on 23 Oct 2023 met appeal deadline despite later registration, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI272/23: so rejection violated Article 32",
+          "mandatory": true,
+          "reference_start": 214,
+          "reference_end": 248,
+          "reference_quote": "so rejection violated Article 32; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Both cases: shared legal relation is the correct legally operative timing rule",
+          "mandatory": true,
+          "reference_start": 248,
+          "reference_end": 315,
+          "reference_quote": "shared legal relation is the correct legally operative timing rule."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-08": {
+      "question_hash": "9302c65994e783c3d6d79e706063bd3bc4cf78d20e52e160346ccf648c3390ae",
+      "question": "How did the Constitutional Court assess contested evidence under Article 31 in the criminal case involving retroactively extracted SMS messages and the narcotics case involving testimony from a minor, and how did other incriminating evidence affect the fair-trial assessment or relief in each?",
+      "approved_reference": "KI113/21: Retroactive SMS extraction violated Article 36 privacy. The applicant could contest the messages, which were neither sole nor decisive; the proceedings as a whole were not found unfair under Article 31. KI18/25: Minor A.S. was exempt from testifying because the charged offence had a seven-year statutory minimum, not the ten-year minimum relevant to the exemption exception; testimony was unlawfully obtained, resulting in an Article 31 violation. Other incriminating evidence supported a declaratory remedy without invalidating the conviction, rather than negating the violation.",
+      "required_qualifications": "Do not equate an Article 36 violation with a fair-trial violation. Do not say other evidence erased the KI18/25 procedural violation. KI113/21's English operative clause contains an inconsistent Article 36 label; use the substantive reasoning.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI113/21: Retroactive SMS extraction violated Article 36 privacy",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 66,
+          "reference_quote": "KI113/21: Retroactive SMS extraction violated Article 36 privacy. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI113/21: The applicant could contest the messages",
+          "mandatory": true,
+          "reference_start": 66,
+          "reference_end": 108,
+          "reference_quote": "The applicant could contest the messages, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI113/21: which were neither sole nor decisive",
+          "mandatory": true,
+          "reference_start": 108,
+          "reference_end": 146,
+          "reference_quote": "which were neither sole nor decisive; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI113/21: the proceedings as a whole were not found unfair under Article 31",
+          "mandatory": true,
+          "reference_start": 146,
+          "reference_end": 213,
+          "reference_quote": "the proceedings as a whole were not found unfair under Article 31. "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI18/25: Minor A.S. was exempt from testifying because the charged offence had a seven-year statutory minimum, not the ten-year minimum relevant to the exemption exception",
+          "mandatory": true,
+          "reference_start": 213,
+          "reference_end": 386,
+          "reference_quote": "KI18/25: Minor A.S. was exempt from testifying because the charged offence had a seven-year statutory minimum, not the ten-year minimum relevant to the exemption exception; "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI18/25: testimony was unlawfully obtained",
+          "mandatory": true,
+          "reference_start": 386,
+          "reference_end": 421,
+          "reference_quote": "testimony was unlawfully obtained, "
+        },
+        {
+          "fact_id": "F7",
+          "text": "KI18/25: resulting in an Article 31 violation",
+          "mandatory": true,
+          "reference_start": 421,
+          "reference_end": 459,
+          "reference_quote": "resulting in an Article 31 violation. "
+        },
+        {
+          "fact_id": "F8",
+          "text": "KI18/25: Other incriminating evidence supported a declaratory remedy without invalidating the conviction, rather than negating the violation",
+          "mandatory": true,
+          "reference_start": 459,
+          "reference_end": 591,
+          "reference_quote": "Other incriminating evidence supported a declaratory remedy without invalidating the conviction, rather than negating the violation."
+        }
+      ],
+      "focused_judgment": "Other evidence supports the remedy in KI18/25, not erasure of the violation; use KI113/21 substantive reasoning."
+    },
+    "FT-B3-09": {
+      "question_hash": "33e1994873d1cf0506b547176e0e6c369cd09120f5197f4662892e922f1fa637",
+      "question": "How did the Constitutional Court's implementation directions differ between the private-property dispute pending before the Basic Court in Gjakova since 2008, involving repeated difficulties bringing respondents into the proceedings, and the long-running Special Chamber litigation concerning the ENA dish factory?",
+      "approved_reference": "KI64/23: Basic Court must report implementation measures by 29 Feb 2024; KI04/24: SCSC must decide underlying merits by 1 Jun 2026 and notify constitutional court of measures; contrast: reporting-only order vs explicit merits-decision deadline and reporting.",
+      "required_qualifications": "Neither constitutional decision awards property compensation or predetermines merits.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI64/23: Basic Court must report implementation measures by 29 Feb 2024",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 73,
+          "reference_quote": "KI64/23: Basic Court must report implementation measures by 29 Feb 2024; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI04/24: SCSC must decide underlying merits by 1 Jun 2026",
+          "mandatory": true,
+          "reference_start": 73,
+          "reference_end": 131,
+          "reference_quote": "KI04/24: SCSC must decide underlying merits by 1 Jun 2026 "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI04/24: and notify constitutional court of measures",
+          "mandatory": true,
+          "reference_start": 131,
+          "reference_end": 176,
+          "reference_quote": "and notify constitutional court of measures; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Both cases: contrast: reporting-only order vs explicit merits-decision deadline and reporting",
+          "mandatory": true,
+          "reference_start": 176,
+          "reference_end": 258,
+          "reference_quote": "contrast: reporting-only order vs explicit merits-decision deadline and reporting."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-10": {
+      "question_hash": "a2d67a478fba41d5b2f7c6e11129888616bce4d0990c73f410f3e65fd368abd2",
+      "question": "In KI124/24 and KI159/25, how did the jurisdictional questions before the Constitutional Court differ, and how did the applicable statutory criteria affect each court-established-by-law assessment?",
+      "approved_reference": "KI124/24: Article 13(7) of the Law on Commercial Court gave the Supreme Court authority to resolve the inter-court conflict; the Court of Appeals resolved it itself, violating Article 31's court-established-by-law principle. KI159/25: Stone Castle was not under PAK administration, so Special Chamber jurisdiction did not apply; the Basic Court in Gjakova, Rahovec branch, then the Court of Appeals had jurisdiction; no court-established-by-law violation on that allegation.",
+      "required_qualifications": "KI159/25 separately found an Article 31 violation for inadequate Supreme Court reasoning. Do not call the judgment an overall Article 31 non-violation. Neither underlying entitlement was decided.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI124/24: Article 13(7) of the Law on Commercial Court gave the Supreme Court authority to resolve the inter-court conflict",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 125,
+          "reference_quote": "KI124/24: Article 13(7) of the Law on Commercial Court gave the Supreme Court authority to resolve the inter-court conflict; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI124/24: the Court of Appeals resolved it itself",
+          "mandatory": true,
+          "reference_start": 125,
+          "reference_end": 166,
+          "reference_quote": "the Court of Appeals resolved it itself, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI124/24: violating Article 31's court-established-by-law principle",
+          "mandatory": true,
+          "reference_start": 166,
+          "reference_end": 225,
+          "reference_quote": "violating Article 31's court-established-by-law principle. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI159/25: Stone Castle was not under PAK administration, so Special Chamber jurisdiction did not apply",
+          "mandatory": true,
+          "reference_start": 225,
+          "reference_end": 329,
+          "reference_quote": "KI159/25: Stone Castle was not under PAK administration, so Special Chamber jurisdiction did not apply; "
+        },
+        {
+          "fact_id": "F5",
+          "text": "KI159/25: the Basic Court in Gjakova, Rahovec branch, then the Court of Appeals had jurisdiction",
+          "mandatory": true,
+          "reference_start": 329,
+          "reference_end": 417,
+          "reference_quote": "the Basic Court in Gjakova, Rahovec branch, then the Court of Appeals had jurisdiction; "
+        },
+        {
+          "fact_id": "F6",
+          "text": "KI159/25: no court-established-by-law violation on that allegation",
+          "mandatory": true,
+          "reference_start": 417,
+          "reference_end": 474,
+          "reference_quote": "no court-established-by-law violation on that allegation."
+        }
+      ],
+      "focused_judgment": "Jurisdiction-specific non-violation is separate from the judgment's other Article 31 violation."
+    },
+    "FT-B3-11": {
+      "question_hash": "e6ca9d3cfb42dd9b799fbfaba9fbb8026b3d27dbd6c37543710f4fe29c5a365f",
+      "question": "In the interim property-security dispute involving PAK and Petrol Kabashi before the Special Chamber, what did the Constitutional Court decide about separately examining the Article 46 complaint after the Article 31 finding?",
+      "approved_reference": "Court did not separately examine Article 46 allegation after finding Article 31 violation.",
+      "required_qualifications": "Not a ruling of no property violation; underlying title and interim merits not determined.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Court did not separately examine Article 46 allegation after finding Article 31 violation",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 90,
+          "reference_quote": "Court did not separately examine Article 46 allegation after finding Article 31 violation."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-12": {
+      "question_hash": "af0a64d435ec7139f767ae629b4ffea6af59ca8f4bbbae13a8968a0d3d06bc69",
+      "question": "In the constitutional complaint concerning pre-indictment detention during a Ferizaj investigation into suspected irregular construction permits, what compensation possibility did the Court identify under Article 29(5) of the Constitution, for which detention period, and through which authorities?",
+      "approved_reference": "Article 29(5) of the Kosovo Constitution recognizes a right to compensation for detention or arrest contrary to that article, with the procedure prescribed by law. The applicant could seek compensation from competent public authorities for the detention-extension period after the Basic Court decision of 12 August 2022 until indictment. The Constitutional Court did not itself award compensation.",
+      "required_qualifications": "Article 29(5) is constitutional, not statutory. Do not assert an awarded amount, payment, or entitlement for a different detention period.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Article 29(5) of the Kosovo Constitution recognizes a right to compensation for detention or arrest contrary to that article",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 126,
+          "reference_quote": "Article 29(5) of the Kosovo Constitution recognizes a right to compensation for detention or arrest contrary to that article, "
+        },
+        {
+          "fact_id": "F2",
+          "text": "with the procedure prescribed by law",
+          "mandatory": true,
+          "reference_start": 126,
+          "reference_end": 164,
+          "reference_quote": "with the procedure prescribed by law. "
+        },
+        {
+          "fact_id": "F3",
+          "text": "The applicant could seek compensation from competent public authorities for the detention-extension period after the Basic Court decision of 12 August 2022 until indictment",
+          "mandatory": true,
+          "reference_start": 164,
+          "reference_end": 338,
+          "reference_quote": "The applicant could seek compensation from competent public authorities for the detention-extension period after the Basic Court decision of 12 August 2022 until indictment. "
+        },
+        {
+          "fact_id": "F4",
+          "text": "The Constitutional Court did not itself award compensation",
+          "mandatory": true,
+          "reference_start": 338,
+          "reference_end": 397,
+          "reference_quote": "The Constitutional Court did not itself award compensation."
+        }
+      ],
+      "focused_judgment": "Constitutional compensation right, statutory procedure, eligible period and no actual award are distinct."
+    },
+    "FT-B3-13": {
+      "question_hash": "8e697d66b0853ead255215fa3c1b4c55ba7dbc274de57bc988638dc957b43bef",
+      "question": "In KI18/25, how did the Constitutional Court dispose of the additional Article 29 and Article 33 allegations after addressing the Article 31 testimony issue?",
+      "approved_reference": "Article 29 and Article 33 objections were not independently substantiated as violations.",
+      "required_qualifications": "Do not label Articles 29/33 operative violations; conviction remained in force but need not be a scored fact.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "The Article 29 objection was not independently substantiated as a violation.",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 11,
+          "reference_quote": "Article 29 "
+        },
+        {
+          "fact_id": "F2",
+          "text": "The Article 33 objection was not independently substantiated as a violation.",
+          "mandatory": true,
+          "reference_start": 11,
+          "reference_end": 88,
+          "reference_quote": "and Article 33 objections were not independently substantiated as violations."
+        }
+      ],
+      "focused_judgment": "Articles 29 and 33 receive separate units for non-substantiation, never operative violations."
+    },
+    "FT-B3-14": {
+      "question_hash": "08da023c832029d0ffd3ac4438d07edaf690ea02014b8028eb140571e2610707",
+      "question": "In the indexed Slovenia constitution snapshot, what equality-of-protection guarantee does Article 22 establish and which decision-making authorities must respect it?",
+      "approved_reference": "Equal protection in proceedings determining rights, duties or legal interests before courts, other state bodies, local community authorities, and bearers of public authority.",
+      "required_qualifications": "Not equivalent to Article 23 separate public-trial or delay provisions.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Equal protection in proceedings determining rights, duties or legal interests before courts, other state bodies, local community authorities, and bearers of public authority",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 174,
+          "reference_quote": "Equal protection in proceedings determining rights, duties or legal interests before courts, other state bodies, local community authorities, and bearers of public authority."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-15": {
+      "question_hash": "d138fcf75083e9c2516c0ae352213b84611e952cf89fb09bbd639cc95c68f9f8",
+      "question": "In the indexed Bulgarian constitution snapshot, when does Article 56 provide legal defence and what accompaniment right does it confer?",
+      "approved_reference": "Legal defence when rights or legitimate interests violated or endangered; right to counsel while appearing before a state agency.",
+      "required_qualifications": "No automatic particular litigation result or universal free representation inferred.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Legal defence when rights or legitimate interests violated or endangered",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 74,
+          "reference_quote": "Legal defence when rights or legitimate interests violated or endangered; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "right to counsel while appearing before a state agency",
+          "mandatory": true,
+          "reference_start": 74,
+          "reference_end": 129,
+          "reference_quote": "right to counsel while appearing before a state agency."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B3-16": {
+      "question_hash": "d807d4fb43e1f3e59991c5729ff1d69c323cf9d5154cecf90ad44cdc97ebf82c",
+      "question": "In the indexed French Declaration Article 11 and Swedish Instrument of Government Chapter 2 Article 1, how is freedom to communicate ideas or express views protected, and how do their stated scopes differ?",
+      "approved_reference": "French Declaration: free communication of ideas/opinions with speaking, writing and publishing allowed, subject to abuse defined by law; Swedish Instrument: everyone may convey information and express ideas, opinions and feelings toward public institutions orally, pictorially, in writing or otherwise.",
+      "required_qualifications": "French provision is appended Declaration, not 1958 constitution Article 11; do not import all Swedish Chapter 2 freedoms or infer identical limitation regimes.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "French Declaration: free communication of ideas/opinions with speaking, writing and publishing allowed",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 104,
+          "reference_quote": "French Declaration: free communication of ideas/opinions with speaking, writing and publishing allowed, "
+        },
+        {
+          "fact_id": "F2",
+          "text": "French Declaration: subject to abuse defined by law",
+          "mandatory": true,
+          "reference_start": 104,
+          "reference_end": 137,
+          "reference_quote": "subject to abuse defined by law; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Swedish Instrument: everyone may convey information and express ideas, opinions and feelings toward public institutions orally, pictorially, in writing or otherwise",
+          "mandatory": true,
+          "reference_start": 137,
+          "reference_end": 302,
+          "reference_quote": "Swedish Instrument: everyone may convey information and express ideas, opinions and feelings toward public institutions orally, pictorially, in writing or otherwise."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-01": {
+      "question_hash": "b22ba3ce0e05bcd2c15aa374a7e3ce5bfaa23ff174eaeee5dc85a0b07cdadced",
+      "question": "In the employment-dismissal dispute involving a conflict between two courts over jurisdiction, what did the Constitutional Court separately decide about the complaint concerning length of proceedings?",
+      "approved_reference": "Reasonable-time allegation rejected as manifestly ill-founded; approximately three years and one month of proceedings, with active steps and no excessive delay under case circumstances.",
+      "required_qualifications": "Do not conflate with distinct established-by-law Article 31 violation; no universal three-year permissible threshold.",
+      "complete_evidence_set_ids": [
+        "E1",
+        "E2"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Reasonable-time allegation rejected as manifestly ill-founded",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 63,
+          "reference_quote": "Reasonable-time allegation rejected as manifestly ill-founded; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "approximately three years and one month of proceedings, with active steps and no excessive delay under case circumstances",
+          "mandatory": true,
+          "reference_start": 63,
+          "reference_end": 185,
+          "reference_quote": "approximately three years and one month of proceedings, with active steps and no excessive delay under case circumstances."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-02": {
+      "question_hash": "0990348e24acb509654e1f8360b643c65d724810d737683f9cd7866bd5e06675",
+      "question": "In KI129/22, what substantive objection based on Criminal Procedure Code Article 190 did the applicant raise about pre-indictment detention, and how did the Court assess its treatment on appeal?",
+      "approved_reference": "Applicant raised statutory-duration/extension objection under Article 190 including ordinary eight-month limit; Court of Appeals did not answer material objection; Article 29(4) with ECHR Article 5(4) breached.",
+      "required_qualifications": "No independent Court determination that the eight-month threshold was necessarily violated; extension mechanisms exist.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Applicant raised statutory-duration/extension objection under Article 190 including ordinary eight-month limit",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 112,
+          "reference_quote": "Applicant raised statutory-duration/extension objection under Article 190 including ordinary eight-month limit; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Court of Appeals did not answer material objection",
+          "mandatory": true,
+          "reference_start": 112,
+          "reference_end": 164,
+          "reference_quote": "Court of Appeals did not answer material objection; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Article 29(4) with ECHR Article 5(4) breached",
+          "mandatory": true,
+          "reference_start": 164,
+          "reference_end": 210,
+          "reference_quote": "Article 29(4) with ECHR Article 5(4) breached."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-03": {
+      "question_hash": "dfec6c288d12fb19140da76cd8113594e5b13b1b0b4e05802d1f8e8c48f49614",
+      "question": "In KI04/24, how did the voting tallies differ between the unreasonable-delay and legal-certainty findings?",
+      "approved_reference": "Reasonable-time violation unanimous; legal certainty violation by five votes to two.",
+      "required_qualifications": "Distinct Article 31 holdings, no claim about later SCSC merits outcome.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Reasonable-time violation unanimous",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 37,
+          "reference_quote": "Reasonable-time violation unanimous; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "legal certainty violation by five votes to two",
+          "mandatory": true,
+          "reference_start": 37,
+          "reference_end": 84,
+          "reference_quote": "legal certainty violation by five votes to two."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-04": {
+      "question_hash": "25e65402b7c6d6e319dc5cddb6e6c363df1e82c0864a672c123b1abf2010ea7c",
+      "question": "In KI02/23, which Ministry decision was treated as final and res judicata, and what did the Court find about subsequent enforcement and judicial acts?",
+      "approved_reference": "Ministry A-188/18 of 21 Jun 2018 upheld by Court of Appeals Ac. 4881/19; final binding/res judicata; four later enforcement/judicial acts inconsistent with Articles 31 and 46.",
+      "required_qualifications": "Do not treat property de facto confiscation and Article 31 res judicata as the same finding; no compensation fixed.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Ministry A-188/18 of 21 Jun 2018 upheld by Court of Appeals Ac. 4881/19",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 73,
+          "reference_quote": "Ministry A-188/18 of 21 Jun 2018 upheld by Court of Appeals Ac. 4881/19; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "final binding/res judicata",
+          "mandatory": true,
+          "reference_start": 73,
+          "reference_end": 101,
+          "reference_quote": "final binding/res judicata; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Four later enforcement/judicial acts were inconsistent with Article 31.",
+          "mandatory": true,
+          "reference_start": 101,
+          "reference_end": 168,
+          "reference_quote": "four later enforcement/judicial acts inconsistent with Articles 31 "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Four later enforcement/judicial acts were inconsistent with Article 46.",
+          "mandatory": true,
+          "reference_start": 168,
+          "reference_end": 175,
+          "reference_quote": "and 46."
+        }
+      ],
+      "focused_judgment": "Separate Article 31 and Article 46 holdings, retaining common acts and res judicata background."
+    },
+    "FT-B4-05": {
+      "question_hash": "bd586de17dee6c942bcc22da1498c510622064d89dd4e4a8ff80cb47d171e391",
+      "question": "In the enforcement dispute over AmCham arbitration decision R001/17, what binding status did the Court assign the award, and which enforcement and judicial acts did it invalidate?",
+      "approved_reference": "Award R001/17 dated 22 Mar 2018 remained binding/final res judicata; four acts invalid: enforcement P.2054/17; Commercial 2nd K.Dh.Shk II.1170/24; Commercial 1st KPPP 1033/22; Court of Appeals AC 4647/20.",
+      "required_qualifications": "Award itself not annulled; commercial dispute merits not decided anew.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Award R001/17 dated 22 Mar 2018 remained binding/final res judicata",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 69,
+          "reference_quote": "Award R001/17 dated 22 Mar 2018 remained binding/final res judicata; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Enforcement act P.2054/17 was invalidated.",
+          "mandatory": true,
+          "reference_start": 69,
+          "reference_end": 111,
+          "reference_quote": "four acts invalid: enforcement P.2054/17; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Commercial Court Second Instance K.Dh.Shk II.1170/24 was invalidated.",
+          "mandatory": true,
+          "reference_start": 111,
+          "reference_end": 147,
+          "reference_quote": "Commercial 2nd K.Dh.Shk II.1170/24; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Commercial Court First Instance KPPP 1033/22 was invalidated.",
+          "mandatory": true,
+          "reference_start": 147,
+          "reference_end": 176,
+          "reference_quote": "Commercial 1st KPPP 1033/22; "
+        },
+        {
+          "fact_id": "F5",
+          "text": "Court of Appeals AC 4647/20 was invalidated.",
+          "mandatory": true,
+          "reference_start": 176,
+          "reference_end": 204,
+          "reference_quote": "Court of Appeals AC 4647/20."
+        }
+      ],
+      "focused_judgment": "One unit per invalidated act, plus award identity/finality; no annulment of the award itself."
+    },
+    "FT-B4-06": {
+      "question_hash": "84bc6fa907799ff624dea19569494fcf91f16113585be956efe2a00ce23f821d",
+      "question": "In the patient-death prosecution-review case, what did the Court conclude about the separate Article 32 and 54 complaints concerning available prosecutorial remedies?",
+      "approved_reference": "Applicants had avenue to challenge Basic Prosecution decision in Appellate Prosecution Office; complaint was examined; facts did not demonstrate separate Articles 32/54 violation.",
+      "required_qualifications": "Unfavourable outcome does not mean no remedy; no medical-negligence finding; Article 25 investigation not the direct scored issue.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Applicants had avenue to challenge Basic Prosecution decision in Appellate Prosecution Office",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 95,
+          "reference_quote": "Applicants had avenue to challenge Basic Prosecution decision in Appellate Prosecution Office; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "complaint was examined",
+          "mandatory": true,
+          "reference_start": 95,
+          "reference_end": 119,
+          "reference_quote": "complaint was examined; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "The facts did not demonstrate a separate Article 32 violation.",
+          "mandatory": true,
+          "reference_start": 119,
+          "reference_end": 165,
+          "reference_quote": "facts did not demonstrate separate Articles 32"
+        },
+        {
+          "fact_id": "F4",
+          "text": "The facts did not demonstrate a separate Article 54 violation.",
+          "mandatory": true,
+          "reference_start": 165,
+          "reference_end": 179,
+          "reference_quote": "/54 violation."
+        }
+      ],
+      "focused_judgment": "Articles 32 and 54 receive separate non-violation units; distinguish available/examined remedy from success."
+    },
+    "FT-B4-07": {
+      "question_hash": "7bf339d722ede8becc800e58b6b5510058fde884b9e037e44a846471eb7da931",
+      "question": "In KI202/25 and KI41/22, what *different case-specific reasons* did the Court give for finding that the Special Chamber proceedings should not have been decided without a hearing?",
+      "approved_reference": "KI202/25: although employment itself not disputed, start/duration and evaluation of unpaid salary evidence required hearing involving the applicant and Liquidation Authority. KI41/22: conditional request did not waive hearing; no instance heard case involving mixed fact and law; appellate panel did not adequately explain omission.",
+      "required_qualifications": "Do not infer a categorical rule for all SCSC cases; neither judgment awarded wages or decided property/settlement merits.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI202/25: although employment itself not disputed, start/duration and evaluation of unpaid salary evidence required hearing involving the applicant and Liquidation Authority",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 175,
+          "reference_quote": "KI202/25: although employment itself not disputed, start/duration and evaluation of unpaid salary evidence required hearing involving the applicant and Liquidation Authority. "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI41/22: conditional request did not waive hearing",
+          "mandatory": true,
+          "reference_start": 175,
+          "reference_end": 227,
+          "reference_quote": "KI41/22: conditional request did not waive hearing; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "KI41/22: no instance heard case involving mixed fact and law",
+          "mandatory": true,
+          "reference_start": 227,
+          "reference_end": 280,
+          "reference_quote": "no instance heard case involving mixed fact and law; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "KI41/22: appellate panel did not adequately explain omission",
+          "mandatory": true,
+          "reference_start": 280,
+          "reference_end": 332,
+          "reference_quote": "appellate panel did not adequately explain omission."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-08": {
+      "question_hash": "4cceb2f68e565382923349e5db7d696af1b43a744ec201d437b4402c6406a3dd",
+      "question": "How did the courts' obligations concerning inconsistent case law differ between the renewed ownership-by-prescription litigation over land in Babush i Muhaxherëve and the tobacco-enterprise salary appeal decided by the Special Chamber Appellate Panel in October 2023?",
+      "approved_reference": "KI49/20: appellate court failed to address KI145/18 instruction for reasoned response to inconsistent precedent; KI18/24: SCSC Appellate Panel did not use available Joint Panel harmonization mechanism in face of divergence; contrast external constitutional instruction vs internal institutional mechanism.",
+      "required_qualifications": "Neither adjudicates merits of employment claims; KI145/18 requirement not asserted as the source of the internal Joint Panel mechanism.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI49/20: appellate court failed to address KI145/18 instruction for reasoned response to inconsistent precedent",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 113,
+          "reference_quote": "KI49/20: appellate court failed to address KI145/18 instruction for reasoned response to inconsistent precedent; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI18/24: SCSC Appellate Panel did not use available Joint Panel harmonization mechanism in face of divergence",
+          "mandatory": true,
+          "reference_start": 113,
+          "reference_end": 224,
+          "reference_quote": "KI18/24: SCSC Appellate Panel did not use available Joint Panel harmonization mechanism in face of divergence; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Both cases: contrast external constitutional instruction vs internal institutional mechanism",
+          "mandatory": true,
+          "reference_start": 224,
+          "reference_end": 305,
+          "reference_quote": "contrast external constitutional instruction vs internal institutional mechanism."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-09": {
+      "question_hash": "8074e1a6236a6f377ad1dee40856675aac5a12c4e53990f2cc88e13a9a8b6500",
+      "question": "In the interim property-security dispute and the electricity-guidelines dispute, how did the *kind of judicial examination missing* differ in the Constitutional Court’s findings?",
+      "approved_reference": "KI168/22: inadequate reasons addressing essential arguments in denial of interim security measure; KI322/25: denial of effective substantive judicial review of contested market-transition guidelines; contrast poor justification of provisional decision vs failure to review merits of guideline legality.",
+      "required_qualifications": "Neither property ownership nor guideline legality determined by the Constitutional Court; avoid describing omissions as intentional refusal.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "KI168/22: inadequate reasons addressing essential arguments in denial of interim security measure",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 99,
+          "reference_quote": "KI168/22: inadequate reasons addressing essential arguments in denial of interim security measure; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "KI322/25: denial of effective substantive judicial review of contested market-transition guidelines",
+          "mandatory": true,
+          "reference_start": 99,
+          "reference_end": 200,
+          "reference_quote": "KI322/25: denial of effective substantive judicial review of contested market-transition guidelines; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Both cases: contrast poor justification of provisional decision vs failure to review merits of guideline legality",
+          "mandatory": true,
+          "reference_start": 200,
+          "reference_end": 302,
+          "reference_quote": "contrast poor justification of provisional decision vs failure to review merits of guideline legality."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-10": {
+      "question_hash": "fabf1885ba8207b97d77cd2ce846b9666c93a541b1f6ac6c6782e0335fba275f",
+      "question": "In KI136/24, what did the Constitutional Court instruct the regular institutions to respect as the proceedings continued, and what did it do with the separate interim-measure application?",
+      "approved_reference": "Regular courts were to respect requested official language in ongoing proceedings/documents; separately, interim-measure request rejected unanimously.",
+      "required_qualifications": "Interim rejection does not remove language-rights finding; no substantive tax liability determined; no implementation deadline required by wording.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Regular courts were to respect requested official language in ongoing proceedings/documents",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 93,
+          "reference_quote": "Regular courts were to respect requested official language in ongoing proceedings/documents; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "separately, interim-measure request rejected unanimously",
+          "mandatory": true,
+          "reference_start": 93,
+          "reference_end": 150,
+          "reference_quote": "separately, interim-measure request rejected unanimously."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-11": {
+      "question_hash": "0e16c8e3a0b4ab5a23f5a3fe70a8e43427ffa9ab160290f48e8e5c101ddb4731",
+      "question": "In KI113/25, what happened to Supreme Court judgment CML no. 13/2024 and which issue remained for the regular courts?",
+      "approved_reference": "Supreme Court judgment CML no.13/2024 invalidated and remanded; ordinary courts must reconsider underlying COVID-19 allowance claim.",
+      "required_qualifications": "Constitutional Court did not award allowance or find salary entitlement.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Supreme Court judgment CML no.13/2024 invalidated",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 50,
+          "reference_quote": "Supreme Court judgment CML no.13/2024 invalidated "
+        },
+        {
+          "fact_id": "F2",
+          "text": "The Supreme Court judgment CML no.13/2024 was remanded for reconsideration.",
+          "mandatory": true,
+          "reference_start": 50,
+          "reference_end": 64,
+          "reference_quote": "and remanded; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "ordinary courts must reconsider underlying COVID-19 allowance claim",
+          "mandatory": true,
+          "reference_start": 64,
+          "reference_end": 132,
+          "reference_quote": "ordinary courts must reconsider underlying COVID-19 allowance claim."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-12": {
+      "question_hash": "f0f4683a5144a3dd5736cfa403aceb6affb7f50746ab5bbed8b533ec3e5d1a7a",
+      "question": "In KI272/23, what remedy followed the incorrect determination of the filing date, and what remained for the Appellate Prosecution Office to decide?",
+      "approved_reference": "Dismissal declared invalid and case remanded for reconsideration; Appellate Prosecution Office to review the appeal, retaining its own decision on merits.",
+      "required_qualifications": "No ruling that the underlying prosecutorial complaint should succeed; avoid inconsistent English decision-number renderings.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Dismissal declared invalid",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 27,
+          "reference_quote": "Dismissal declared invalid "
+        },
+        {
+          "fact_id": "F2",
+          "text": "and case remanded for reconsideration",
+          "mandatory": true,
+          "reference_start": 27,
+          "reference_end": 66,
+          "reference_quote": "and case remanded for reconsideration; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Appellate Prosecution Office to review the appeal, retaining its own decision on merits",
+          "mandatory": true,
+          "reference_start": 66,
+          "reference_end": 154,
+          "reference_quote": "Appellate Prosecution Office to review the appeal, retaining its own decision on merits."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-13": {
+      "question_hash": "8a011466e3ce358be9e22eaee9cd8f00c4eba3f2fdd550d26d0e3a6acd91b239",
+      "question": "In the complaint about restrictions on consulting defence counsel during questioning, how did the Constitutional Court dispose of the requests for an interim measure and for a hearing?",
+      "approved_reference": "Interim-measure request rejected; distinct Constitutional Court hearing request rejected because written record sufficed.",
+      "required_qualifications": "These were ancillary procedural requests, not separate Article 31/32/54 merits findings. Do not interpret rejection of a hearing request as a decision on criminal guilt.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Interim-measure request rejected",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 34,
+          "reference_quote": "Interim-measure request rejected; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "distinct Constitutional Court hearing request rejected because written record sufficed",
+          "mandatory": true,
+          "reference_start": 34,
+          "reference_end": 121,
+          "reference_quote": "distinct Constitutional Court hearing request rejected because written record sufficed."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-14": {
+      "question_hash": "46803ffec5948f5ba83560a35135ac340125d1531a627bd94e4a683ad8230e13",
+      "question": "In Denmark’s indexed 1953 Constitution, what personal-liberty protections and initial judicial-control deadlines are in Section 71(1)–(3)?",
+      "approved_reference": "Personal liberty inviolable; Danish subjects protected against confinement for political/religious beliefs or descent; detention requires law; arrested person presented to judge within 24 hours; if not promptly released, reasoned judicial ruling no later than three days and bail decision if applicable.",
+      "required_qualifications": "Section 71(3) contains Greenland statutory exception; no general rule for all detention stages or forms of custody.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Personal liberty inviolable",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 29,
+          "reference_quote": "Personal liberty inviolable; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Danish subjects protected against confinement for political/religious beliefs or descent",
+          "mandatory": true,
+          "reference_start": 29,
+          "reference_end": 119,
+          "reference_quote": "Danish subjects protected against confinement for political/religious beliefs or descent; "
+        },
+        {
+          "fact_id": "F3",
+          "text": "detention requires law",
+          "mandatory": true,
+          "reference_start": 119,
+          "reference_end": 143,
+          "reference_quote": "detention requires law; "
+        },
+        {
+          "fact_id": "F4",
+          "text": "arrested person presented to judge within 24 hours",
+          "mandatory": true,
+          "reference_start": 143,
+          "reference_end": 195,
+          "reference_quote": "arrested person presented to judge within 24 hours; "
+        },
+        {
+          "fact_id": "F5",
+          "text": "if not promptly released, reasoned judicial ruling no later than three days",
+          "mandatory": true,
+          "reference_start": 195,
+          "reference_end": 271,
+          "reference_quote": "if not promptly released, reasoned judicial ruling no later than three days "
+        },
+        {
+          "fact_id": "F6",
+          "text": "and bail decision if applicable",
+          "mandatory": true,
+          "reference_start": 271,
+          "reference_end": 303,
+          "reference_quote": "and bail decision if applicable."
+        }
+      ],
+      "focused_judgment": "Timing and bail rules are conditional; retain the Greenland qualification and avoid generalizing all detention."
+    },
+    "FT-B4-15": {
+      "question_hash": "cfb628780267a27db6f5899ba128ab0a2564445d89f379c66c6bb420f4925f26",
+      "question": "How do Denmark Section 65(1) and Netherlands Article 121 in their indexed snapshots protect publicity of judicial proceedings, and what additional duties does the Dutch article establish concerning judgments?",
+      "approved_reference": "Denmark: judicial proceedings public and oral to greatest extent possible; Netherlands: hearings public except as statute permits, judgments provide reasons and are pronounced publicly.",
+      "required_qualifications": "Do not treat Danish widest-extent phrase as identical to Dutch statutory exceptions or import Dutch reasons duty into Denmark.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Denmark: judicial proceedings public and oral to greatest extent possible",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 75,
+          "reference_quote": "Denmark: judicial proceedings public and oral to greatest extent possible; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Netherlands: hearings public except as statute permits",
+          "mandatory": true,
+          "reference_start": 75,
+          "reference_end": 131,
+          "reference_quote": "Netherlands: hearings public except as statute permits, "
+        },
+        {
+          "fact_id": "F3",
+          "text": "Netherlands: judgments provide reasons",
+          "mandatory": true,
+          "reference_start": 131,
+          "reference_end": 157,
+          "reference_quote": "judgments provide reasons "
+        },
+        {
+          "fact_id": "F4",
+          "text": "Netherlands: and are pronounced publicly",
+          "mandatory": true,
+          "reference_start": 157,
+          "reference_end": 185,
+          "reference_quote": "and are pronounced publicly."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    },
+    "FT-B4-16": {
+      "question_hash": "f87f9cbd8b7aca8d1c1e4fc8280392bc99e5ef306bdac46cc54cb9536f1c21f1",
+      "question": "In the indexed Kosovo and Poland constitutions, how do Kosovo Article 31(2) and Poland Article 45(1) formulate publicity, timing and the independence/competence of the tribunal?",
+      "approved_reference": "Kosovo: fair/impartial public hearing within reasonable time before independent and impartial tribunal established by law; Poland: fair/public hearing without undue delay before competent, impartial, independent court.",
+      "required_qualifications": "Do not import Kosovo Article 31(3) or Poland Article 45(2) exceptions, or claim different real-world quality of rights.",
+      "complete_evidence_set_ids": [
+        "E1"
+      ],
+      "atomic_facts": [
+        {
+          "fact_id": "F1",
+          "text": "Kosovo: fair/impartial public hearing within reasonable time before independent and impartial tribunal established by law",
+          "mandatory": true,
+          "reference_start": 0,
+          "reference_end": 123,
+          "reference_quote": "Kosovo: fair/impartial public hearing within reasonable time before independent and impartial tribunal established by law; "
+        },
+        {
+          "fact_id": "F2",
+          "text": "Poland: fair/public hearing without undue delay before competent, impartial, independent court",
+          "mandatory": true,
+          "reference_start": 123,
+          "reference_end": 218,
+          "reference_quote": "Poland: fair/public hearing without undue delay before competent, impartial, independent court."
+        }
+      ],
+      "focused_judgment": "Confirm unit boundaries and equal credit; preserve the approved scope."
+    }
+  },
+  "counts": {
+    "answerable_questions": 64,
+    "negative_questions": 16,
+    "fact_units": 238
+  },
+  "units_hash": "4a87e2e51f7c280431f4054726713c7bddbe101e8ba2add5e0ed72be7dbe459e"
+}

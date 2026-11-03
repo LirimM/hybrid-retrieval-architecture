@@ -1,6 +1,6 @@
 # Plan progress — 3 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, author-reviewed selected-issue graph, and all 120 reference/evidence gold records are frozen; the evaluator is implemented and validated on exploratory data; final-test fact units, experiment configuration, and final measurement remain.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, author-reviewed selected-issue graph, and all 120 reference/evidence gold records are frozen. The evaluator and common A–D runner are implemented; 238 final-test scoring units are prepared for boundary approval. A fresh 24-answer baseline exposed a C/D jurisdiction-selection defect; the correction and a second complete fresh 24-answer batch are now verified. Use calibration v2 for current review; earlier run results below remain historical and excluded from that batch.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -54,6 +54,12 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Fresh common-configuration A–D development rerun | `██████████` 100% | 44 fresh answers saved from the same corpus, graph and model configuration; draft complete-context coverage A 0/11, B 2/11, C 2/11, D 11/11; provisional core facts A 0/10, B 5/10, C 7/10, D 9/10 with the disputed date excluded |
 | Final thesis corpus freeze | `██████████` 100% | All 66 included sources and vector content pinned separately from legal annotations; unknown Gazette and constitution dates remain explicit |
 | Evaluator implementation and software validation | `██████████` 100% | Exact source coverage, secondary context labels, staged traces, separate correctness/grounding, macro/micro scores, blinded packets, pooled nDCG, paired uncertainty; 15 tests passed |
+| Final-test atomic-unit preparation | `██████████` 100% | 238 proposed units across all 64 answerable questions; lossless approved-reference ranges, 15 focused judgments, hash-bound decision ledger; 16 negatives remain separate |
+| Final-test atomic-unit approval | `░░░░░░░░░░` 0% | Scoring granularity awaits author decisions; approved reference/evidence gold is unchanged |
+| Common experiment runner and lock | `██████████` 100% | Fresh-only A–D collection, code/model/data hashes, source-neutral filters, balanced order, cleared query caches, warm-up exclusion, guarded resume and 20-question repeat schedule; ten new tests passed |
+| Fresh calibration response collection | `██████████` 100% | Current v2: six questions × A–D = 24 fresh native runs; zero parse/length failures; archived traces and answer sheets; exact complete context B 1/5, C 2/5, D 3/5; before-fix v1 preserved separately |
+| Country-aware article-packing correction | `██████████` 100% | Country scope comes from the question/request; two regression tests and fresh Finland C/D responses verify correct packing; all 27 software tests pass |
+| Fresh calibration semantic review | `░░░░░░░░░░` 0% | 24 answer and 15 applicable context judgments pending; exact coverage is not semantic accuracy |
 | Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after final-test scoring-unit/configuration gates; all reference/evidence gold frozen; no final-test results yet |
 
 ## Completed in this milestone
@@ -143,6 +149,12 @@ current status.
 
 ## Open gates before final experiments
 
+- [x] Prepare all final-test scoring partitions and a focused approval sheet without modifying frozen gold. Implement the shared fresh experiment runner, pre-generation configuration locks, raw/native trace preservation and repeat schedule. Document the execution choices in `derived/benchmark/experiment_supplement_v1.md`. Ten new runner/unit-approval/archive tests plus the existing 15 evaluator tests pass; the 120-question frozen inventory still verifies.
+- [ ] Approve the proposed fact-unit boundaries and calibrate semantic labels on the new six-question A–D batch. Prior runs do not supply any response or accuracy label to this experiment.
+- [x] Collect and export all 24 fresh calibration answers, native evidence stages, run/lock hashes, blinded context/answer sheets and the compressed durable response archive under `derived/benchmark/fresh_calibration_v1/`. The exploratory retrieval counts do not estimate the final endpoint.
+- [x] Correct the C/D named-article packer using the country explicitly named in the question or request filter; multiple/absent/conflicting scope falls back to normal ranking. Two regression tests cover country collisions and fallback behavior. Preserve the complete before-fix batch and API source snapshot; no final-test output was used.
+- [x] Complete the entire corrected v2 batch under its new lock: 24 new unique responses, no v1 reuse, no parse/length failures, and complete Finland context for C/D. Export the durable archive, all exact answers, blinded context/answer sheets, mechanical scores and sample-specific review leads under `derived/benchmark/fresh_calibration_v2/`.
+
 - [x] Implement evaluator v1 and a separate versioned supplement without changing frozen artifacts. Validate all 32 answerable pilot/development evidence sets, 87 single-span omissions, eight negative N/A cases, and 15 unit/integration tests. Replayed nine compatible historical D responses; excluded two changed questions and rejected the older A-D corpus. Prepared blinded working packets under ignored artifacts. Semantic judgments remain pending; no new model answers or final-test outputs were used.
 
 - [x] Reanalyze and record the supplied 38 pilot/development accepts, eight accepted corpus-relative negatives, and unchanged rubric approval. Apply the two requested corrections without altering other question wording: merge the duplicate dev_kosovo_003 Article 46 outcome and add Article 46 plus plural rights to dev_kosovo_005. Keep the trademark-registration qualification separate and preserve the order-versus-implementation guard. The reviewed 87 answerable spans are exact source-verified subsets of prior PDF-checked ranges; all E1 sets remain within budget. The later explicit acceptance resolves both amendments; the original blank template remains historical.
@@ -164,9 +176,10 @@ current status.
 
 ## Remaining implementation sequence
 
-1. Prepare and approve the separate final-test atomic scoring sidecar from the already accepted reference facts. The evaluator and versioned supplement are implemented; all 120 reference/evidence records and the pilot/development rubric remain frozen.
-2. Collect fresh pilot/development A-D outputs with the new native traces and calibrate blinded answer/context scoring. Finish the common experiment runner, configuration lock, timing/repeat schedule, flattened semantic-metadata control, gold-context control, and graph ablations. Final-test outputs must not guide tuning.
-3. Lock configurations, run A–D and controls on the frozen test, audit errors, and export reproducible tables, figures, and run manifests for the thesis.
+1. Review `derived/benchmark/final_test_atomic_units_v1.review.md` and approve/correct its hash-bound scoring-unit ledger. This concerns boundaries and attribution, not another blanket PDF review.
+2. Calibrate context sufficiency and answer labels on the fresh six-question/24-response A–D batch. Complete the separate pooled relevance labels if reporting nDCG. Final-test answers must not guide tuning.
+3. Implement and validate the remaining control adapters (BM25-only, gold-context, structure/citation-only graph, graph without citations, flattened semantic metadata) and dedicated cold-start/memory measurements. The observed jurisdiction-selection/packing defect is corrected using pilot/development cases and fresh calibration.
+4. Create a new main configuration lock after approvals; collect 480 fresh main answers and three additional 80-response stability bundles. Annotate, audit errors, and export split-specific tables, paired uncertainty and thesis figures.
 
 ## Reproduce
 

@@ -1,0 +1,29 @@
+{
+  "schema": "fresh_calibration_archive_v1",
+  "experiment_id": "42bd19faed6b4adbbc196a88e2e381dd",
+  "lock_hash": "e3d134c7963e12bf3a75fbb89cd443a830143dff3a6585b5404ef9da8201ee1d",
+  "bundle_sha256": "93af834d1938b946fb5b9666a9cbd521f5b7f0980060c64b06c40f7f0463421a",
+  "archive_sha256": "0f71d702a75f08e4ae4abf23b09efedcb957b85e3834dd0f354f6504cd5868d6",
+  "responses": 24,
+  "questions": [
+    "pilot_kosovo_001",
+    "dev_kosovo_003",
+    "dev_kosovo_005",
+    "dev_kosovo_011",
+    "dev_comparative_002",
+    "dev_kosovo_015"
+  ],
+  "per_system": {
+    "A": 6,
+    "B": 6,
+    "C": 6,
+    "D": 6
+  },
+  "all_prior_experiments_excluded": true,
+  "final_test_responses": 0,
+  "generation_parse_errors": 0,
+  "generation_limit_hits": 0,
+  "reviews": "derived\\artifacts\\candidate\\experiments\\fresh_calibration_v1_run2\\reviews",
+  "semantic_scores": "pending human calibration; not inferred from retrieval",
+  "warmup_excluded": true
+}

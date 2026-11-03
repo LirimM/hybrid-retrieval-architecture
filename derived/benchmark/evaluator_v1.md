@@ -89,8 +89,10 @@ all 64 answerable final-test fact-unit records), supplement_sha256 (normalized
 UTF-8 text), evaluator_files_sha256 for evaluation_core.py,
 evaluate_benchmark.py, evaluation_traces.py, and `configuration` matching each
 run's model_digest, generator_options, runtime_fingerprint, and corpus_hash.
-It is sealed with canonical `lock_hash`. The common runner should create this
-lock before final generation. Final C/D must actually use the configured
+It is sealed with canonical `lock_hash`. `derived/run_experiment.py` creates this
+lock before generation; see [execution supplement](experiment_supplement_v1.md).
+The separate [unit-boundary review](final_test_atomic_units_v1.review.md) prepares
+all 64 final-test answerable records without changing frozen references. Final C/D must actually use the configured
 reranker, D must use the frozen reviewed graph, and historical reconstruction is
 rejected. The primary result stays not_run until all 52 eligible C/D pairs exist.
 
@@ -103,3 +105,8 @@ clustering sensitivity appear only when the entire primary population exists.
 Automated judge proposals, if added later, must remain separate from the human
 label files until adjudication. Tests using synthetic labels validate arithmetic
 only and are never imported as actual author judgments.
+
+Use [fresh calibration](fresh_calibration_v2/README.md) for current answer/context
+calibration. Previous smoke runs and the historical evaluator-validation packet
+are excluded from the new experiment. Pass its experiment lock when preparing or
+scoring the new native bundle so model, request and experiment identities are checked.

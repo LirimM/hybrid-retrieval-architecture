@@ -1,0 +1,214 @@
+{
+  "schema": "benchmark_experiment_lock_v1",
+  "status": "frozen",
+  "scope": "calibration",
+  "experiment_id": "749c8edd27ee4d679a959a380da7408a",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": null,
+  "graph_hash": "4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e",
+  "supplement_sha256": "6fa3c6d89da951894b66d29f9c3cef6c6f11267bbad241a8ccf46742664c4ebc",
+  "configuration": {
+    "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "generator_options": {
+      "num_ctx": 8192,
+      "num_predict": 768,
+      "temperature": 0
+    },
+    "runtime_fingerprint": {
+      "search_api.py": "b9d24aabf5b73d5bfa4b0230529bf30bcf8f5898cca4a34981574b003e229bf6",
+      "graph_retrieval.py": "6313b5736ad5bf14856118a747728b646f687cdbca10fbe00d402c8583a53fd7",
+      "evidence_packing.py": "ab4484eab806c0c6805973fce53a0c01e839bc4020af784e1bd1a4d8fbd36a73",
+      "reranker.py": "7a9e58d7dde0701a7e32defa9b1faab621b7cf4b3bf083d694bdcc68615d9a52",
+      "pipeline.py": "53efa9b0a418d2ed2dee6b87c11dbfea5610aba7354f000abd402b5b09af2e62",
+      "local_http.py": "d07b4640863b0cd063e4dbc016d6b7781159267902b4b7f33f24899404151bc5",
+      "model_lock.json": "90fc349a2d0666a0322562a6dd094c7c4b420da3313253c646dd959fb0ed957a",
+      "evaluation_traces.py": "3f8bc53a5d56bc116aebdbf92098e2bcfebc11d2a82ecbc2d4d9096f22af9150"
+    },
+    "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733"
+  },
+  "generation_settings": {
+    "think": false,
+    "format": "json",
+    "keep_alive": "30m"
+  },
+  "model_lock": {
+    "generator": {
+      "name": "qwen3.5:4b",
+      "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+    },
+    "reranker": {
+      "repo": "Qwen/Qwen3-Reranker-0.6B",
+      "revision": "52857768aa4d06ae51b9fae1572a90ef18082be5"
+    }
+  },
+  "evaluator_files_sha256": {
+    "run_experiment.py": "8aa593ab5014a7c2514678b5b5b896e7e4801e72eb9af460a864f123f45df381",
+    "evaluation_core.py": "2a39933fdfee0fc78525bbdc44a8afa6e365480d68997326f46de7113cefa4da",
+    "evaluate_benchmark.py": "0617e821787a8de0e92f19bf1746d4a633aacec08314919ffe10de044eaeb157",
+    "evaluation_traces.py": "3f8bc53a5d56bc116aebdbf92098e2bcfebc11d2a82ecbc2d4d9096f22af9150",
+    "local_http.py": "d07b4640863b0cd063e4dbc016d6b7781159267902b4b7f33f24899404151bc5"
+  },
+  "data_files_sha256": {
+    "derived/artifacts/candidate/build.json": "ddec2b6b33036afc7abbbf7d412b9059ee46eaa162f3f95696cb6036d79d2f81",
+    "derived/artifacts/candidate/exact_vectors.npz": "a591e08f83f6bb89d2b2baeb82cfd0aabab706b016eb1e21fbbb6293df462572",
+    "derived/artifacts/candidate/lookup.sqlite3": "0d4525afdbbeeab18c77c84a2d9b9133df029de8751c4ecac96cd53abdf94a0c",
+    "derived/artifacts/candidate/reviewed_graph/graph_index.json": "f2da0aa7dad11d84701d2e6cdd0f38158b1bc2d83d1c34fb55af8cb34f6d966e",
+    "derived/artifacts/candidate/source_manifest.json": "1afd32d617061708c656d21ccf0fb5737c6644cb752c684a3ca9a96cc62a97c8",
+    "derived/models/qwen3-reranker-0.6b/config.json": "d479c427a9ca5295218063d4f9aca4f297ab4ac27487cca7af42c84643d51ef0",
+    "derived/models/qwen3-reranker-0.6b/config_sentence_transformers.json": "6a153d6696f78fd588c1c728967f0b773ea869d3c6028f151ce71ebe49140762",
+    "derived/models/qwen3-reranker-0.6b/download_complete.json": "476ca5d53f23723dd968ed26f0232c4b2a217d2b45bb395bdb5e98814c4c83b4",
+    "derived/models/qwen3-reranker-0.6b/generation_config.json": "81051cd3f6e77013827148d0b8a6ead93f8ac390d5ab805f849199f0af6a08db",
+    "derived/models/qwen3-reranker-0.6b/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "derived/models/qwen3-reranker-0.6b/model.safetensors": "27cd75a405b9c1b46b59abfd88aaa209e6fed2a1972cde9b70e7659537c5e65b",
+    "derived/models/qwen3-reranker-0.6b/modules.json": "6f13b6b4a89e577b591b2077bca40c67c26541a6740a8809267cb474f90806a9",
+    "derived/models/qwen3-reranker-0.6b/sentence_bert_config.json": "54b71f407a004b0fb1eb0d0fac51ae79d084e53bfe3ce71e1287e95e3229a5e6",
+    "derived/models/qwen3-reranker-0.6b/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "derived/models/qwen3-reranker-0.6b/tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "derived/models/qwen3-reranker-0.6b/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "request_filters": {
+    "jurisdiction": null,
+    "version": null
+  },
+  "filter_policy": "All systems search the same frozen 66 documents; no gold-derived filters",
+  "query_cache_policy": "cleared_per_request",
+  "concurrency": 1,
+  "warmup_question": "What does a constitutional court decide?",
+  "warmup_policy": "One excluded fresh C request per collection invocation; models warm, query caches cleared",
+  "ordering": "ABCD cyclic Latin rotation by question and repetition; sequential requests",
+  "question_ids": [
+    "pilot_kosovo_001",
+    "dev_kosovo_003",
+    "dev_kosovo_005",
+    "dev_kosovo_011",
+    "dev_comparative_002",
+    "dev_kosovo_015"
+  ],
+  "question_hashes": {
+    "pilot_kosovo_001": "698c19f5f592814768dd0b3ba7e4c502e555546c5ba33dc0aec9e086ce9c3cd3",
+    "dev_kosovo_003": "c0aa87583cfc7103c201e5a692629d342d2090266176657ee0161e6a7a5c9823",
+    "dev_kosovo_005": "4fa6a939eaa9c66e19c4e3a6660cb89842428257c076e624b3ceb20989760b17",
+    "dev_kosovo_011": "99800327286f67582c85780520cdbb010c03836cb0a7100d04497b140b1b7c15",
+    "dev_comparative_002": "f5ead4a912e0f38298eb5bad912c45b03cb54247e539fb3d339db6cab49e904b",
+    "dev_kosovo_015": "737e7032d3f65fc29d34c3571c976d67e7b2f4a4cde2b98a155253e97130cf7e"
+  },
+  "schedule": [
+    {
+      "question_id": "pilot_kosovo_001",
+      "system": "A"
+    },
+    {
+      "question_id": "pilot_kosovo_001",
+      "system": "B"
+    },
+    {
+      "question_id": "pilot_kosovo_001",
+      "system": "C"
+    },
+    {
+      "question_id": "pilot_kosovo_001",
+      "system": "D"
+    },
+    {
+      "question_id": "dev_kosovo_003",
+      "system": "B"
+    },
+    {
+      "question_id": "dev_kosovo_003",
+      "system": "C"
+    },
+    {
+      "question_id": "dev_kosovo_003",
+      "system": "D"
+    },
+    {
+      "question_id": "dev_kosovo_003",
+      "system": "A"
+    },
+    {
+      "question_id": "dev_kosovo_005",
+      "system": "C"
+    },
+    {
+      "question_id": "dev_kosovo_005",
+      "system": "D"
+    },
+    {
+      "question_id": "dev_kosovo_005",
+      "system": "A"
+    },
+    {
+      "question_id": "dev_kosovo_005",
+      "system": "B"
+    },
+    {
+      "question_id": "dev_kosovo_011",
+      "system": "D"
+    },
+    {
+      "question_id": "dev_kosovo_011",
+      "system": "A"
+    },
+    {
+      "question_id": "dev_kosovo_011",
+      "system": "B"
+    },
+    {
+      "question_id": "dev_kosovo_011",
+      "system": "C"
+    },
+    {
+      "question_id": "dev_comparative_002",
+      "system": "A"
+    },
+    {
+      "question_id": "dev_comparative_002",
+      "system": "B"
+    },
+    {
+      "question_id": "dev_comparative_002",
+      "system": "C"
+    },
+    {
+      "question_id": "dev_comparative_002",
+      "system": "D"
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "system": "B"
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "system": "C"
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "system": "D"
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "system": "A"
+    }
+  ],
+  "stability_question_ids": [],
+  "stability_policy": "Three additional runs of the preselected 20 questions; each has a separate bundle",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "packages": {
+      "chromadb": "1.5.5",
+      "bm25s": "0.2.14",
+      "torch": "2.14.1",
+      "transformers": "4.57.3",
+      "numpy": "2.3.5",
+      "fastapi": "0.120.4",
+      "pydantic": "2.13.5"
+    }
+  },
+  "limitations": [
+    "Local sequential warm-model timing; dedicated cold-start and memory profiling are separate",
+    "Calibration is exploratory and never replaces any response in the fresh main run"
+  ],
+  "lock_hash": "96cffae5f97bda5f38a0c670c7938049ba1a63e9448cdb9d75df0b54043d25b1"
+}

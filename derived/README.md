@@ -1,6 +1,6 @@
 # Local hybrid retrieval
 
-`resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`. A separate full candidate index contains all 46 distinct judgments and 20 constitution texts; the **final thesis corpus is not frozen**.
+`resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`. The final 66-document corpus, its vector index, reviewed Kosovo graph, and all 120 reference/evidence gold records are frozen separately. See [fresh evaluation workflow](#fresh-evaluation-workflow) for the current scoring and experiment stage.
 
 The extraction rules, pinned PDF libraries, original-font defect, in-memory ligature repair, provenance checks, and remaining review limits are documented in [extraction_method.md](extraction_method.md).
 Judgment `numbered_N` labels are unverified numbering leads: quoted legislation can use the same numbering as Court paragraphs. Generate or verify the source-linked review queue with `derived/.venv/Scripts/python.exe derived/audit_candidate_spans.py` or `derived/.venv/Scripts/python.exe derived/audit_candidate_spans.py --check`. See [review/numbering_example.md](review/numbering_example.md) before treating any candidate judgment span as a Court finding.
@@ -97,3 +97,20 @@ derived/.venv/Scripts/python.exe derived/verify_graph.py
 ```
 
 The source audit found a byte-identical joined judgment under KI184/23 and KI185/23, visually blank pages, and a defective Italy PDF that was subsequently replaced. Constitution extraction excludes marginal topic labels. All 120 reference/evidence gold records are author accepted and frozen. The pilot graph covers six judgments; the author-reviewed Kosovo candidate graph has selected-issue coverage of all 46 judgments. Unknown publication dates and amendment coverage are documented in the frozen corpus. Final quality evaluation remains open; pilot or candidate smoke performance does not establish final thesis results.
+## Fresh evaluation workflow
+
+The common runner is `run_experiment.py`. It creates a new hash-bound configuration
+before collecting A–D responses, excludes historical answers, records native
+evidence stages, and supports explicit resume within that same experiment.
+The main run is 120 questions × four systems; calibration does not replace any
+main response. See [execution supplement](benchmark/experiment_supplement_v1.md)
+for configuration, cache/timing policy, repeat design, commands and remaining controls.
+Use [calibration v2](benchmark/fresh_calibration_v2/README.md) for the current
+fresh answer/context review after the jurisdiction-aware article-packing fix.
+The separate v1 archive retains the before-fix baseline; no responses are mixed.
+
+The [final-test scoring review](benchmark/final_test_atomic_units_v1.review.md)
+contains 238 proposed units from the 64 approved answerable references. Its
+[decision ledger](benchmark/final_test_atomic_units_v1.decisions.csv) approves
+scoring boundaries; the 16 negatives have no answer-fact points. Pending units
+cannot be used to lock a main run. Frozen source and reference artifacts remain intact.
