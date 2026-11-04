@@ -1,4 +1,4 @@
-param([switch]$Stop, [ValidateSet('pilot','candidate')][string]$Corpus = 'pilot', [switch]$DevelopmentGraph)
+param([switch]$Stop, [ValidateSet('pilot','candidate')][string]$Corpus = 'pilot', [switch]$DevelopmentGraph, [switch]$EvaluationControls)
 $ErrorActionPreference = 'Stop'
 $base = $PSScriptRoot
 $python = Join-Path $base '.venv\Scripts\python.exe'
@@ -34,6 +34,9 @@ if ($Stop) {
   return
 }
 if ($DevelopmentGraph -and $Corpus -ne 'candidate') { throw '-DevelopmentGraph requires -Corpus candidate' }
+if ($EvaluationControls -and ($Corpus -ne 'candidate' -or $DevelopmentGraph)) {
+  throw '-EvaluationControls requires -Corpus candidate with the frozen reviewed graph'
+}
 if (-not (Test-Path (Join-Path $art 'build.json'))) { throw "Build the $Corpus index first" }
 if (-not (Test-Path $python) -or -not (Test-Path $chroma)) { throw 'Install derived/requirements.txt in derived/.venv first' }
 try { Invoke-RestMethod 'http://127.0.0.1:11434/api/tags' -TimeoutSec 3 | Out-Null }
@@ -41,6 +44,10 @@ catch { throw 'Ollama must be running on 127.0.0.1:11434' }
 if (Test-LocalPort 8001) {
   $running = Invoke-RestMethod 'http://127.0.0.1:8001/health' -TimeoutSec 5
   $runningProfile = if ($running.profile) { $running.profile } else { 'pilot' }
+  if ($EvaluationControls) {
+    try { Invoke-RestMethod 'http://127.0.0.1:8001/research/health' -TimeoutSec 5 | Out-Null }
+    catch { throw 'Restart with -EvaluationControls to enable the research routes' }
+  }
   if ($runningProfile -ne $Corpus) { throw "Search API is serving $runningProfile; stop it before starting $Corpus" }
   if ($DevelopmentGraph -and $running.graph_status -ne 'provisional_development') { throw 'Candidate API is running without the development graph; stop it before restarting with -DevelopmentGraph' }
   if ($Corpus -eq 'candidate' -and -not $DevelopmentGraph -and
@@ -66,7 +73,8 @@ if (-not (Test-LocalPort 8001)) {
   if ($DevelopmentGraph) { $env:ENABLE_CANDIDATE_GRAPH_DEV = '1' }
   else { Remove-Item Env:ENABLE_CANDIDATE_GRAPH_DEV -ErrorAction SilentlyContinue }
   try {
-  $proc = Start-Process -FilePath $python -ArgumentList @('-m','uvicorn','search_api:app','--host','127.0.0.1','--port','8001') -WorkingDirectory $base -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $art 'search.out.log') -RedirectStandardError (Join-Path $art 'search.err.log')
+  $apiModule = if ($EvaluationControls) { 'evaluation_service:app' } else { 'search_api:app' }
+  $proc = Start-Process -FilePath $python -ArgumentList @('-m','uvicorn',$apiModule,'--host','127.0.0.1','--port','8001') -WorkingDirectory $base -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $art 'search.out.log') -RedirectStandardError (Join-Path $art 'search.err.log')
   } finally {
     $env:RETRIEVAL_PROFILE = $previousProfile
     if ($null -eq $previousDevelopmentGraph) { Remove-Item Env:ENABLE_CANDIDATE_GRAPH_DEV -ErrorAction SilentlyContinue }

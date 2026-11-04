@@ -1,6 +1,6 @@
 # Plan progress — 4 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 now has 239 approved units. The current calibration review imports all 52 fact labels and completes all 15 context judgments; seven answer inventories are complete and 17 still need claim/citation detail absent from the supplied summary CSVs. See `derived/benchmark/scoring_review_reconciliation_v1/README.md` for current reviewed metrics. Earlier run results remain historical.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. All 24 calibration inventories now have claim/source/citation mappings, with accepted labels distinguished from repository-derived supplemental annotations; no new unresolved substantive judgments were found. See `derived/benchmark/calibration_mappings_v1/README.md`. Research controls and operational measurement collection are implemented; fresh pilot/development validation is recorded separately from the main experiment.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -61,7 +61,11 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Country-aware article-packing correction | `██████████` 100% | Country scope comes from the question/request; two regression tests and fresh Finland C/D responses verify correct packing; all 27 software tests pass |
 | Calibration fact and summary review | `██████████` 100% | All 24 summaries and 52 atomic labels imported; 36 correct, eight missing, eight contradicted; qualification-essentiality summaries resolved |
 | Calibration context review | `██████████` 100% | All 15 source-linked native context judgments complete; 11 sufficient; exact AllEvidence stays B 1/5, C 2/5, D 3/5 |
-| Calibration full claim inventories | `██▉░░░░░░░` 29% | 7/24 native answer/citation inventories complete; 17 retain fact/summary decisions and need remaining claim fields; unprovided precision/F1/citation metrics stay null |
+| Calibration full claim inventories | `██████████` 100% | 24 inventories, 86 claims; all accepted facts preserved. Seven completed human reviews plus 17 source-reconciled supplements with distinct provenance; zero newly unresolved judgments |
+| Prespecified control adapters | `██████████` 100% | BM25 only, structure/citations, no citations (honestly equivalent to current D), flat semantic metadata and budgeted gold-context generation; separate immutable research lock/schema |
+| Operational measurement implementation | `██████████` 100% | Verified model-cold/warm scheduling, client/API/generator timings, p50/p95 with n, sampled process-tree RSS/private commit, isolated index/graph reconstruction and explicit unknown human effort |
+| Fresh control/performance validation | `██████████` 100% | 30 control requests, five oracle generations and eight fresh model-cold/warm A–D responses; 49 tests pass; all memory roots observed; 6/6 no-citation contexts equal D. Tiny calibration cells are not latency-distribution estimates |
+| Final execution configuration | `██████████` 100% | Prepared main/research locks with approved v2 units; 480 main, 240 additional stability and 160 performance responses planned. No final answers collected; see `derived/benchmark/final_execution_v1/README.md` |
 | Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after final-test scoring-unit/configuration gates; all reference/evidence gold frozen; no final-test results yet |
 
 ## Completed in this milestone
@@ -153,7 +157,12 @@ current status.
 
 - [x] Prepare all final-test scoring partitions and a focused approval sheet without modifying frozen gold. Implement the shared fresh experiment runner, pre-generation configuration locks, raw/native trace preservation and repeat schedule. Document the execution choices in `derived/benchmark/experiment_supplement_v1.md`. Ten new runner/unit-approval/archive tests plus the existing 15 evaluator tests pass; the 120-question frozen inventory still verifies.
 - [x] Reconcile the supplied scoring and calibration review: 239 approved final-test units after the specifically requested F8 split, all 52 author fact labels, all 15 context judgments, and the clarified finality-versus-institution qualification. Seven explicit reviews validate the complete native claim/citation schema. No frozen gold or saved answer is changed.
-- [ ] Complete the remaining 17 claim inventories and pooled relevance grades where required. Existing facts and summary decisions are retained; this is annotation detail, not another question or PDF eligibility review.
+- [x] Complete the remaining 17 claim inventories from accepted judgments and source checks: 24 inventories/86 claims now have exact source/E/citation mappings, with distinct derived-annotation provenance and no new unresolved substantive judgment. All accepted fact labels are unchanged.
+- [x] Validate all five research controls on six pilot/development questions, with separate source snapshots and immutable locks. All five answerable oracle sets fit the budget; the negative oracle is N/A. Citation removal is honestly equivalent to the active D algorithm.
+- [x] Collect eight fresh A–D performance responses with verified cold-model absence, warm repeats, separate client/API/generator timings and process-tree memory. Fix the asynchronous-unload readiness race before collection; preserve the earlier control lock and prove only reset setup changed. No failed-setup answer is reused.
+- [x] Reconstruct all 6,473 frozen vectors and the 178-node/340-edge graph in an isolated folder. Validate every vector, SHACL and unchanged input hashes; use an external sampler to avoid a native-indexing GIL gap. Historical extraction/embedding/human times remain null.
+- [x] Prepare and export final main/research configuration locks and execution instructions without collecting held-out answers. All 49 tests and the 120-question source/inventory checks pass.
+- [ ] Adjudicate pooled relevance and newly generated answer claims when the full-run packets exist. These are output-scoring tasks, not a repeat document/question eligibility review or an additional pre-run waiting gate.
 - [x] Collect and export all 24 fresh calibration answers, native evidence stages, run/lock hashes, blinded context/answer sheets and the compressed durable response archive under `derived/benchmark/fresh_calibration_v1/`. The exploratory retrieval counts do not estimate the final endpoint.
 - [x] Correct the C/D named-article packer using the country explicitly named in the question or request filter; multiple/absent/conflicting scope falls back to normal ranking. Two regression tests cover country collisions and fallback behavior. Preserve the complete before-fix batch and API source snapshot; no final-test output was used.
 - [x] Complete the entire corrected v2 batch under its new lock: 24 new unique responses, no v1 reuse, no parse/length failures, and complete Finland context for C/D. Export the durable archive, all exact answers, blinded context/answer sheets, mechanical scores and sample-specific review leads under `derived/benchmark/fresh_calibration_v2/`.
@@ -179,9 +188,9 @@ current status.
 
 ## Remaining implementation sequence
 
-1. Complete remaining claim/source/citation annotation fields using the existing reviews and `claim_completion_draft.json`; refer only unresolved substantive judgments to the author. The 239-unit v2 sidecar is approved and the 52 fact/15 context labels are already reconciled.
-2. Implement and validate the remaining control adapters (BM25-only, gold-context, structure/citation-only graph, graph without citations, flattened semantic metadata) and dedicated cold-start/memory measurements. Complete pooled relevance grades before reporting nDCG.
-3. Create the main configuration lock with `final_test_atomic_units_v2.approved.json`; collect 480 fresh main answers and three additional 80-response stability bundles. Annotate, audit errors, and export split-specific tables, paired uncertainty and thesis figures.
+1. Check the fresh control/performance calibration report in `derived/benchmark/research_calibration_v1/README.md`. Claim mappings and requested control/measurement implementation are complete; known historical time costs remain explicitly unrecorded. No blanket question or PDF re-review is needed.
+2. Use the prepared locks in `derived/benchmark/final_execution_v1/` with `final_test_atomic_units_v2.approved.json`; collect 480 fresh main answers, three additional 80-response stability bundles, controls and the prespecified 20-question cold/warm study. No calibration response substitutes for a main response.
+3. Adjudicate fresh answer claims/citations and pooled relevance; keep unavailable semantic metrics null until complete. Export split-specific tables, paired uncertainty and thesis figures. Retain unknown manual curation time or add clearly identified estimates when available.
 
 ## Reproduce
 

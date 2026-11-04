@@ -1,5 +1,18 @@
 # Running the evaluator
 
+## Current execution status
+
+Use the [completed calibration mappings](calibration_mappings_v1/README.md)
+and [fresh controls/performance validation](research_calibration_v1/README.md).
+All 24 existing calibration inventories have source/E/citation associations;
+accepted human judgments and repository-derived supplemental annotations retain
+different provenance. The human-only final scoring path is unchanged. The
+approved final-test v2 sidecar has 239 fact units. Main outputs are collected
+afresh; generated answer/relevance labels are supplied after collection.
+
+The historical validation walkthrough below remains a reproducible earlier
+software check and does not substitute for the fresh experiment.
+
 `derived/evaluation_core.py` calculates metrics from source intervals and
 adjudicated labels. `derived/evaluate_benchmark.py` imports compatible historical
 outputs, prepares blinded review packets, and scores saved runs. It does not

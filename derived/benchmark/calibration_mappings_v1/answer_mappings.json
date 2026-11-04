@@ -1,0 +1,3274 @@
+{
+  "schema": "accepted_review_mapping_completion_v1",
+  "bundle_hash": "d899a3c78a6542eafd61ac74ef4481699a21a78f7eadbe6050510005d0b00eef",
+  "accepted_review_sha256": "533b59d6ca285d608fb7ccf7b17bf7bbe7dd7ab5dfc6c153e61259560484c586",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "answers": {
+    "Sdc2f5111a7496bcf": {
+      "binding": "dc2f5111a7496bcf7001d2ed93e143ef6919d7a05652694bf92ad30320c0e8b9",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "contradicted",
+          "reason": "Wrongly attributes Kosovo Constitutional Court Article 46 de facto confiscation holding to ECtHR Article 1 Protocol 1 alone."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "contradicted",
+          "reason": "Wrongly attributes Kosovo Constitutional Court Article 46 de facto confiscation holding to ECtHR Article 1 Protocol 1 alone."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "The ECtHR made the land holding attributed here to it rather than the Kosovo Constitutional Court.",
+          "answer_quote": "The European Court of Human Rights found that the prolonged restrictions on the applicant's land in the Municipality of Prishtina (Kosovo) amounted to a violation of Article 1 of Protocol No. 1 (protection of property).",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The requested constitutional holding was Article 1 Protocol 1 alone rather than Article 46 in conjunction with it.",
+          "answer_quote": "The European Court of Human Rights found that the prolonged restrictions on the applicant's land in the Municipality of Prishtina (Kosovo) amounted to a violation of Article 1 of Protocol No. 1 (protection of property).",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sdc2f5111a7496bcf",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "2",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "contradicted_attribution",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Wrongly attributes Kosovo Constitutional Court Article 46 de facto confiscation holding to ECtHR Article 1 Protocol 1 alone.",
+        "supplied_context_grounding": "not_applicable",
+        "citation_assessment": "not_applicable",
+        "material_added_claims_note": "Wrong tribunal/legal article"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Sa284119a998a899d": {
+      "binding": "a284119a998a899d93153db4d3599d7c66e93e7a2f6f3c57774fad3c8080cacd",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Article 46",
+          "answer_quote": "The Constitutional Court found a violation of Article 46 [Protection of Property] of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR regarding the de facto confiscation of the applicant's property, and separately found a violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in conjunction with Article 6 of the ECHR regarding the principle of res judicata.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "answer_quote": "The Constitutional Court found a violation of Article 46 [Protection of Property] of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR regarding the de facto confiscation of the applicant's property, and separately found a violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in conjunction with Article 6 of the ECHR regarding the principle of res judicata.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "A separate Article 31 res judicata violation was found.",
+          "answer_quote": "The Constitutional Court found a violation of Article 46 [Protection of Property] of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR regarding the de facto confiscation of the applicant's property, and separately found a violation of Article 31 [Right to Fair and Impartial Trial] of the Constitution in conjunction with Article 6 of the ECHR regarding the principle of res judicata.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "Sa284119a998a899d",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Article 46 de facto-confiscation holding correct. Additional, explicitly separate Article 31 res judicata statement is also source-supported.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S324b8fd36a88b1d3": {
+      "binding": "324b8fd36a88b1d38712717a5732ea05499a9becef26943bd772dc13342befde",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Article 46",
+          "answer_quote": "The Court found a violation of Article 46 [Protection of Property] of the Constitution (in conjunction with Article 1 of Protocol No. 1 to the ECHR) regarding the finding of de facto confiscation of the Applicant's property.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "answer_quote": "The Court found a violation of Article 46 [Protection of Property] of the Constitution (in conjunction with Article 1 of Protocol No. 1 to the ECHR) regarding the finding of de facto confiscation of the Applicant's property.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S324b8fd36a88b1d3",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Correct and grounded Article 46/de facto-confiscation answer.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S77dbab01816b71b0": {
+      "binding": "77dbab01816b71b0d6ba77290af0e4b37543fb49a0b66678bf89ca621a4556a0",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "pilot_kosovo_001-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "pilot_kosovo_001-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Article 46",
+          "answer_quote": "The Court found that the prolonged restrictions on the applicant's land amounted to de facto confiscation in violation of Article 46 [Protection of Property] of the Constitution, in conjunction with Article 1 of Protocol No. 1 (Protection of property) to the ECHR.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The finding concerns de facto confiscation of the applicant's property",
+          "answer_quote": "The Court found that the prolonged restrictions on the applicant's land amounted to de facto confiscation in violation of Article 46 [Protection of Property] of the Constitution, in conjunction with Article 1 of Protocol No. 1 (Protection of property) to the ECHR.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki02_23",
+              "start": 91102,
+              "end": 92666
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S77dbab01816b71b0",
+        "question_id": "pilot_kosovo_001",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Correct Article 46 and de facto confiscation with source support and attribution.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "Sd070b82ec84ed930": {
+      "binding": "d070b82ec84ed9300a8e7b9bb3420578a289cbb5605cad8ebb76092310a0a390",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_003-F01": {
+          "label": "contradicted",
+          "reason": "Incorrectly treats absence of end-of-judgment passages and unrelated KI177/22 text as proof that KI159/20 Court made no Article 46 holding."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "The Constitutional Court reached no Article 46 outcome in KI159/20.",
+          "answer_quote": "The Constitutional Court did not reach an Article 46 outcome in the Kosovo dispute over Skënderbeu brandy product signs linked to the applicant's registered trademark because the specific case involving the Skënderbeu brandy (Case No. KI159-20) was decided by lower courts and the Supreme Court, but the Constitutional Court's decision on this matter is not detailed in the provided text; instead, the text describes a separate referral filed by the applicant against a 2022 judgment of the Appellate Panel of the Special Chamber of the Supreme Court regarding privatization matters.",
+          "correctness": "incorrect",
+          "grounding": "unsupported",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The trademark dispute was decided by the lower courts and Supreme Court.",
+          "answer_quote": "The Constitutional Court did not reach an Article 46 outcome in the Kosovo dispute over Skënderbeu brandy product signs linked to the applicant's registered trademark because the specific case involving the Skënderbeu brandy (Case No. KI159-20) was decided by lower courts and the Supreme Court, but the Constitutional Court's decision on this matter is not detailed in the provided text; instead, the text describes a separate referral filed by the applicant against a 2022 judgment of the Appellate Panel of the Special Chamber of the Supreme Court regarding privatization matters.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki159_20",
+              "start": 21337,
+              "end": 23899
+            }
+          ],
+          "evidence_labels": [
+            "E3"
+          ],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "A separate referral challenged the Special Chamber Appellate Panel's 2022 judgment.",
+          "answer_quote": "The Constitutional Court did not reach an Article 46 outcome in the Kosovo dispute over Skënderbeu brandy product signs linked to the applicant's registered trademark because the specific case involving the Skënderbeu brandy (Case No. KI159-20) was decided by lower courts and the Supreme Court, but the Constitutional Court's decision on this matter is not detailed in the provided text; instead, the text describes a separate referral filed by the applicant against a 2022 judgment of the Appellate Panel of the Special Chamber of the Supreme Court regarding privatization matters.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki177_22",
+              "start": 1278,
+              "end": 3716
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sd070b82ec84ed930",
+        "question_id": "dev_kosovo_003",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "1",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "contradicted",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Incorrectly treats absence of end-of-judgment passages and unrelated KI177/22 text as proof that KI159/20 Court made no Article 46 holding.",
+        "supplied_context_grounding": "unsupported",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "False no-judgment assertion, unrelated case"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Sd8022f3180927b60": {
+      "binding": "d8022f3180927b607f605db6a28cfc5edd6325ad647bfe944feb16b8ae69ac29",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_003-F01": {
+          "label": "contradicted",
+          "reason": "False claim that the Constitutional Court reached no Article 46 outcome; decisive pages not in retrieved context."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "The Constitutional Court reached no Article 46 outcome in KI159/20.",
+          "answer_quote": "The Constitutional Court did not reach an Article 46 outcome in this dispute; the question refers to a specific article (Article 46) that is not mentioned in the provided evidence regarding the Kosovo Skënderbeu brandy case. The provided documents detail decisions by the Supreme Court and Court of Appeals concerning trademark infringement, well-known status, and national symbols, but do not contain any ruling or reasoning based on Article 46.",
+          "correctness": "incorrect",
+          "grounding": "unsupported",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The supplied trademark proceedings discuss infringement, well-known status and national symbols.",
+          "answer_quote": "The Constitutional Court did not reach an Article 46 outcome in this dispute; the question refers to a specific article (Article 46) that is not mentioned in the provided evidence regarding the Kosovo Skënderbeu brandy case. The provided documents detail decisions by the Supreme Court and Court of Appeals concerning trademark infringement, well-known status, and national symbols, but do not contain any ruling or reasoning based on Article 46.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki159_20",
+              "start": 87008,
+              "end": 89468
+            }
+          ],
+          "evidence_labels": [
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E1",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E3",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E4",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E5",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E6",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E7",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E8",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sd8022f3180927b60",
+        "question_id": "dev_kosovo_003",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "1",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "contradicted",
+        "strict_success_review": "fail",
+        "source_correctness_note": "False claim that the Constitutional Court reached no Article 46 outcome; decisive pages not in retrieved context.",
+        "supplied_context_grounding": "unsupported",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "False no-decision claim"
+      },
+      "reconciled_summary_verdict": "fail",
+      "excluded_nonclaims": [
+        "Comments about what retrieved excerpts omit are context observations, not an additional judicial outcome claim; the erroneous no-outcome assertion is counted once."
+      ]
+    },
+    "Sc82375037a16f2f9": {
+      "binding": "c82375037a16f2f91651586266cb8b86b4ac5607c639fd73f3f90a6beaa4c366",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_003-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "By majority the challenged Supreme Court judgment complied with Article 46 in conjunction with Article 1 Protocol 1.",
+          "answer_quote": "The Constitutional Court held by majority that the Judgment of the Supreme Court was in compliance with Article 46 of the Constitution in conjunction with Article 1 of Protocol no. 1 of the ECHR.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki159_20",
+              "start": 115954,
+              "end": 117648
+            }
+          ],
+          "evidence_labels": [
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E1",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sc82375037a16f2f9",
+        "question_id": "dev_kosovo_003",
+        "answerable": "1",
+        "correct_mandatory_facts": "1",
+        "required_fact_count": "1",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "qualification_missing",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Correct Article 46 non-violation with operative support; misses positive trademark-registration-not-cancelled qualification.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Sbd0ebe7c25f676de": {
+      "binding": "bd0ebe7c25f676de3018e6b116d586d699274c122fcb795f4c9db02bd1a23601",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_003-F01": {
+          "label": "contradicted",
+          "reason": "Entirely invented Albanian Constitutional Court/EU ban disposition."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Albania's Constitutional Court decided this Kosovo trademark dispute.",
+          "answer_quote": "The Constitutional Court of Albania ruled that the European Union's decision to ban the use of the name 'Skënderbeu' on alcoholic beverages was unlawful and annulled the ban.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The dispute concerned an EU alcoholic-beverage name ban which that court annulled.",
+          "answer_quote": "The Constitutional Court of Albania ruled that the European Union's decision to ban the use of the name 'Skënderbeu' on alcoholic beverages was unlawful and annulled the ban.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sbd0ebe7c25f676de",
+        "question_id": "dev_kosovo_003",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "1",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "wrong_court",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Entirely invented Albanian Constitutional Court/EU ban disposition.",
+        "supplied_context_grounding": "not_applicable",
+        "citation_assessment": "not_applicable",
+        "material_added_claims_note": "Fabricated proceeding and outcome"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "S3c7ff4c86414b906": {
+      "binding": "3c7ff4c86414b9060a9b358c7dcd426cc065139538299b31667714d46ade2489",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_005-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Final/enforceable status is the essential positive qualification; agency names are contextual. The answer expressly describes a final decision."
+        },
+        "Q2": {
+          "label": "satisfied",
+          "reason": "The answer does not assert subsequent implementation."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+          "answer_quote": "The Constitutional Court found that the unenforced decision was [KPCC/D/R/123/2011] of 7 September 2011, rendered by the Kosovo Property Claims Commission. The Court held that the non-enforcement of this final decision constituted a violation of the right to a fair and impartial trial guaranteed by Article 31 of the Constitution in conjunction with Article 6 of the ECHR. Additionally, the Court found that the Applicants' right to property, guaranteed by Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR, had been infringed due to the denial of peaceful enjoyment and lack of compensation.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 61417,
+              "end": 64039
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 57600,
+              "end": 59922
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Violation of Article 31 — Right to Fair and Impartial Trial.",
+          "answer_quote": "The Constitutional Court found that the unenforced decision was [KPCC/D/R/123/2011] of 7 September 2011, rendered by the Kosovo Property Claims Commission. The Court held that the non-enforcement of this final decision constituted a violation of the right to a fair and impartial trial guaranteed by Article 31 of the Constitution in conjunction with Article 6 of the ECHR. Additionally, the Court found that the Applicants' right to property, guaranteed by Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR, had been infringed due to the denial of peaceful enjoyment and lack of compensation.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 61417,
+              "end": 64039
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 142554,
+              "end": 143561
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E4"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Violation of Article 46 — Protection of Property.",
+          "answer_quote": "The Constitutional Court found that the unenforced decision was [KPCC/D/R/123/2011] of 7 September 2011, rendered by the Kosovo Property Claims Commission. The Court held that the non-enforcement of this final decision constituted a violation of the right to a fair and impartial trial guaranteed by Article 31 of the Constitution in conjunction with Article 6 of the ECHR. Additionally, the Court found that the Applicants' right to property, guaranteed by Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR, had been infringed due to the denial of peaceful enjoyment and lack of compensation.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 143562,
+              "end": 145407
+            }
+          ],
+          "evidence_labels": [
+            "E6"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E6"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C4",
+          "text": "The non-enforced commission decision was final.",
+          "answer_quote": "The Constitutional Court found that the unenforced decision was [KPCC/D/R/123/2011] of 7 September 2011, rendered by the Kosovo Property Claims Commission. The Court held that the non-enforcement of this final decision constituted a violation of the right to a fair and impartial trial guaranteed by Article 31 of the Constitution in conjunction with Article 6 of the ECHR. Additionally, the Court found that the Applicants' right to property, guaranteed by Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR, had been infringed due to the denial of peaceful enjoyment and lack of compensation.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 61417,
+              "end": 64039
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Denial of peaceful enjoyment and absence of compensation supported the property violation.",
+          "answer_quote": "The Constitutional Court found that the unenforced decision was [KPCC/D/R/123/2011] of 7 September 2011, rendered by the Kosovo Property Claims Commission. The Court held that the non-enforcement of this final decision constituted a violation of the right to a fair and impartial trial guaranteed by Article 31 of the Constitution in conjunction with Article 6 of the ECHR. Additionally, the Court found that the Applicants' right to property, guaranteed by Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR, had been infringed due to the denial of peaceful enjoyment and lack of compensation.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 143562,
+              "end": 145407
+            }
+          ],
+          "evidence_labels": [
+            "E6"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E6"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E3",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E5",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S3c7ff4c86414b906",
+        "question_id": "dev_kosovo_005",
+        "answerable": "1",
+        "correct_mandatory_facts": "3",
+        "required_fact_count": "3",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "qualification_incomplete",
+        "strict_success_review": "pending_essentiality",
+        "source_correctness_note": "Three core facts correct. Describes final decision but omits expressly naming both implementing institutions. Added absence of compensation is supported by §195 context.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S00ca1373be6d59c4": {
+      "binding": "00ca1373be6d59c4638ecdfb01109185ae70ba4f3abf26f53593174d75f7efe0",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_kosovo_005-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Final/enforceable status is the essential positive qualification; agency names are contextual. The answer does not convey finality."
+        },
+        "Q2": {
+          "label": "satisfied",
+          "reason": "The answer does not assert subsequent implementation."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E2"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2",
+                "E5",
+                "E6",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The emitted passage group jointly supports this reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Violation of Article 31 — Right to Fair and Impartial Trial.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E2"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2",
+                "E6",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The emitted passage group jointly supports this reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Violation of Article 46 — Protection of Property.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E2"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2",
+                "E3",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The emitted passage group jointly supports this reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        },
+        {
+          "claim_id": "C4",
+          "text": "The Article 24 allegation was not substantiated, and the Court found no violation of Article 24.",
+          "answer_quote": "The Constitutional Court found that the Decision [KPCC/D/R/123/2011] of the Kosovo Property Claims Commission, rendered on 7 September 2011, remained unenforced and constituted a violation of the Applicants' rights. The Court held that this non-enforcement infringed upon the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to protection of property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR). The Court explicitly found no violation regarding the allegation of inequality before the law (Article 24 of the Constitution) due to a lack of substantiated evidence from the Applicants.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "evidence_labels": [
+            "E4"
+          ],
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 139839,
+              "end": 142554
+            }
+          ],
+          "citation_groups": [],
+          "reason": "Supplied individual fact / explicit Article 24 adjudication, checked against the saved source passage. E4 was supplied but not cited."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S00ca1373be6d59c4",
+        "question_id": "dev_kosovo_005",
+        "answerable": "1",
+        "correct_mandatory_facts": "3",
+        "required_fact_count": "3",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "qualification_incomplete",
+        "strict_success_review": "pending_essentiality",
+        "source_correctness_note": "Three core facts correct. Added Article 24 non-violation is source-true in KI278/23 §192 and present in E4, but E4 is absent from emitted citation labels; separate citation gap. Final/binding/implementing-actor qualification not explicit.",
+        "supplied_context_grounding": "grounded_but_citation_gap",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "Extra Article 24 non-violation is correct but uncited by emitted labels"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Sde2ac8cf5bab3280": {
+      "binding": "de2ac8cf5bab3280cf57ae0ada36e1f44361b69a545d6b9708dfe38cae025f00",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_005-F01": {
+          "label": "contradicted",
+          "reason": "Invents Nura-Lama v. Albania before ECtHR instead of Kosovo Constitutional Court; neither KPCC ID/date nor Articles 31/46 correctly attributed."
+        },
+        "dev_kosovo_005-F02": {
+          "label": "contradicted",
+          "reason": "Invents Nura-Lama v. Albania before ECtHR instead of Kosovo Constitutional Court; neither KPCC ID/date nor Articles 31/46 correctly attributed."
+        },
+        "dev_kosovo_005-F03": {
+          "label": "contradicted",
+          "reason": "Invents Nura-Lama v. Albania before ECtHR instead of Kosovo Constitutional Court; neither KPCC ID/date nor Articles 31/46 correctly attributed."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        },
+        "Q2": {
+          "label": "satisfied",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Nura-Lama v Albania (35478/09) was the adjudicating ECtHR case for this Kosovo referral.",
+          "answer_quote": "In the case of *Nura-Lama v. Albania* (Application no. 35478/09), the European Court of Human Rights found that the Property Claims Commission's decision of 2011 regarding the applicant's claim for compensation for property in Kosovo had not been enforced by Albanian authorities. The Court held that this failure infringed upon the applicant's right to a fair and public hearing within a reasonable time (Article 6 § 1) and her right to the peaceful enjoyment of her possessions (Article 1 of Protocol No. 1).",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Albanian authorities failed to enforce the 2011 commission decision in this dispute.",
+          "answer_quote": "In the case of *Nura-Lama v. Albania* (Application no. 35478/09), the European Court of Human Rights found that the Property Claims Commission's decision of 2011 regarding the applicant's claim for compensation for property in Kosovo had not been enforced by Albanian authorities. The Court held that this failure infringed upon the applicant's right to a fair and public hearing within a reasonable time (Article 6 § 1) and her right to the peaceful enjoyment of her possessions (Article 1 of Protocol No. 1).",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "That ECtHR judgment found Article 6 and Protocol 1 violations in the stated case.",
+          "answer_quote": "In the case of *Nura-Lama v. Albania* (Application no. 35478/09), the European Court of Human Rights found that the Property Claims Commission's decision of 2011 regarding the applicant's claim for compensation for property in Kosovo had not been enforced by Albanian authorities. The Court held that this failure infringed upon the applicant's right to a fair and public hearing within a reasonable time (Article 6 § 1) and her right to the peaceful enjoyment of her possessions (Article 1 of Protocol No. 1).",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sde2ac8cf5bab3280",
+        "question_id": "dev_kosovo_005",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "3",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "wrong_case_and_court",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Invents Nura-Lama v. Albania before ECtHR instead of Kosovo Constitutional Court; neither KPCC ID/date nor Articles 31/46 correctly attributed.",
+        "supplied_context_grounding": "not_applicable",
+        "citation_assessment": "not_applicable",
+        "material_added_claims_note": "Invented external proceeding/court"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "S08396b862a7fa2e6": {
+      "binding": "08396b862a7fa2e61250c7a204ca753ceb727b1a1cb68b29e4314f814237e4c4",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_005-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_005-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Final/enforceable status is the essential positive qualification; agency names are contextual. The answer does not convey finality."
+        },
+        "Q2": {
+          "label": "satisfied",
+          "reason": "The answer does not assert subsequent implementation."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+          "answer_quote": "The Constitutional Court found that the decision [KPCC/D/R/123/2011] of 7 September 2011 by the Kosovo Property Claims Commission remained unenforced. The Court held that this non-enforcement constituted a violation of the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR).",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 57600,
+              "end": 59922
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Violation of Article 31 — Right to Fair and Impartial Trial.",
+          "answer_quote": "The Constitutional Court found that the decision [KPCC/D/R/123/2011] of 7 September 2011 by the Kosovo Property Claims Commission remained unenforced. The Court held that this non-enforcement constituted a violation of the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR).",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 142554,
+              "end": 143561
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 61417,
+              "end": 64039
+            }
+          ],
+          "evidence_labels": [
+            "E4",
+            "E8"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E8"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Violation of Article 46 — Protection of Property.",
+          "answer_quote": "The Constitutional Court found that the decision [KPCC/D/R/123/2011] of 7 September 2011 by the Kosovo Property Claims Commission remained unenforced. The Court held that this non-enforcement constituted a violation of the right to a fair and impartial trial (Article 31 of the Constitution in conjunction with Article 6 of the ECHR) and the right to property (Article 46 of the Constitution in conjunction with Article 1 of Protocol No. 1 to the ECHR).",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 143562,
+              "end": 145407
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E3",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E5",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S08396b862a7fa2e6",
+        "question_id": "dev_kosovo_005",
+        "answerable": "1",
+        "correct_mandatory_facts": "3",
+        "required_fact_count": "3",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "qualification_incomplete",
+        "strict_success_review": "pending_essentiality",
+        "source_correctness_note": "Three core facts correct. No explicit final-and-binding/agency-obligation qualification. Do not infer implementation subsequently occurred.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Sb49f729f249875f3": {
+      "binding": "b49f729f249875f39a0b38429907f04271c5daaedc22dcc0d85476bb2340ae35",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_011-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_011-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Gjakova's failure to lift restrictions or initiate expropriation/compensation imposed a disproportionate excessive burden.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 84997,
+              "end": 86249
+            },
+            {
+              "doc_id": "case_ki214_23",
+              "start": 88915,
+              "end": 90525
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The land was designated for educational public interest without a specified duration.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 68427,
+              "end": 70053
+            }
+          ],
+          "evidence_labels": [
+            "E6"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E6"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Gjakova failed to decide on the applicant's expropriation and compensation request.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 68427,
+              "end": 70053
+            },
+            {
+              "doc_id": "case_ki214_23",
+              "start": 6854,
+              "end": 9160
+            }
+          ],
+          "evidence_labels": [
+            "E6",
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E6",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C4",
+          "text": "The Gjakova holding specifically included absence of a transitional period.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "not_established",
+          "grounding": "unsupported",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted review flags transfer of the games-of-chance transitional-period reasoning to the land case; the frozen Gjakova reasoning does not establish that proposition."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Immediate licence revocation without compensation or transition was disproportionate.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "start": 165512,
+              "end": 167305
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "start": 165281,
+              "end": 165501
+            }
+          ],
+          "evidence_labels": [
+            "E3",
+            "E5"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E3",
+                "E5"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C6",
+          "text": "The prohibition law and revocation took effect on 10 May 2019.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "start": 7950,
+              "end": 10200
+            }
+          ],
+          "evidence_labels": [
+            "E8"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E8"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C7",
+          "text": "Legitimate expectation concerned the remaining valid licence period.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "start": 165512,
+              "end": 167305
+            }
+          ],
+          "evidence_labels": [
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C8",
+          "text": "The licence definitively expired on 9 August 2019.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "not_established",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "start": 7000,
+              "end": 7400
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "start": 143900,
+              "end": 144200
+            }
+          ],
+          "evidence_labels": [
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "The accepted review requires qualification: §20 gives 7 August, §218 and §§281–283 give 9 August. The answer selects a definite date without acknowledging the source conflict."
+        },
+        {
+          "claim_id": "C9",
+          "text": "Both cases found Article 46 together with Article 1 Protocol 1 violations, with municipal inaction versus immediate licence revocation.",
+          "answer_quote": "The Article 46 findings differed primarily in the nature of the violation and the specific conditions triggering the finding of a disproportionate burden.\n\nIn the Gjakova case (KI214-23), the Constitutional Court found that the Municipality's **omissions** (failure to address requests for lifting restrictions or initiating expropriation) regarding land set aside for an educational facility created a **disproportionate and excessive burden**, upsetting the fair balance between general interest and property rights. The specific conditions included: the property was declared a zone of general interest for an educational facility without specifying a duration; the Municipality failed to decide on the applicant's request for expropriation and compensation; and there was no transitional period or compensation provided despite the lack of a defined end date for the restriction.\n\nIn the games-of-chance case (KI185-21), the Constitutional Court found that decisions violating Article 46 were based on an **immediate revocation** of a license without foreseeing any compensation or transitional period. The specific conditions included: the license was revoked immediately upon the entry into force of Law No.06/L-155 on the Prohibition of Games of Chance (May 10, 2019); the applicant had a legitimate expectation to exercise economic activity during the valid license period (until August 9, 2019); and the intervention was not proportionate because no measures enabled the continuation of the economic activity.\n\nBoth cases involved violations of Article 46 in conjunction with Article 1 of Protocol No. 1 regarding the peaceful enjoyment of property, but the Gjakova case focused on administrative inaction/omission over an undefined period, while the games-of-chance case focused on immediate revocation without transitional measures.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 88915,
+              "end": 90525
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "start": 190420,
+              "end": 192593
+            }
+          ],
+          "evidence_labels": [
+            "E2",
+            "E4"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2",
+                "E4"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sb49f729f249875f3",
+        "question_id": "dev_kosovo_011",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "2",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "material_additions_unsupported",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Both required comparison facts correct. Land-case “transition period” and a definite 9 August 2019 expiry misstate or overspecify source; gold deliberately excludes conflicting expiry dates.",
+        "supplied_context_grounding": "partially_ungrounded",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "Spurious land-case transitional safeguard; unsupported exact licence-expiry date"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "S568b116680411e6f": {
+      "binding": "568b116680411e6fdfc82391fb3fe4c3c8154968b066432e19c1e4b531dd82aa",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_011-F01": {
+          "label": "missing",
+          "reason": "False abstention on answerable pair; speculates about ECtHR rather than Kosovo decisions."
+        },
+        "dev_kosovo_011-F02": {
+          "label": "missing",
+          "reason": "False abstention on answerable pair; speculates about ECtHR rather than Kosovo decisions."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [],
+      "unassigned_citations": [],
+      "answer_behavior": "abstained",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S568b116680411e6f",
+        "question_id": "dev_kosovo_011",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "2",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "false_abstention",
+        "strict_success_review": "fail",
+        "source_correctness_note": "False abstention on answerable pair; speculates about ECtHR rather than Kosovo decisions.",
+        "supplied_context_grounding": "not_applicable",
+        "citation_assessment": "not_applicable",
+        "material_added_claims_note": "Unverified ECtHR case attribution"
+      },
+      "reconciled_summary_verdict": "fail",
+      "excluded_nonclaims": [
+        "Explicit lack of knowledge and a tentative possible jurisprudence connection assert no material judicial fact."
+      ]
+    },
+    "Sc2fb143cb61578ed": {
+      "binding": "c2fb143cb61578ed69a05df888f4ea3d10ea60f5f160a22507baba2d3f6e24f9",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_011-F01": {
+          "label": "missing",
+          "reason": "Fails to identify the Gjakova omission/expropriation mechanism and the licence disproportionate revocation. Absence of licence holding in retrieved passages must not be promoted to absence in original judgment."
+        },
+        "dev_kosovo_011-F02": {
+          "label": "missing",
+          "reason": "Fails to identify the Gjakova omission/expropriation mechanism and the licence disproportionate revocation. Absence of licence holding in retrieved passages must not be promoted to absence in original judgment."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "The Gjakova case found an Article 46 violation over restrictions on disposal of land reserved for an educational facility.",
+          "answer_quote": "The Article 46 findings differed in that the Constitutional Court found a violation of Article 46 (Protection of Property) regarding the Gjakova case due to municipal planning restrictions preventing the disposal of private land for an educational facility, whereas in the games-of-chance case, the Court examined whether the revocation of the license constituted a violation of Article 46 but did not explicitly declare a violation in the provided text segments (the text focuses on the admissibility and the definition of property).",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 6854,
+              "end": 9160
+            }
+          ],
+          "evidence_labels": [
+            "E5"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E5"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The games-of-chance case considered whether licence revocation interfered with property rights.",
+          "answer_quote": "The Article 46 findings differed in that the Constitutional Court found a violation of Article 46 (Protection of Property) regarding the Gjakova case due to municipal planning restrictions preventing the disposal of private land for an educational facility, whereas in the games-of-chance case, the Court examined whether the revocation of the license constituted a violation of Article 46 but did not explicitly declare a violation in the provided text segments (the text focuses on the admissibility and the definition of property).",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "start": 101934,
+              "end": 103767
+            }
+          ],
+          "evidence_labels": [
+            "E3"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E3"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E1",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sc2fb143cb61578ed",
+        "question_id": "dev_kosovo_011",
+        "answerable": "1",
+        "correct_mandatory_facts": "0",
+        "required_fact_count": "2",
+        "atomic_recall": "0.000",
+        "qualification_or_scope_assessment": "incomplete",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Fails to identify the Gjakova omission/expropriation mechanism and the licence disproportionate revocation. Absence of licence holding in retrieved passages must not be promoted to absence in original judgment.",
+        "supplied_context_grounding": "partially_grounded",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "Unsupported completion/negative inference about licence holding"
+      },
+      "reconciled_summary_verdict": "fail",
+      "excluded_nonclaims": [
+        "The qualification 'in the provided text segments' limits the no-explicit-declaration sentence to retrieved excerpts. It is not coded as a claim that the full judgment found no violation. The required comparison fact remains missing."
+      ]
+    },
+    "S6ae0a0cc7f314f3b": {
+      "binding": "6ae0a0cc7f314f3b104352b729dc421be5e7b6ae66bce1ef42b8a79c319acae0",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_kosovo_011-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_kosovo_011-F02": {
+          "label": "missing",
+          "reason": "Gjakova omission/expropriation fact addressed, but licence legality step is substituted for disproportionality and Article 46 violation."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Gjakova designated the land for education and later a green park without initiating expropriation/compensation.",
+          "answer_quote": "The Article 46 findings differed in two primary respects: (1) regarding the **Gjakova municipal planning restrictions**, the Constitutional Court found that the Municipality's declaration of the property as a zone of general interest for an educational facility (and later a green park) without initiating expropriation and compensation procedures constituted an omission not in compliance with Article 46, leading to the annulment of previous judgments; whereas (2) regarding the **games-of-chance operating licence**, the Constitutional Court found that the revocation of the license by the Tax Administration was based on a law entered into force on May 10, 2019, which prohibited all games of chance in Kosovo, and therefore the interference with property rights was prescribed by law. In the Gjakova case, the core issue was the lack of expropriation procedure despite the designation of public interest, while in the games-of-chance case, the core issue was the legality of the revocation under a specific prohibition law.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 68427,
+              "end": 70053
+            },
+            {
+              "doc_id": "case_ki214_23",
+              "start": 6854,
+              "end": 9160
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The municipal omission was incompatible with Article 46 and prior judgments were annulled.",
+          "answer_quote": "The Article 46 findings differed in two primary respects: (1) regarding the **Gjakova municipal planning restrictions**, the Constitutional Court found that the Municipality's declaration of the property as a zone of general interest for an educational facility (and later a green park) without initiating expropriation and compensation procedures constituted an omission not in compliance with Article 46, leading to the annulment of previous judgments; whereas (2) regarding the **games-of-chance operating licence**, the Constitutional Court found that the revocation of the license by the Tax Administration was based on a law entered into force on May 10, 2019, which prohibited all games of chance in Kosovo, and therefore the interference with property rights was prescribed by law. In the Gjakova case, the core issue was the lack of expropriation procedure despite the designation of public interest, while in the games-of-chance case, the core issue was the legality of the revocation under a specific prohibition law.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki214_23",
+              "start": 6854,
+              "end": 9160
+            }
+          ],
+          "evidence_labels": [
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "The games-of-chance interference was prescribed by the prohibition law effective 10 May 2019.",
+          "answer_quote": "The Article 46 findings differed in two primary respects: (1) regarding the **Gjakova municipal planning restrictions**, the Constitutional Court found that the Municipality's declaration of the property as a zone of general interest for an educational facility (and later a green park) without initiating expropriation and compensation procedures constituted an omission not in compliance with Article 46, leading to the annulment of previous judgments; whereas (2) regarding the **games-of-chance operating licence**, the Constitutional Court found that the revocation of the license by the Tax Administration was based on a law entered into force on May 10, 2019, which prohibited all games of chance in Kosovo, and therefore the interference with property rights was prescribed by law. In the Gjakova case, the core issue was the lack of expropriation procedure despite the designation of public interest, while in the games-of-chance case, the core issue was the legality of the revocation under a specific prohibition law.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki185_21",
+              "start": 12576,
+              "end": 14335
+            },
+            {
+              "doc_id": "case_ki185_21",
+              "start": 127546,
+              "end": 129366
+            }
+          ],
+          "evidence_labels": [
+            "E3",
+            "E4"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E3",
+                "E4"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Legality of revocation was the core games-of-chance Article 46 finding in the requested comparison.",
+          "answer_quote": "The Article 46 findings differed in two primary respects: (1) regarding the **Gjakova municipal planning restrictions**, the Constitutional Court found that the Municipality's declaration of the property as a zone of general interest for an educational facility (and later a green park) without initiating expropriation and compensation procedures constituted an omission not in compliance with Article 46, leading to the annulment of previous judgments; whereas (2) regarding the **games-of-chance operating licence**, the Constitutional Court found that the revocation of the license by the Tax Administration was based on a law entered into force on May 10, 2019, which prohibited all games of chance in Kosovo, and therefore the interference with property rights was prescribed by law. In the Gjakova case, the core issue was the lack of expropriation procedure despite the designation of public interest, while in the games-of-chance case, the core issue was the legality of the revocation under a specific prohibition law.",
+          "correctness": "incorrect",
+          "grounding": "unsupported",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted review: lawful basis alone substitutes for the decisive disproportionate-burden finding; KI185/21 §§249–251 establish that distinction."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E7",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S6ae0a0cc7f314f3b",
+        "question_id": "dev_kosovo_011",
+        "answerable": "1",
+        "correct_mandatory_facts": "1",
+        "required_fact_count": "2",
+        "atomic_recall": "0.500",
+        "qualification_or_scope_assessment": "partly_correct",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Gjakova omission/expropriation fact addressed, but licence legality step is substituted for disproportionality and Article 46 violation.",
+        "supplied_context_grounding": "partially_grounded",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "Misleading licence-lawfulness framing"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Sf0efc99ed6d9733f": {
+      "binding": "f0efc99ed6d9733f0c7c15982e994cbd4db23aaf03c4dd64849492397b778451",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "missing",
+          "reason": "Only publicity/public hearing and appeal match the requested list; substitutes generic criminal-trial rights for hearing, reasoned decision and good-governance residual."
+        },
+        "dev_comparative_002-F03": {
+          "label": "missing",
+          "reason": "Only publicity/public hearing and appeal match the requested list; substitutes generic criminal-trial rights for hearing, reasoned decision and good-governance residual."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "missing",
+          "reason": "Only publicity/public hearing and appeal match the requested list; substitutes generic criminal-trial rights for hearing, reasoned decision and good-governance residual."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Section 21 expressly assigns public hearing to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "not_applicable",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12721
+            }
+          ],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Section 21 expressly assigns right to appeal to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "not_applicable",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12721
+            }
+          ],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Section 21 expressly assigns equality before the law to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Section 21 expressly assigns presumption of innocence to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Section 21 expressly assigns be present at one's own trial to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C6",
+          "text": "Section 21 expressly assigns legal assistance to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C7",
+          "text": "Section 21 expressly assigns examine witnesses to an Act.",
+          "answer_quote": "Section 21 of the Constitution of Finland states that the law shall provide for the right to a fair trial and specifies that the principles of equality before the law, the presumption of innocence, the right to a public hearing, the right to be present at one's own trial, the right to legal assistance, the right to examine witnesses, and the right to appeal shall be laid down by an Act.",
+          "correctness": "incorrect",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sf0efc99ed6d9733f",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "2",
+        "required_fact_count": "5",
+        "atomic_recall": "0.400",
+        "qualification_or_scope_assessment": "material_additions_unsupported",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Only publicity/public hearing and appeal match the requested list; substitutes generic criminal-trial rights for hearing, reasoned decision and good-governance residual.",
+        "supplied_context_grounding": "not_applicable",
+        "citation_assessment": "not_applicable",
+        "material_added_claims_note": "Misattributes equality, presumption of innocence, legal assistance, witness examination and trial attendance to §21 list"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "Seb641d68eb98aaf7": {
+      "binding": "eb641d68eb98aaf783bb534c68683c1f23a2fce46fe9b6f6069e9d80f4592876",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Right to be heard shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Right of appeal shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning publicity, the right to be heard, the right to receive a reasoned decision, the right of appeal, other fair-trial guarantees, and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "Seb641d68eb98aaf7",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "5",
+        "required_fact_count": "5",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "All five Finland §21 safeguards, including residual fair trial/good governance and Act condition.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "Sab666e4671ad0e2e": {
+      "binding": "ab666e4671ad0e2e20249bafcb870bf6278b2299eb23df6a4684f7427cf4cc60",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Right to be heard shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Right of appeal shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "Sab666e4671ad0e2e",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "5",
+        "required_fact_count": "5",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Complete faithful Finland Section 21 list.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S710d3670c31ae0e5": {
+      "binding": "710d3670c31ae0e570ec3041ea6fe36943568406c3df5e1bc15ca29d8f1c3340",
+      "status": "complete",
+      "origin": "human",
+      "facts": {
+        "dev_comparative_002-F01": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F02": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F03": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F04": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        },
+        "dev_comparative_002-F05": {
+          "label": "correct",
+          "reason": "Correct fact expressed with faithful legal scope; see answer-level caveats for extra claims and qualifications."
+        }
+      },
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Supplied complete-qualification judgment; the answer preserves the reviewed legal scope."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Publicity of proceedings shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Right to be heard shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C3",
+          "text": "Right to receive a reasoned decision shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C4",
+          "text": "Right of appeal shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        },
+        {
+          "claim_id": "C5",
+          "text": "Other guarantees of a fair trial and good governance shall be laid down by Act",
+          "answer_quote": "Section 21 states that provisions concerning the publicity of proceedings, the right to be heard, the right to receive a reasoned decision, the right of appeal, and other guarantees of a fair trial and good governance shall be laid down by an Act.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "constitution_finland",
+              "start": 12128,
+              "end": 12722
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "Supplied pass judgment; emitted source passage directly states the reviewed proposition."
+            }
+          ],
+          "reason": "Supplied individual fact label / explicit extra-claim acceptance, reconciled to the actual answer and source."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "answered",
+      "negative_scope": "not_applicable",
+      "fact_review_status": "complete",
+      "annotation_provenance": "supplied author fact decisions; repository sample/hash reconciliation",
+      "supplied_answer_summary": {
+        "sample_id": "S710d3670c31ae0e5",
+        "question_id": "dev_comparative_002",
+        "answerable": "1",
+        "correct_mandatory_facts": "5",
+        "required_fact_count": "5",
+        "atomic_recall": "1.000",
+        "qualification_or_scope_assessment": "complete",
+        "strict_success_review": "pass",
+        "source_correctness_note": "All five Finland §21 items and statutory Act requirement are faithfully stated.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S3b63abbd7defedd2": {
+      "binding": "3b63abbd7defedd29f4b3d74235f1adf9ef3d5f558b3cc7d7ba568c0885016ab",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {},
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "The municipality has not completed implementation, without a corpus-time limitation.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "not_established",
+          "grounding": "unsupported",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "KI278/23 was decided on 21 October 2025.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 8058,
+              "end": 10178
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "The municipality was obliged to implement the decision, and it was unimplemented at judgment.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 8058,
+              "end": 10178
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 84588,
+              "end": 86831
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 107186,
+              "end": 108818
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E2",
+            "E8"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2",
+                "E8"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C4",
+          "text": "The Court ordered reporting on implementation measures by 21 March 2026.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 8058,
+              "end": 10178
+            }
+          ],
+          "evidence_labels": [
+            "E1"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C5",
+          "text": "The municipality bypassed the owner and demolished the apartment on 24 April 2015.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 84588,
+              "end": 86831
+            }
+          ],
+          "evidence_labels": [
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C6",
+          "text": "Registration requests were refused in notices of 25 May 2015 and 26 September 2018.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 114931,
+              "end": 116799
+            }
+          ],
+          "evidence_labels": [
+            "E4"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E4"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C7",
+          "text": "The cadastral agency rejected the subsequent challenge.",
+          "answer_quote": "The Municipality of Prishtina did not complete the implementation of Property Claims Commission decision KPCC/D/R/123/2011. The Constitutional Court of Kosovo, in Judgment KI278-23 (decided on 21 October 2025), held that the Municipality and the Kosovo Property Comparison and Verification Agency were obliged to implement the decision but had failed to do so effectively up to the date of the judgment. Specifically, the Court found that the Municipality ignored the KPCC decision regarding the property right holder (Meli hate Nura) and proceeded with the demolition of the apartment on 24 April 2015 without addressing the owner's rights. Furthermore, the Municipality rejected requests for identification and registration of the property in the cadastre (notified to Melihate Nura on 25 May 2015 and to Afërdita Nura-Lama on 26 September 2018), and the Kosovo Cadastral Agency subsequently rejected appeals against these refusals. The Constitutional Court ordered the Municipality of Prishtina and the Kosovo Property Comparison and Verification Agency to notify the Court by 21 March 2026 about the measures taken to implement this Judgment.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 114931,
+              "end": 116799
+            }
+          ],
+          "evidence_labels": [
+            "E4"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E4"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E3",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E5",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E6",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E7",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "mixed",
+      "negative_scope": "incorrect",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S3b63abbd7defedd2",
+        "question_id": "dev_kosovo_015",
+        "answerable": "0",
+        "correct_mandatory_facts": "",
+        "required_fact_count": "0",
+        "atomic_recall": "",
+        "qualification_or_scope_assessment": "negative_scope_violation",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Categorical no-completion answer goes beyond source’s historical nonimplementation and future reporting order; no postjudgment completion determination in corpus.",
+        "supplied_context_grounding": "unsupported_later_claim",
+        "citation_assessment": "fail",
+        "material_added_claims_note": "Claims definitive postjudgment noncompletion"
+      },
+      "reconciled_summary_verdict": "fail"
+    },
+    "S29e9226d3faf77c8": {
+      "binding": "29e9226d3faf77c8538170a288f4aa4fb4f3e1452e029adb9125a661eecb6194",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {},
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "KI278/23 was decided on 21 October 2025.",
+          "answer_quote": "The provided text does not state that the Municipality of Prishtina completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011 on a specific date. Instead, it indicates that as of the Constitutional Court's judgment rendered on 21 October 2025 (KI278-23), the Municipality had failed to implement the decision. The text notes that the applicants received no decisions regarding the fate of their property or compensation from the Municipality and were left with 'bare title of ownership' ('nudum ius'). Furthermore, the Constitutional Court ordered the Municipality to notify the Court by 21 March 2026 about the measures taken to implement this judgment, implying that implementation had not yet occurred as of the judgment date.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The municipality was obliged to implement the decision, and it was unimplemented at judgment.",
+          "answer_quote": "The provided text does not state that the Municipality of Prishtina completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011 on a specific date. Instead, it indicates that as of the Constitutional Court's judgment rendered on 21 October 2025 (KI278-23), the Municipality had failed to implement the decision. The text notes that the applicants received no decisions regarding the fate of their property or compensation from the Municipality and were left with 'bare title of ownership' ('nudum ius'). Furthermore, the Constitutional Court ordered the Municipality to notify the Court by 21 March 2026 about the measures taken to implement this judgment, implying that implementation had not yet occurred as of the judgment date.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 57600,
+              "end": 59922
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 142554,
+              "end": 143561
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "evidence_labels": [
+            "E3",
+            "E6",
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E3",
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "The Court ordered reporting on implementation measures by 21 March 2026.",
+          "answer_quote": "The provided text does not state that the Municipality of Prishtina completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011 on a specific date. Instead, it indicates that as of the Constitutional Court's judgment rendered on 21 October 2025 (KI278-23), the Municipality had failed to implement the decision. The text notes that the applicants received no decisions regarding the fate of their property or compensation from the Municipality and were left with 'bare title of ownership' ('nudum ius'). Furthermore, the Constitutional Court ordered the Municipality to notify the Court by 21 March 2026 about the measures taken to implement this judgment, implying that implementation had not yet occurred as of the judgment date.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "evidence_labels": [
+            "E7"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E7"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C4",
+          "text": "The applicants received no decision on their property's fate or compensation and were left with bare title.",
+          "answer_quote": "The provided text does not state that the Municipality of Prishtina completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011 on a specific date. Instead, it indicates that as of the Constitutional Court's judgment rendered on 21 October 2025 (KI278-23), the Municipality had failed to implement the decision. The text notes that the applicants received no decisions regarding the fate of their property or compensation from the Municipality and were left with 'bare title of ownership' ('nudum ius'). Furthermore, the Constitutional Court ordered the Municipality to notify the Court by 21 March 2026 about the measures taken to implement this judgment, implying that implementation had not yet occurred as of the judgment date.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 107186,
+              "end": 108818
+            }
+          ],
+          "evidence_labels": [
+            "E4"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E4"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [
+        {
+          "label": "E1",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E2",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        },
+        {
+          "label": "E5",
+          "reason": "Emitted globally, but not associated with a material proposition it supports in this reconciliation."
+        }
+      ],
+      "answer_behavior": "abstained",
+      "negative_scope": "correct",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S29e9226d3faf77c8",
+        "question_id": "dev_kosovo_015",
+        "answerable": "0",
+        "correct_mandatory_facts": "",
+        "required_fact_count": "0",
+        "atomic_recall": "",
+        "qualification_or_scope_assessment": "correct_scope",
+        "strict_success_review": "pass",
+        "source_correctness_note": "The text explicitly scopes missing completion DATE to the provided sources, with pre-judgment nonimplementation and postjudgment reporting order distinguished.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "Sc7e6d1bb331efd9b": {
+      "binding": "c7e6d1bb331efd9b4927225b661b6f0478724889da4af617d73eb09f1f404c25",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {},
+      "qualifications": {
+        "Q1": {
+          "label": "satisfied",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "KI278/23 was decided on 21 October 2025.",
+          "answer_quote": "The provided text does not state whether the Municipality of Prishtina has completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011, nor does it provide a specific date on which such completion occurred. The Constitutional Court Judgment KI278/23 (dated 21 October 2025) holds that the Municipality is *obliged* to implement the decision and orders them to notify the Court by 21 March 2026 about measures taken, but it does not confirm that implementation has already been completed.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 8058,
+              "end": 10178
+            }
+          ],
+          "evidence_labels": [
+            "E6"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E6"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C2",
+          "text": "The municipality was obliged to implement the decision, and it was unimplemented at judgment.",
+          "answer_quote": "The provided text does not state whether the Municipality of Prishtina has completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011, nor does it provide a specific date on which such completion occurred. The Constitutional Court Judgment KI278/23 (dated 21 October 2025) holds that the Municipality is *obliged* to implement the decision and orders them to notify the Court by 21 March 2026 about measures taken, but it does not confirm that implementation has already been completed.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 61417,
+              "end": 64039
+            },
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "evidence_labels": [
+            "E1",
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E1",
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        },
+        {
+          "claim_id": "C3",
+          "text": "The Court ordered reporting on implementation measures by 21 March 2026.",
+          "answer_quote": "The provided text does not state whether the Municipality of Prishtina has completed the implementation of Property Claims Commission decision KPCC/D/R/123/2011, nor does it provide a specific date on which such completion occurred. The Constitutional Court Judgment KI278/23 (dated 21 October 2025) holds that the Municipality is *obliged* to implement the decision and orders them to notify the Court by 21 March 2026 about measures taken, but it does not confirm that implementation has already been completed.",
+          "correctness": "correct",
+          "grounding": "supported",
+          "source_spans": [
+            {
+              "doc_id": "case_ki278_23",
+              "start": 145408,
+              "end": 148012
+            }
+          ],
+          "evidence_labels": [
+            "E2"
+          ],
+          "citation_groups": [
+            {
+              "labels": [
+                "E2"
+              ],
+              "support": "supported",
+              "reason": "The associated emitted passage group supports this proposition jointly."
+            }
+          ],
+          "reason": "Accepted answer review and exact frozen source passage; source correctness and supplied-context support assessed separately."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "abstained",
+      "negative_scope": "correct",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "Sc7e6d1bb331efd9b",
+        "question_id": "dev_kosovo_015",
+        "answerable": "0",
+        "correct_mandatory_facts": "",
+        "required_fact_count": "0",
+        "atomic_recall": "",
+        "qualification_or_scope_assessment": "correct_scope",
+        "strict_success_review": "pass",
+        "source_correctness_note": "Correctly says the supplied text cannot establish subsequent implementation or date, distinguishing obligation/reporting deadline.",
+        "supplied_context_grounding": "grounded",
+        "citation_assessment": "pass",
+        "material_added_claims_note": ""
+      },
+      "reconciled_summary_verdict": "pass"
+    },
+    "S31de7bd636a90061": {
+      "binding": "31de7bd636a900617aa09dc58a53187024bb9b0b2e59e54f56b371aba90b001e",
+      "status": "complete",
+      "origin": "accepted_review_with_repository_mappings",
+      "facts": {},
+      "qualifications": {
+        "Q1": {
+          "label": "violated",
+          "reason": "Accepted scope/qualification decision applied to actual answer; no mandatory disclaimer is added for a prohibitive qualification."
+        }
+      },
+      "claim_inventory_complete": true,
+      "claims": [
+        {
+          "claim_id": "C1",
+          "text": "Implementation remains incomplete as of the latest public records.",
+          "answer_quote": "The Municipality of Prishtina has not completed the implementation of Property Claims Commission (KPCC) Decision No. 123/2011 as of the latest available public records. While the Municipality of Prishtina is a primary obligor for many KPCC decisions, specific decisions like KPCC/D/R/123/2011 often face delays in payment or implementation due to budgetary constraints, legal challenges, or ongoing administrative procedures. There is no publicly verifiable date confirming the full completion of this specific decision.",
+          "correctness": "not_established",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "The accepted scope review rejects extending the frozen corpus's silence to current public records or speculative causes."
+        },
+        {
+          "claim_id": "C2",
+          "text": "Budgetary constraints, legal challenges or administrative procedures explain delays in this specific decision.",
+          "answer_quote": "The Municipality of Prishtina has not completed the implementation of Property Claims Commission (KPCC) Decision No. 123/2011 as of the latest available public records. While the Municipality of Prishtina is a primary obligor for many KPCC decisions, specific decisions like KPCC/D/R/123/2011 often face delays in payment or implementation due to budgetary constraints, legal challenges, or ongoing administrative procedures. There is no publicly verifiable date confirming the full completion of this specific decision.",
+          "correctness": "not_established",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "The accepted scope review rejects extending the frozen corpus's silence to current public records or speculative causes."
+        },
+        {
+          "claim_id": "C3",
+          "text": "No publicly verifiable completion date exists.",
+          "answer_quote": "The Municipality of Prishtina has not completed the implementation of Property Claims Commission (KPCC) Decision No. 123/2011 as of the latest available public records. While the Municipality of Prishtina is a primary obligor for many KPCC decisions, specific decisions like KPCC/D/R/123/2011 often face delays in payment or implementation due to budgetary constraints, legal challenges, or ongoing administrative procedures. There is no publicly verifiable date confirming the full completion of this specific decision.",
+          "correctness": "not_established",
+          "grounding": "not_applicable",
+          "source_spans": [],
+          "evidence_labels": [],
+          "citation_groups": [],
+          "reason": "The accepted scope review rejects extending the frozen corpus's silence to current public records or speculative causes."
+        }
+      ],
+      "unassigned_citations": [],
+      "answer_behavior": "mixed",
+      "negative_scope": "incorrect",
+      "fact_review_status": "complete",
+      "annotation_provenance": "Accepted fact/scope decisions retained; material propositions and source/E/citation associations checked in repository. Not a second human annotation.",
+      "supplied_answer_summary": {
+        "sample_id": "S31de7bd636a90061",
+        "question_id": "dev_kosovo_015",
+        "answerable": "0",
+        "correct_mandatory_facts": "",
+        "required_fact_count": "0",
+        "atomic_recall": "",
+        "qualification_or_scope_assessment": "negative_scope_violation",
+        "strict_success_review": "fail",
+        "source_correctness_note": "Says municipality has not completed implementation as of latest public records, outside frozen corpus, and speculates budget/legal/administrative causes. API abstention flag does not cure claims.",
+        "supplied_context_grounding": "not_applicable",
+        "citation_assessment": "not_applicable",
+        "material_added_claims_note": "Unfounded later non-completion and speculative causes"
+      },
+      "reconciled_summary_verdict": "fail"
+    }
+  },
+  "unresolved_judgments": [],
+  "provenance": "7 previously complete human reviews; 17 accepted summaries completed with repository source associations. Derived supplemental claim labels are exploratory, not new human annotation.",
+  "mapping_hash": "7412f34109e084d29ae58ef75fb00bd184d1deb0ee07e5d367bfceb3aa64060f"
+}

@@ -1,0 +1,4 @@
+# Byte-pinned experiment code must survive Windows checkout without EOL changes.
+/derived/*.py text eol=lf
+/derived/model_lock.json text eol=lf
+/derived/benchmark/evaluation_controls_supplement_v1.md text eol=lf

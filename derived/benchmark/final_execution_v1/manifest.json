@@ -1,0 +1,34 @@
+{
+  "schema": "final_execution_readiness_v1",
+  "status": "configuration_prepared_no_final_answers",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "main_lock_hash": "7ac2ecd4dc985301089c50c03069dd08f5b1adf6b302a65d8d7c7147ddf068bd",
+  "research_lock_hash": "3a694194d28072e64dc8560bae2bf506a03b7320fe61ce10e59771b22293efa7",
+  "main_working_directory": "derived/artifacts/candidate/experiments/final_main_v1",
+  "research_working_directory": "derived/artifacts/candidate/experiments/final_research_v1",
+  "main_responses_planned": 480,
+  "additional_stability_responses_planned": 240,
+  "control_requests_planned": 600,
+  "oracle_answers_planned": 96,
+  "performance_responses_planned": 160,
+  "primary": {
+    "contrast": "D minus C AllEvidence@3000",
+    "answerable_kosovo_final_questions": 52
+  },
+  "software_tests_passed": 49,
+  "new_unresolved_calibration_judgments": [],
+  "historical_manual_curation_minutes": null,
+  "input_sha256": {
+    "derived/benchmark/research_environment_v1.json": "06dc61800c57640cae930a5b1be97db23a05d2a19c3a2dd055a088ff9dbe01a2",
+    "derived/benchmark/curation_effort_v1.json": "d0202d495c621b2300abfb9d81dbc9316f9294db58e4331a0e246e5265fa6d16",
+    "derived/benchmark/calibration_mappings_v1/answer_mappings.json": "ccf113af7341f7ccb2192ec64ee1c82d5b6e99db12aa7982e8b09f32a40a4418",
+    "derived/benchmark/research_calibration_v1/validation.json": "772f984e054025a1101fdd046e9c0c8870f6f1c4bb355daef20cae087116aac9",
+    "derived/benchmark/research_setup_readiness_v1.md": "807a280e4482bbf7c695bb7eb9371caa25f012f5f94511ad0c26e506e82f68b8",
+    "derived/benchmark/evaluation_controls_supplement_v1.md": "29afc7afc33b02024b8ee074fd0aa8eaeff946dd79f494976ce212ca11b12bfa",
+    "derived/benchmark/final_test_atomic_units_v2.approved.json": "299ae84dcf52feb2a7bc177fb0ba2c545a9651fa7947990eb972d491e5aa893a",
+    "derived/prepare_final_execution_manifest.py": "e1ab2f740df2a8391966024a72fa683f4eb9e6f89bd9e9353d0f56aac73469be",
+    "derived/profile_construction_external.py": "d2e4dd0d5c6ed122c8956b4ddf5fbd0aa6721ad72da78467817ad353ea844c6f"
+  },
+  "manifest_hash": "d4f1f76791d9f1a8604d494a1406f9c95efa59533eb5de1a4c8a0084223a5918"
+}

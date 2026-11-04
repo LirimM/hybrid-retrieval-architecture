@@ -1,0 +1,94 @@
+{
+  "schema": "research_calibration_validation_v1",
+  "research_lock_hash": "cbc6f099fba296adbb388947c7aa8448bdd0fdaec1638d042323fe9db1b79f42",
+  "performance_lock_hash": "794a84e4167f2bf9f30dc04d0c7a9b1b340e9361696033014f57699718527ded",
+  "setup_revision": {
+    "changed_files": [
+      "derived/evaluation_service.py"
+    ],
+    "only_reset_readiness_changed": true,
+    "answering_retrieval_model_configuration_identical": true,
+    "reason": "Ollama unload acknowledgement can precede /api/ps removal. Wait up to 10 seconds for verified absence before the timer starts. No failed-setup answer was measured or reused."
+  },
+  "control_requests": 30,
+  "oracle_generated_answers": 5,
+  "performance_generated_answers": 8,
+  "final_test_generated_answers": 0,
+  "control_evidence_results": {
+    "bm25_only": {
+      "answerable": 5,
+      "complete_evidence": 2,
+      "negative_not_scored": 1
+    },
+    "structure_citations": {
+      "answerable": 5,
+      "complete_evidence": 3,
+      "negative_not_scored": 1
+    },
+    "no_citations": {
+      "answerable": 5,
+      "complete_evidence": 3,
+      "negative_not_scored": 1
+    },
+    "flat_metadata": {
+      "answerable": 5,
+      "complete_evidence": 3,
+      "negative_not_scored": 1
+    },
+    "gold_context": {
+      "answerable": 5,
+      "complete_evidence": 5,
+      "negative_not_scored": 1
+    }
+  },
+  "no_citations_identity_checks": [
+    {
+      "question_id": "pilot_kosovo_001",
+      "same_final_context_as_fresh_v2_D": true
+    },
+    {
+      "question_id": "dev_kosovo_003",
+      "same_final_context_as_fresh_v2_D": true
+    },
+    {
+      "question_id": "dev_kosovo_005",
+      "same_final_context_as_fresh_v2_D": true
+    },
+    {
+      "question_id": "dev_kosovo_011",
+      "same_final_context_as_fresh_v2_D": true
+    },
+    {
+      "question_id": "dev_comparative_002",
+      "same_final_context_as_fresh_v2_D": true
+    },
+    {
+      "question_id": "dev_kosovo_015",
+      "same_final_context_as_fresh_v2_D": true
+    }
+  ],
+  "memory_sampling_errors": [],
+  "unobserved_memory_roots": [],
+  "oracle_semantic_scores": null,
+  "pooled_ndcg": null,
+  "new_unresolved_calibration_judgments": [],
+  "known_unknowns": [
+    "New oracle outputs have no human claim/qualification labels; no automatic accuracy is assigned.",
+    "Full main/repeat/final controls and performance populations are not collected by this calibration.",
+    "Retrospective extraction/embedding and manual-curation time are unrecorded."
+  ],
+  "input_sha256": {
+    "derived/benchmark/research_calibration_v1/research_lock.json": "4e637354f9eac7598624158905a992d15f7b0efbfd22985d27ae718a08648ab2",
+    "derived/benchmark/research_calibration_v1/controls.json.gz": "9749c7e0fac664dfdf5614ebd08a1ee0878f9e76a10d09a2a67bcc54173709bd",
+    "derived/benchmark/research_calibration_v1/source_snapshot.zip": "c74f18cc1671fd2a6609391b9fe2bd82cc89293120f6fe4732053195bd4ae4ed",
+    "derived/benchmark/research_calibration_v1/construction_profile.json": "8d3ba4384a7ead398c639fc9ee558b374e44ff7c5e3a39d3e7ba0824eed8bc44",
+    "derived/benchmark/research_performance_v1/research_lock.json": "730114b81c8f00cb37f8c80e8de0a34e63a958c8aba82c5c92b5e7df95f059b3",
+    "derived/benchmark/research_performance_v1/performance.json.gz": "a99e8b9747c649839f24b5ccff4d2313cd86f1f4f7a57a026bea6235e7766ef5",
+    "derived/benchmark/research_performance_v1/source_snapshot.zip": "a0f7df5aa2b00bf1452d00757684c9b2dfd9d1e6d65423fb3e44df0d19fbff29",
+    "derived/benchmark/research_environment_v1.json": "06dc61800c57640cae930a5b1be97db23a05d2a19c3a2dd055a088ff9dbe01a2",
+    "derived/benchmark/curation_effort_v1.json": "d0202d495c621b2300abfb9d81dbc9316f9294db58e4331a0e246e5265fa6d16",
+    "derived/benchmark/calibration_mappings_v1/answer_mappings.json": "ccf113af7341f7ccb2192ec64ee1c82d5b6e99db12aa7982e8b09f32a40a4418"
+  },
+  "report_code_sha256": "6f8f05a0ea42c6f58e49a4beac2dedf3fa33d78d4eaa97eeb323d9dd527778af",
+  "validation_hash": "88ad0c74348cccf96475d7ebb0b6e5960b644ff408287da567a2aae6ded15518"
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "isolated_construction_profile_v1",
+  "corpus_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733",
+  "graph_hash": "4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e",
+  "input_hashes": {
+    "derived\\artifacts\\candidate\\lookup.sqlite3": "0d4525afdbbeeab18c77c84a2d9b9133df029de8751c4ecac96cd53abdf94a0c",
+    "derived\\artifacts\\candidate\\exact_vectors.npz": "a591e08f83f6bb89d2b2baeb82cfd0aabab706b016eb1e21fbbb6293df462572",
+    "derived\\artifacts\\candidate\\build.json": "ddec2b6b33036afc7abbbf7d412b9059ee46eaa162f3f95696cb6036d79d2f81",
+    "derived\\artifacts\\candidate\\source_manifest.json": "1afd32d617061708c656d21ccf0fb5737c6644cb752c684a3ca9a96cc62a97c8",
+    "derived\\artifacts\\candidate\\reviewed_graph\\reviewed_graph.ttl": "fa5c34c8314fd0fc17df174190bc73045c4a9b18818f65650caa7c8767a90f19",
+    "derived\\artifacts\\candidate\\reviewed_graph\\reviewed_projection.graphml": "4d1f63b601157399ead846e2b593b0bbff0da88e841d0515fe5e37580d8956ee",
+    "derived\\artifacts\\candidate\\reviewed_graph\\graph_index.json": "f2da0aa7dad11d84701d2e6cdd0f38158b1bc2d83d1c34fb55af8cb34f6d966e"
+  },
+  "output_directory": "derived\\artifacts\\candidate\\research_builds\\evaluation_build_profile_v2",
+  "stages": {
+    "frozen_input_load_seconds": 0.15090740099549294,
+    "bm25_tokenize_index_save_seconds": 0.6929720994085073,
+    "chroma_create_insert_seconds": 6.02510810084641,
+    "approved_graph_parse_seconds": 0.12619610130786896,
+    "graph_materialize_serialize_seconds": 0.23617949895560741,
+    "graph_shacl_hash_validation_seconds": 0.058254899457097054
+  },
+  "code_sha256": {
+    "profile_index_construction.py": "bf3a0014c031a31451af79d2f5075556e4f4fd34ac30178144bc143a5c257fba",
+    "performance_measurements.py": "ff023627c9581563d188c19f4a0a9c482b4383ca429b22522c4c1d9a6949be71",
+    "promote_reviewed_graph.py": "be15ad70bf423923a1495412c5d46e5d5daca909a3ffe17c16bb9b18adc768ef"
+  },
+  "embedding_generation_seconds": null,
+  "pdf_extraction_seconds": null,
+  "manual_curation_minutes": null,
+  "limitations": [
+    "Measured reconstruction from approved chunks, cached embeddings and approved RDF; not the historical end-to-end corpus/semantic annotation build.",
+    "OS page cache retained. No source/index deletion or overwrite. Memory is a sampled process working set, not GPU memory.",
+    "Original extraction, embedding-generation and human effort times were not recorded; missing costs are null, never zero."
+  ],
+  "chroma_configuration": {
+    "hnsw": {
+      "space": "cosine",
+      "max_neighbors": 16,
+      "ef_construction": 200,
+      "ef_search": 100
+    }
+  },
+  "validated_vectors": 6473,
+  "graph_nodes": 178,
+  "graph_edges": 340,
+  "shacl_conforms": true,
+  "memory": {
+    "roots": [
+      87404
+    ],
+    "sampling_interval_seconds": 0.25,
+    "samples": 7,
+    "observed_sampling_gap_p50_seconds": 0.4087993996217847,
+    "observed_sampling_gap_max_seconds": 6.028533799573779,
+    "sampled_peak_sum_rss_bytes": 284016640,
+    "sampled_peak_sum_private_commit_bytes": 931913728,
+    "processes": [
+      {
+        "pid": 87404,
+        "name": "python.exe",
+        "peak_rss_bytes": 284016640,
+        "peak_private_commit_bytes": 931913728
+      }
+    ],
+    "errors": [],
+    "limitations": "Sampled process working sets can double-count shared pages; private commit is not private resident memory. Neither is GPU memory or machine-wide physical usage."
+  },
+  "profile_hash": "79ed5ccf86b13cbaed10ac6cee5a1392b1a5d1ab7459158184bd70e54054c1c0"
+}

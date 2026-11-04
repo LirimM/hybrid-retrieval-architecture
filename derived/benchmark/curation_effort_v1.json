@@ -1,0 +1,31 @@
+{
+  "schema": "manual_curation_effort_v1",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "tasks": {
+    "source_verification_cleanup": {
+      "workload_count": 66,
+      "unit": "documents",
+      "artifact_hash": "9fbd2bc2a9dea4c6bf486befd32d3d6d72d0fc8fd00ffd3590debfbbc5aa6733"
+    },
+    "graph_annotation_review": {
+      "workload_count": 91,
+      "unit": "review entries",
+      "artifact_hash": "4cdef4eb7c32c9a86422288dd21cb2988d06578f0ee2fd197faeb9ea4b966f7e"
+    },
+    "question_gold_review": {
+      "workload_count": 120,
+      "unit": "questions",
+      "artifact_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39"
+    },
+    "scoring_unit_review": {
+      "workload_count": 317,
+      "unit": "atomic facts",
+      "artifact_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af"
+    }
+  },
+  "entries": [],
+  "total_recorded_minutes": null,
+  "status": "time_not_recorded",
+  "note": "Counts are not time measurements. Missing hours are not zero. Record incremental sessions, avoid overlapping task estimates, and identify retrospective estimates.",
+  "ledger_hash": "00eeb9a77dbb3961d9f2d5c7f6a20bd1964af8f9801edc066bf6a4ef3717ce77"
+}

@@ -132,11 +132,13 @@ subset, each in a separate 80-response bundle: 240 extra responses. They do not
 increase the number of independent benchmark questions. Main and repeat scores
 must never be pooled as independent observations.
 
-The common runner implements A–D. The protocol's BM25-only retrieval,
-gold-context generation, structure/citation-only graph, graph without citations,
-and flattened semantic-metadata controls still require their own locked adapters
-and measurements. Do not present this runner as completion of those controls or
-make a topology-specific causal claim from A–D alone.
+The common runner implements A–D. The protocol's control adapters and operational
+measurement runner are now implemented separately; see the versioned
+[controls supplement](evaluation_controls_supplement_v1.md) and
+[fresh calibration report](research_calibration_v1/README.md). Research outputs
+have separate schemas and cannot replace main answers. The main controls and
+20-question performance study still need collection under their final locks.
+Do not make a topology-specific causal claim from A–D alone.
 
 ## Commands (PowerShell, repository root)
 

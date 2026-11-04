@@ -1,0 +1,40 @@
+{
+  "schema": "research_environment_v1",
+  "captured_at_utc": "2026-11-03T23:46:05.667518+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "hardware": {
+    "cpu": {
+      "name": "12th Gen Intel(R) Core(TM) i7-12700H",
+      "nominal_mhz": 2688,
+      "logical_processors": 20
+    },
+    "total_physical_memory_bytes": 16849293312,
+    "source": "Read-only Windows processor registry, logical processor count and GlobalMemoryStatusEx"
+  },
+  "power_scheme": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "nvidia_smi": {
+    "query": "name,driver_version,memory.total MiB,power.limit W",
+    "returncode": 0,
+    "output": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 610.60, 4096, [N/A]",
+    "error": null
+  },
+  "ollama_version": {
+    "version": "0.40.5"
+  },
+  "packages": {
+    "chromadb": "1.5.5",
+    "bm25s": "0.2.14",
+    "torch": "2.14.1",
+    "transformers": "4.57.3",
+    "numpy": "2.3.5",
+    "fastapi": "0.120.4",
+    "pydantic": "2.13.5",
+    "networkx": "3.5",
+    "rdflib": "7.4.0",
+    "pyshacl": "0.30.1"
+  },
+  "limitations": "Observed hardware/settings snapshot; no power plan, CPU affinity, GPU clocks or thermal settings were changed.",
+  "environment_hash": "6567f0ba6abc802ba1feadd30fd0377aa9f32a68e2d8bbf517d81535443467e3"
+}
