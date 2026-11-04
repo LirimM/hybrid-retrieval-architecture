@@ -1,6 +1,6 @@
 # Plan progress — 4 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. All 24 calibration inventories now have claim/source/citation mappings, with accepted labels distinguished from repository-derived supplemental annotations; no new unresolved substantive judgments were found. See `derived/benchmark/calibration_mappings_v1/README.md`. Research controls and operational measurement collection are implemented; fresh pilot/development validation is recorded separately from the main experiment.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. All 24 calibration inventories now have claim/source/citation mappings, with accepted labels distinguished from repository-derived supplemental annotations; no new unresolved substantive judgments were found. See `derived/benchmark/calibration_mappings_v1/README.md`. The full fresh campaign has now started under the prepared locks. Live phase counts and horizontal progress bars are in [execution status](derived/benchmark/final_execution_v1/execution_status.md). Accuracy remains pending new response adjudication.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -65,8 +65,9 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Prespecified control adapters | `██████████` 100% | BM25 only, structure/citations, no citations (honestly equivalent to current D), flat semantic metadata and budgeted gold-context generation; separate immutable research lock/schema |
 | Operational measurement implementation | `██████████` 100% | Verified model-cold/warm scheduling, client/API/generator timings, p50/p95 with n, sampled process-tree RSS/private commit, isolated index/graph reconstruction and explicit unknown human effort |
 | Fresh control/performance validation | `██████████` 100% | 30 control requests, five oracle generations and eight fresh model-cold/warm A–D responses; 49 tests pass; all memory roots observed; 6/6 no-citation contexts equal D. Tiny calibration cells are not latency-distribution estimates |
-| Final execution configuration | `██████████` 100% | Prepared main/research locks with approved v2 units; 480 main, 240 additional stability and 160 performance responses planned. No final answers collected; see `derived/benchmark/final_execution_v1/README.md` |
-| Final benchmark measurement | `░░░░░░░░░░` 0% | Common A–D run will cover all 120 questions after final-test scoring-unit/configuration gates; all reference/evidence gold frozen; no final-test results yet |
+| Final execution configuration | `██████████` 100% | Prepared main/research locks with approved v2 units; both verified against the running services before the full campaign. The original preparation snapshot is preserved |
+| Final campaign execution setup | `██████████` 100% | Sequential supervisor, process lock, separate phase logs, ordered-prefix resume, live progress bars, final export and split-specific blinded packets; no locked answering/evaluation code changed |
+| Final benchmark measurement | `░░░░░░░░░░` In progress | Fresh main collection is running; repeats, controls and performance are queued. See live execution status for validated counts; semantic accuracy requires new labels |
 
 ## Completed in this milestone
 
@@ -162,6 +163,7 @@ current status.
 - [x] Collect eight fresh A–D performance responses with verified cold-model absence, warm repeats, separate client/API/generator timings and process-tree memory. Fix the asynchronous-unload readiness race before collection; preserve the earlier control lock and prove only reset setup changed. No failed-setup answer is reused.
 - [x] Reconstruct all 6,473 frozen vectors and the 178-node/340-edge graph in an isolated folder. Validate every vector, SHACL and unchanged input hashes; use an external sampler to avoid a native-indexing GIL gap. Historical extraction/embedding/human times remain null.
 - [x] Prepare and export final main/research configuration locks and execution instructions without collecting held-out answers. All 49 tests and the 120-question source/inventory checks pass.
+- [x] Start the author-authorized full campaign under those same locks. Run 480 main answers, three 80-response repeat bundles, 600 control requests (96 oracle generations), and 160 performance responses in sequence; preserve raw responses and stop on failures. Publish live progress without changing the preparation snapshot or frozen inputs.
 - [ ] Adjudicate pooled relevance and newly generated answer claims when the full-run packets exist. These are output-scoring tasks, not a repeat document/question eligibility review or an additional pre-run waiting gate.
 - [x] Collect and export all 24 fresh calibration answers, native evidence stages, run/lock hashes, blinded context/answer sheets and the compressed durable response archive under `derived/benchmark/fresh_calibration_v1/`. The exploratory retrieval counts do not estimate the final endpoint.
 - [x] Correct the C/D named-article packer using the country explicitly named in the question or request filter; multiple/absent/conflicting scope falls back to normal ranking. Two regression tests cover country collisions and fallback behavior. Preserve the complete before-fix batch and API source snapshot; no final-test output was used.
@@ -188,9 +190,9 @@ current status.
 
 ## Remaining implementation sequence
 
-1. Check the fresh control/performance calibration report in `derived/benchmark/research_calibration_v1/README.md`. Claim mappings and requested control/measurement implementation are complete; known historical time costs remain explicitly unrecorded. No blanket question or PDF re-review is needed.
-2. Use the prepared locks in `derived/benchmark/final_execution_v1/` with `final_test_atomic_units_v2.approved.json`; collect 480 fresh main answers, three additional 80-response stability bundles, controls and the prespecified 20-question cold/warm study. No calibration response substitutes for a main response.
-3. Adjudicate fresh answer claims/citations and pooled relevance; keep unavailable semantic metrics null until complete. Export split-specific tables, paired uncertainty and thesis figures. Retain unknown manual curation time or add clearly identified estimates when available.
+1. Monitor `derived/benchmark/final_execution_v1/execution_status.md`. The supervisor advances through all authorized phases automatically, one request at a time. Its logs and resumable state are under `derived/artifacts/candidate/experiments/final_campaign_v1/`; no calibration response substitutes for a main response.
+2. On completion, inspect `derived/benchmark/final_experiment_v1/main_answers.md` and the split-specific mechanical reports. Separate repeat bundles and complete control/performance archives are exported alongside them.
+3. Adjudicate the new blinded context, answer/claim/citation and pooled-relevance packets; semantic metrics stay null until complete. Export split-specific tables, paired uncertainty and thesis figures. Retain unknown manual curation time or add clearly identified estimates when available.
 
 ## Reproduce
 
