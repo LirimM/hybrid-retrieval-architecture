@@ -1,6 +1,6 @@
-# Plan progress — 4 November 2026
+# Plan progress — 5 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. All 24 calibration inventories now have claim/source/citation mappings, with accepted labels distinguished from repository-derived supplemental annotations; no new unresolved substantive judgments were found. See `derived/benchmark/calibration_mappings_v1/README.md`. The full fresh campaign has now started under the prepared locks. Live phase counts and horizontal progress bars are in [execution status](derived/benchmark/final_execution_v1/execution_status.md). Accuracy remains pending new response adjudication.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. All 24 calibration inventories now have claim/source/citation mappings, with accepted labels distinguished from repository-derived supplemental annotations; no new unresolved substantive judgments were found. See `derived/benchmark/calibration_mappings_v1/README.md`. The full fresh campaign is paused at the author's request: all 480 main answers are complete and repeat_1 has 2/80 validated responses. The current request was saved before stopping; automatic monitoring is paused. Phase counts and horizontal progress bars are in [execution status](derived/benchmark/final_execution_v1/execution_status.md). Accuracy remains pending new response adjudication.
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -67,7 +67,9 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Fresh control/performance validation | `██████████` 100% | 30 control requests, five oracle generations and eight fresh model-cold/warm A–D responses; 49 tests pass; all memory roots observed; 6/6 no-citation contexts equal D. Tiny calibration cells are not latency-distribution estimates |
 | Final execution configuration | `██████████` 100% | Prepared main/research locks with approved v2 units; both verified against the running services before the full campaign. The original preparation snapshot is preserved |
 | Final campaign execution setup | `██████████` 100% | Sequential supervisor, process lock, separate phase logs, ordered-prefix resume, live progress bars, final export and split-specific blinded packets; no locked answering/evaluation code changed |
-| Final benchmark measurement | `░░░░░░░░░░` In progress | Fresh main collection is running; repeats, controls and performance are queued. See live execution status for validated counts; semantic accuracy requires new labels |
+| Fresh main answer collection | `██████████` 100% | All 480 native A–D answers collected for the 120 questions; completed bundle hash recorded in the campaign checkpoint |
+| First stability repeat | `░░░░░░░░░░` 2.5% | Paused after 2/80 validated responses; next scheduled request is FT-B1-03 / D; saved raw records match the journal |
+| Final benchmark measurement | Paused | Remaining repeats, controls and performance have not run. Resume explicitly under the same locks; semantic accuracy requires new labels |
 
 ## Completed in this milestone
 
@@ -190,7 +192,7 @@ current status.
 
 ## Remaining implementation sequence
 
-1. Monitor `derived/benchmark/final_execution_v1/execution_status.md`. The supervisor advances through all authorized phases automatically, one request at a time. Its logs and resumable state are under `derived/artifacts/candidate/experiments/final_campaign_v1/`; no calibration response substitutes for a main response.
+1. Await the author's request to resume. `derived/benchmark/final_execution_v1/pause_checkpoint_001.json` pins the completed main bundle and the two saved repeat_1 responses; `run_final_campaign.py --resume` continues the same ordered schedule. The supervisor and completion heartbeat are paused. Do not rerun main or replace saved responses.
 2. On completion, inspect `derived/benchmark/final_experiment_v1/main_answers.md` and the split-specific mechanical reports. Separate repeat bundles and complete control/performance archives are exported alongside them.
 3. Adjudicate the new blinded context, answer/claim/citation and pooled-relevance packets; semantic metrics stay null until complete. Export split-specific tables, paired uncertainty and thesis figures. Retain unknown manual curation time or add clearly identified estimates when available.
 

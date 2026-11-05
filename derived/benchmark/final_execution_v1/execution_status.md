@@ -1,13 +1,13 @@
 # Final experiment execution
 
-**Status: running.** Active phase: `main`.
+**Status: paused.** Active phase: `repeat_1`.
 
-Last recorded activity (UTC): 2026-11-04T18:49:03.000218+00:00.
+Last recorded activity (UTC): 2026-11-05T01:20:17.372480+00:00.
 
 | Phase | Progress | Validated responses | Status |
 |---|---|---:|---|
-| main | `░░░░░░░░░░` 1.2% | 6/480 | running |
-| repeat_1 | `░░░░░░░░░░` 0.0% | 0/80 | pending |
+| main | `██████████` 100.0% | 480/480 | complete |
+| repeat_1 | `░░░░░░░░░░` 2.5% | 2/80 | paused |
 | repeat_2 | `░░░░░░░░░░` 0.0% | 0/80 | pending |
 | repeat_3 | `░░░░░░░░░░` 0.0% | 0/80 | pending |
 | controls | `░░░░░░░░░░` 0.0% | 0/600 | pending |

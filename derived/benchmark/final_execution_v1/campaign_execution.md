@@ -1,8 +1,11 @@
 # Authorized full campaign
 
-The prepared lock files and preparation manifest remain unchanged. The full
-campaign is now running through `derived/run_final_campaign.py`. See
-[live progress](execution_status.md) for current validated counts.
+The prepared lock files and preparation manifest remain unchanged. The campaign
+is paused at the author's request after completing 480/480 main answers and 2/80
+responses in repeat_1. See [execution status](execution_status.md) and
+`pause_checkpoint_001.json` for the saved counts and hashes. The current response
+was saved before the collector stopped; no raw response is left outside the journal.
+The completion heartbeat is paused as well.
 
 The supervisor runs these phases sequentially:
 
@@ -54,4 +57,7 @@ original preparation README. Resume the validated prefix explicitly:
 ```
 
 The supervisor rejects changed locks or conflicting completion artifacts. It never
-restarts a completed phase. No commit or push is performed by the campaign.
+restarts a completed phase. On this checkpoint, it skips main and resumes repeat_1
+at sequence 2, FT-B1-03 / D, after the excluded warmup. Restart the progress watcher
+and reactivate the completion heartbeat when resuming. No commit or push is
+performed by the campaign.
