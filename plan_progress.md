@@ -1,4 +1,4 @@
-# Plan progress — 6 November 2026
+# Plan progress — 7 November 2026
 
 Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. The full fresh campaign is complete: 480 main answers, 240 repeat answers, 96 oracle generations and 160 performance responses; all 600 control requests are saved. Archives, locked inputs, ordered schedules, source spans, performance resets and primary bootstrap arithmetic verify. On 52 answerable Kosovo final questions, complete annotated evidence is C 9/52 versus D 16/52, a 13.46-point difference (95% cluster-bootstrap interval 1.89–25.00). This is retrieval coverage; fresh semantic accuracy, grounding, context sufficiency and nDCG remain pending adjudication. See [the completed report and review handoff](derived/benchmark/final_experiment_summary_v1/README.md).
 
@@ -74,7 +74,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Full retrieval-control collection | `██████████` 100% | 600 requests: 480 retrieval-only, 96 oracle generations, 24 negative-oracle N/A requests; source spans and evidence budgets verified |
 | Full operational-performance collection | `██████████` 100% | 160 responses, 20 per system/condition; cold unloads verified, timings and memory archived |
 | Final benchmark measurement | `██████████` Collection 100% | 480 fresh main answers, 240 repeats, 600 controls (96 oracle generations) and 160 performance responses exported; semantic accuracy and relevance remain pending new adjudication. See `derived/benchmark/final_experiment_v1/README.md` |
-| Final-test context adjudication | `▌░░░░░░░░░` 6.25% | Batch 01 closed: 12 of 192 contexts reviewed, five sufficient. Batch 02 has 48 new blinded contexts ready |
+| Final-test context adjudication | `███▏░░░░░░` 31.25% | Batches 01 and 02 closed: 60 of 192 contexts reviewed, 17 sufficient. Batch 02 retained all 174 labels after a source check |
 | Fresh main answer adjudication | `░░░░░░░░░░` 0% | 480 answer review packets prepared across the three splits, including 320 final-test answers |
 | Fresh pooled-relevance grading | `░░░░░░░░░░` 0% | 1,605 per-question pooled passage grades pending across the three main splits; 1,037 belong to final test |
 
@@ -203,7 +203,7 @@ current status.
 ## Remaining implementation sequence
 
 1. Read `derived/benchmark/final_experiment_summary_v1/README.md` for the verified mechanical results and review workload. Collection is finished; retain the locked outputs and original preparation/pause/recovery records.
-2. Complete [Batch 02 context review](derived/benchmark/context_review_batches_v1/batch_02/context_review.md), then continue the blinded contexts, answers and citations, and pooled relevance reviews. Batch 01's [import receipt](derived/benchmark/context_review_batches_v1/batch_01/import_receipt.json) records its 12 completed judgments. Pilot, development, repeats and oracle answers remain separate.
+2. Prepare the next blinded batch for the 132 final-test contexts still pending, then review answers and citations and grade pooled relevance. Batch 01 has 12 completed context judgments and [Batch 02](derived/benchmark/context_review_batches_v1/batch_02/closeout.md) has 48. Pilot, development, repeats and oracle answers remain separate.
 3. Score completed bound labels to obtain answer accuracy, fact F1, grounding, citation support, scoped abstention, semantic context sufficiency and nDCG. Export split-specific tables, paired uncertainty and thesis figures. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce

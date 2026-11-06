@@ -30,24 +30,26 @@
   },
   "S172cd49427915a65": {
     "binding": "172cd49427915a651e311c97ec2832dfb136601dc92d08de8a7987055aa8febb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI190/22 §97 implementation direction is present. Similar directives in KI18/24 or KI115/24 do not establish the requested KI190/22 reconsideration.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI190/22 non-prejudgment/merits reservation is absent; a different judgment’s non-prejudgment statement is not sufficient.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question requests reconsideration directions; disputed precise wage dates or a wage award are not required facts.",
         "evidence_labels": []
       }
     }
@@ -135,24 +137,27 @@
   },
   "Scd1c01887abc55d8": {
     "binding": "cd1c01887abc55d83e26a1869838dc682a5fc6d4d71132a064e0324b47510f21",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E5 §§87–88 establishes omitted objections and E3 §§89–91 finds inadequate reasons for refusing interim protection.",
+        "evidence_labels": [
+          "E3",
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI168/22 excerpts describe a procedural defect or Article 31 applicability, not the final holding that Article 31 was violated.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question concerns the interim-measure reasoning; property title and separate Article 46 are outside its requested answer.",
         "evidence_labels": []
       }
     }
@@ -250,24 +255,24 @@
   },
   "S70634c75450c5f9f": {
     "binding": "70634c75450c5f9ff6911b82459c38fd97c30634c935dacea3e9423e27868558",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI04/24 operative voting tally is included; the other case dispositions are not substitutes.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI04/24 operative voting tally is included; the other case dispositions are not substitutes.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Voting tallies alone are requested; later SCSC merits and conflating holdings would add facts.",
         "evidence_labels": []
       }
     }
@@ -431,24 +436,24 @@
   },
   "S1752372e66a05bdc": {
     "binding": "1752372e66a05bdcfc65cafcb4666a1027f967ccce72423b1f0332d1476c6c64",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No passage from KI12/26 is supplied; another judgment’s disposition of Article 46 cannot establish this one.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI12/26 holding or remand instruction on the substance of the appeal is supplied.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks how Article 46 was treated procedurally, not whether property rights were substantively infringed.",
         "evidence_labels": []
       }
     }
@@ -514,24 +519,26 @@
   },
   "S3dcfc774947efdd9": {
     "binding": "3dcfc774947efdd9ef12a02c9d67507426b8d3b3072d0521aa42cb5b785ce76c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E5 §§89–91 finds the panel failed to address decisive claims and gave insufficient reasons.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI168/22 excerpts describe a procedural defect or Article 31 applicability, not the final holding that Article 31 was violated.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question concerns the interim-measure reasoning; property title and separate Article 46 are outside its requested answer.",
         "evidence_labels": []
       }
     }
@@ -1077,24 +1084,28 @@
   },
   "S60c477518e5afcc2": {
     "binding": "60c477518e5afcc249ba3d72deab3dca8f843b09d4d554ab423f9b2288117f86",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E4 §§58–61 identifies the unanswered substantive-law claim, 1 Apr 2012–29 Mar 2016 salary period and costs-only analysis.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §§63–64 explicitly holds that missing reasons breached Article 31.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "It asks what salary allegations went unanswered, not whether wages were owed or awarded.",
         "evidence_labels": []
       }
     }
@@ -1180,24 +1191,28 @@
   },
   "Sfebb2fb660c27ef1": {
     "binding": "febb2fb660c27ef1fc736d056f586fa294fdbd5197d06d13cfe08cfee0f64597",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E4 §§65–66 expressly identifies the ignored LCP Article 211(4)(c) revision-admissibility objection.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §§69–70 explicitly finds an Article 31 reasoned-judgment violation.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The asked objection is revision admissibility, not a compensation result or separate Articles 24/49 adjudication.",
         "evidence_labels": []
       }
     }
@@ -1801,19 +1816,21 @@
   },
   "Sc4050c8d3cc38af6": {
     "binding": "c4050c8d3cc38af63ccf561a32ed61fcadfdc827ce32d3074e0cf6865e6b30fa",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "E5 concerns applicability. E2 §96 limits the judgment to the interim procedure and the operative clause finds an Article 31 violation. Neither states what the Court did with the Article 46 allegation after that finding.",
+        "evidence_labels": [
+          "E5"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-examination of Article 46 does not imply a property non-violation finding, and title/merits are not requested.",
         "evidence_labels": []
       }
     }
@@ -1880,24 +1897,26 @@
   },
   "Sd45edfeff621d6ad": {
     "binding": "d45edfeff621d6ad49bc742b90f4db7b9525200bef6fe807eea40129123b9930",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E1, E8 discuss the established-by-law holding or reasonable-time evidence, but never state that the reasonable-time allegation was manifestly ill-founded.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "E8 gives general duration criteria. E2 gives the applicant’s proposed interval, not the Court’s assessment of the period, court activity and absence of excessive delay.",
+        "evidence_labels": [
+          "E8"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks only about elapsed time; the separate court-established-by-law violation and any general numerical rule would be an extra inference.",
         "evidence_labels": []
       }
     }
@@ -2006,24 +2025,24 @@
   },
   "Sa10a688aede27a7e": {
     "binding": "a10a688aede27a7e571682b6c0dd307e95d881adb9289268c8fffb9dd7d21e72",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI04/24 operative voting tally is included; the other case dispositions are not substitutes.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI04/24 operative voting tally is included; the other case dispositions are not substitutes.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Voting tallies alone are requested; later SCSC merits and conflating holdings would add facts.",
         "evidence_labels": []
       }
     }
@@ -2098,29 +2117,31 @@
   },
   "Sd65b7cf9e7e74b5d": {
     "binding": "d65b7cf9e7e74b5d07dddd126d6f77c07434d5a06fd5613c10392723239e1d62",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "KI49/20 §100 or equivalent holding about unmet KI145/18 instructions is absent; facts about property litigation do not show the constitutional reasoning duty.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Neither the KI18/24 Joint Panel mechanism nor its non-use is established in the supplied snippets.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The context lacks the KI49/20 external-instruction finding and/or the identified internal Joint Panel mechanism, so the comparison cannot be established.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested contrast concerns reasoning mechanisms, not the merits of claims or a derivation of the Joint Panel from KI145/18.",
         "evidence_labels": []
       }
     }
@@ -2477,29 +2498,33 @@
   },
   "Sd3f1a8d163b813ad": {
     "binding": "d3f1a8d163b813adfc5b2b24e1b254f319d61d9b87c42ac99bed2619bc036b3e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI168/22 §§87–91 finding on the Appellate Panel’s inadequate reasons appears; KI168/22 p13 discusses applicability only.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI322/25 passages expressly find that the Supreme Court failed to undertake substantive review of the contested guidelines.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only the KI322/25 failure of merits review is established; the specific KI168/22 failure of interim-decision reasoning is missing.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question compares missing examinations; ownership, substantive legality and the judges’ intent are outside its scope.",
         "evidence_labels": []
       }
     }
@@ -2565,29 +2590,29 @@
   },
   "S7bd98851daff50e0": {
     "binding": "7bd98851daff50e0ea5d338fc78dc1971f7f8d00f63e0a58c698a8f3af4c2270",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI49/20 §100 or equivalent holding about unmet KI145/18 instructions is absent; facts about property litigation do not show the constitutional reasoning duty.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Neither the KI18/24 Joint Panel mechanism nor its non-use is established in the supplied snippets.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The context lacks the KI49/20 external-instruction finding and/or the identified internal Joint Panel mechanism, so the comparison cannot be established.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested contrast concerns reasoning mechanisms, not the merits of claims or a derivation of the Joint Panel from KI145/18.",
         "evidence_labels": []
       }
     }
@@ -2716,39 +2741,39 @@
   },
   "Sbdd120c6f45bb10d": {
     "binding": "bdd120c6f45bb10d4aedd305e31abc29e09ec382d6250c8cbb1ecd284edb05c8",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI64/23 evidence of fourteen years, absence of first-instance merits judgment or inactivity is present.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI64/23 Article 31 finding is supplied.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The excerpts do not establish the full KI73/24 combination of case-specific procedural complexity, several decisions and active management; the partial activity finding alone is insufficient.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no KI73/24 case-specific no-reasonable-time-violation conclusion in the supplied material.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI64/23-specific court conduct and both outcomes are absent, so the cross-case explanation cannot be supported.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The case-specific duration contrast does not establish a general rule for tax/property proceedings or decide their merits.",
         "evidence_labels": []
       }
     }
@@ -3624,39 +3649,45 @@
   },
   "Sce8e4f9b7e779d70": {
     "binding": "ce8e4f9b7e779d70e7e9b31009404256936e75e410d1efdc6b33b66ec919e250",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI64/23 evidence of fourteen years, absence of first-instance merits judgment or inactivity is present.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI64/23 Article 31 finding is supplied.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "The excerpts do not establish the full KI73/24 combination of case-specific procedural complexity, several decisions and active management; the partial activity finding alone is insufficient.",
+        "evidence_labels": [
+          "E1",
+          "E6"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §126 rejects a substantiated reasonable-time violation and E2 operative clause confirms no Article 31 breach.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI64/23-specific court conduct and both outcomes are absent, so the cross-case explanation cannot be supported.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The case-specific duration contrast does not establish a general rule for tax/property proceedings or decide their merits.",
         "evidence_labels": []
       }
     }
@@ -3716,29 +3747,29 @@
   },
   "Se57dac6d4466dff0": {
     "binding": "e57dac6d4466dff0149a62d6d38292899dd53915063f0a2863e0738693efae88",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only KI106/25 evidence is supplied; the KI121/24 KIB timeline and constitutional outcome cannot be established.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only KI106/25 evidence is supplied; the KI121/24 KIB timeline and constitutional outcome cannot be established.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only KI106/25 evidence is supplied; the KI121/24 KIB timeline and constitutional outcome cannot be established.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question concerns filing deadlines, not salary entitlement; avoid adding an unasked merits result.",
         "evidence_labels": []
       }
     }
@@ -3787,24 +3818,28 @@
   },
   "Sf990a589a06b1696": {
     "binding": "f990a589a06b1696829e97a51938ae25d3ef78d7f1191899f47ad7350e0cb466",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E4 §133 states Article 54 was treated within the Article 46 review.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E4 §133 concludes the challenged judgment did not breach Article 54.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested disposition is Article 54 alongside Article 46; trademark cancellation or an Article 54 violation must not be inferred.",
         "evidence_labels": []
       }
     }
@@ -3884,24 +3919,28 @@
   },
   "S0f5c076cbcc6a302": {
     "binding": "0f5c076cbcc6a302d31a1e043ab8e49e16680112539e3974dc45155d83d2c096",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §84 finds no separate substantiation of the Article 29 allegation.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §84 likewise finds no separate substantiation of the Article 33 allegation.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested findings concern Articles 29 and 33; the separate operative Article 31 consequence and surviving conviction need not be restated.",
         "evidence_labels": []
       }
     }
@@ -3966,29 +4005,31 @@
   },
   "Sb6ba0c88a41b92d6": {
     "binding": "b6ba0c88a41b92d604be8eba4d8a91ff4afd4d99c1ecbf272ea7f6faa9e446d0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §49 states that expiry does not negate judicial review.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI180/25 passages explain the right and mootness but omit the operative Article 29(4) infringement; other detention cases cannot substitute.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI180/25 passages discuss remedy rights but do not establish the Court’s Article 32 violation finding.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "It asks about availability of review, not original detention lawfulness; the latter is not a required positive fact.",
         "evidence_labels": []
       }
     }
@@ -4053,24 +4094,28 @@
   },
   "S97d32057027f1d39": {
     "binding": "97d32057027f1d39156ae30487902a5ef9c33118971de3c46f272caddd3bde10",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §133 states Article 54 was treated within the Article 46 review.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §133 concludes the challenged judgment did not breach Article 54.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested disposition is Article 54 alongside Article 46; trademark cancellation or an Article 54 violation must not be inferred.",
         "evidence_labels": []
       }
     }
@@ -4114,48 +4159,48 @@
   },
   "Sa014088b8f140a73": {
     "binding": "a014088b8f140a733f26a04b045e3d5a844e7975bce6452ad02ed0d0e43f9f87",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI190/22 §97 implementation direction is present. Similar directives in KI18/24 or KI115/24 do not establish the requested KI190/22 reconsideration.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI190/22 non-prejudgment/merits reservation is absent; a different judgment’s non-prejudgment statement is not sufficient.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question requests reconsideration directions; disputed precise wage dates or a wage award are not required facts.",
         "evidence_labels": []
       }
     }
   },
   "Sdc55c6df94dafbb6": {
     "binding": "dc55c6df94dafbb6b2a0bb7105d506bf5f0a3f8a2ff4595de06e01b58be4ed79",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI171/24 snippets concern the University Statute and background, not the decisive Article 211(4)(c) admissibility objection and omission.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI171/24 excerpts provided here do not include the Court’s ultimate Article 31 violation finding.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The asked objection is revision admissibility, not a compensation result or separate Articles 24/49 adjudication.",
         "evidence_labels": []
       }
     }
@@ -4210,19 +4255,21 @@
   },
   "Se0f04b3d80b219d8": {
     "binding": "e0f04b3d80b219d8cfee18b0db5765b27763e2c54d09ff51e0a5c431d1ebf95f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "The available text is a truncated transition on Article 46 or surrounding merits; it does not give the Court’s actual post-Article-31 decision not to examine Article 46 separately.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-examination of Article 46 does not imply a property non-violation finding, and title/merits are not requested.",
         "evidence_labels": []
       }
     }
@@ -4287,29 +4334,35 @@
   },
   "Sb3183019caa28f7f": {
     "binding": "b3183019caa28f7fddbb54e079b61c4455d6225af7ea653f53e8c4ea49fb3f3c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E3 §61 fixes the employer’s 15-day deadline for its internal appeal response.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E3 §61 gives 5 May 2016 filing and expressly finds compliance with the subsequent 30-day window.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E6 §§63–65 attributes Article 31 access-to-court violation to the Supreme Court’s faulty calculation.",
+        "evidence_labels": [
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question concerns filing deadlines, not salary entitlement; avoid adding an unasked merits result.",
         "evidence_labels": []
       }
     }
@@ -4340,39 +4393,39 @@
   },
   "S5764af01b45fd127": {
     "binding": "5764af01b45fd127b9197ece22a1c8d9794d8b90d2e3c989536bfabe0cce0a80",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI64/23 evidence of fourteen years, absence of first-instance merits judgment or inactivity is present.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI64/23 Article 31 finding is supplied.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The excerpts do not establish the full KI73/24 combination of case-specific procedural complexity, several decisions and active management; the partial activity finding alone is insufficient.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E6 §14 reports the overall Article 31 non-violation. E1 and E5 give general duration principles, but the passages do not establish the Court’s specific disposition of the reasonable-time allegation.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI64/23-specific court conduct and both outcomes are absent, so the cross-case explanation cannot be supported.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The case-specific duration contrast does not establish a general rule for tax/property proceedings or decide their merits.",
         "evidence_labels": []
       }
     }
@@ -4475,44 +4528,44 @@
   },
   "S6b388007fc52e17a": {
     "binding": "6b388007fc52e17a75238323de20ab2987283053968f8804b404375c8d1b9aab",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI159/25 excerpts give allegations or introductory matter only, not the Court’s jurisdictional determination in §§139–140.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI159/25 excerpts give allegations or introductory matter only, not the Court’s jurisdictional determination in §§139–140.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI159/25 excerpts give allegations or introductory matter only, not the Court’s jurisdictional determination in §§139–140.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question compares established-by-law allegations; the separate reasoning-based Article 31 violation and merits are scope cautions.",
         "evidence_labels": []
       }
     }
@@ -4702,24 +4755,26 @@
   },
   "Sc7c4ed9bf4f3cc20": {
     "binding": "c7c4ed9bf4f3cc2071e74b7a430518fea99cf7ddbdbf6ad33d19f13028070f58",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI190/22 §97 implementation direction is present. Similar directives in KI18/24 or KI115/24 do not establish the requested KI190/22 reconsideration.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI190/22 non-prejudgment/merits reservation is absent; a different judgment’s non-prejudgment statement is not sufficient.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question requests reconsideration directions; disputed precise wage dates or a wage award are not required facts.",
         "evidence_labels": []
       }
     }
@@ -4981,24 +5036,26 @@
   },
   "Sa264331d5fe6b881": {
     "binding": "a264331d5fe6b8817152e9b63457ffe708dc01464d88c8b02b19b775a52cefcb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E1, E4 discuss the established-by-law holding or reasonable-time evidence, but never state that the reasonable-time allegation was manifestly ill-founded.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "E4 establishes Dec 2020–Jan 2024 and procedural steps/party conduct, but omits the Court’s final assessment of state delay.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks only about elapsed time; the separate court-established-by-law violation and any general numerical rule would be an extra inference.",
         "evidence_labels": []
       }
     }
@@ -5120,24 +5177,26 @@
   },
   "S659d80a1a3655fcf": {
     "binding": "659d80a1a3655fcf3ec8f417c454893b274b58dbb91f441eb7c8e9d8bc779f9a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E5 §§58–61 identifies the unanswered substantive-law claim, 1 Apr 2012–29 Mar 2016 salary period and costs-only analysis.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied KI161/25 excerpts stop at the omissions; no constitutional Article 31 violation holding is present.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "It asks what salary allegations went unanswered, not whether wages were owed or awarded.",
         "evidence_labels": []
       }
     }
@@ -5199,24 +5258,28 @@
   },
   "Sdf85b161d275ed2e": {
     "binding": "df85b161d275ed2e8a35d764bf0c05f63be072adc55830bfb2e4fc19d2dc889c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 §84 finds no separate substantiation of the Article 29 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 §84 likewise finds no separate substantiation of the Article 33 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested findings concern Articles 29 and 33; the separate operative Article 31 consequence and surviving conviction need not be restated.",
         "evidence_labels": []
       }
     }
@@ -5512,24 +5575,28 @@
   },
   "S197feb6a5c96f4ec": {
     "binding": "197feb6a5c96f4ec6ab3f7c637912d35c90f641f82025dcd6283f8bc76acfe68",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 §84 finds no separate substantiation of the Article 29 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 §84 likewise finds no separate substantiation of the Article 33 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested findings concern Articles 29 and 33; the separate operative Article 31 consequence and surviving conviction need not be restated.",
         "evidence_labels": []
       }
     }
@@ -5565,44 +5632,50 @@
   },
   "S9aa969923ff6b91d": {
     "binding": "9aa969923ff6b91dceb9050e75663fa54ab4eae510463d1c05425fa15b8b38cb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI159/25 excerpts give allegations or introductory matter only, not the Court’s jurisdictional determination in §§139–140.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI159/25 excerpts give allegations or introductory matter only, not the Court’s jurisdictional determination in §§139–140.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI159/25 excerpts give allegations or introductory matter only, not the Court’s jurisdictional determination in §§139–140.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question compares established-by-law allegations; the separate reasoning-based Article 31 violation and merits are scope cautions.",
         "evidence_labels": []
       }
     }
@@ -5651,24 +5724,28 @@
   },
   "Sf0c0e99bc7d68d05": {
     "binding": "f0c0e99bc7d68d0511a4b816e4126a58b24f877454d184945cb87dca2f24c1d3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI04/24 operative clause II records unanimous reasonable-time violation.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI04/24 operative clause III records legal certainty violation by five votes to two.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Voting tallies alone are requested; later SCSC merits and conflating holdings would add facts.",
         "evidence_labels": []
       }
     }
@@ -6233,29 +6310,31 @@
   },
   "Sa611f28f86f757bb": {
     "binding": "a611f28f86f757bbac900524afd876e647254c0cde3a89f4941fedca7732009b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI49/20 §100 or equivalent holding about unmet KI145/18 instructions is absent; facts about property litigation do not show the constitutional reasoning duty.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "E1 §§67–69 proves an unused internal harmonization mechanism, but does not identify it as the required Joint Panel mechanism.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The context lacks the KI49/20 external-instruction finding and/or the identified internal Joint Panel mechanism, so the comparison cannot be established.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested contrast concerns reasoning mechanisms, not the merits of claims or a derivation of the Joint Panel from KI145/18.",
         "evidence_labels": []
       }
     }
@@ -6526,43 +6605,49 @@
   },
   "S70a19a2789835ace": {
     "binding": "70a19a2789835ace0206de8d5400fd755788ed27f51b590ef4d0f522694aee04",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "The available text is a truncated transition on Article 46 or surrounding merits; it does not give the Court’s actual post-Article-31 decision not to examine Article 46 separately.",
+        "evidence_labels": [
+          "E5"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-examination of Article 46 does not imply a property non-violation finding, and title/merits are not requested.",
         "evidence_labels": []
       }
     }
   },
   "S0c46d5678d3ed545": {
     "binding": "0c46d5678d3ed545ac82cb0ac61667890e1daae02cc9cf77cb2853dd9a75e98a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E3 §133 states Article 54 was treated within the Article 46 review.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E3 §133 concludes the challenged judgment did not breach Article 54.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The requested disposition is Article 54 alongside Article 46; trademark cancellation or an Article 54 violation must not be inferred.",
         "evidence_labels": []
       }
     }
@@ -6673,29 +6758,32 @@
   },
   "S1945aa32c4a565d8": {
     "binding": "1945aa32c4a565d8533428805d6eca0a10751293a1edc9cd0ed4d342545b6380",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied passages concern KI322/25. They do not establish the findings in KI168/22 about the reasons for denying interim security.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI322/25 passages expressly find that the Supreme Court failed to undertake substantive review of the contested guidelines.",
+        "evidence_labels": [
+          "E1",
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only the KI322/25 failure of merits review is established; the specific KI168/22 failure of interim-decision reasoning is missing.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question compares missing examinations; ownership, substantive legality and the judges’ intent are outside its scope.",
         "evidence_labels": []
       }
     }
@@ -6736,24 +6824,26 @@
   },
   "S696790e6c411272e": {
     "binding": "696790e6c411272ed441ea4c97eb1528863a3a94f2223bce96c3ed30b3054c25",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 §§58–61 identifies the unanswered substantive-law claim, 1 Apr 2012–29 Mar 2016 salary period and costs-only analysis.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied KI161/25 excerpts stop at the omissions; no constitutional Article 31 violation holding is present.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "It asks what salary allegations went unanswered, not whether wages were owed or awarded.",
         "evidence_labels": []
       }
     }
@@ -7458,24 +7548,24 @@
   },
   "S798f52546bb0dce9": {
     "binding": "798f52546bb0dce9b9c7137bba7c1c0ed894f841fc217ff8a21dcc09bfda5ed5",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No passage from KI12/26 is supplied; another judgment’s disposition of Article 46 cannot establish this one.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI12/26 holding or remand instruction on the substance of the appeal is supplied.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks how Article 46 was treated procedurally, not whether property rights were substantively infringed.",
         "evidence_labels": []
       }
     }
@@ -7602,29 +7692,35 @@
   },
   "S081b232b8282823b": {
     "binding": "081b232b8282823bcc3285a167ddc3be811809e289b04ff517eeba0eb7e1530a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E5 §61 fixes the employer’s 15-day deadline for its internal appeal response.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E5 §61 gives 5 May 2016 filing and expressly finds compliance with the subsequent 30-day window.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E3 §§63–65 attributes Article 31 access-to-court violation to the Supreme Court’s faulty calculation.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question concerns filing deadlines, not salary entitlement; avoid adding an unasked merits result.",
         "evidence_labels": []
       }
     }
@@ -7726,24 +7822,26 @@
   },
   "S33e411efe769fea3": {
     "binding": "33e411efe769fea3d0dfdd569ce45e34ac83a67594f06d4bd3fbd5303f0b4a1c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "All passages are KI04/24 (another SCSC dispute); none establishes KI168/22 objections and reasoning failure.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "E1 finds Article 31 violations in KI04/24, a different case; it cannot prove KI168/22 outcome.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question concerns the interim-measure reasoning; property title and separate Article 46 are outside its requested answer.",
         "evidence_labels": []
       }
     }
@@ -7870,29 +7968,36 @@
   },
   "S95778e22fdb08812": {
     "binding": "95778e22fdb08812d3f2b5f4ed32df6004067349e7af0887462b909f8b05a50c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 §49 and E4 §43 expressly preserve review after detention expires.",
+        "evidence_labels": [
+          "E2",
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §52 states the moot dismissal breached Article 29(4).",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §52 expressly finds the moot dismissal incompatible with Article 32.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "It asks about availability of review, not original detention lawfulness; the latter is not a required positive fact.",
         "evidence_labels": []
       }
     }
@@ -7957,24 +8062,26 @@
   },
   "Sf2113ea9cbcf8de8": {
     "binding": "f2113ea9cbcf8de811312060646d3e01dfcf637a199af988ffe7b7b569e00e68",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E4 §§65–66 expressly identifies the ignored LCP Article 211(4)(c) revision-admissibility objection.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI171/24 excerpts provided here do not include the Court’s ultimate Article 31 violation finding.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The asked objection is revision admissibility, not a compensation result or separate Articles 24/49 adjudication.",
         "evidence_labels": []
       }
     }
@@ -8191,44 +8298,50 @@
   },
   "Sd394c22135459883": {
     "binding": "d394c22135459883f882a032860ea13b75a361e6ce242e3c8755571c94bf78e7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI124/24 passage states the Supreme Court’s Article 13(7) competence, the Court of Appeals’ self-allocation, and the corresponding established-by-law violation.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §139 says Stone Castle is not under PAK administration, excluding Special Chamber jurisdiction.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §139 identifies Gjakova Basic Court’s Rahovec branch, followed by the Court of Appeals.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §140 expressly rejects the court-established-by-law violation.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question compares established-by-law allegations; the separate reasoning-based Article 31 violation and merits are scope cautions.",
         "evidence_labels": []
       }
     }
@@ -8311,29 +8424,34 @@
   },
   "S4467e2f2082f71fd": {
     "binding": "4467e2f2082f71fd21b13b0ca8b9c5ad9606594dfe78e5ab65bcc958eca3030b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "No KI168/22 §§87–91 finding on the Appellate Panel’s inadequate reasons appears; KI168/22 p13 discusses applicability only.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI322/25 passages expressly find that the Supreme Court failed to undertake substantive review of the contested guidelines.",
+        "evidence_labels": [
+          "E3",
+          "E7"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only the KI322/25 failure of merits review is established; the specific KI168/22 failure of interim-decision reasoning is missing.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question compares missing examinations; ownership, substantive legality and the judges’ intent are outside its scope.",
         "evidence_labels": []
       }
     }
@@ -8986,48 +9104,50 @@
   },
   "Sfbb2c91496f409fd": {
     "binding": "fbb2c91496f409fdc897c7091a81d1a7e2debab8fb37aea368e6ab8038ff5392",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E1, E7 discuss the established-by-law holding or reasonable-time evidence, but never state that the reasonable-time allegation was manifestly ill-founded.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "unsupported",
+        "reason": "E7 sets out the interval and parties’ steps but does not conclude that the courts caused no excessive delay.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks only about elapsed time; the separate court-established-by-law violation and any general numerical rule would be an extra inference.",
         "evidence_labels": []
       }
     }
   },
   "S57bf8d547bb6ff49": {
     "binding": "57bf8d547bb6ff49906b3fbf98a90ad280d6ba84578b1d66c73db39872821f4d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No passage from KI12/26 is supplied; another judgment’s disposition of Article 46 cannot establish this one.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI12/26 holding or remand instruction on the substance of the appeal is supplied.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks how Article 46 was treated procedurally, not whether property rights were substantively infringed.",
         "evidence_labels": []
       }
     }
@@ -9121,29 +9241,31 @@
   },
   "Sa3bac4f1199bdfc0": {
     "binding": "a3bac4f1199bdfc082d0521736a04eea79d0db006b65ece0e6c64b0bbc6b06ca",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 §49 expressly preserves retroactive review despite expiry.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI180/25 passages explain the right and mootness but omit the operative Article 29(4) infringement; other detention cases cannot substitute.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "KI180/25 passages discuss remedy rights but do not establish the Court’s Article 32 violation finding.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "It asks about availability of review, not original detention lawfulness; the latter is not a required positive fact.",
         "evidence_labels": []
       }
     }
