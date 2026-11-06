@@ -1,0 +1,22 @@
+{
+  "schema": "campaign_infrastructure_recovery_v1",
+  "recovered_utc": "2026-11-05T16:59:17.861043+00:00",
+  "failure": "Windows denied atomic status.json replacement after repeat_1 completed",
+  "source": "repeat_1 completed bundle and all 80 raw/journal entries validated against the unchanged lock",
+  "main_responses_preserved": 480,
+  "repeat_1_responses_preserved": 80,
+  "main_bundle_sha256": "19af08591032a9a6a4acf1d4b4c6950ea9de851d22f01d8259db6be2487ce7f1",
+  "repeat_1_bundle_sha256": "7a682310e814cc02a7cb4eba758901e1aca98c3f497d5486128d90831aaeb370",
+  "next_phase": "repeat_2",
+  "answers_regenerated": 0,
+  "locked_code_or_configuration_changed": false,
+  "supervisor_before_sha256": "4f065b061d0eef798e80dfeb78d24d517b66d3b05a3f6f141644253464cbf0ac",
+  "supervisor_after_sha256": "779e2d4e5df0cc5524c86100ba88e51b74a1d0281b86861a4f29e1b186d75410",
+  "fix": "Bound atomic-replacement retries to five seconds for Windows errors 5/32/33; retain valid and pending JSON on persistent failure",
+  "validation": [
+    "two transient replacement failures then success",
+    "persistent replacement error propagated",
+    "last valid JSON preserved"
+  ],
+  "failure_log_sha256": "8d6e2daac514f14f2a7c010bcdcc4f5d9b6fadbdec1f980a11381dbbca0706d4"
+}

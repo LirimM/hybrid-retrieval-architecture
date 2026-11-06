@@ -1,0 +1,24 @@
+{
+  "schema": "user_requested_campaign_resume_v1",
+  "resumed_utc": "2026-11-05T15:27:44.576582+00:00",
+  "reason": "user_requested",
+  "pause_checkpoint_sha256": "981b1472e8e680eefc035466acec8fa92585b0206c1598a4311568df0bcb6120",
+  "main_responses_preserved": 480,
+  "repeat_1_responses_preserved": 2,
+  "first_resumed_request": {
+    "question_id": "FT-B1-03",
+    "system": "D"
+  },
+  "main_bundle_sha256": "19af08591032a9a6a4acf1d4b4c6950ea9de851d22f01d8259db6be2487ce7f1",
+  "pinned_files_sha256": {
+    "derived\\artifacts\\candidate\\experiments\\final_main_v1\\experiment_lock.json": "f341a40cefc01607fef6974243936f8350dd0be348affc0a354f9ec5f0b6bc90",
+    "derived\\artifacts\\candidate\\experiments\\final_research_v1\\research_lock.json": "945694a6a98b24647c954340b682a6fb92c50f5d625502ac44c3ae44629c958c",
+    "derived\\benchmark\\final_test_atomic_units_v2.approved.json": "299ae84dcf52feb2a7bc177fb0ba2c545a9651fa7947990eb972d491e5aa893a"
+  },
+  "supervisor_pid": 56248,
+  "main_lock_check": "passed",
+  "research_lock_check": "passed",
+  "automatic_monitoring": "active",
+  "monitoring_interval_minutes": 30,
+  "locked_files_changed": false
+}

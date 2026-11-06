@@ -1,0 +1,728 @@
+{
+  "schema": "blinded_benchmark_review_v1",
+  "bundle_hash": "4027c30f31dccca5e7c8ff690a3f4a2fade20c6a607e1d808abe9b5c0173d0bb",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "samples": {
+    "S24ea61df76d4b655": {
+      "question_id": "dev_kosovo_011",
+      "system": "C",
+      "binding": "24ea61df76d4b655bc562af36ca35479293022913316e1e63281a46e03270977"
+    },
+    "S9f57dd382229f191": {
+      "question_id": "dev_kosovo_010",
+      "system": "B",
+      "binding": "9f57dd382229f19109c4b0cf0e8f689f9d10aa766827d9fb2008800fd83829d8"
+    },
+    "S703c7bcbb99d6d75": {
+      "question_id": "dev_comparative_003",
+      "system": "C",
+      "binding": "703c7bcbb99d6d750247b701cddfdd3c91b3da602a805fd98a8f951e7fa281de"
+    },
+    "Sf1447a2f5344202c": {
+      "question_id": "dev_comparative_004",
+      "system": "B",
+      "binding": "f1447a2f5344202c674b39755eac7fb10e2558013dfe0d0b4fbafc80de6d24ce"
+    },
+    "Se36abdfdba6fb1de": {
+      "question_id": "dev_kosovo_006",
+      "system": "C",
+      "binding": "e36abdfdba6fb1de41ff042b573288961a525ae1866dcfc98ea63c3120ffb8ab"
+    },
+    "Sf50bad64eaf18ae6": {
+      "question_id": "dev_kosovo_008",
+      "system": "A",
+      "binding": "f50bad64eaf18ae66d5f787988dd5a764f634fc1781b34c9bc54e280975c3022"
+    },
+    "S304f374ce3f3980f": {
+      "question_id": "dev_kosovo_014",
+      "system": "D",
+      "binding": "304f374ce3f3980f2bbde1761d375f7a5d0906bf04dd3cd78bb324d61b34098b"
+    },
+    "S8f4873de57440fcb": {
+      "question_id": "dev_kosovo_016",
+      "system": "A",
+      "binding": "8f4873de57440fcb728fdd1491a37fbe152dfc4a5fabbe91fd3f3348b11e0807"
+    },
+    "Sc328cdb0690384dd": {
+      "question_id": "dev_kosovo_001",
+      "system": "C",
+      "binding": "c328cdb0690384dd2479ce361b0fefa18a7a5d3a77382b461814383d64601ce8"
+    },
+    "Saf66aee09f39667c": {
+      "question_id": "dev_kosovo_008",
+      "system": "D",
+      "binding": "af66aee09f39667c55c25df696e5b5ae07539adf9a500b55a033a5cf63fe9508"
+    },
+    "S6ab7eb62dd3ae58f": {
+      "question_id": "dev_kosovo_014",
+      "system": "C",
+      "binding": "6ab7eb62dd3ae58f848ea1853669679fd7790c1537fcb2a70adbb6a2e72f77f1"
+    },
+    "S3d8741008f2d2cde": {
+      "question_id": "dev_comparative_001",
+      "system": "A",
+      "binding": "3d8741008f2d2cde7f7d8d9996d8a3a6e4aba949a89405ce554c7effcdb2fbb4"
+    },
+    "Sdcfe8e4e1d74c45c": {
+      "question_id": "dev_kosovo_005",
+      "system": "B",
+      "binding": "dcfe8e4e1d74c45c6050cf17634ada4837c2035fa94cfb5894d3d433ef699757"
+    },
+    "S7e6503f48a1f21d6": {
+      "question_id": "dev_comparative_001",
+      "system": "B",
+      "binding": "7e6503f48a1f21d6901b3438fc27f984d51c32f55b43ceb4da04b9f6c4b6ad88"
+    },
+    "Sd5bf6fb0922ee72c": {
+      "question_id": "dev_kosovo_014",
+      "system": "B",
+      "binding": "d5bf6fb0922ee72c02b2384709d90ad59199bb1cc8695a8ccbbc2415982c3720"
+    },
+    "S84d4293f9cff6982": {
+      "question_id": "dev_kosovo_008",
+      "system": "C",
+      "binding": "84d4293f9cff69825fe206bce671d2f3bcc5cb79c94ae639e4809399cb557bfa"
+    },
+    "Sf4bb5fabac597389": {
+      "question_id": "dev_kosovo_015",
+      "system": "A",
+      "binding": "f4bb5fabac597389c01309973b094128363a8f638fb3ad1bad3dddf747d74f7f"
+    },
+    "Se15bceef1b72d5e0": {
+      "question_id": "dev_kosovo_012",
+      "system": "A",
+      "binding": "e15bceef1b72d5e0245a37ea7bc14917b1baf22a61e1f5b72811e2e365ae0f98"
+    },
+    "Sbd8f919c2d4aa885": {
+      "question_id": "dev_kosovo_002",
+      "system": "D",
+      "binding": "bd8f919c2d4aa885ec6ee0ea399b8cc0af0d7e48ce0f6b10432c319c0856cc4b"
+    },
+    "S8b041a87b349396b": {
+      "question_id": "dev_kosovo_001",
+      "system": "B",
+      "binding": "8b041a87b349396b8e2318ba178220de0dbfd466139147270a8c2583d421c4aa"
+    },
+    "Sc3b63fc4a4a75ed7": {
+      "question_id": "dev_kosovo_008",
+      "system": "B",
+      "binding": "c3b63fc4a4a75ed7fe2e4a901878d85f3dcb8419bf17de3d7c4ecfcc463f8324"
+    },
+    "S153b1faadba42035": {
+      "question_id": "dev_kosovo_013",
+      "system": "D",
+      "binding": "153b1faadba42035b8f6b2c082fdfb49b0d29c1c36305382f30e77cad5ab50bc"
+    },
+    "S354103461cfe85f4": {
+      "question_id": "dev_kosovo_010",
+      "system": "D",
+      "binding": "354103461cfe85f45a962e2023496c74155e093954adda644988ef04fd670a38"
+    },
+    "Sf3b1f6397a2a29a7": {
+      "question_id": "dev_kosovo_007",
+      "system": "B",
+      "binding": "f3b1f6397a2a29a784184e819a6efbe6b03ec409c6bbec466790f5153660bc1f"
+    },
+    "Se47c0752d900f504": {
+      "question_id": "dev_kosovo_012",
+      "system": "B",
+      "binding": "e47c0752d900f5049ee2c5dbd153b5f40f2adcd4f640b0d2f31bf62c050dc2bf"
+    },
+    "S257910c183a028bc": {
+      "question_id": "dev_kosovo_001",
+      "system": "D",
+      "binding": "257910c183a028bcb6e52112e56c368ee207b0259b8f5615cf187a79e4eabead"
+    },
+    "S3e7717468f63ebc3": {
+      "question_id": "dev_comparative_001",
+      "system": "D",
+      "binding": "3e7717468f63ebc3b23f9238899625720e03dde291ff8d27b0b5461c93a3f86f"
+    },
+    "Sbc701610d4f66d30": {
+      "question_id": "dev_kosovo_006",
+      "system": "D",
+      "binding": "bc701610d4f66d3078abd6b490c1e834011742edc26b1c51397560de3b496b65"
+    },
+    "S577f602f2f9c47c4": {
+      "question_id": "dev_comparative_004",
+      "system": "D",
+      "binding": "577f602f2f9c47c467c82deec165fb2e7770a8789e24a5f30cbe9e0272eac9b7"
+    },
+    "S56a94e2ce6529719": {
+      "question_id": "dev_kosovo_016",
+      "system": "D",
+      "binding": "56a94e2ce6529719e42725841c727f54a0a9019da07a9f3eebe2d078bb8d61bb"
+    },
+    "S7561030fa13f75bb": {
+      "question_id": "dev_kosovo_005",
+      "system": "A",
+      "binding": "7561030fa13f75bbe1c38c1dd82da2e4c65a50d6b0d6d9026f4cbda637cd829d"
+    },
+    "S2d8fe3386a8c60d6": {
+      "question_id": "dev_kosovo_011",
+      "system": "B",
+      "binding": "2d8fe3386a8c60d60e494b9a3bdf61e7ee0ec129dffbba3280fdd4741ea6a93f"
+    },
+    "Sfde64957911637aa": {
+      "question_id": "dev_kosovo_009",
+      "system": "C",
+      "binding": "fde64957911637aa106e160f8f8236328a42b54c259d4843716726d1fe81b48e"
+    },
+    "Sfd4fc5949ebfe0ae": {
+      "question_id": "dev_kosovo_014",
+      "system": "A",
+      "binding": "fd4fc5949ebfe0aefc1bd0623f7ecb2bc6e2138aaf75064313f222b5852f3b13"
+    },
+    "Sfa807b1470ed049c": {
+      "question_id": "dev_kosovo_001",
+      "system": "A",
+      "binding": "fa807b1470ed049c9f49e04c64cedaf79946f1156ffb01e12a33ecf850db0965"
+    },
+    "S1b0c1a75e1cf834e": {
+      "question_id": "dev_kosovo_005",
+      "system": "D",
+      "binding": "1b0c1a75e1cf834eaadc45d53a25e90aaac9e55f24ed039e0a8e80a6e6095eb5"
+    },
+    "Saecab1a9927145dc": {
+      "question_id": "dev_comparative_002",
+      "system": "A",
+      "binding": "aecab1a9927145dc66eaf002f39e9593f435c804940862bc705d2e9c3f862a93"
+    },
+    "S92d5986f78decaa4": {
+      "question_id": "dev_kosovo_010",
+      "system": "C",
+      "binding": "92d5986f78decaa48d319374e130cae36afc8fb21ae4016c147c95898697ec2a"
+    },
+    "S168cf4b609b07e1c": {
+      "question_id": "dev_kosovo_003",
+      "system": "D",
+      "binding": "168cf4b609b07e1cbd1801cdd64321e027f03922123daff8b2988f726d4901f1"
+    },
+    "S0d4cb9e9578f54c6": {
+      "question_id": "dev_kosovo_007",
+      "system": "D",
+      "binding": "0d4cb9e9578f54c6097e3fd3b9cafa9ebd497ad50d6ed114961b3973420b6e6b"
+    },
+    "S39b31e6723d7c1eb": {
+      "question_id": "dev_kosovo_011",
+      "system": "A",
+      "binding": "39b31e6723d7c1ebf9e40f34bf1c909a17fa5b4571968bf595545e2be5eaa177"
+    },
+    "Scd147cc10c328256": {
+      "question_id": "dev_kosovo_011",
+      "system": "D",
+      "binding": "cd147cc10c328256255ecb0454b466bcd8376653094d0fbc326fbf6c092c1765"
+    },
+    "S909b4253cdbe4d8b": {
+      "question_id": "dev_kosovo_012",
+      "system": "C",
+      "binding": "909b4253cdbe4d8b033c33af1f3a4642253ca29f0ae04148dc44713f11c6d863"
+    },
+    "S8f0c2b2215aa318d": {
+      "question_id": "dev_kosovo_002",
+      "system": "C",
+      "binding": "8f0c2b2215aa318deb857ba5d1bf1522c0c58e3d22028ed7892ffbe5d1681194"
+    },
+    "S1d49fc11f75a94c5": {
+      "question_id": "dev_kosovo_013",
+      "system": "C",
+      "binding": "1d49fc11f75a94c5ef8f3959e1843a40f03e49514abafcbfcd4045cc919ea382"
+    },
+    "Sb323b3769b248e53": {
+      "question_id": "dev_kosovo_015",
+      "system": "C",
+      "binding": "b323b3769b248e53dbcc40894aff89872f78abaabb5683eab32584fbe3a29e77"
+    },
+    "S14b4542c0d49c95b": {
+      "question_id": "dev_kosovo_015",
+      "system": "D",
+      "binding": "14b4542c0d49c95b1e2ec8e82a459bb236b8cfc3731291af78c68c6360ccb592"
+    },
+    "S0908bd77f5ae2270": {
+      "question_id": "dev_kosovo_007",
+      "system": "C",
+      "binding": "0908bd77f5ae227035bbc64e84f06f444195eb62c4fff75525acd38907307b49"
+    },
+    "S00f51fd64c57771d": {
+      "question_id": "dev_kosovo_013",
+      "system": "A",
+      "binding": "00f51fd64c57771da0c775120d300066397e11430191bddebc06c30987b6a6fc"
+    },
+    "Sa4437931adfb6f5b": {
+      "question_id": "dev_kosovo_003",
+      "system": "B",
+      "binding": "a4437931adfb6f5b0ecc28dec54c767ff44fd5236487279bcc5539504a601c45"
+    },
+    "Sa6bbf9bc53d4d2fd": {
+      "question_id": "dev_comparative_001",
+      "system": "C",
+      "binding": "a6bbf9bc53d4d2fd5d84910bec661dcd33ad3406c62f2c34568f71be411ad279"
+    },
+    "S960badcce151c90e": {
+      "question_id": "dev_comparative_002",
+      "system": "D",
+      "binding": "960badcce151c90e45779a370f63c3bdd964f9057e054b0a2dd13f7af0be708a"
+    },
+    "S3ce1e6b0729f2a06": {
+      "question_id": "dev_comparative_004",
+      "system": "C",
+      "binding": "3ce1e6b0729f2a0646acadef2d74a62d16c23f8f2ab0e37d65a418fba5de933a"
+    },
+    "S3547ac66b66fa500": {
+      "question_id": "dev_kosovo_016",
+      "system": "C",
+      "binding": "3547ac66b66fa500cc15aaf3f7fa7b24532aa782304db237a691468405031ca2"
+    },
+    "Sd9cd247921936a01": {
+      "question_id": "dev_kosovo_009",
+      "system": "D",
+      "binding": "d9cd247921936a01f0400d5caecba2ec051349eaeb0c5d90e12b843eeeae7dc7"
+    },
+    "Sb6a979ff8c1879dd": {
+      "question_id": "dev_kosovo_002",
+      "system": "A",
+      "binding": "b6a979ff8c1879ddb7571c1f66b0d8f4acaa4924869b9c6f9a54d7c0a97152c8"
+    },
+    "S354bfe01e90193a4": {
+      "question_id": "dev_kosovo_007",
+      "system": "A",
+      "binding": "354bfe01e90193a4db877318e5437690767d0ebc63cdac0d8c7195fec5a08f72"
+    },
+    "Sb1d23783246a48ff": {
+      "question_id": "dev_kosovo_010",
+      "system": "A",
+      "binding": "b1d23783246a48ffa6764ee5ca87912f96fcc07741a3d531f734c73bd7c619df"
+    },
+    "S692000f4a726a112": {
+      "question_id": "dev_kosovo_003",
+      "system": "C",
+      "binding": "692000f4a726a11211c1ffa581ecb409f0df7eed0bd340c193e50a2123c46f4b"
+    },
+    "Sd5ee70f8da982098": {
+      "question_id": "dev_kosovo_009",
+      "system": "B",
+      "binding": "d5ee70f8da9820981f36d7dfead718567a34821397617e1fe25f7e0f176d2a78"
+    },
+    "S5618a3097909f840": {
+      "question_id": "dev_comparative_003",
+      "system": "B",
+      "binding": "5618a3097909f84087c41c13603b9416d24f8d1934696d339a05d7fd55a9cd9d"
+    },
+    "S7095b2b316184ef7": {
+      "question_id": "dev_kosovo_016",
+      "system": "B",
+      "binding": "7095b2b316184ef7e265327e45fcd547a1d8ce7c1217e64704e2073ff8abf03d"
+    },
+    "S8880fb0b5b1b780c": {
+      "question_id": "dev_kosovo_006",
+      "system": "B",
+      "binding": "8880fb0b5b1b780ceea6a7987f7de0eeda933fbd968d7c53f08bb997bc1e4148"
+    },
+    "Sfbe8af353f7a5723": {
+      "question_id": "dev_kosovo_015",
+      "system": "B",
+      "binding": "fbe8af353f7a57233056e7e7ea26702bbb7a636bdce186180cd8065e486dde2d"
+    },
+    "S8261f518c63c3248": {
+      "question_id": "dev_comparative_003",
+      "system": "A",
+      "binding": "8261f518c63c324843901a6c2bf1261b79f4051f12588a5d137fbd88efe0eade"
+    },
+    "S50507627b1c02fae": {
+      "question_id": "dev_kosovo_004",
+      "system": "A",
+      "binding": "50507627b1c02fae44d00ffd9a063cc433c1a06abf7467807e62f6a6db416f85"
+    },
+    "S67f242f82b304266": {
+      "question_id": "dev_kosovo_005",
+      "system": "C",
+      "binding": "67f242f82b304266235cbf96f8a2e6e892ce2b063e57ab28d529b8bf9496a766"
+    },
+    "Sbb4f6b6cf9e17cc0": {
+      "question_id": "dev_comparative_002",
+      "system": "B",
+      "binding": "bb4f6b6cf9e17cc0166fe8fc0371ebe68231450abd66d6734c213c7400ee99e1"
+    },
+    "S5fea4e35a6c79d10": {
+      "question_id": "dev_comparative_004",
+      "system": "A",
+      "binding": "5fea4e35a6c79d10efabdb149335dc919c32bc436d859e2b5f7a23be1ab4f03f"
+    },
+    "S63f750b680a6bf6f": {
+      "question_id": "dev_kosovo_002",
+      "system": "B",
+      "binding": "63f750b680a6bf6feb6a8b40d3ec7289a597e864aa793ad7f65805a1da886426"
+    },
+    "S447f381358d5f8b3": {
+      "question_id": "dev_kosovo_004",
+      "system": "D",
+      "binding": "447f381358d5f8b3ccb9acb090c8ff96ef5b6a984bc4a30af0fe5e403913e7db"
+    },
+    "S9e2a38bd19109090": {
+      "question_id": "dev_kosovo_012",
+      "system": "D",
+      "binding": "9e2a38bd19109090ce6cf2dcd0730a4a2c4e4401daa2766f783819e04c42244f"
+    },
+    "Se3ead074ff06a8be": {
+      "question_id": "dev_kosovo_004",
+      "system": "C",
+      "binding": "e3ead074ff06a8beb1c13057048818007a34c53a096973210bec71ee8cb060d6"
+    },
+    "Sbd3b3308acc95302": {
+      "question_id": "dev_kosovo_003",
+      "system": "A",
+      "binding": "bd3b3308acc95302c95d7ecb4b329e788596b2564bec407fe0a45aafbc9258e3"
+    },
+    "S476879313f287fe0": {
+      "question_id": "dev_comparative_002",
+      "system": "C",
+      "binding": "476879313f287fe0191c000426e96cb0e79245c88f61daa7319d65a25b75a8a4"
+    },
+    "Sf0a6cb5bd623d0e9": {
+      "question_id": "dev_kosovo_013",
+      "system": "B",
+      "binding": "f0a6cb5bd623d0e9cabacddddcde5ff031204e051d50826b77dd7d866a4e9b43"
+    },
+    "Sf8cf2b71c02693b1": {
+      "question_id": "dev_comparative_003",
+      "system": "D",
+      "binding": "f8cf2b71c02693b1b96c8c0bccccb563b6c513059b7fa349e1fd9fb3d8e3ebef"
+    },
+    "Sdd1cb1fd5341bb87": {
+      "question_id": "dev_kosovo_009",
+      "system": "A",
+      "binding": "dd1cb1fd5341bb8796ebcfe8bb8f319531ebb0d4f90dab321c927ef54b0dfff1"
+    },
+    "S163292ca76cfa2a5": {
+      "question_id": "dev_kosovo_004",
+      "system": "B",
+      "binding": "163292ca76cfa2a5208f4bd0018dcc25159a0172c5e4a9ba3cf366b22f0c07d2"
+    },
+    "S37e138769c08a18d": {
+      "question_id": "dev_kosovo_006",
+      "system": "A",
+      "binding": "37e138769c08a18dd19ea4621b9633eaff0a8c478413369fba56b5ce81bf3045"
+    }
+  },
+  "pooled_passages": {
+    "dev_kosovo_011": [
+      "1cace64cc653647e7140b46f",
+      "235a876eca2442d8cd9ca8bd",
+      "23d990f9cce2e62bfcd0d9f6",
+      "29b65b0d8496bb9e7a6c01d3",
+      "2add29a20d139d376812c047",
+      "5e689cf71d36d2a6a31f118c",
+      "5f5836cac179000acf2d9315",
+      "634947c2a219bc66273f4c51",
+      "832c9e01818e2a9dcc461261",
+      "89cc578426c11e74d3abb893",
+      "99131259a3c2b545ffe4f326",
+      "b78c72038e0332d3b48c6e96",
+      "c8410c9227f407d8cce833ab",
+      "cae88179fdf56b2f4dfca771",
+      "d21db8b8c230cb68da41d556",
+      "dbbaf387cbc109814a8d6f95",
+      "ea78f61e47bd80a3f8960da2"
+    ],
+    "dev_kosovo_010": [
+      "135c86a291c1f3a4d902c1a3",
+      "276d35d5e0681e72b8573683",
+      "29240d3218bad42f6fb8a3cb",
+      "43182925d2ca3349d4f0dd89",
+      "480831923433032993965837",
+      "4df5feb2a840dccc9bd89fe8",
+      "5d61b4d729ff1e310a5448d8",
+      "69388a8ca1211dcc461bbbdc",
+      "74587005c00cffca2fa8c978",
+      "78665608f4bb5d49a6c4db44",
+      "953401d7841dc0abc9d3531c",
+      "accc717ea21e586944825a0c",
+      "b36848d77ee73b2059b30aee",
+      "bde4b23a8add100d8b092fd6",
+      "c85833a5c01025cf54028dfd",
+      "cce274272866d0a4ff6ef13e",
+      "efd15c91e16b6a6733833b2d",
+      "fe0eac11d8c14b066b6110e9",
+      "fe35d22ee311a83221dd52ce"
+    ],
+    "dev_comparative_003": [
+      "03a842c3af7d21c53cbf52d5",
+      "056b5b9422f41cf39c0f06d3",
+      "05db2e87e41af4f2dac35d8c",
+      "1286bbee5083ff53e5cd9260",
+      "2108225f1f2402cf04bcc2c9",
+      "22e955da849aea39d303bdb2",
+      "2b8c5236ef7104524b7a4acf",
+      "36afea24c0a32e6adb6e49d5",
+      "3d416dbcb497125553dc36f7",
+      "5dc0ef8d16a25fa44e10eed5",
+      "658cfa5eb4e88b3c67fcd5ee",
+      "78665608f4bb5d49a6c4db44",
+      "9a0773f569f50da660486313",
+      "a94528dc1478d48ced78e106",
+      "d2ed664cb0e9baa29bb33f53",
+      "d67984435988e5d8c20ced3a",
+      "daa06a58b25bcd21756ddbe4",
+      "e9b6cb739d198ca29f3e70f2",
+      "ee81ea5e7b1f4f7de250ebea",
+      "eeed2a496080ab065873614c"
+    ],
+    "dev_comparative_004": [
+      "056b5b9422f41cf39c0f06d3",
+      "0bb4ecb779f0ed12dd514dc8",
+      "0d1b8c7bc12e9f9a96b5e48c",
+      "2108225f1f2402cf04bcc2c9",
+      "2988981f0c46ee2044adfdee",
+      "2db2cd656d5fc35228b1728e",
+      "2f14c179b449a3ddfa786110",
+      "34a1de48bae3d9adde9a03b4",
+      "36afea24c0a32e6adb6e49d5",
+      "3798dc28561680b1971e6287",
+      "4355c80aff6067b57ccb4703",
+      "458b30419d1b73ec7d1ed8e1",
+      "4981f75bfd229fef2bd20316",
+      "56b35b18179edf2427885b68",
+      "61945af8ab39072397d4eae7",
+      "74448a51c6ed058fedfff434",
+      "78665608f4bb5d49a6c4db44",
+      "a1dfd1b2d3040953429a5ef9",
+      "fe4dbd58791d27a0fcf3380b"
+    ],
+    "dev_kosovo_006": [
+      "0f2d591b854b51ba38cfa105",
+      "29240d3218bad42f6fb8a3cb",
+      "397a6fda6750195405319083",
+      "413d850eee6f0bb9ca01d050",
+      "4c01e98569258a46ac7a7d6c",
+      "4f88b1652d51ca6bf05c6a96",
+      "5783575ad35c28d5758e620d",
+      "68a4d64b43295d2f2d34a66e",
+      "69619c84039e8fb8e42097f2",
+      "828705fd14711683fcc1129b",
+      "992f1908b8a0dbe27f9000d5",
+      "b7d18d6b5968d85e6c287043",
+      "c13197d0369371bafdc05280",
+      "c2e32c6a5e70ec5e35327546",
+      "dc310e2f5974c65f35a6ba31",
+      "e53fb89c6d67b19ef70e36cd"
+    ],
+    "dev_kosovo_001": [
+      "05550a89b321ffeaec64a1a7",
+      "2a519635ecfa39944fbc8a64",
+      "2bc32d1a7fce170216bf40dd",
+      "51b43e0c111fb2afcae89ac6",
+      "629951fcc36df0cb1263bf37",
+      "6787fb379fd3b424faffbe32",
+      "7a00e136a9ab0a9f812b3214",
+      "7bdbb0f87f24ba8690f74682",
+      "934f93524d9a1993da61e2da",
+      "9dbd9b6663f44a0dfcf44263",
+      "c5fc7540c56f41385b2410c5",
+      "edb55443419843e4540c0b87",
+      "f12370afe4ab501c99225aae"
+    ],
+    "dev_kosovo_008": [
+      "01264478889afd36d5cb0e64",
+      "0c098d389d5f1ad4b08bc156",
+      "110341192ea4d27c84902fd8",
+      "2e66035dd88153dd3b671b54",
+      "6ae933b66a89a235ee69aae9",
+      "73581eaee7d2a900982ecfce",
+      "9a736fa1ce28ea0f39b6a4e1",
+      "9f09e93d56db8c77c6e891d3",
+      "a07e2379a37ef04120512cab",
+      "a0ae4f494f351fbacd096e98",
+      "a1cf050f8abc879134a05fab",
+      "cadb2c5583d85ee357a8a324",
+      "cc79b772fd4186ef871a15b5",
+      "d0a9c835eb183c9103e2a735",
+      "da663117c01c1a1d70679e4d",
+      "f89cf3d2e997d12d5f4c9998"
+    ],
+    "dev_kosovo_005": [
+      "0710cd87634610b84ab65702",
+      "18f8dc63d1e228020a2713c4",
+      "24f6f495913d0136d5a728fa",
+      "397a6fda6750195405319083",
+      "44b92b8088e61e705bce18e5",
+      "69619c84039e8fb8e42097f2",
+      "828705fd14711683fcc1129b",
+      "992f1908b8a0dbe27f9000d5",
+      "9e24c30aa068dd52f74fbe2c",
+      "a50e9cd97ec33c527780b408",
+      "c13197d0369371bafdc05280",
+      "cadb2c5583d85ee357a8a324",
+      "cc79b772fd4186ef871a15b5",
+      "e99d5e783454c3ec660b660d"
+    ],
+    "dev_comparative_001": [
+      "33b5f63912569a195e5347bd",
+      "361ba33c0b0e2d0d7f0753f2",
+      "432f0b42d19a8d2bb186d71f",
+      "49ecb16956997f52ff00fdcc",
+      "5c2f9baac7fb9b55094f6299",
+      "69f8a04876fad6418a146d0b",
+      "6cd4c284080063585c93aedb",
+      "790940a9629805da8161591c",
+      "89add31ae4721f6ef067eac7",
+      "95d23c28893606293340b053",
+      "a89afb18b11e718c895d3de2",
+      "deff0920e9fc5755837a688b",
+      "e5c4fdbdbf40d21dbf5229ec",
+      "f91cef77660c0022c9dbc531"
+    ],
+    "dev_kosovo_002": [
+      "061a020fac80c18ef46c3788",
+      "135c86a291c1f3a4d902c1a3",
+      "165bdceaeb907a9bdeaa9d8a",
+      "206c4cadc70fb578e3983cad",
+      "43182925d2ca3349d4f0dd89",
+      "47d9a652d8e5350ef949d124",
+      "491144b495cf4e47776cae74",
+      "55f0edba18531dc3f7d6a2dc",
+      "592352f3850d08d16e487e98",
+      "5d61b4d729ff1e310a5448d8",
+      "5db2411ac14bb0d96ac0c9aa",
+      "69ea45c32e66af0e27898c7c",
+      "867b71e40ab9a35569bd51b6",
+      "953401d7841dc0abc9d3531c",
+      "969e89780a5db75d614a62c0",
+      "9c29c2c391215521351634b3",
+      "9da37af8882b7ea5a34b4a3a",
+      "accc717ea21e586944825a0c",
+      "b644a7a147dc36bb9d5c45be",
+      "b7a85d63fcda0a59ead6e1f7",
+      "fe52c80947fd3cc90677e75c"
+    ],
+    "dev_kosovo_007": [
+      "061a020fac80c18ef46c3788",
+      "135c86a291c1f3a4d902c1a3",
+      "165bdceaeb907a9bdeaa9d8a",
+      "206c4cadc70fb578e3983cad",
+      "27bb5ac3641976f232908c7e",
+      "43182925d2ca3349d4f0dd89",
+      "47d9a652d8e5350ef949d124",
+      "491144b495cf4e47776cae74",
+      "4df5feb2a840dccc9bd89fe8",
+      "5d61b4d729ff1e310a5448d8",
+      "5db2411ac14bb0d96ac0c9aa",
+      "69ea45c32e66af0e27898c7c",
+      "6fcf1047f50ada040b906c6d",
+      "77c45563ff63e265430c5c38",
+      "78665608f4bb5d49a6c4db44",
+      "953401d7841dc0abc9d3531c",
+      "accc717ea21e586944825a0c",
+      "b4d398a75c5dec47a32fc1c3",
+      "b7a85d63fcda0a59ead6e1f7",
+      "de55d6e1b0cef29c4159e9b1"
+    ],
+    "dev_kosovo_012": [
+      "06a2bb5257925235a4d5735e",
+      "06e4ee4cbe82b74270e36b8f",
+      "3d703b1fbe5abbea1963066b",
+      "4df5feb2a840dccc9bd89fe8",
+      "5db2411ac14bb0d96ac0c9aa",
+      "91dfd246d3e564ec48c322ac",
+      "94b89c5a2ecb31a73b78b6bd",
+      "98d0db6e1cf9335f68290c63",
+      "a29d91508cb2105d1050a2d2",
+      "a553209d4d0e703481ff1a32",
+      "b7a9c392dc72350d19639a81",
+      "c8c8fe6b44b7a74670ef94a6",
+      "cfd85e1a976727b2d67a788a",
+      "d75cfe4018c9e8cb5fd0da47",
+      "de36bb5acc84a05fafda01b3",
+      "e6392a7585a251ffa7f617c9"
+    ],
+    "dev_kosovo_009": [
+      "18f8dc63d1e228020a2713c4",
+      "1de28d9e7c0687a81fb3ff7b",
+      "5bf7f936e6270f66520690ab",
+      "5f5836cac179000acf2d9315",
+      "634947c2a219bc66273f4c51",
+      "738465ce5523a3d0efac3b6d",
+      "832c9e01818e2a9dcc461261",
+      "86e6ea610fdd2bebfc7bbaae",
+      "a925e34fd8e6f3f7cb9ab782",
+      "b0cbe7b77392079b622b4ac9",
+      "b429e7d84c4b1e75954d9757",
+      "ba554d36166153b0b909292f",
+      "c8410c9227f407d8cce833ab",
+      "dbbaf387cbc109814a8d6f95",
+      "dfa031c80c957e21e067dc1c",
+      "ea78f61e47bd80a3f8960da2"
+    ],
+    "dev_kosovo_003": [
+      "01a1b86383bfcc89093d37eb",
+      "0523a41a4df4d57df996c786",
+      "0a812a46aa2f941e1e8fab20",
+      "1ac2df0248f5cd8b65baba35",
+      "254cb222883a8988231ee3cf",
+      "367087002e366239a8a4dd54",
+      "634947c2a219bc66273f4c51",
+      "65b2a9a623982de88f063a72",
+      "6cc86ba051152da2de4a789b",
+      "73cb607e08e5234acc0990cf",
+      "97b26ccd53b1158574ba6c85",
+      "9add9290f0da98c8ab214d47",
+      "9fd7c238a1e5de5eb134cfe1",
+      "a9c0e8493cd72f0537fb454c",
+      "f6ba3fb548090d5d88efa528"
+    ],
+    "dev_comparative_002": [
+      "19a148dd8ec40cca95e52a62",
+      "227ad7041e2658528662bd53",
+      "33c95145d2012332401489ae",
+      "396429a52e8546e94c20baa2",
+      "593289cec3a86dfb1c3d3999",
+      "6f39cd595819486316334ef6",
+      "78665608f4bb5d49a6c4db44",
+      "81df6edcd7ad942aa2efcffa",
+      "9676bca5eeb4c16c470b0e9b",
+      "971128a8f1482edcf76201dc",
+      "a2a3d21415502c6d0a258d2c",
+      "ab36346e3f89084107458483",
+      "afc53c7f8b92573c4198cbc2",
+      "b4713155ac52b469399734e6",
+      "fd5e16477c30842476daf804"
+    ],
+    "dev_kosovo_004": [
+      "1dab097b96788d45f5f1bd29",
+      "23d990f9cce2e62bfcd0d9f6",
+      "26b5084a56b916d45597a513",
+      "29b65b0d8496bb9e7a6c01d3",
+      "2add29a20d139d376812c047",
+      "4c6402ab8fac9f10fa549771",
+      "5faddc4a7acef182304f92f9",
+      "79ea69d4570c031cea65be38",
+      "89cc578426c11e74d3abb893",
+      "94a730cdcef9872711c314c3",
+      "a9c0e8493cd72f0537fb454c",
+      "b78c72038e0332d3b48c6e96",
+      "c5fb7cc9112c82f3a79c54f8",
+      "cae88179fdf56b2f4dfca771",
+      "d21db8b8c230cb68da41d556",
+      "dc48597f65da958a417b1e2e",
+      "e011e144359e4d1199af567f",
+      "f57236db76d4b941314e00d4"
+    ]
+  },
+  "pool_hashes": {
+    "dev_kosovo_011": "c9adf26488003290905c9c16e80ab6e6690405faa6ee8de612d88be6c0364619",
+    "dev_kosovo_010": "cdc8a57334bda40fb38ba3ddc5fc04e0259cba593d774dc50ce300b5f924a428",
+    "dev_comparative_003": "718a46c6e7dee0b1481154f0523157f01e16236cc854fda19426833eaae3099d",
+    "dev_comparative_004": "f068ceafbd6c1a77de5d13baf16f0d622dbec31212fe29e62cef1a37856cadab",
+    "dev_kosovo_006": "8de931b8ed6cb0f4656cb0223e8d60c5235f2b54910883507abc889b8eb476f4",
+    "dev_kosovo_001": "1f67bb7d139effcadd2b8952e732583c1857f746dc92d16a9a11a7e5b63dcebe",
+    "dev_kosovo_008": "9c13e25b2f51d303201e2e6965671b22ecb9752f9c95685cf87477ad6bf01f6f",
+    "dev_kosovo_005": "eb2b6e0b7843725c253abbaf65f107f6880329124f811bfe7cb62a50b8fb77e9",
+    "dev_comparative_001": "5d4629e15e4e2648e56ffe2001e5cabcf5f635e8782bcf2b33c459d59e39383c",
+    "dev_kosovo_002": "d97f59793c6b950c27933b5aa58becb9ddac864ad9b59cbc1e4760c4f24bb36d",
+    "dev_kosovo_007": "375b43eec892e77141cac037307a1ad7efc4ff10b2e17c533181d6e64ed33903",
+    "dev_kosovo_012": "67dbfc01911dfb3b5ec67b956bd0916930f2634e6e704b3799dfd7850fc9cacf",
+    "dev_kosovo_009": "f7abc7ee6b5fcb7d36e47ac38be487a9fc9fced70d6f98a2ca67cdbfb6c2e4a3",
+    "dev_kosovo_003": "e2a2d8ec1c63e8a2e7c58d0112feb7caf25a9d3e7d2a552e93e9be09dc5fabbf",
+    "dev_comparative_002": "68e0973b94a3410ecc515787c96b68821ccae3017c9bdea4433e3a893cf6619e",
+    "dev_kosovo_004": "2d76f0bd0d519c51852aa81d8e9207cb814942ff67a05db5424e4b01c3b51791"
+  }
+}

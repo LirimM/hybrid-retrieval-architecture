@@ -8,6 +8,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -38,7 +39,18 @@ def save_status(value):
     path = CAMPAIGN / "status.json"
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")
-    temporary.replace(path)
+    # Windows readers/antivirus can briefly deny replacement even though both
+    # files are writable. Retain the old complete JSON until atomic replacement
+    # succeeds, and bound retries so persistent permission errors remain visible.
+    deadline = time.monotonic() + 5
+    while True:
+        try:
+            temporary.replace(path)
+            break
+        except PermissionError as error:
+            if getattr(error, "winerror", None) not in (5, 32, 33) or time.monotonic() >= deadline:
+                raise
+            time.sleep(.05)
 
 
 def phases():

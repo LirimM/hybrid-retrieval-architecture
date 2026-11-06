@@ -1,0 +1,303 @@
+{
+  "records": 160,
+  "archive_sha256": "895f9da2c509644b6ca98127ca2a62831bc3803a413511fbd5d8204ea1a4fa24",
+  "bundle_sha256": "ed9d90db00751baf70909d7cf8863336981e33a674d0ce50f2cd5c975cc9e910",
+  "groups": {
+    "model_cold/A": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 9.826996999792755,
+          "p95": 22.93293009009213
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 9.8215,
+          "p95": 22.923550000000006
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 9.8035,
+          "p95": 22.894000000000005
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 0.0235000000000003,
+          "p95": 0.04009999999999927
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 7.52284885,
+          "p95": 11.242664145
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 22.293674381079146,
+          "p95": 23.657682762346035
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 5383274496,
+      "small_sample": false
+    },
+    "model_cold/B": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 34.86038569919765,
+          "p95": 51.911346714291724
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 34.843,
+          "p95": 51.89635
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 33.251,
+          "p95": 50.31835
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 1.5920000000000005,
+          "p95": 2.2523500000000047
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 8.011068649999999,
+          "p95": 8.50228705
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 15.590424532402945,
+          "p95": 17.727560356035156
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 5442170880,
+      "small_sample": false
+    },
+    "model_cold/C": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 109.74967925064266,
+          "p95": 130.56422258932145
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 109.7365,
+          "p95": 130.54670000000002
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 31.971999999999998,
+          "p95": 51.4259
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 78.11250000000001,
+          "p95": 84.98030000000001
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 8.12062985,
+          "p95": 8.564942205
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 15.878694440648651,
+          "p95": 18.33608626715636
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 6820499456,
+      "small_sample": false
+    },
+    "model_cold/D": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 119.84111985005438,
+          "p95": 147.113085799478
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 119.81649999999999,
+          "p95": 147.0966
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 31.402,
+          "p95": 48.15805
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 90.1255,
+          "p95": 105.66929999999999
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 8.02948465,
+          "p95": 8.848303920000001
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 16.274140309171212,
+          "p95": 18.21785144629802
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 6685704192,
+      "small_sample": false
+    },
+    "warm/A": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 1.9339490504935384,
+          "p95": 15.959569759946321
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 1.929,
+          "p95": 15.954550000000005
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 1.899,
+          "p95": 15.904600000000004
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 0.03099999999999936,
+          "p95": 0.04624999999999984
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.005635350000000001,
+          "p95": 0.007104310000000002
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 20.900615122609118,
+          "p95": 21.716452281970348
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 5491036160,
+      "small_sample": false
+    },
+    "warm/B": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 22.36090790014714,
+          "p95": 39.028766996413474
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 22.3485,
+          "p95": 39.0155
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 21.365000000000002,
+          "p95": 38.068850000000005
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 0.9785000000000004,
+          "p95": 1.0013
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.00494305,
+          "p95": 0.0061502349999999996
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 16.350178626552164,
+          "p95": 18.664625885455475
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 6067081216,
+      "small_sample": false
+    },
+    "warm/C": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 98.69243115000427,
+          "p95": 119.92038393057884
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 98.6765,
+          "p95": 119.90765000000002
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 20.75,
+          "p95": 41.02615
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 77.08699999999999,
+          "p95": 88.33195
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.0044057,
+          "p95": 0.006144945000000001
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 15.862650818559743,
+          "p95": 17.48727925518724
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 7736684544,
+      "small_sample": false
+    },
+    "warm/D": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 111.91427010018378,
+          "p95": 136.4107805450447
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 111.8995,
+          "p95": 136.3912
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 20.805,
+          "p95": 37.1717
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 90.54050000000001,
+          "p95": 103.87185000000001
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.004794700000000001,
+          "p95": 0.006423300000000001
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 16.008894289223285,
+          "p95": 18.062128123213263
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 7914921984,
+      "small_sample": false
+    }
+  }
+}

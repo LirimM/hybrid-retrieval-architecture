@@ -1,0 +1,23 @@
+{
+  "schema": "completed_export_validation_v1",
+  "input_manifest_sha256": "1cf8633477cbdf9c9d411cd7953c0970e1286f9f89b19c631f6160bfc6a69458",
+  "summary_script_sha256": "05d1fbff040677d6181ede015e3a36f740ffa1a2a55c1a89775fdb1ca12cae28",
+  "metric_inputs_sha256": {
+    "derived/benchmark/final_experiment_v1/metrics/main/pilot/metrics.json": "33459b3568b9db6712cd824f35b9c5913f4153f90d049b8bbe250184b034924f",
+    "derived/benchmark/final_experiment_v1/metrics/main/development/metrics.json": "157c8ab9fb1a382c772a0e67e5fd4bb90a327f39eadc563011691d96195e488e",
+    "derived/benchmark/final_experiment_v1/metrics/main/final_test/metrics.json": "eafffcf7b475d9feeb3f8da796f65da16881a5b7befad3e637426f1f4a981696"
+  },
+  "verified": [
+    "archive byte and canonical hashes",
+    "working bundle identity and completion hashes",
+    "locked code/data/models and approved scoring units",
+    "all ordered native A-D schedules",
+    "all control source spans and budgets",
+    "160 performance configurations and cold resets",
+    "exact source snapshots",
+    "primary bootstrap recomputation",
+    "semantic metrics remain pending"
+  ],
+  "unique_measured_response_ids_including_negative_oracle_requests": 1480,
+  "summary_sha256": "c7aa3745af9552e03b6bb04dbc7bf3b48e73de94409092a177d398e139e3d053"
+}

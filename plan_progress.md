@@ -1,6 +1,6 @@
-# Plan progress — 5 November 2026
+# Plan progress — 6 November 2026
 
-Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. All 24 calibration inventories now have claim/source/citation mappings, with accepted labels distinguished from repository-derived supplemental annotations; no new unresolved substantive judgments were found. See `derived/benchmark/calibration_mappings_v1/README.md`. The full fresh campaign is paused at the author's request: all 480 main answers are complete and repeat_1 has 2/80 validated responses. The current request was saved before stopping; automatic monitoring is paused. Phase counts and horizontal progress bars are in [execution status](derived/benchmark/final_execution_v1/execution_status.md). Accuracy remains pending new response adjudication.
+Bars mark completed implementation gates, not a thesis-completion estimate. The source corpus, vector index, reviewed graph and all 120 reference/evidence records remain frozen. Final-test scoring v2 has 239 approved units. The full fresh campaign is complete: 480 main answers, 240 repeat answers, 96 oracle generations and 160 performance responses; all 600 control requests are saved. Archives, locked inputs, ordered schedules, source spans, performance resets and primary bootstrap arithmetic verify. On 52 answerable Kosovo final questions, complete annotated evidence is C 9/52 versus D 16/52, a 13.46-point difference (95% cluster-bootstrap interval 1.89–25.00). This is retrieval coverage; fresh semantic accuracy, grounding, context sufficiency and nDCG remain pending adjudication. See [the completed report and review handoff](derived/benchmark/final_experiment_summary_v1/README.md).
 
 | Gate | Progress | Evidence |
 |---|---|---|
@@ -68,8 +68,14 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Final execution configuration | `██████████` 100% | Prepared main/research locks with approved v2 units; both verified against the running services before the full campaign. The original preparation snapshot is preserved |
 | Final campaign execution setup | `██████████` 100% | Sequential supervisor, process lock, separate phase logs, ordered-prefix resume, live progress bars, final export and split-specific blinded packets; no locked answering/evaluation code changed |
 | Fresh main answer collection | `██████████` 100% | All 480 native A–D answers collected for the 120 questions; completed bundle hash recorded in the campaign checkpoint |
-| First stability repeat | `░░░░░░░░░░` 2.5% | Paused after 2/80 validated responses; next scheduled request is FT-B1-03 / D; saved raw records match the journal |
-| Final benchmark measurement | Paused | Remaining repeats, controls and performance have not run. Resume explicitly under the same locks; semantic accuracy requires new labels |
+| First stability repeat | `██████████` 100% | All 80 responses saved; completed bundle, journal and every raw record validated against the unchanged lock |
+| Second stability repeat | `██████████` 100% | All 80 responses saved under the same lock |
+| Third stability repeat | `██████████` 100% | All 80 responses saved; every system's answer prose is identical across all four runs for its 20 selected questions |
+| Full retrieval-control collection | `██████████` 100% | 600 requests: 480 retrieval-only, 96 oracle generations, 24 negative-oracle N/A requests; source spans and evidence budgets verified |
+| Full operational-performance collection | `██████████` 100% | 160 responses, 20 per system/condition; cold unloads verified, timings and memory archived |
+| Final benchmark measurement | `██████████` Collection 100% | 480 fresh main answers, 240 repeats, 600 controls (96 oracle generations) and 160 performance responses exported; semantic accuracy and relevance remain pending new adjudication. See `derived/benchmark/final_experiment_v1/README.md` |
+| Fresh main response adjudication | `░░░░░░░░░░` 0% | 480 answer and 288 context-review packets prepared in separate pilot/development/final folders; final-test workload is 320 answers and 192 contexts |
+| Fresh pooled-relevance grading | `░░░░░░░░░░` 0% | 1,605 per-question pooled passage grades pending across the three main splits; 1,037 belong to final test |
 
 ## Completed in this milestone
 
@@ -166,6 +172,8 @@ current status.
 - [x] Reconstruct all 6,473 frozen vectors and the 178-node/340-edge graph in an isolated folder. Validate every vector, SHACL and unchanged input hashes; use an external sampler to avoid a native-indexing GIL gap. Historical extraction/embedding/human times remain null.
 - [x] Prepare and export final main/research configuration locks and execution instructions without collecting held-out answers. All 49 tests and the 120-question source/inventory checks pass.
 - [x] Start the author-authorized full campaign under those same locks. Run 480 main answers, three 80-response repeat bundles, 600 control requests (96 oracle generations), and 160 performance responses in sequence; preserve raw responses and stop on failures. Publish live progress without changing the preparation snapshot or frozen inputs.
+- [x] Recover a progress-writer interruption after repeat_1 completed: validate all 80 raw/journal/bundle records, preserve the original supervisor and failure log, add bounded retries for transient Windows status-file sharing errors, and resume repeat_2 without regenerating any answer. Locked experiment code, models, data and schedules remain unchanged; see `recovery_checkpoint_001.json`.
+- [x] Complete and verify all 976 planned fresh generations and 600 control requests. Export raw/native archives, exact source snapshots, split-specific blinded review packets and measured retrieval/performance results. Recompute the frozen 52-question primary comparison and preserve all pending semantic labels. The structure/citation control matches D's overall final-test coverage count; report this limitation on topology-specific claims.
 - [ ] Adjudicate pooled relevance and newly generated answer claims when the full-run packets exist. These are output-scoring tasks, not a repeat document/question eligibility review or an additional pre-run waiting gate.
 - [x] Collect and export all 24 fresh calibration answers, native evidence stages, run/lock hashes, blinded context/answer sheets and the compressed durable response archive under `derived/benchmark/fresh_calibration_v1/`. The exploratory retrieval counts do not estimate the final endpoint.
 - [x] Correct the C/D named-article packer using the country explicitly named in the question or request filter; multiple/absent/conflicting scope falls back to normal ranking. Two regression tests cover country collisions and fallback behavior. Preserve the complete before-fix batch and API source snapshot; no final-test output was used.
@@ -188,13 +196,14 @@ current status.
 - [ ] Resolve answer synthesis and citation support where complete context is still insufficient in practice, starting with `_011`'s omitted unexpired-licence limit and unaligned global citations. The answer now states the compensation/transition reason. Do not tune on future final-test questions.
 - [x] Freeze the full pilot/development gold set after explicit confirmation of both amendments. Exact page-bounded complete sets and the rubric are reviewed; the accepted exploratory `if so` cue remains disclosed. Use development questions for retrieval/answer diagnostics while keeping frozen final-test gold out of tuning.
 - [ ] Adjudicate answer claims and citations. A generated citation being within supplied evidence does not establish claim support; run logs mark `citation_support_checked=false`.
-- [ ] Freeze system settings and run the planned A–D retrieval, answer-quality, latency, and ablation evaluation. The smoke tests establish execution, not accuracy.
+- [x] Freeze system settings and collect the full fresh A–D, stability, retrieval-control and operational-performance experiment. Verify the exported measured records and mechanical metrics.
+- [ ] Complete fresh semantic answer/context/citation labels and pooled relevance; then compute answer-quality and nDCG results with split-specific reporting.
 
 ## Remaining implementation sequence
 
-1. Await the author's request to resume. `derived/benchmark/final_execution_v1/pause_checkpoint_001.json` pins the completed main bundle and the two saved repeat_1 responses; `run_final_campaign.py --resume` continues the same ordered schedule. The supervisor and completion heartbeat are paused. Do not rerun main or replace saved responses.
-2. On completion, inspect `derived/benchmark/final_experiment_v1/main_answers.md` and the split-specific mechanical reports. Separate repeat bundles and complete control/performance archives are exported alongside them.
-3. Adjudicate the new blinded context, answer/claim/citation and pooled-relevance packets; semantic metrics stay null until complete. Export split-specific tables, paired uncertainty and thesis figures. Retain unknown manual curation time or add clearly identified estimates when available.
+1. Read `derived/benchmark/final_experiment_summary_v1/README.md` for the verified mechanical results and review workload. Collection is finished; retain the locked outputs and original preparation/pause/recovery records.
+2. Review contexts first in `derived/benchmark/final_experiment_v1/reviews/main/final_test/`, then answers/claims/citations, then pooled relevance. Pilot and development have separate sibling folders. Repeats and oracle answers remain separate; no old calibration labels have been transferred.
+3. Score completed bound labels to obtain answer accuracy, fact F1, grounding, citation support, scoped abstention, semantic context sufficiency and nDCG. Export split-specific tables, paired uncertainty and thesis figures. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce
 

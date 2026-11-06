@@ -1,0 +1,583 @@
+{
+  "schema": "completed_fresh_experiment_summary_v1",
+  "export_hash": "986e9bed0f38a00f777c40a6cc70016e35266bfb259c58c9c2aefeb482a8132b",
+  "completed_utc": "2026-11-06T06:19:22.232443+00:00",
+  "main_responses": 480,
+  "repeat_responses": 240,
+  "control_requests": 600,
+  "oracle_generations": 96,
+  "performance_responses": 160,
+  "generation_count": 976,
+  "primary": {
+    "status": "measured",
+    "population": "52 answerable Kosovo final-test questions",
+    "primary_case_family": {
+      "n_questions": 52,
+      "n_clusters": 42,
+      "seed": 20261031,
+      "resamples": 5000,
+      "C": 0.17307692307692307,
+      "D": 0.3076923076923077,
+      "difference_percentage_points": 13.461538461538462,
+      "ci95_percentage_points": [
+        1.8867924528301887,
+        25.0
+      ],
+      "wins": 9,
+      "losses": 2,
+      "ties": 41
+    },
+    "shared_case_component_sensitivity": {
+      "n_questions": 52,
+      "n_clusters": 25,
+      "seed": 20261031,
+      "resamples": 5000,
+      "C": 0.17307692307692307,
+      "D": 0.3076923076923077,
+      "difference_percentage_points": 13.461538461538462,
+      "ci95_percentage_points": [
+        3.7735849056603774,
+        23.637559808612423
+      ],
+      "wins": 9,
+      "losses": 2,
+      "ties": 41
+    }
+  },
+  "retrieval": [
+    {
+      "split": "pilot",
+      "system": "B",
+      "n": 16,
+      "complete": 3,
+      "macro_span_recall": 0.25
+    },
+    {
+      "split": "pilot",
+      "system": "C",
+      "n": 16,
+      "complete": 5,
+      "macro_span_recall": 0.4322916666666667
+    },
+    {
+      "split": "pilot",
+      "system": "D",
+      "n": 16,
+      "complete": 7,
+      "macro_span_recall": 0.46875
+    },
+    {
+      "split": "development",
+      "system": "B",
+      "n": 16,
+      "complete": 3,
+      "macro_span_recall": 0.3229166666666667
+    },
+    {
+      "split": "development",
+      "system": "C",
+      "n": 16,
+      "complete": 3,
+      "macro_span_recall": 0.3541666666666667
+    },
+    {
+      "split": "development",
+      "system": "D",
+      "n": 16,
+      "complete": 6,
+      "macro_span_recall": 0.6359375
+    },
+    {
+      "split": "final_test",
+      "system": "B",
+      "n": 64,
+      "complete": 11,
+      "macro_span_recall": 0.3
+    },
+    {
+      "split": "final_test",
+      "system": "C",
+      "n": 64,
+      "complete": 16,
+      "macro_span_recall": 0.409375
+    },
+    {
+      "split": "final_test",
+      "system": "D",
+      "n": 64,
+      "complete": 22,
+      "macro_span_recall": 0.49895833333333334
+    }
+  ],
+  "controls": [
+    {
+      "split": "development",
+      "control": "bm25_only",
+      "complete": 2,
+      "n": 16
+    },
+    {
+      "split": "development",
+      "control": "flat_metadata",
+      "complete": 6,
+      "n": 16
+    },
+    {
+      "split": "development",
+      "control": "gold_context",
+      "complete": 16,
+      "n": 16
+    },
+    {
+      "split": "development",
+      "control": "no_citations",
+      "complete": 6,
+      "n": 16
+    },
+    {
+      "split": "development",
+      "control": "structure_citations",
+      "complete": 6,
+      "n": 16
+    },
+    {
+      "split": "final_kosovo",
+      "control": "bm25_only",
+      "complete": 9,
+      "n": 52
+    },
+    {
+      "split": "final_kosovo",
+      "control": "flat_metadata",
+      "complete": 16,
+      "n": 52
+    },
+    {
+      "split": "final_kosovo",
+      "control": "gold_context",
+      "complete": 52,
+      "n": 52
+    },
+    {
+      "split": "final_kosovo",
+      "control": "no_citations",
+      "complete": 16,
+      "n": 52
+    },
+    {
+      "split": "final_kosovo",
+      "control": "structure_citations",
+      "complete": 16,
+      "n": 52
+    },
+    {
+      "split": "final_test",
+      "control": "bm25_only",
+      "complete": 11,
+      "n": 64
+    },
+    {
+      "split": "final_test",
+      "control": "flat_metadata",
+      "complete": 21,
+      "n": 64
+    },
+    {
+      "split": "final_test",
+      "control": "gold_context",
+      "complete": 64,
+      "n": 64
+    },
+    {
+      "split": "final_test",
+      "control": "no_citations",
+      "complete": 22,
+      "n": 64
+    },
+    {
+      "split": "final_test",
+      "control": "structure_citations",
+      "complete": 22,
+      "n": 64
+    },
+    {
+      "split": "pilot",
+      "control": "bm25_only",
+      "complete": 6,
+      "n": 16
+    },
+    {
+      "split": "pilot",
+      "control": "flat_metadata",
+      "complete": 7,
+      "n": 16
+    },
+    {
+      "split": "pilot",
+      "control": "gold_context",
+      "complete": 16,
+      "n": 16
+    },
+    {
+      "split": "pilot",
+      "control": "no_citations",
+      "complete": 7,
+      "n": 16
+    },
+    {
+      "split": "pilot",
+      "control": "structure_citations",
+      "complete": 7,
+      "n": 16
+    }
+  ],
+  "performance": {
+    "model_cold/A": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 9.826996999792755,
+          "p95": 22.93293009009213
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 9.8215,
+          "p95": 22.923550000000006
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 9.8035,
+          "p95": 22.894000000000005
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 0.0235000000000003,
+          "p95": 0.04009999999999927
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 7.52284885,
+          "p95": 11.242664145
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 22.293674381079146,
+          "p95": 23.657682762346035
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 5383274496,
+      "small_sample": false
+    },
+    "model_cold/B": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 34.86038569919765,
+          "p95": 51.911346714291724
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 34.843,
+          "p95": 51.89635
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 33.251,
+          "p95": 50.31835
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 1.5920000000000005,
+          "p95": 2.2523500000000047
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 8.011068649999999,
+          "p95": 8.50228705
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 15.590424532402945,
+          "p95": 17.727560356035156
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 5442170880,
+      "small_sample": false
+    },
+    "model_cold/C": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 109.74967925064266,
+          "p95": 130.56422258932145
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 109.7365,
+          "p95": 130.54670000000002
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 31.971999999999998,
+          "p95": 51.4259
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 78.11250000000001,
+          "p95": 84.98030000000001
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 8.12062985,
+          "p95": 8.564942205
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 15.878694440648651,
+          "p95": 18.33608626715636
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 6820499456,
+      "small_sample": false
+    },
+    "model_cold/D": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 119.84111985005438,
+          "p95": 147.113085799478
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 119.81649999999999,
+          "p95": 147.0966
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 31.402,
+          "p95": 48.15805
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 90.1255,
+          "p95": 105.66929999999999
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 8.02948465,
+          "p95": 8.848303920000001
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 16.274140309171212,
+          "p95": 18.21785144629802
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 6685704192,
+      "small_sample": false
+    },
+    "warm/A": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 1.9339490504935384,
+          "p95": 15.959569759946321
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 1.929,
+          "p95": 15.954550000000005
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 1.899,
+          "p95": 15.904600000000004
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 0.03099999999999936,
+          "p95": 0.04624999999999984
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.005635350000000001,
+          "p95": 0.007104310000000002
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 20.900615122609118,
+          "p95": 21.716452281970348
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 5491036160,
+      "small_sample": false
+    },
+    "warm/B": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 22.36090790014714,
+          "p95": 39.028766996413474
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 22.3485,
+          "p95": 39.0155
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 21.365000000000002,
+          "p95": 38.068850000000005
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 0.9785000000000004,
+          "p95": 1.0013
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.00494305,
+          "p95": 0.0061502349999999996
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 16.350178626552164,
+          "p95": 18.664625885455475
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 6067081216,
+      "small_sample": false
+    },
+    "warm/C": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 98.69243115000427,
+          "p95": 119.92038393057884
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 98.6765,
+          "p95": 119.90765000000002
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 20.75,
+          "p95": 41.02615
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 77.08699999999999,
+          "p95": 88.33195
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.0044057,
+          "p95": 0.006144945000000001
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 15.862650818559743,
+          "p95": 17.48727925518724
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 7736684544,
+      "small_sample": false
+    },
+    "warm/D": {
+      "responses": 20,
+      "measurements": {
+        "client_seconds": {
+          "n": 20,
+          "p50": 111.91427010018378,
+          "p95": 136.4107805450447
+        },
+        "api_seconds": {
+          "n": 20,
+          "p50": 111.8995,
+          "p95": 136.3912
+        },
+        "generation_seconds": {
+          "n": 20,
+          "p50": 20.805,
+          "p95": 37.1717
+        },
+        "retrieval_and_overhead_seconds": {
+          "n": 20,
+          "p50": 90.54050000000001,
+          "p95": 103.87185000000001
+        },
+        "ollama_load_seconds": {
+          "n": 20,
+          "p50": 0.004794700000000001,
+          "p95": 0.006423300000000001
+        },
+        "decode_tokens_per_second": {
+          "n": 20,
+          "p50": 16.008894289223285,
+          "p95": 18.062128123213263
+        }
+      },
+      "sampled_peak_sum_rss_bytes": 7914921984,
+      "small_sample": false
+    }
+  },
+  "stability": {
+    "A": {
+      "questions": 20,
+      "identical_answer_prose_across_four_runs": 20,
+      "identical_final_context_across_four_runs": 20
+    },
+    "B": {
+      "questions": 20,
+      "identical_answer_prose_across_four_runs": 20,
+      "identical_final_context_across_four_runs": 20
+    },
+    "C": {
+      "questions": 20,
+      "identical_answer_prose_across_four_runs": 20,
+      "identical_final_context_across_four_runs": 20
+    },
+    "D": {
+      "questions": 20,
+      "identical_answer_prose_across_four_runs": 20,
+      "identical_final_context_across_four_runs": 20
+    }
+  },
+  "no_citation_context_equivalence": {
+    "identical": 120,
+    "questions": 120
+  },
+  "memory_sampling_errors": 0,
+  "unobserved_memory_root_occurrences": 0,
+  "main_generation_parse_errors": 4,
+  "main_generation_limit_hits": 4,
+  "review_workload": {
+    "pilot": {
+      "answers": 80,
+      "contexts": 48,
+      "relevance_questions": 16,
+      "relevance_passages": 299
+    },
+    "development": {
+      "answers": 80,
+      "contexts": 48,
+      "relevance_questions": 16,
+      "relevance_passages": 269
+    },
+    "final_test": {
+      "answers": 320,
+      "contexts": 192,
+      "relevance_questions": 64,
+      "relevance_passages": 1037
+    }
+  },
+  "semantic_accuracy_status": "pending_new_answer_adjudication"
+}

@@ -1,17 +1,17 @@
 # Final experiment execution
 
-**Status: paused.** Active phase: `repeat_1`.
+**Status: complete.** Active phase: `None`.
 
-Last recorded activity (UTC): 2026-11-05T01:20:17.372480+00:00.
+Last recorded activity (UTC): 2026-11-06T06:19:22.232443+00:00.
 
 | Phase | Progress | Validated responses | Status |
 |---|---|---:|---|
 | main | `██████████` 100.0% | 480/480 | complete |
-| repeat_1 | `░░░░░░░░░░` 2.5% | 2/80 | paused |
-| repeat_2 | `░░░░░░░░░░` 0.0% | 0/80 | pending |
-| repeat_3 | `░░░░░░░░░░` 0.0% | 0/80 | pending |
-| controls | `░░░░░░░░░░` 0.0% | 0/600 | pending |
-| performance | `░░░░░░░░░░` 0.0% | 0/160 | pending |
+| repeat_1 | `██████████` 100.0% | 80/80 | complete |
+| repeat_2 | `██████████` 100.0% | 80/80 | complete |
+| repeat_3 | `██████████` 100.0% | 80/80 | complete |
+| controls | `██████████` 100.0% | 600/600 | complete |
+| performance | `██████████` 100.0% | 160/160 | complete |
 
 Main/repeat/performance rows are generations. Controls include retrieval-only requests,
 96 oracle generations and 24 negative oracle requests without generation.
