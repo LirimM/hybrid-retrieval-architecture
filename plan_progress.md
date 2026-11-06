@@ -74,7 +74,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Full retrieval-control collection | `██████████` 100% | 600 requests: 480 retrieval-only, 96 oracle generations, 24 negative-oracle N/A requests; source spans and evidence budgets verified |
 | Full operational-performance collection | `██████████` 100% | 160 responses, 20 per system/condition; cold unloads verified, timings and memory archived |
 | Final benchmark measurement | `██████████` Collection 100% | 480 fresh main answers, 240 repeats, 600 controls (96 oracle generations) and 160 performance responses exported; semantic accuracy and relevance remain pending new adjudication. See `derived/benchmark/final_experiment_v1/README.md` |
-| Final-test context adjudication | `███▏░░░░░░` 31.25% | Batches 01 and 02 closed: 60 of 192 contexts reviewed, 17 sufficient. Batch 02 retained all 174 labels after a source check |
+| Final-test context adjudication | `███▏░░░░░░` 31.25% | Batches 01 and 02 closed: 60 of 192 contexts reviewed, 17 sufficient. Batch 03 ready for review: 48 contexts across 16 questions |
 | Fresh main answer adjudication | `░░░░░░░░░░` 0% | 480 answer review packets prepared across the three splits, including 320 final-test answers |
 | Fresh pooled-relevance grading | `░░░░░░░░░░` 0% | 1,605 per-question pooled passage grades pending across the three main splits; 1,037 belong to final test |
 
@@ -203,7 +203,7 @@ current status.
 ## Remaining implementation sequence
 
 1. Read `derived/benchmark/final_experiment_summary_v1/README.md` for the verified mechanical results and review workload. Collection is finished; retain the locked outputs and original preparation/pause/recovery records.
-2. Prepare the next blinded batch for the 132 final-test contexts still pending, then review answers and citations and grade pooled relevance. Batch 01 has 12 completed context judgments and [Batch 02](derived/benchmark/context_review_batches_v1/batch_02/closeout.md) has 48. Pilot, development, repeats and oracle answers remain separate.
+2. Review [Batch 03](derived/benchmark/context_review_batches_v1/batch_03/context_review.md), which covers 48 of the 132 pending final-test contexts. After Batch 03, 84 contexts will remain across 16 Kosovo and 12 constitution questions. Complete context review before reviewing answers and citations and grading pooled relevance. Pilot, development, repeats and oracle answers remain separate.
 3. Score completed bound labels to obtain answer accuracy, fact F1, grounding, citation support, scoped abstention, semantic context sufficiency and nDCG. Export split-specific tables, paired uncertainty and thesis figures. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce

@@ -10,6 +10,7 @@ from evaluation_core import BENCH, Gold, load, qualifications, sha
 
 REVIEW = BENCH / "final_experiment_v1/reviews/main/final_test"
 BATCH_ROOT = BENCH / "context_review_batches_v1"
+BATCH_NUMBERS = ("01", "02", "03")
 STRATA = (
     ("direct factual", "fact_described"),
     ("linked case/provision", "fact_described"),
@@ -22,20 +23,25 @@ def choose_questions(gold, batch_number):
     eligible = [q for q in gold.questions.values()
                 if q["split"] == "final_test" and q["answerable"] and q["track"] == "Kosovo answerable"]
     # Choose from frozen question metadata only: fewest fact units, then question ID.
-    def ranked(category, style, excluded=()):
+    previous_batches = BATCH_NUMBERS[:BATCH_NUMBERS.index(batch_number)]
+    excluded = {q["question_id"] for number in previous_batches
+                for q in load(BATCH_ROOT / f"batch_{number}/batch_manifest.json")["questions"]}
+
+    def ranked(category, style):
         return sorted((q for q in eligible if q["category"] == category and
                        q["query_style"] == style and q["question_id"] not in excluded),
                       key=lambda q: (len(gold.atoms(q)), q["question_id"]))
 
-    first = [ranked(category, style)[0] for category, style in STRATA]
     if batch_number == "01":
-        return first
-    excluded = {q["question_id"] for q in load(BATCH_ROOT / "batch_01/batch_manifest.json")["questions"]}
-    second = [q for category, _ in STRATA for style in ("fact_described", "explicit_case_id")
-              for q in ranked(category, style, excluded)[:2]]
-    if len(second) != 16:
-        raise ValueError("Batch 02 needs two unused questions per category and query style")
-    return second
+        return [ranked(category, style)[0] for category, style in STRATA]
+    questions = []
+    for category, _ in STRATA:
+        for style in ("fact_described", "explicit_case_id"):
+            selected = ranked(category, style)[:2]
+            if len(selected) != 2:
+                raise ValueError(f"Batch {batch_number} needs two unused {category} questions with style {style}")
+            questions.extend(selected)
+    return questions
 
 
 def protect_write(path, value):
@@ -49,10 +55,10 @@ def protect_write(path, value):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--batch", choices=("01", "02"), default="01")
+    parser.add_argument("--batch", choices=BATCH_NUMBERS, default="01")
     batch_number = parser.parse_args().batch
     batch = BATCH_ROOT / f"batch_{batch_number}"
-    separate_parts = batch_number == "02"
+    separate_parts = batch_number != "01"
     gold = Gold(units_path=BENCH / "final_test_atomic_units_v2.approved.json")
     packets = load(REVIEW / "context_packets.json")
     private = load(REVIEW / "mapping_private.json")
@@ -77,7 +83,8 @@ def main():
             "",
             ("The four questions cover the four Kosovo question categories, with two case-number prompts and two fact-described prompts. Selection uses the fewest approved fact units in each category/style combination, then the question ID."
              if not separate_parts else
-             "The 16 questions cover the four Kosovo question categories. Each category has two fact-described prompts and two case-number prompts. Selection excludes Batch 01 and uses the fewest approved fact units in each category and style, then the question ID."),
+             "The 16 questions cover the four Kosovo question categories. Each category has two fact-described prompts and two case-number prompts. Selection excludes "
+             f"{'Batch 01' if batch_number == '02' else 'Batches 01 and 02'} and uses the fewest approved fact units in each category and style, then the question ID."),
             ""]
     sheet = [f"# Context decisions — batch {batch_number}", "",
              "Use the matching context in [context_review.md](context_review.md). Edit only **Label**, **Passages**, and **Reason**.",

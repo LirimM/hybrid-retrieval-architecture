@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 from evaluation_core import BENCH, Gold, binding, canonical, load, semantic, sha
-from prepare_context_review_batch import BATCH_ROOT, REVIEW, protect_write
+from prepare_context_review_batch import BATCH_NUMBERS, BATCH_ROOT, REVIEW, protect_write
 
 
 def worksheet_rows(text):
@@ -53,7 +53,7 @@ def replace_labels(path, before, value):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--batch", choices=("01", "02"), required=True)
+    parser.add_argument("--batch", choices=BATCH_NUMBERS, required=True)
     parser.add_argument("--worksheet", type=Path, required=True)
     parser.add_argument("--apply", action="store_true", help="Write only after the author approves the worksheet")
     args = parser.parse_args()
