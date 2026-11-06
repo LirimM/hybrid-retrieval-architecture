@@ -1,8 +1,10 @@
 # Batch 03 context review
 
-The submitted CSV and worksheet agree on all 225 rows, including the labels, cited passages, and reasons. The submitted counts also match the evaluator’s dry run. The passage check proposes nine label changes and nine evidence or rationale edits that keep the original labels. The [proposed worksheet](worksheet_proposed.md) is ready for author approval and import.
+Batch 03 is closed. The author approved the nine label changes and authorized import of the [worksheet](worksheet_proposed.md). The evaluator imported all 225 decisions across 48 contexts and recorded the result in the [import receipt](import_receipt.json).
 
-| Rows | Proposed label | Passage check |
+The submitted CSV and worksheet agree on all 225 rows, including the labels, cited passages, and reasons. The passage check identified nine label changes and nine evidence or rationale edits that kept the original labels.
+
+| Rows | Approved label | Passage check |
 |---|---|---|
 | `01.3 F1–F2` | `supported` | E6 in KI272/23 contains §§37–38. The Court accepted proof of posting on 23 October 2023 within the eight-day window and applied the mailing-date rule. |
 | `03.1 F2`, `03.3 F2` | `unsupported` | E3 describes non-use of the Joint Panel in KI18/24. Its citation to KI190/22 concerns the test for assessing divergences. |
@@ -11,14 +13,14 @@ The submitted CSV and worksheet agree on all 225 rows, including the labels, cit
 
 For `03.2`, the label stays supported on all three facts. E1 explicitly attributes the divergences to KI190/22, while E3 and E5 supply the mechanism and violation findings from KI190/22 itself. For `15.3 F6`, the label stays unsupported. E7 supports the remand requirement, and the alternative of giving an adequate explanation for declining to remand is missing. For `11.1 F2` and `11.2 F2`, the passages say separate review was unnecessary. The benchmark fact requires the unanimous rejection, which neither context supplies.
 
-| Measure | Submitted | Proposed |
+| Measure | Submitted | Imported |
 |---|---:|---:|
 | Supported | 94 | 97 |
 | Unsupported | 83 | 80 |
 | Qualification guards marked not required | 48 | 48 |
 | Sufficient contexts | 19 of 48 | 19 of 48 |
 
-The proposed sufficient set gains `01.3` and loses `03.3`. Ten of the 16 questions still have at least one sufficient context. These judgments cover supplied context only.
+The imported sufficient set gains `01.3` and loses `03.3`. Ten of the 16 questions have at least one sufficient context. These judgments cover supplied context only.
 
 ## Submitted file fingerprints
 
