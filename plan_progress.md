@@ -74,7 +74,8 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Full retrieval-control collection | `██████████` 100% | 600 requests: 480 retrieval-only, 96 oracle generations, 24 negative-oracle N/A requests; source spans and evidence budgets verified |
 | Full operational-performance collection | `██████████` 100% | 160 responses, 20 per system/condition; cold unloads verified, timings and memory archived |
 | Final benchmark measurement | `██████████` Collection 100% | 480 fresh main answers, 240 repeats, 600 controls (96 oracle generations) and 160 performance responses exported; semantic accuracy and relevance remain pending new adjudication. See `derived/benchmark/final_experiment_v1/README.md` |
-| Fresh main response adjudication | `░░░░░░░░░░` 0% | 480 answer and 288 context-review packets prepared in separate pilot/development/final folders; final-test workload is 320 answers and 192 contexts |
+| Final-test context adjudication | `▌░░░░░░░░░` 6.25% | Batch 01 closed: 12 of 192 contexts reviewed, five sufficient. Batch 02 has 48 new blinded contexts ready |
+| Fresh main answer adjudication | `░░░░░░░░░░` 0% | 480 answer review packets prepared across the three splits, including 320 final-test answers |
 | Fresh pooled-relevance grading | `░░░░░░░░░░` 0% | 1,605 per-question pooled passage grades pending across the three main splits; 1,037 belong to final test |
 
 ## Completed in this milestone
@@ -202,7 +203,7 @@ current status.
 ## Remaining implementation sequence
 
 1. Read `derived/benchmark/final_experiment_summary_v1/README.md` for the verified mechanical results and review workload. Collection is finished; retain the locked outputs and original preparation/pause/recovery records.
-2. Review contexts first in `derived/benchmark/final_experiment_v1/reviews/main/final_test/`, then answers/claims/citations, then pooled relevance. Pilot and development have separate sibling folders. Repeats and oracle answers remain separate; no old calibration labels have been transferred.
+2. Complete [Batch 02 context review](derived/benchmark/context_review_batches_v1/batch_02/context_review.md), then continue the blinded contexts, answers and citations, and pooled relevance reviews. Batch 01's [import receipt](derived/benchmark/context_review_batches_v1/batch_01/import_receipt.json) records its 12 completed judgments. Pilot, development, repeats and oracle answers remain separate.
 3. Score completed bound labels to obtain answer accuracy, fact F1, grounding, citation support, scoped abstention, semantic context sufficiency and nDCG. Export split-specific tables, paired uncertainty and thesis figures. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce

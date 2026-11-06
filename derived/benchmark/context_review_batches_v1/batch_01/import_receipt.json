@@ -1,0 +1,32 @@
+{
+  "schema": "context_review_import_v1",
+  "batch_id": "batch_01",
+  "status": "complete",
+  "origin": "author_adjudicated",
+  "worksheet": "reconciliation_proposed.md",
+  "worksheet_sha256": "b39063ebac471df1b221c238b9e5c1df0d8e2a7936e4fb001fba172b13bf2527",
+  "batch_manifest_sha256": "d6de52839d40e01543d190ba84656d06e5d236339f8f48ac3c64c0a30c315a25",
+  "imported_labels_sha256": "6dfd770484cb880e99d9bd3cc12a0f5c7bb878c619ccc1b92d2394a15cc6f87f",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "decisions": {
+    "not_required": 12,
+    "supported": 11,
+    "unsupported": 16
+  },
+  "contexts": 12,
+  "sufficient_contexts": 5,
+  "context_sufficient": {
+    "01.1": false,
+    "01.2": true,
+    "01.3": true,
+    "02.1": true,
+    "02.2": false,
+    "02.3": true,
+    "03.1": false,
+    "03.2": true,
+    "03.3": false,
+    "04.1": false,
+    "04.2": false,
+    "04.3": false
+  }
+}

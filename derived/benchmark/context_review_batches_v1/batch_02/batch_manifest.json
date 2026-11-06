@@ -1,0 +1,1158 @@
+{
+  "schema": "blinded_context_review_batch_v1",
+  "batch_id": "batch_02",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "context_packets_sha256": "07f70f6ac0d380f7e4bc3c437f1a3fe05570f8fc77d54017883ad728aae78e22",
+  "questions": [
+    {
+      "question_id": "FT-B4-01",
+      "category": "direct factual",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B1-10",
+      "category": "direct factual",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B4-03",
+      "category": "direct factual",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B2-02",
+      "category": "direct factual",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B2-05",
+      "category": "linked case/provision",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B2-07",
+      "category": "linked case/provision",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B2-04",
+      "category": "linked case/provision",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B3-06",
+      "category": "linked case/provision",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B3-11",
+      "category": "attribution/outcome",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B2-13",
+      "category": "attribution/outcome",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B2-12",
+      "category": "attribution/outcome",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B3-13",
+      "category": "attribution/outcome",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B4-08",
+      "category": "cross-case",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B4-09",
+      "category": "cross-case",
+      "query_style": "fact_described"
+    },
+    {
+      "question_id": "FT-B1-08",
+      "category": "cross-case",
+      "query_style": "explicit_case_id"
+    },
+    {
+      "question_id": "FT-B3-10",
+      "category": "cross-case",
+      "query_style": "explicit_case_id"
+    }
+  ],
+  "contexts": {
+    "01.1": {
+      "sample_id": "Sa264331d5fe6b881",
+      "binding": "a264331d5fe6b8817152e9b63457ffe708dc01464d88c8b02b19b775a52cefcb",
+      "question_id": "FT-B4-01",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "01.2": {
+      "sample_id": "Sd45edfeff621d6ad",
+      "binding": "d45edfeff621d6ad49bc742b90f4db7b9525200bef6fe807eea40129123b9930",
+      "question_id": "FT-B4-01",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "01.3": {
+      "sample_id": "Sfbb2c91496f409fd",
+      "binding": "fbb2c91496f409fdc897c7091a81d1a7e2debab8fb37aea368e6ab8038ff5392",
+      "question_id": "FT-B4-01",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "02.1": {
+      "sample_id": "Sa3bac4f1199bdfc0",
+      "binding": "a3bac4f1199bdfc082d0521736a04eea79d0db006b65ece0e6c64b0bbc6b06ca",
+      "question_id": "FT-B1-10",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "02.2": {
+      "sample_id": "Sb6ba0c88a41b92d6",
+      "binding": "b6ba0c88a41b92d604be8eba4d8a91ff4afd4d99c1ecbf272ea7f6faa9e446d0",
+      "question_id": "FT-B1-10",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "02.3": {
+      "sample_id": "S95778e22fdb08812",
+      "binding": "95778e22fdb08812d3f2b5f4ed32df6004067349e7af0887462b909f8b05a50c",
+      "question_id": "FT-B1-10",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "03.1": {
+      "sample_id": "S70634c75450c5f9f",
+      "binding": "70634c75450c5f9ff6911b82459c38fd97c30634c935dacea3e9423e27868558",
+      "question_id": "FT-B4-03",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "03.2": {
+      "sample_id": "Sf0c0e99bc7d68d05",
+      "binding": "f0c0e99bc7d68d0511a4b816e4126a58b24f877454d184945cb87dca2f24c1d3",
+      "question_id": "FT-B4-03",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "03.3": {
+      "sample_id": "Sa10a688aede27a7e",
+      "binding": "a10a688aede27a7e571682b6c0dd307e95d881adb9289268c8fffb9dd7d21e72",
+      "question_id": "FT-B4-03",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "04.1": {
+      "sample_id": "Sb3183019caa28f7f",
+      "binding": "b3183019caa28f7fddbb54e079b61c4455d6225af7ea653f53e8c4ea49fb3f3c",
+      "question_id": "FT-B2-02",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "04.2": {
+      "sample_id": "S081b232b8282823b",
+      "binding": "081b232b8282823bcc3285a167ddc3be811809e289b04ff517eeba0eb7e1530a",
+      "question_id": "FT-B2-02",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "04.3": {
+      "sample_id": "Se57dac6d4466dff0",
+      "binding": "e57dac6d4466dff0149a62d6d38292899dd53915063f0a2863e0738693efae88",
+      "question_id": "FT-B2-02",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ]
+    },
+    "05.1": {
+      "sample_id": "Scd1c01887abc55d8",
+      "binding": "cd1c01887abc55d83e26a1869838dc682a5fc6d4d71132a064e0324b47510f21",
+      "question_id": "FT-B2-05",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "05.2": {
+      "sample_id": "S3dcfc774947efdd9",
+      "binding": "3dcfc774947efdd9ef12a02c9d67507426b8d3b3072d0521aa42cb5b785ce76c",
+      "question_id": "FT-B2-05",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "05.3": {
+      "sample_id": "S33e411efe769fea3",
+      "binding": "33e411efe769fea3d0dfdd569ce45e34ac83a67594f06d4bd3fbd5303f0b4a1c",
+      "question_id": "FT-B2-05",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "06.1": {
+      "sample_id": "S60c477518e5afcc2",
+      "binding": "60c477518e5afcc249ba3d72deab3dca8f843b09d4d554ab423f9b2288117f86",
+      "question_id": "FT-B2-07",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "06.2": {
+      "sample_id": "S659d80a1a3655fcf",
+      "binding": "659d80a1a3655fcf3ec8f417c454893b274b58dbb91f441eb7c8e9d8bc779f9a",
+      "question_id": "FT-B2-07",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "06.3": {
+      "sample_id": "S696790e6c411272e",
+      "binding": "696790e6c411272ed441ea4c97eb1528863a3a94f2223bce96c3ed30b3054c25",
+      "question_id": "FT-B2-07",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "07.1": {
+      "sample_id": "Sfebb2fb660c27ef1",
+      "binding": "febb2fb660c27ef1fc736d056f586fa294fdbd5197d06d13cfe08cfee0f64597",
+      "question_id": "FT-B2-04",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "07.2": {
+      "sample_id": "Sdc55c6df94dafbb6",
+      "binding": "dc55c6df94dafbb6b2a0bb7105d506bf5f0a3f8a2ff4595de06e01b58be4ed79",
+      "question_id": "FT-B2-04",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "07.3": {
+      "sample_id": "Sf2113ea9cbcf8de8",
+      "binding": "f2113ea9cbcf8de811312060646d3e01dfcf637a199af988ffe7b7b569e00e68",
+      "question_id": "FT-B2-04",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "08.1": {
+      "sample_id": "S97d32057027f1d39",
+      "binding": "97d32057027f1d39156ae30487902a5ef9c33118971de3c46f272caddd3bde10",
+      "question_id": "FT-B3-06",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "08.2": {
+      "sample_id": "Sf990a589a06b1696",
+      "binding": "f990a589a06b1696829e97a51938ae25d3ef78d7f1191899f47ad7350e0cb466",
+      "question_id": "FT-B3-06",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "08.3": {
+      "sample_id": "S0c46d5678d3ed545",
+      "binding": "0c46d5678d3ed545ac82cb0ac61667890e1daae02cc9cf77cb2853dd9a75e98a",
+      "question_id": "FT-B3-06",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "09.1": {
+      "sample_id": "S70a19a2789835ace",
+      "binding": "70a19a2789835ace0206de8d5400fd755788ed27f51b590ef4d0f522694aee04",
+      "question_id": "FT-B3-11",
+      "facts": [
+        "F1"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "09.2": {
+      "sample_id": "Se0f04b3d80b219d8",
+      "binding": "e0f04b3d80b219d8cfee18b0db5765b27763e2c54d09ff51e0a5c431d1ebf95f",
+      "question_id": "FT-B3-11",
+      "facts": [
+        "F1"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "09.3": {
+      "sample_id": "Sc4050c8d3cc38af6",
+      "binding": "c4050c8d3cc38af63ccf561a32ed61fcadfdc827ce32d3074e0cf6865e6b30fa",
+      "question_id": "FT-B3-11",
+      "facts": [
+        "F1"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "10.1": {
+      "sample_id": "Sc7c4ed9bf4f3cc20",
+      "binding": "c7c4ed9bf4f3cc2071e74b7a430518fea99cf7ddbdbf6ad33d19f13028070f58",
+      "question_id": "FT-B2-13",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "10.2": {
+      "sample_id": "S172cd49427915a65",
+      "binding": "172cd49427915a651e311c97ec2832dfb136601dc92d08de8a7987055aa8febb",
+      "question_id": "FT-B2-13",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "10.3": {
+      "sample_id": "Sa014088b8f140a73",
+      "binding": "a014088b8f140a733f26a04b045e3d5a844e7975bce6452ad02ed0d0e43f9f87",
+      "question_id": "FT-B2-13",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "11.1": {
+      "sample_id": "S798f52546bb0dce9",
+      "binding": "798f52546bb0dce9b9c7137bba7c1c0ed894f841fc217ff8a21dcc09bfda5ed5",
+      "question_id": "FT-B2-12",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "11.2": {
+      "sample_id": "S57bf8d547bb6ff49",
+      "binding": "57bf8d547bb6ff49906b3fbf98a90ad280d6ba84578b1d66c73db39872821f4d",
+      "question_id": "FT-B2-12",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "11.3": {
+      "sample_id": "S1752372e66a05bdc",
+      "binding": "1752372e66a05bdcfc65cafcb4666a1027f967ccce72423b1f0332d1476c6c64",
+      "question_id": "FT-B2-12",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ]
+    },
+    "12.1": {
+      "sample_id": "Sdf85b161d275ed2e",
+      "binding": "df85b161d275ed2e8a35d764bf0c05f63be072adc55830bfb2e4fc19d2dc889c",
+      "question_id": "FT-B3-13",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "12.2": {
+      "sample_id": "S0f5c076cbcc6a302",
+      "binding": "0f5c076cbcc6a302d31a1e043ab8e49e16680112539e3974dc45155d83d2c096",
+      "question_id": "FT-B3-13",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "12.3": {
+      "sample_id": "S197feb6a5c96f4ec",
+      "binding": "197feb6a5c96f4ec6ab3f7c637912d35c90f641f82025dcd6283f8bc76acfe68",
+      "question_id": "FT-B3-13",
+      "facts": [
+        "F1",
+        "F2"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "13.1": {
+      "sample_id": "Sd65b7cf9e7e74b5d",
+      "binding": "d65b7cf9e7e74b5d07dddd126d6f77c07434d5a06fd5613c10392723239e1d62",
+      "question_id": "FT-B4-08",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "13.2": {
+      "sample_id": "Sa611f28f86f757bb",
+      "binding": "a611f28f86f757bbac900524afd876e647254c0cde3a89f4941fedca7732009b",
+      "question_id": "FT-B4-08",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "13.3": {
+      "sample_id": "S7bd98851daff50e0",
+      "binding": "7bd98851daff50e0ea5d338fc78dc1971f7f8d00f63e0a58c698a8f3af4c2270",
+      "question_id": "FT-B4-08",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ]
+    },
+    "14.1": {
+      "sample_id": "S1945aa32c4a565d8",
+      "binding": "1945aa32c4a565d8533428805d6eca0a10751293a1edc9cd0ed4d342545b6380",
+      "question_id": "FT-B4-09",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "14.2": {
+      "sample_id": "S4467e2f2082f71fd",
+      "binding": "4467e2f2082f71fd21b13b0ca8b9c5ad9606594dfe78e5ab65bcc958eca3030b",
+      "question_id": "FT-B4-09",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "14.3": {
+      "sample_id": "Sd3f1a8d163b813ad",
+      "binding": "d3f1a8d163b813adfc5b2b24e1b254f319d61d9b87c42ac99bed2619bc036b3e",
+      "question_id": "FT-B4-09",
+      "facts": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "15.1": {
+      "sample_id": "Sce8e4f9b7e779d70",
+      "binding": "ce8e4f9b7e779d70e7e9b31009404256936e75e410d1efdc6b33b66ec919e250",
+      "question_id": "FT-B1-08",
+      "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "15.2": {
+      "sample_id": "Sbdd120c6f45bb10d",
+      "binding": "bdd120c6f45bb10d4aedd305e31abc29e09ec382d6250c8cbb1ecd284edb05c8",
+      "question_id": "FT-B1-08",
+      "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "15.3": {
+      "sample_id": "S5764af01b45fd127",
+      "binding": "5764af01b45fd127b9197ece22a1c8d9794d8b90d2e3c989536bfabe0cce0a80",
+      "question_id": "FT-B1-08",
+      "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "16.1": {
+      "sample_id": "Sd394c22135459883",
+      "binding": "d394c22135459883f882a032860ea13b75a361e6ce242e3c8755571c94bf78e7",
+      "question_id": "FT-B3-10",
+      "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    },
+    "16.2": {
+      "sample_id": "S6b388007fc52e17a",
+      "binding": "6b388007fc52e17a75238323de20ab2987283053968f8804b404375c8d1b9aab",
+      "question_id": "FT-B3-10",
+      "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    },
+    "16.3": {
+      "sample_id": "S9aa969923ff6b91d",
+      "binding": "9aa969923ff6b91dceb9050e75663fa54ab4eae510463d1c05425fa15b8b38cb",
+      "question_id": "FT-B3-10",
+      "facts": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "qualifications": [
+        "Q1"
+      ],
+      "supplied_evidence_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ]
+    }
+  }
+}

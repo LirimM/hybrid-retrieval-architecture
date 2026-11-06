@@ -1,6 +1,7 @@
-"""Prepare the first blinded final-test context review batch from saved packets."""
+"""Prepare blinded final-test context review batches from saved packets."""
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -8,7 +9,7 @@ from evaluation_core import BENCH, Gold, load, qualifications, sha
 
 
 REVIEW = BENCH / "final_experiment_v1/reviews/main/final_test"
-BATCH = BENCH / "context_review_batches_v1/batch_01"
+BATCH_ROOT = BENCH / "context_review_batches_v1"
 STRATA = (
     ("direct factual", "fact_described"),
     ("linked case/provision", "fact_described"),
@@ -17,12 +18,24 @@ STRATA = (
 )
 
 
-def choose_questions(gold):
+def choose_questions(gold, batch_number):
     eligible = [q for q in gold.questions.values()
                 if q["split"] == "final_test" and q["answerable"] and q["track"] == "Kosovo answerable"]
     # Choose from frozen question metadata only: fewest fact units, then question ID.
-    return [min((q for q in eligible if (q["category"], q["query_style"]) == stratum),
-                key=lambda q: (len(gold.atoms(q)), q["question_id"])) for stratum in STRATA]
+    def ranked(category, style, excluded=()):
+        return sorted((q for q in eligible if q["category"] == category and
+                       q["query_style"] == style and q["question_id"] not in excluded),
+                      key=lambda q: (len(gold.atoms(q)), q["question_id"]))
+
+    first = [ranked(category, style)[0] for category, style in STRATA]
+    if batch_number == "01":
+        return first
+    excluded = {q["question_id"] for q in load(BATCH_ROOT / "batch_01/batch_manifest.json")["questions"]}
+    second = [q for category, _ in STRATA for style in ("fact_described", "explicit_case_id")
+              for q in ranked(category, style, excluded)[:2]]
+    if len(second) != 16:
+        raise ValueError("Batch 02 needs two unused questions per category and query style")
+    return second
 
 
 def protect_write(path, value):
@@ -35,13 +48,18 @@ def protect_write(path, value):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--batch", choices=("01", "02"), default="01")
+    batch_number = parser.parse_args().batch
+    batch = BATCH_ROOT / f"batch_{batch_number}"
+    separate_parts = batch_number == "02"
     gold = Gold(units_path=BENCH / "final_test_atomic_units_v2.approved.json")
     packets = load(REVIEW / "context_packets.json")
     private = load(REVIEW / "mapping_private.json")
     templates = load(REVIEW / "context_labels.json")
     if private["inventory_hash"] != gold.manifest["inventory_hash"]:
         raise ValueError("Review packet uses a different benchmark")
-    rows = ["# Blinded context review — batch 01", "",
+    rows = [f"# Blinded context review — batch {batch_number}", "",
             "Open [worksheet.md](worksheet.md) alongside this file. Each question has three independently scored contexts.",
             "Judge whether each numbered fact and qualification can be supported by the supplied E passages in that context.", "",
             "| Item | Available labels | How to decide |",
@@ -57,33 +75,46 @@ def main():
             "",
             "**Example (invented):** If F2 requires a 30-day deadline and E3 only says an appeal was available, write `unsupported` and “E3 establishes an appeal route but gives no deadline.” If E5 also supplies the 30-day deadline for that same appeal, `supported` can cite `E3, E5`.",
             "",
-            "The four questions cover the four Kosovo question categories, with two case-number prompts and two fact-described prompts. Selection uses the fewest approved fact units in each category/style combination, then the question ID.",
+            ("The four questions cover the four Kosovo question categories, with two case-number prompts and two fact-described prompts. Selection uses the fewest approved fact units in each category/style combination, then the question ID."
+             if not separate_parts else
+             "The 16 questions cover the four Kosovo question categories. Each category has two fact-described prompts and two case-number prompts. Selection excludes Batch 01 and uses the fewest approved fact units in each category and style, then the question ID."),
             ""]
-    sheet = ["# Context decisions — batch 01", "",
+    sheet = [f"# Context decisions — batch {batch_number}", "",
              "Use the matching context in [context_review.md](context_review.md). Edit only **Label**, **Passages**, and **Reason**.",
              "Enter E labels separated by commas. Leave uncertain items pending. Return this filled sheet for validation and import.", ""]
-    manifest = {"schema": "blinded_context_review_batch_v1", "batch_id": "batch_01",
+    manifest = {"schema": "blinded_context_review_batch_v1", "batch_id": batch.name,
                 "inventory_hash": private["inventory_hash"], "bundle_hash": private["bundle_hash"],
                 "scoring_units_hash": gold.units_hash,
                 "context_packets_sha256": sha((REVIEW / "context_packets.json").read_bytes()),
                 "questions": [], "contexts": {}}
 
-    for number, q in enumerate(choose_questions(gold), 1):
+    questions = choose_questions(gold, batch_number)
+    parts = {}
+    for number, q in enumerate(questions, 1):
+        if separate_parts and (number - 1) % 4 == 0:
+            part = (number - 1) // 4 + 1
+            name = f"contexts_part_{part:02d}.md"
+            title = q["category"]
+            rows.append(f"{part}. [{title}: Questions {number:02d}–{number+3:02d}]({name})")
+            parts[name] = [f"# Batch {batch_number} · Part {part} · {title}", "",
+                           "Use the [review guide](context_review.md) and fill the matching rows in [worksheet.md](worksheet.md).",
+                           ""]
+        reading = parts[name] if separate_parts else rows
         qid = q["question_id"]
         selected = [p for p in packets if private["samples"][p["sample_id"]]["question_id"] == qid]
         if len(selected) != 3 or {private["samples"][p["sample_id"]]["system"] for p in selected} != set("BCD"):
             raise ValueError(f"{qid} does not have exactly three distinct retrieval systems")
         # Order comes from opaque sample IDs, independent of system or performance.
-        selected.sort(key=lambda p: sha(f"context-batch-01:{p['sample_id']}".encode()))
+        selected.sort(key=lambda p: sha(f"context-batch-{batch_number}:{p['sample_id']}".encode()))
         facts = gold.atoms(q)
         quals = qualifications(q)
-        rows.extend([f"## Question {number} · {qid}", "", q["question"], "", "**Approved targets**", ""])
-        rows.extend(f"- **{f['fact_id']} · Fact:** {f['text']}" for f in facts)
-        rows.extend(f"- **{key} · Qualification:** {value}" for key, value in quals.items())
+        reading.extend([f"## Question {number} · {qid}", "", q["question"], "", "**Approved targets**", ""])
+        reading.extend(f"- **{f['fact_id']} · Fact:** {f['text']}" for f in facts)
+        reading.extend(f"- **{key} · Qualification:** {value}" for key, value in quals.items())
         refs = sorted({(span["doc_id"], tuple(span["pdf_pages"]))
                        for group in selected[0]["source_reference_sets"] for span in group["spans"]})
         locations = "; ".join(f"`{doc}`, PDF p. {', '.join(map(str, pages))}" for doc, pages in refs)
-        rows.extend(["", f"Reference locations (orientation only): {locations}.", ""])
+        reading.extend(["", f"Reference locations (orientation only): {locations}.", ""])
         sheet.extend([f"## Question {number} · {qid}", ""])
         manifest["questions"].append({"question_id": qid, "category": q["category"], "query_style": q["query_style"]})
         for position, packet in enumerate(selected, 1):
@@ -103,27 +134,32 @@ def main():
             manifest["contexts"][alias] = {"sample_id": sample, "binding": annotation["binding"],
                                             "question_id": qid, "facts": list(annotation["facts"]),
                                             "qualifications": list(quals), "supplied_evidence_labels": labels}
-            rows.extend([f"### Context {alias}", ""])
+            reading.extend([f"### Context {alias}", ""])
             if not evidence:
-                rows.extend(["No passages supplied.", ""])
+                reading.extend(["No passages supplied.", ""])
             for e in evidence:
                 gold.span(e, require_text=True)
                 page = f" · PDF p. {e['page']}" if e.get("page") else ""
-                rows.extend([f"#### {e['label']} · {e['doc_id']}{page}", ""])
-                rows.extend(f"> {line}" if line else ">" for line in e["text"].split("\n"))
-                rows.append("")
+                reading.extend([f"#### {e['label']} · {e['doc_id']}{page}", ""])
+                reading.extend(f"> {line}" if line else ">" for line in e["text"].split("\n"))
+                reading.append("")
             sheet.extend([f"### Context {alias}", "", "| Unit | Label | Passages | Reason |",
                           "|---|---|---|---|"])
             sheet.extend(f"| {key} | pending |  |  |" for key in [*annotation["facts"], *quals])
             sheet.append("")
-    if len(manifest["contexts"]) != 12:
-        raise ValueError("Expected twelve blinded context entries")
-    BATCH.mkdir(parents=True, exist_ok=True)
-    protect_write(BATCH / "context_review.md", "\n".join(rows))
-    protect_write(BATCH / "worksheet.md", "\n".join(sheet))
-    protect_write(BATCH / "batch_manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    context_count = len(manifest["contexts"])
+    if context_count != 3 * len(questions):
+        raise ValueError("Expected three blinded contexts per question")
+    if separate_parts:
+        rows.append("")
+    batch.mkdir(parents=True, exist_ok=True)
+    protect_write(batch / "context_review.md", "\n".join(rows))
+    for filename, contents in parts.items():
+        protect_write(batch / filename, "\n".join(contents))
+    protect_write(batch / "worksheet.md", "\n".join(sheet))
+    protect_write(batch / "batch_manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     count = sum(len(r["facts"]) + len(r["qualifications"]) for r in manifest["contexts"].values())
-    print(f"Prepared {len(manifest['questions'])} questions, 12 contexts and {count} label rows in {BATCH}")
+    print(f"Prepared {len(questions)} questions, {context_count} contexts and {count} label rows in {batch}")
 
 
 if __name__ == "__main__":

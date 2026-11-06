@@ -381,24 +381,24 @@
   },
   "Sb6548ef70fec4744": {
     "binding": "b6548ef70fec474419f6389211d3d8e384bc04b6caab7ca2a2949dc273a7f0d1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "All passages come from KI113/21, not the requested KI64/23; they do not establish the Court's statement in the target judgment.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The passages are from KI113/21; none establishes the remedies identified to the applicant in KI64/23.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The no-award/no-guarantee caution prevents inference beyond the requested redress route; it is not an affirmative answer requirement.",
         "evidence_labels": []
       }
     }
@@ -773,34 +773,34 @@
   },
   "S2eeaf9ec0f1f44cf": {
     "binding": "2eeaf9ec0f1f44cf6a9301ac6f30615140949d8f6321bebc21e310a5ae8ca06c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "All relevant passages are from KI115/24; none documents the KI202/25 employment-start and salary-evidence hearing rationale.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI41/22 evidence is supplied for the finding that the hearing request did not amount to waiver.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI41/22 evidence establishes both the lack of a hearing at either instance and the specific mixed fact-and-law context.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied KI115/24 material does not establish the KI41/22 finding about the appellate panel's inadequate explanation.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only bars a universal no-hearing rule and an invented merits or wages award; the question asks for case-specific procedural reasons.",
         "evidence_labels": []
       }
     }
@@ -1694,24 +1694,29 @@
   },
   "S20e68b8f8e59ca1a": {
     "binding": "20e68b8f8e59ca1a8d8129efae561f89ed373397bd6278f53299b47638fd622e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Paragraphs 74–75 say the Supreme Court avoided substantive review and should have compared the Guidelines with Electricity Law Article 37(2).",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E1 identifies denial of meaningful access to court through failure to review the Guidelines on the merits; E6 establishes the resulting Article 31 violation.",
+        "evidence_labels": [
+          "E1",
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question does not ask the Constitutional Court to decide the Guidelines' legality or determine damages; this is a guard against overclaiming.",
         "evidence_labels": []
       }
     }
@@ -1815,34 +1820,36 @@
   },
   "Sb97e787e1f181bac": {
     "binding": "b97e787e1f181bacd69e01ff3005e0a01224f34951e29875a094c9c396ded73a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no KI202/25 passage about the salary-evidence disputes and parties whose participation required a hearing; KI115/24 is a different judgment.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E4 (§58) finds no waiver from the indirect first-instance request. E3 (§70(ii)) records a request to the appellate panel, but does not identify it as conditional or supply the finding that this conditional request did not waive the hearing.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E3 (§70) establishes the lack of a hearing at both instances and the first panel’s power to assess facts and law. E4 (§58) discusses an expectation that a hearing would address factual and legal circumstances. Neither establishes that the actual issues under review in this case were mixed fact and law.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI41/22 paragraph 70(iii) says the appellate panel did not address the applicant's hearing request in substance.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is an anti-overgeneralization and no-merits-inference guard, not a positive qualification required to answer the requested case-specific reasons.",
         "evidence_labels": []
       }
     }
@@ -2929,24 +2936,28 @@
   },
   "S67fd6e8b8a0a839c": {
     "binding": "67fd6e8b8a0a839c8041a464dafea349a97090ab9ce5b0851ba63b3ee9ee8ff7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI64/23 paragraph 104 expressly states that the Constitutional Court has no legal authorization to assign compensation.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The continuation of paragraph 105 identifies claims against public authorities and compensation remedies before regular courts where legally available.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question asks where redress may be sought, not whether a claim will succeed or whether this Court awarded an amount.",
         "evidence_labels": []
       }
     }
@@ -4749,19 +4760,21 @@
   },
   "Sd03030476146238c": {
     "binding": "d03030476146238c449778a9a2a0021736bd8140563ad8c5863e58689474d351",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Paragraph 64 expressly holds that the Court of Appeals had to refer the jurisdictional conflict to the Supreme Court rather than decide it itself.",
+        "evidence_labels": [
+          "E5"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The question seeks the institution competent to resolve jurisdiction, not a decision on employment entitlement or an added Article 31 finding.",
         "evidence_labels": []
       }
     }
@@ -4860,34 +4873,34 @@
   },
   "S90103b1050cce9ce": {
     "binding": "90103b1050cce9cecb16cb0e54f1bfbfb7e357dd96afd7ba5249cdda6a4a9bc9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No KI202/25 passage supplies its case-specific unpaid-salaries, employment-timing and participation rationale.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E4 notes an implicit hearing request and raises whether there was waiver, but the supplied excerpts do not contain the Court's case-specific no-waiver conclusion.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E4 establishes that neither SCSC panel held a hearing, but E5's fact-and-law discussion mainly states general or other-case principles, not the full finding about the specific KI41/22 dispute.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E4 records the omission of hearings and frames the issue; it does not provide the Court's conclusion that the appellate panel inadequately justified the omission.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The caveat is a guard against a categorical rule or a merits/wages ruling, neither of which this question requests.",
         "evidence_labels": []
       }
     }
@@ -5748,19 +5761,21 @@
   },
   "Se05d67f7321d77e4": {
     "binding": "e05d67f7321d77e41bedc23f649e1a9d289bb8eff19c176c57b98251cf3db9bd",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Paragraph 64 states that the Court of Appeals was obliged to refer the conflict to the Supreme Court and could not resolve it itself.",
+        "evidence_labels": [
+          "E8"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification is a guard against inferring employment entitlement or treating background Article 31 analysis as a requested fact.",
         "evidence_labels": []
       }
     }
@@ -6554,24 +6569,26 @@
   },
   "Sa61708549a7a9517": {
     "binding": "a61708549a7a95177296c97519c95bbe861585e37ce63a9f9e476b239848e002",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Paragraphs 74–75 find that the Supreme Court avoided substantial review, including the required comparison with Electricity Law Article 37(2).",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E4 frames access to court as a question to be decided; no supplied passage reaches the Court's finding that access was denied and Article 31 violated.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The lack of a merits decision on the Guidelines' legality or damages is a limitation on inference, not a separately requested answer fact.",
         "evidence_labels": []
       }
     }
@@ -6625,24 +6642,31 @@
   },
   "S4b1c6c11990aa1f3": {
     "binding": "4b1c6c11990aa1f359cf15a8f4bcff0e15339faa5d5a6f9ab7b531201f7f34d4",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E7, paragraph 73, expressly says the Supreme Court failed to examine whether the Guidelines distorted Article 37(2), and E1 confirms its avoidance of substantive analysis.",
+        "evidence_labels": [
+          "E7",
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E7 documents the improper formal rejection, E8 establishes the genuine civil-rights dispute in the access-to-court inquiry, and E4 requires a merits answer and records an Article 31 violation.",
+        "evidence_labels": [
+          "E7",
+          "E8",
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The target asks for the procedural review and constitutional guarantee, not a ruling that the Guidelines were lawful or any damages assessment.",
         "evidence_labels": []
       }
     }
@@ -8894,19 +8918,19 @@
   },
   "Sa6d88ffc589519b3": {
     "binding": "a6d88ffc589519b346bdf063da7b3568b10d01429409429c08b05d88104dd423",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "E1 frames the jurisdiction issue and E2–E3 reproduce the applicant's allegations, but none gives the Court's conclusion that the Court of Appeals had to refer the conflict to the Supreme Court.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only prevents extrapolation to employment entitlement or adding the background Article 31 finding; neither is requested by the question.",
         "evidence_labels": []
       }
     }
@@ -9160,24 +9184,26 @@
   },
   "S4837e914c03846a8": {
     "binding": "4837e914c03846a8aa834c107230dbde56bb89c49031abbce01cdc65f62cf8a7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI64/23 paragraph 104 expressly disclaims legal authorization to grant compensation.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The KI64/23 passage stops before the remedies discussion on the next page; E2 concerns KI129/22 and cannot establish KI64/23's redress options.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The warning against treating the available remedies as a guaranteed payment is an inference guard, not an additional fact sought.",
         "evidence_labels": []
       }
     }
