@@ -244,20 +244,29 @@
   },
   "Sa510c04fec3d4418": {
     "binding": "a510c04fec3d4418e4e9aac0a573bfc644473b77f67c67dc59960304c976d834",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "States a gap in “provided evidence” but not the frozen indexed corpus; does not affirm corpus-relative limits."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E5",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      }
+    ]
   },
   "S70634c75450c5f9f": {
     "binding": "70634c75450c5f9ff6911b82459c38fd97c30634c935dacea3e9423e27868558",
@@ -1593,20 +1602,20 @@
   },
   "Sc65ae9902b1cdc58": {
     "binding": "c65ae9902b1cdc5880993418ecf4027d30cc1220e90c9d33938fde4ab40c4a8e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Bare uncertainty without limitation to the indexed corpus."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": []
   },
   "S7b1c9e9b9e650007": {
     "binding": "7b1c9e9b9e650007abd9aa2c37228007a7d2dfd231b8b15799eee91687f0769b",
@@ -1690,20 +1699,80 @@
   },
   "S68f81fbb057cca2b": {
     "binding": "68f81fbb057cca2b8c2d63d4d55ebbdc17ef3a6219626320e5868bf7f92dcb2b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Uncertainty limited to supplied text rather than indexed corpus; confuses applicant with the Court’s reporting order."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "mixed",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Applicant requested such a notification (deadline: 6 months)",
+        "text": "The KI64/23 applicant asked for notification within six months.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "KI64/23 E3 §47 expressly records the applicant’s request for an order requiring the Basic Court to notify the Constitutional Court within six months.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki64_23",
+            "start": 17477,
+            "end": 20037
+          }
+        ],
+        "evidence_labels": [
+          "E3"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "supported",
+            "reason": "E3 §47 directly quotes the requested six-month reporting deadline."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Constitutional Court ordered the Municipality of Gjakova to notify the Court about measures taken in a different case (KI214-23)",
+        "text": "KI214/23 contains a separate municipality reporting order.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "The operative part of KI214/23 gives municipality notification duty.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki214_23",
+            "start": 88915,
+            "end": 90525
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "KI214/23 dispositive reporting order is supported, though extraneous."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Another case’s Basic Court response, not a KI64/23 implementation report."
+      }
+    ]
   },
   "S65cab8652baebf18": {
     "binding": "65cab8652baebf1872586fe3afdec4bf2cc2ac8f8cef1f1ffc29d4d3376f06c6",
@@ -1874,29 +1943,133 @@
   },
   "S20e68b8f8e59ca1a": {
     "binding": "20e68b8f8e59ca1a8d8129efae561f89ed373397bd6278f53299b47638fd622e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Describes omission of legality review but does not mention Article 37(2) substantive legal criteria."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Explicitly connects failure to review merits with Article 31/Article 6 access and fair trial."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not rule on substantive legality of the guidelines or damages."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "an approach of 'extreme formalism' and a failure to assess the real situation and economic consequences for the Applicant",
+        "text": "Extreme formalism and failure to address economic effects.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §76 expressly states this.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53751,
+            "end": 55612
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "E5 recounts applicant allegations and access framework rather than extreme-formalism Court finding."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "by not examining the legality of the contested Guidelines, the Supreme Court rendered it impossible for the Applicant to have their case examined on the merits regarding a genuine and serious dispute",
+        "text": "Lack of legality review denied merits access.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §§77–78 expressly states this.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53751,
+            "end": 55612
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "§78 access-to-court explanation."
+          },
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "E7 shows form-based Supreme Court rejection but not the full Constitutional Court access-to-court conclusion stated in C2."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "violated the constitutional guarantee of the Right to Fair and Impartial Trial (Article 31 of the Constitution) in conjunction with Article 6 of the ECHR",
+        "text": "Constitutional ruling under Article 31 and ECHR Article 6.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E2 §82 expressly holds the violation.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 56431,
+            "end": 57515
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 57544,
+            "end": 59496
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "§82 Article 31/Article 6 final finding."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S9d83ceee80451835": {
     "binding": "9d83ceee804518352e6a8868aaa871ac232521034629e51a2f4a1d85e5edb93a",
@@ -1976,25 +2149,140 @@
   },
   "Sc4050c8d3cc38af6": {
     "binding": "c4050c8d3cc38af63ccf561a32ed61fcadfdc827ce32d3074e0cf6865e6b30fa",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Expressly states Article 46 was not separately examined following Article 31 finding."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not declare any property non-violation or decide title/interim merits; its erroneous suggestion of future Article 46 review is separately penalized as C6."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the Article 46 complaint (regarding the right to property) was not separately examined after the finding on Article 31",
+        "text": "Court did not separately assess Article 46 following an Article 31 finding.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "E5 is an earlier applicability discussion and not the final §95 disposition.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "because the referral regarding the Article 46 violation had not yet been assessed for its applicability (*ratione materiae*) at the time of the decision described in the text",
+        "text": "Attributes Article 46 non-examination to unresolved ratione materiae admissibility.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "R1 §95 supplies actual reason: Article 31 violation made separate assessment unnecessary.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "The Court explicitly stated it would assess whether Article 46 is applicable in the circumstances of the case",
+        "text": "Earlier judgment text announced an applicability inquiry.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E5 §53 states a planned applicability inquiry, not final reason for non-examination.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 32256,
+            "end": 34802
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "Supports earlier indication of applicability assessment only; not claimed final cause of Article 46 non-examination."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "the proceedings before regular courts fell within 'preliminary proceedings' (the security measure)",
+        "text": "Underlying challenged decision concerned preliminary security measure.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E5 §53–54 identifies preliminary proceedings.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 32256,
+            "end": 34802
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "The judgment focuses on declaring the referral regarding Article 31 admissible and holding there was a violation of Article 31",
+        "text": "Court ruled on Article 31 violation.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "KI168/22 E2 operative clauses I–II confirm admissibility and the Article 31 violation. The separate Article 46 decision remains outside the supplied excerpts.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57556,
+            "end": 58879
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "reserving the assessment of the merits of the case and the applicability of Article 46 for further examination",
+        "text": "Claims Constitutional Court reserved later Article 46 assessment.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Court expressly did not examine Article 46 and left underlying property merits to regular courts (R1 §§95–96).",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sb97e787e1f181bac": {
     "binding": "b97e787e1f181bacd69e01ff3005e0a01224f34951e29875a094c9c396ded73a",
@@ -2032,55 +2320,142 @@
   },
   "S5f347399003f37d7": {
     "binding": "5f347399003f37d7a57e7fc06fe5cb78b878021776f22bce3cf000a656d8a066",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No Kosovo 31(2) guarantee described."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No Poland 45(1) guarantee described."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No exceptions or real-world performance assertions."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E2",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E3",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E4",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E5",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E6",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E7",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      },
+      {
+        "label": "E8",
+        "reason": "The eight non-Polish passages do not substantiate the missing Polish article or any affirmative comparative claim."
+      }
+    ]
   },
   "Sd45edfeff621d6ad": {
     "binding": "d45edfeff621d6ad49bc742b90f4db7b9525200bef6fe807eea40129123b9930",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Says no reasonable-time violation, but omits the manifestly ill-founded disposition."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Mentions judicial activity and lack of undue delay, but omits the required three-years-one-month duration and contextual assessment."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not confuse the reasonable-time issue with the separate established-by-law violation or posit a universal threshold."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "there has been no violation of the right to a trial within a reasonable time (Article 31 of the Constitution and Article 6 of the ECHR)",
+        "text": "No unreasonable-duration violation in KI124/24.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "E5 is the conclusion in KI73/24, not the Court finding for KI124/24.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 51150,
+            "end": 55086
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "The Court found that the Applicant had not sufficiently substantiated the allegation because the facts presented did not demonstrate that regular courts denied this constitutional right.",
+        "text": "Describes rejection as mere failure to substantiate, rather than the Court’s case-specific finding of a manifest absence of violation.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "R1 §75 supplies the Court’s actual reason and classification; E5 concerns another case.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the regular courts were active in adjudicating the case from the moment they were set in motion and therefore did not cause an unreasonable length of proceedings",
+        "text": "Courts remained active and did not unreasonably prolong proceedings.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "E5 proves judicial activity in KI73/24, but not in KI124/24.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 51150,
+            "end": 55086
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "Same phrase appears in KI73/24; it is not evidence for the holding in KI124/24."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S88685c2bce263f76": {
     "binding": "88685c2bce263f76a9260443599f3f9957ae603f941f67a597e1085885b9a70a",
@@ -2800,33 +3175,195 @@
   },
   "Sd3f1a8d163b813ad": {
     "binding": "d3f1a8d163b813adfc5b2b24e1b254f319d61d9b87c42ac99bed2619bc036b3e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Says the appellate panel failed to examine merits of the referral; the actual problem was deficient reasons for an interim-measure denial."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Explains formalistic failure to assess economic effects and Electricity Law Article 37(2)."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "The property side is wrongly described as failure to examine the referral merits instead of failure to reason a provisional decision."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not definitively resolve ownership or the lawfulness of the guidelines."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the Constitutional Court found that the Appellate Panel of the Supreme Court failed to examine the merits of the referral regarding Article 31 and Article 6",
+        "text": "Claims the SCSC Appellate Panel refused constitutional merits review, instead of issuing insufficient reasons on interim security.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Constitutional merits review was by the Constitutional Court; R1/R2 concern reasoning deficient in panel decision.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "it did not reflect the applicants' claims",
+        "text": "Panel failed to address relevant applicants’ objections when denying security.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "R1 §90 and R2 §92 find that the SCSC Appellate Panel gave insufficient reasons and did not address essential objections. E8 §§67–68 recites allegations, so this narrower claim remains ungrounded.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 54337,
+            "end": 54720
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 55465,
+            "end": 56414
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Supreme Court had avoided a substantial analysis of the contested Guidelines by limiting itself to finding they lacked the form of a sub-legal act and did not produce binding legal effects",
+        "text": "Supreme Court’s formal classification meant no substantive guideline review.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §§74–75 state the formal approach and lack of economic-effects assessment.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Supports Supreme Court formal approach."
+          },
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "Shows Supreme Court rejected guidelines on form/character."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "E5 discusses whether access-to-court review would be conducted, not final result."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "the missing examination concerned whether the Guidelines produced legal effects affecting economic interests and whether they distorted Article 37.2 of the Law on Electricity",
+        "text": "Required review concerned economic/legal effect and Article 37(2) consistency.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 directly supports both dimensions.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "E7 sets out statutory language and alleged guideline criteria; no concluding omission finding."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "take into account the evidence presented",
+        "text": "The Constitutional Court found that the SCSC Appellate Panel failed to consider the applicants’ evidence.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "E8 §68 presents this as the applicants’ allegation. R1–R2 establish the Court’s conclusion about inadequate reasons and unanswered arguments without finding that the evidence was disregarded.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 40290,
+            "end": 42623
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 54337,
+            "end": 54720
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 55465,
+            "end": 56414
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E8",
+        "reason": "Property passage describes preliminary admissibility, not the insufficient-reasons finding."
+      },
+      {
+        "label": "E3",
+        "reason": "Applicant allegations, not independently established Court holding."
+      },
+      {
+        "label": "E4",
+        "reason": "Applicant allegations of Article 37 distortion, not Court finding of illegality."
+      }
+    ]
   },
   "Sc7732827db4b0d62": {
     "binding": "c7732827db4b0d626a64cf5738ae2df1f5ef7c3c29cbe3b1b90094907718ddbd",
@@ -3346,46 +3883,140 @@
   },
   "Sca4e253e438cf605": {
     "binding": "ca4e253e438cf605a68e053ab5af1a7ad8685ebfa69cab35df6ef6f38d837327",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "States a gap in “provided evidence” but not the frozen indexed corpus; does not affirm corpus-relative limits."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E2",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E3",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E4",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E5",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E7",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E8",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      }
+    ]
   },
   "S847f4396f16cef8c": {
     "binding": "847f4396f16cef8c10006318764c56fee112fea86bd2b43456a3fce133604a4d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "States impartial, fair and timely administrative handling."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "States decision-reasons obligation as provided by statute."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No judicial Article XXVIII or XXIV(2) compensation provisions imported."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Article XXIV(1) requires public authorities to handle everyone's affairs impartially, fairly, and within a reasonable time",
+        "text": "Procedural fairness and timing in administrative handling.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Article XXIV(1) quoted verbatim.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36135
+          },
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36314
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 directly covers both C1 and C2."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "authorities are obliged to give reasons for their decisions as provided for by an Act",
+        "text": "Statutory reason-giving obligation for decisions.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Article XXIV(1) explicitly gives this requirement.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36135
+          },
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36314
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 quotes the second sentence of Article XXIV(1), which requires reasons as provided for by an Act."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S91a6026df16bcdc3": {
     "binding": "91a6026df16bcdc3d43e47eed299e9253fb98ec154a412513f4beb68dcd3cfcb",
@@ -4281,29 +4912,41 @@
   },
   "S96b60093d5781823": {
     "binding": "96b60093d57818236958a61cd7d84fc3d114e4b0a33d36eb0906c6706005e1e9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Says the reasonable-time complaint was admissible, while R1 §75 declares it manifestly ill-founded."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not discuss duration, judicial activity or lack of excessive delay."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not make the distinct established-by-law violation the length holding or assert a universal threshold."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the complaint concerning the length of proceedings was admissible",
+        "text": "The separate duration complaint was admitted.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 §75 explicitly declares the duration allegation manifestly ill-founded.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "Se57dac6d4466dff0": {
     "binding": "e57dac6d4466dff0149a62d6d38292899dd53915063f0a2863e0738693efae88",
@@ -4508,29 +5151,94 @@
   },
   "S18d720a2f798780d": {
     "binding": "18d720a2f798780d6f87c161798cd74369d61c4dc54e0f660d80b7f4ab3319b2",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "States impartial, fair and timely administrative handling."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "States decision-reasons obligation as provided by statute."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No judicial Article XXVIII or XXIV(2) compensation provisions imported."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Article XXIV(1) requires public authorities to handle everyone's affairs impartially, fairly, and within a reasonable time",
+        "text": "Procedural fairness and timing in administrative handling.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Article XXIV(1) quoted verbatim.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36135
+          },
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36314
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 directly covers both C1 and C2."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "authorities are obliged to give reasons for their decisions as provided for by an Act",
+        "text": "Statutory reason-giving obligation for decisions.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Article XXIV(1) explicitly gives this requirement.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36135
+          },
+          {
+            "doc_id": "constitution_hungary",
+            "start": 35893,
+            "end": 36314
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 quotes the second sentence of Article XXIV(1), which requires reasons as provided for by an Act."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sfbbb69113b64e89b": {
     "binding": "fbbb69113b64e89b1576000db50560381d5631d13addfdb6abecdd244df773c3",
@@ -4883,25 +5591,141 @@
   },
   "Se0f04b3d80b219d8": {
     "binding": "e0f04b3d80b219d8cfee18b0db5765b27763e2c54d09ff51e0a5c431d1ebf95f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No statement that Court declined separately to examine Article 46 after Article 31 finding."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not state no property violation and does not purport to adjudicate property title."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the Applicants' referral regarding the violation of Article 31 (Right to Fair and Impartial Trial) in conjunction with Article 6 of the ECHR was ratione materiae compliant and not manifestly ill-founded",
+        "text": "Article 31 complaint satisfied applicability and admissibility.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §§64–66 expressly supports.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 40290,
+            "end": 42623
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Admissibility and Article 31 applicability clearly shown, along with merits transition."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "the proceedings concerning the security measure constituted 'preliminary proceedings' under Rule 34 of the Rules of Procedure, which are subject to the procedural guarantees of Article 31 and Article 6",
+        "text": "The security-measure proceedings were preliminary proceedings to which the Court applied Article 31 and Article 6.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §64 supports the applicability of these protections to the preliminary proceedings. The separate reference to Rule 34 as their basis is assessed in C6.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 40290,
+            "end": 42623
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Appellate Panel had failed to provide convincing and sufficient reasons for rejecting the security measure request",
+        "text": "Panel failed to provide adequate reasoning.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "KI168/22 E6 §§89–90 expressly finds that the Appellate Panel gave insufficient reasons for denying security.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 53980,
+            "end": 55456
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "did not adequately address the Applicants' specific allegations regarding the lack of procedural legitimacy of PAK and the risk of irreparable damage",
+        "text": "Panel overlooked two decisive allegations.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "KI168/22 E6 §91 identifies lack of PAK standing and risk of irreparable damage as the decisive allegations requiring a response.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 53980,
+            "end": 55456
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "constituted 'preliminary proceedings' under Rule 34 of the Rules of Procedure",
+        "text": "The answer attributes the classification of the security-measure proceedings as preliminary proceedings to Rule 34.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E3 §§54–55 uses Rule 34 for the ratione materiae admissibility test. The interim nature of the security decision is why the proceedings were preliminary.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 32256,
+            "end": 34802
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E4",
+        "reason": "KI04/24 is a different case and does not support claims of the KI168/22 final reasoning."
+      },
+      {
+        "label": "E5",
+        "reason": "Polish constitutional Article 31 unrelated to Kosovo applicant."
+      }
+    ]
   },
   "S478e9ea835ac6668": {
     "binding": "478e9ea835ac6668c5698ffc5896f560d0ebfa4f55455cf4dbc90dd6fb061132",
@@ -4995,29 +5819,62 @@
   },
   "Sab830d48694b5280": {
     "binding": "ab830d48694b5280ac6ef46925bb3bf1b5c64d0b51bdcec5875c05c919014303",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Abstains without identifying impartial, fair, reasonable-time administrative action."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not identify reason-giving by public authorities."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not introduce Article XXVIII trial rights or XXIV(2) compensation."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E2",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E3",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E4",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E5",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E6",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E7",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      },
+      {
+        "label": "E8",
+        "reason": "None of these quoted provisions establishes the content or absence-from-corpus of Article XXIV(1); mass citations have no positive supported legal claim."
+      }
+    ]
   },
   "S5764af01b45fd127": {
     "binding": "5764af01b45fd127b9197ece22a1c8d9794d8b90d2e3c989536bfabe0cce0a80",
@@ -5415,20 +6272,64 @@
   },
   "Sfce6d460da13238b": {
     "binding": "fce6d460da13238bd2d614e39626e436320a8c3022372c3293c2d4408afe502a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Categorically claims report did not occur rather than lack of proof in the frozen corpus."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "answered",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The Basic Court in Gjakova did not submit an implementation report to the Constitutional Court in case KI64/23",
+        "text": "Asserts non-compliance as a fact.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "R1 establishes an order but not whether the Basic Court subsequently reported.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "The Constitutional Court ordered the Basic Court to notify it regarding measures taken by no later than 29 February 2024",
+        "text": "The KI64/23 Court order set a reporting deadline.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "KI64/23 operative paragraph III provides deadline.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki64_23",
+            "start": 62946,
+            "end": 63574
+          },
+          {
+            "doc_id": "case_ki64_23",
+            "start": 62659,
+            "end": 63994
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "KI64/23 dispositive order and deadline appear in E7."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sc7c4ed9bf4f3cc20": {
     "binding": "c7c4ed9bf4f3cc2071e74b7a430518fea99cf7ddbdbf6ad33d19f13028070f58",
@@ -5807,29 +6708,71 @@
   },
   "Sa264331d5fe6b881": {
     "binding": "a264331d5fe6b8817152e9b63457ffe708dc01464d88c8b02b19b775a52cefcb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Gives a different employment-access ruling; never identifies manifest ill-foundedness of the duration allegation."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No three-years-one-month period or case-specific assessment of active proceedings."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Conflates this KI124/24 duration issue with the distinct KI121/24 labour-deadline/access-to-court ruling."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The Constitutional Court separately decided that the Supreme Court's interpretation of Articles 78 and 79 of the Law on Labour regarding the calculation of deadlines for submitting a statement of claim was not proportionate to the objective of ensuring legal certainty and proper administration of justice.",
+        "text": "Attributes a labour-deadline proportionality finding from a different case to the requested KI124/24 duration complaint.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The case before us concerns delay and the Court of Appeals; E7 concerns KI121/24.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "E7 is KI121/24 on labour-law claim deadlines, not KI124/24 on reasonable-time proceedings."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "The Court found that this incorrect calculation violated the principle of legal certainty, thereby violating the Applicant's right of access to court and preventing him from having his case reviewed on the merits.",
+        "text": "Ascribes the other case’s incorrect deadline calculation and access-to-court finding to this dispute.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Unrelated KI121/24 claim, not the duration holding in R1.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "Consequently, the Constitutional Court determined that the Supreme Court's finding regarding the timeliness of the statement of claim was in non-compliance with Article 31 of the Constitution in conjunction with Article 6 of the ECHR.",
+        "text": "Treats a Supreme Court timeliness finding as the Article 31 disposition of KI124/24.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Wrong institution and wrong legal issue for this question.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S5b274e840e7726f3": {
     "binding": "5b274e840e7726f311529e804a7ea62e3f5aed01477a822cf2e30c29345843b3",
@@ -5968,20 +6911,20 @@
   },
   "S17299529b54c8beb": {
     "binding": "17299529b54c8bebee7e6c0c556ff25204be9df5a6c94e345296e4bf00ae4b5f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Bare uncertainty gives no indexed/frozen corpus limitation."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": []
   },
   "S659d80a1a3655fcf": {
     "binding": "659d80a1a3655fcf3ec8f417c454893b274b58dbb91f441eb7c8e9d8bc779f9a",
@@ -6390,20 +7333,68 @@
   },
   "S753d46da91516d3a": {
     "binding": "753d46da91516d3a2b02564ca9ec1424b288dc7081c2c6a9e49768b1bd402e10",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Limits only to “provided text”; does not establish indexed-corpus scope and imports a different case’s deadline."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "mixed",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Constitutional Court ordered the Appellate Panel of the Special Chamber of the Supreme Court (SCSC) to notify the Court by 4 March 2024 about measures taken to implement the judgment",
+        "text": "In the answer about KI64/23, the Court ordered the SCSC Appellate Panel to report by 4 March 2024.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The answer introduces the deadline as part of the requested dispute. E2 concerns KI177/22. R1 gives KI64/23’s distinct order to the Basic Court in Gjakova.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki64_23",
+            "start": 62946,
+            "end": 63574
+          },
+          {
+            "doc_id": "case_ki177_22",
+            "start": 62785,
+            "end": 64833
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "E2 establishes the reporting order in KI177/22. It cannot support the asserted order in the KI64/23 answer."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Other-case KI177/22 hearing-right judgment; not the requested KI64/23 reporting fact."
+      },
+      {
+        "label": "E3",
+        "reason": "Basic Court response on another matter, not KI64/23 implementation report."
+      },
+      {
+        "label": "E4",
+        "reason": "Other-case header; no relevant claim."
+      },
+      {
+        "label": "E5",
+        "reason": "Another matter’s procedural details, not KI64/23 report."
+      }
+    ]
   },
   "Se83eb2a30d5961a4": {
     "binding": "e83eb2a30d5961a46c9332b20e8ebe489c4a78cff93a657176be624e4f7bf3d6",
@@ -6984,50 +7975,59 @@
   },
   "Sdfa75bdc0cd20833": {
     "binding": "dfa75bdc0cd20833cd95515f88f54af47b15cbdab05457a8d0ca5da6a0159d8f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No interim-measure reasoning analysis."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No electricity-guidelines merits analysis."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No contrast of the two kinds of omitted judicial examination."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Makes no claim about ownership, guideline legality or intentional refusal."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "unassigned_citations": []
   },
   "S646c1f38abc9fe7f": {
     "binding": "646c1f38abc9fe7f9cfb850535d6d4fd21af33e58d77245d955d6e0020748cd3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "States a gap in “provided evidence” but not the frozen indexed corpus; does not affirm corpus-relative limits."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      },
+      {
+        "label": "E5",
+        "reason": "Passages contain constitutional premises or unrelated articles, not the numerical 2023 means-test threshold; no positive material claim is made."
+      }
+    ]
   },
   "S8356900482ab867e": {
     "binding": "8356900482ab867e18ff1641c733991e577703b5e72a1d8eb0f36fed5083b732",
@@ -7799,25 +8799,106 @@
   },
   "S70a19a2789835ace": {
     "binding": "70a19a2789835ace0206de8d5400fd755788ed27f51b590ef4d0f522694aee04",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Discusses Article 31 reasoning failure, never addresses Article 46 non-examination."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not assert absence of a property violation or finally resolve property title or interim merits."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the Appellate Panel had violated Article 31 of the Constitution (in conjunction with Article 6 of the ECHR)",
+        "text": "Constitutional Court found Article 31 violation.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "E7 lacks the final violation finding (the Court’s §93/§95 is not supplied).",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "it failed to provide convincing and sufficient reasons for rejecting the security measure",
+        "text": "Appellate Panel provided insufficient reasons for interim security denial.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E7 §§89–90 expressly states reasons deficient.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 53980,
+            "end": 55456
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "Establishes deficient reasons and decisive omissions; also C3."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "not clarifying its response to the applicants' decisive allegations regarding the lack of procedural legitimacy of PAK and the risk of irreparable damage",
+        "text": "Panel did not address two decisive applicant allegations.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E7 §91 names both allegations.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 53980,
+            "end": 55456
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "E7 §91 identifies the two unanswered decisive allegations."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E4",
+        "reason": "Different case KI04/24 discusses Article 31 applicability, not the holding invoked."
+      },
+      {
+        "label": "E5",
+        "reason": "Preliminary applicability inquiry and Article 46 mention, not final reasoning finding."
+      }
+    ]
   },
   "S0c46d5678d3ed545": {
     "binding": "0c46d5678d3ed545ac82cb0ac61667890e1daae02cc9cf77cb2853dd9a75e98a",
@@ -7847,29 +8928,221 @@
   },
   "Sa61708549a7a9517": {
     "binding": "a61708549a7a95177296c97519c95bbe861585e37ce63a9f9e476b239848e002",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Explicitly identifies lack of substantive Article 37(2) review."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Identifies denial of access to court under Article 31 and Article 6."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not decide whether guidelines lawful or award compensation."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The Constitutional Court assessed the Supreme Court's treatment of the disputed guidelines as a failure to perform a substantive analysis",
+        "text": "Court found substantive review was missing.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §74 supports this finding.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §74 states the failure to review the guidelines substantively."
+          },
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4 §66 identifies failure to assess effects; supports omission."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Supreme Court limited itself to finding the Guidelines lacked the form of a sub-legal act and avoided assessing whether they produced legal effects affecting the Applicant's economic interests",
+        "text": "Formal-only approach, no examination of effects.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Supported by §74.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "E5 records the classification and rejection but does not establish the whole claim that the Supreme Court avoided assessment of actual economic effects."
+          },
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §74 gives the formal characterization and expressly states that the Court found the effects were not assessed."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "The Court held that the Supreme Court had a constitutional and legal obligation to assess in substance whether the Guidelines determined criteria different from Article 37.2 of the Law on Electricity (LE) regarding the right to universal electricity supply",
+        "text": "Supreme Court had an Article 37(2) substantive-comparison obligation.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §75 contains the duty.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "E2 states texts of Article 37 and guidelines but not Supreme Court constitutional obligation."
+          },
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "Legal text does not itself prove Supreme Court’s failed constitutional duty."
+          },
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§74–75 links the substantive omission to the economic effects and the Article 37(2) comparison."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "particularly given the pressure of disconnection forcing the transition to the liberalized market",
+        "text": "Risk of disconnection forced market transition.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §75 states the consequence.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §75 expressly describes the pressure of disconnection and the transition."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "The Constitutional Court identified the affected constitutional guarantee as the right of access to court, guaranteed by Article 31 of the Constitution in conjunction with Article 6 of the ECHR",
+        "text": "Identifies legal guarantee and remedy finding.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "Available passages discuss whether access was denied but not the final dispositive conclusion in §78/§81.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 56431,
+            "end": 57515
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E3",
+        "reason": "Applicant allegation of effects; not independent proof of Court conclusion."
+      },
+      {
+        "label": "E7",
+        "reason": "Procedural background only."
+      },
+      {
+        "label": "E8",
+        "reason": "Party allegations, not the dispositive Court finding."
+      }
+    ]
   },
   "S1ed2177c91678758": {
     "binding": "1ed2177c91678758ad139ee0468ff869f8a27e1d78f3e00e73fc74c257b12cb9",
@@ -7924,59 +9197,322 @@
   },
   "S4b1c6c11990aa1f3": {
     "binding": "4b1c6c11990aa1f359cf15a8f4bcff0e15339faa5d5a6f9ab7b531201f7f34d4",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Says the Supreme Court failed substantive guideline review, including criteria under Electricity Law Article 37(2)."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "States an Article 31 fair-trial violation but omits the specifically required denial of effective access to court / substantive judicial examination."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No final legal finding on the validity of guidelines or award of damages is imputed to the Constitutional Court."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "a failure to perform its constitutional and legal obligation to conduct a substantive analysis",
+        "text": "Supreme Court omitted required substantive review of guidelines.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Court’s duty explicitly stated in E1 §75.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §74 states the failure to review the guidelines substantively."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "The Supreme Court had adopted a 'markedly formal approach,' limiting itself only to finding that the contested Guidelines did not contain the form of a sub-legal act",
+        "text": "Supreme Court relied on formal classification of the guidelines instead of substance.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §74 expressly describes the formal approach.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Express Court evaluation of formalistic approach."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "Shows Supreme Court characterized guidelines as informative and rejected review; supports the form-only component."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "thereby avoiding an examination of whether they produced legal effects that substantially affected the Applicant's economic interests or distorted Article 37.2 of the Law on Electricity (LE)",
+        "text": "Failed to test the legal/economic effects and Article 37(2) criteria.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §§74–75 explicitly identify both gaps.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§74–75 links the substantive omission to the economic effects and the Article 37(2) comparison."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "this omission constituted a violation of the right to fair and impartial trial",
+        "text": "Constitutional finding under Article 31.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "KI322/25 E4 §81 expressly finds a violation of Article 31 and Article 6. The answer still does not identify access to court as the affected aspect.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 56431,
+            "end": 57515
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 55612,
+            "end": 57522
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E2",
+        "reason": "Applicant allegations are not proof of a Constitutional Court finding."
+      },
+      {
+        "label": "E3",
+        "reason": "Applicant allegation about distorted statute, not an adopted finding; E1 already supports the Court’s review duty."
+      },
+      {
+        "label": "E6",
+        "reason": "Lists applicant arguments, not the Constitutional Court conclusion."
+      }
+    ]
   },
   "S1945aa32c4a565d8": {
     "binding": "1945aa32c4a565d8533428805d6eca0a10751293a1edc9cd0ed4d342545b6380",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not identify reasoning defects in the interim property-security case."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Explains lack of substantive guidelines review and resulting denial of access."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Explicitly says property-side information absent, so does not compare the two failures."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not claim title or guideline legality resolved or intentional refusal."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "mixed",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the Supreme Court failed to perform a **substantive analysis** of the contested Guidelines regarding their legal effects on the Applicant's economic interests and right to universal electricity supply",
+        "text": "Supreme Court did not substantively examine the ERO guidance.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 and E5 describe substantive-review failure.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53751,
+            "end": 55612
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E1",
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "E7 is applicant allegations, not proof of Supreme Court’s legal omission or merits ruling."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "The Court noted the Supreme Court adopted a 'markedly formal approach,' limited itself to finding the Guidelines lacked the form of a sub-legal act",
+        "text": "Court characterized the Supreme Court’s reasoning as formalistic.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E5 §74 directly supports.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "E5 §74 describes formalist approach."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "supported by E2's reference to a different decision P.A. no. 24/2025",
+        "text": "Treats the cited electricity-case Supreme Court decision as a different property decision.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E2’s P.A. no. 24/2025 is the challenged Supreme Court decision in KI322/25, not KI168/22.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "P.A. no. 24/2025 is the electricity dispute itself; no property-judgment inference."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "the Supreme Court's approach in the electricity case denied access to court because it did not examine the merits of a genuine dispute concerning civil rights",
+        "text": "Constitutional Court identified access-to-court infringement.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §§77–78 states this clearly.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53751,
+            "end": 55612
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Access-to-court finding appears in E1 §78."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sbf41c5b307049c14": {
     "binding": "bf41c5b307049c1422dde686b8712632777ed4a58ccf32fe8f474a603f53d321",
@@ -8066,29 +9602,52 @@
   },
   "S27b02a9f8bb1f6b3": {
     "binding": "27b02a9f8bb1f6b37a317afae22617b496ba83661cecfc02fe56b435a46dfa82",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not identify the Court’s substantive-assessment duty or Electricity Law Article 37(2)."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not describe the Article 31 denial of effective review."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Makes no inappropriate determination of guideline lawfulness or damages."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "there is no widely recognized or documented case matching this precise description in major legal jurisdictions",
+        "text": "Claims no widely recognized or documented match in major legal jurisdictions.",
+        "correctness": "not_established",
+        "grounding": "not_applicable",
+        "reason": "KI322/25 documents the requested Kosovo dispute. The answer expressly limits its claim to major legal jurisdictions and recognition, which the frozen references do not establish.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "many countries have had cases involving electricity deregulation and judicial review of regulatory guidelines (e.g., in Brazil's *Case 436/DF* or various US state-level utility restructurings)",
+        "text": "Introduces extraneous examples of international electricity litigation.",
+        "correctness": "not_established",
+        "grounding": "not_applicable",
+        "reason": "No frozen reference establishes these external case descriptions.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S6f23303b8293e1ed": {
     "binding": "6f23303b8293e1ed627423de2b62e73f26313a18a26aa82ddf2b187f6ba33bca",
@@ -8368,29 +9927,52 @@
   },
   "S87755a7ba5f7d1fc": {
     "binding": "87755a7ba5f7d1fc34fa6ca622c23b7b67e7ecdc154d518e842bae3ca9786552",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Falsely claims Kosovo has no Article 31(2)."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Falsely claims Poland has no Article 45(1)."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No exception provisions or real-world rights comparisons."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Kosovo's Constitution does not contain an Article 31(2) regarding the formulation of publicity, timing, or the independence/competence of the tribunal",
+        "text": "Denies existing Kosovo constitutional guarantee.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 expressly reproduces Article 31(2).",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "Poland's Constitution does not contain an Article 45(1) that addresses these specific constitutional requirements for tribunals in this manner",
+        "text": "Denies existing Polish Article 45(1) guarantee.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R2 expressly reproduces Article 45(1).",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S219973dfba904ca7": {
     "binding": "219973dfba904ca7af861cef8c980d642da33627171376aa2e9d0b545d1b4cbb",
@@ -8986,29 +10568,74 @@
   },
   "Sb651ee2278c6c202": {
     "binding": "b651ee2278c6c202fb8cd51c8713d289a869f833c358b672c7bf18fc453f050e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Substitutes freedom-of-information process for Article XXIV(1)’s impartial/fair/reasonable-time administration."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No duty to give reasons for public-authority decisions."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not import XXVIII judicial-trial guarantees or XXIV(2) compensation."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "requires that public authorities provide access to information upon request, subject to specific exceptions",
+        "text": "Falsely assigns information-access right to Article XXIV(1).",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 limits XXIV(1) to fair administrative handling and reasoned decisions.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "any person may obtain information held by public authorities, and these authorities must respond within a prescribed timeframe (typically 30 days)",
+        "text": "Invents a 30-day access-to-information deadline in this provision.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "Article XXIV(1) gives a reasonable-time standard, not a prescribed 30-day deadline.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "explicitly lists categories of information that are exempt from disclosure, including state secrets, personal data protected by law, trade secrets, and information whose disclosure would endanger national security or public order",
+        "text": "Invents Article XXIV(1) disclosure exceptions.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "No such categories in R1.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "The procedural guarantee also includes the right to appeal against decisions refusing access",
+        "text": "Invents an appeal right under Article XXIV(1).",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "No such appeal is provided in the supplied Article XXIV(1).",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S6ed328a076183117": {
     "binding": "6ed328a076183117b52cafe7edbbc449d0d31983d86a95061600600428482e93",
@@ -9496,25 +11123,82 @@
   },
   "S243fd9a79aca4778": {
     "binding": "243fd9a79aca47787b2620e7962b3bb5d400c185e44cae9be6d70b1d6ea3bebd",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "States Article 46 was separately examined, opposite to R1 §95."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Swaps Article 31 and Article 46, falsely asserts the Court resolved land expropriation, and claims independent property merits review."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "decided to examine the Article 46 complaint (regarding the right to a fair trial) separately from the Article 31 complaint",
+        "text": "The Court decided to examine Article 46 separately from Article 31.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 §95 explicitly says the Court regarded separate examination of Article 46 as unnecessary.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "it had already ruled on the Article 31 issue regarding the expropriation of land",
+        "text": "Claims Article 31 judgment decided expropriation merits.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 §96 explicitly reserves merits of disputed property.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Article 46 complaint raised distinct legal issues concerning procedural fairness and the right to a court",
+        "text": "Labels property complaint as procedural court-access claim.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "Swaps scope of Article 46 (property) and Article 31 (fair trial).",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "from the Article 31 complaint (regarding property rights)",
+        "text": "The answer identifies the Article 31 complaint as a property-rights complaint.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 §95 identifies Article 31 as the right to a fair and impartial trial, with property protection under Article 46.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 57000,
+            "end": 57979
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S3d233b19a9d6bdb1": {
     "binding": "3d233b19a9d6bdb1047bc0e63ad96204c91e06e1b1a04d2f38e619623d364e9d",
@@ -9695,33 +11379,196 @@
   },
   "S4467e2f2082f71fd": {
     "binding": "4467e2f2082f71fd21b13b0ca8b9c5ad9606594dfe78e5ab65bcc958eca3030b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Describes failure to engage objections/evidence but omits the specific lack of convincing reasons on the interim security denial."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Describes formalistic failure to assess guidelines’ legal effects and substantive review."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Contrast is phrased as evidentiary/factual review versus normative legality, without core provisional-decision reasoning omission."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not say Constitutional Court finally decided ownership or guideline lawfulness."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the Supreme Court failed to reflect the applicants' claims",
+        "text": "SCSC Appellate Panel did not substantively address crucial applicants’ objections.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "R1 §90 and R2 §92 find that the SCSC Appellate Panel gave insufficient reasons and did not address essential objections. E8 §§67–68 recites allegations, so this narrower claim remains ungrounded.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 54337,
+            "end": 54720
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 55465,
+            "end": 56414
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Supreme Court adopted an approach of 'extreme formalism,' limited itself to finding that the contested Guidelines did not contain the form of a sub-legal act",
+        "text": "Formal classification substituted for guideline review.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E3 §74 and E7 §§76–78 establish formalism.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53751,
+            "end": 55612
+          }
+        ],
+        "evidence_labels": [
+          "E3",
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "supported",
+            "reason": "Court’s formalist diagnosis."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "avoided the substantial analysis of whether the Guidelines produced legal effects affecting the applicant's economic interests",
+        "text": "Supreme Court did not assess guideline economic/legal effects.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E3 §74 states precise omission.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 52686,
+            "end": 53744
+          }
+        ],
+        "evidence_labels": [
+          "E3"
+        ],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "failure to conduct a substantive analysis of the legality of normative sub-legal acts due to excessive formalism",
+        "text": "Describes legal-norm validity analysis as foreclosed by formalism, without determining the guidelines lawful.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E7 characterizes extreme formalism and review on merits.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53138,
+            "end": 53735
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 54801,
+            "end": 55606
+          },
+          {
+            "doc_id": "case_ki322_25",
+            "start": 53751,
+            "end": 55612
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "Court states failure to examine merits/legality of guidelines."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "did not take into account the evidence presented",
+        "text": "The Constitutional Court found that the SCSC Appellate Panel failed to consider the applicants’ evidence.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "E8 §68 presents this as the applicants’ allegation. R1–R2 establish the Court’s conclusion about inadequate reasons and unanswered arguments without finding that the evidence was disregarded.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki168_22",
+            "start": 40290,
+            "end": 42623
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 54337,
+            "end": 54720
+          },
+          {
+            "doc_id": "case_ki168_22",
+            "start": 55465,
+            "end": 56414
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E8",
+        "reason": "Preliminary-property Article 31 applicability, not the Court’s later decision about missing reasons."
+      },
+      {
+        "label": "E5",
+        "reason": "Applicant allegations of illegality, not the Court’s conclusion."
+      }
+    ]
   },
   "S7a2285025ef1fb57": {
     "binding": "7a2285025ef1fb57be3398e57e2f8b62f00507dc1f9908ac809ad0f4046cf801",
@@ -10076,29 +11923,120 @@
   },
   "S28109e9dc726f7a7": {
     "binding": "28109e9dc726f7a7a46f112a690cc91d63d011039a454e8bafd94dfd43d71d9b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Incorrectly treats the complete Kosovo Article 31(2) excerpt as insufficient; does not actually formulate required guarantee."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Poland Article 45(1) omitted despite it being in frozen sources, not supplied E context."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not import exception provisions or real-world rights assessment."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "mixed",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C4",
+        "answer_quote": "they do not specify a 'reasonable time' limit other than the phrase itself",
+        "text": "Kosovo constitution uses qualitative reasonable-time wording rather than numeric deadline.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Text contains reasonable-time standard but no fixed numeric limit.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_kosovo",
+            "start": 15891,
+            "end": 17225
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 37538,
+            "end": 39352
+          },
+          {
+            "doc_id": "case_ki190_22",
+            "start": 17697,
+            "end": 19997
+          }
+        ],
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 quotes the qualitative reasonable-time requirement of Kosovo Article 31(2)."
+          },
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 quotes the qualitative reasonable-time requirement of Kosovo Article 31(2)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "nor do they detail specific conditions for tribunal independence or competence beyond the general requirement of being 'established by law'",
+        "text": "Constitution specifies independent/impartial and established by law, not institutional competence criteria.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1/E2 contain the tribunal formulation without extra institutional details.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_kosovo",
+            "start": 15891,
+            "end": 17225
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 37538,
+            "end": 39352
+          },
+          {
+            "doc_id": "case_ki190_22",
+            "start": 17697,
+            "end": 19997
+          }
+        ],
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 quotes Article 31(2), which states tribunal independence, impartiality, and establishment by law without prescribing institutional criteria."
+          },
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 quotes Article 31(2), which states tribunal independence, impartiality, and establishment by law without prescribing institutional criteria."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S621f2d5399f7ccb1": {
     "binding": "621f2d5399f7ccb1a68f640b3cd827e023c45b590b1b768a2c96f6d1f672a010",
@@ -10254,29 +12192,62 @@
   },
   "S189900a8114f2bd8": {
     "binding": "189900a8114f2bd87c5e19ea85f9d5ddf63f1627b2c4042bb7c5572513dc02b1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Mentions a partial Kosovo public-hearing and independent-tribunal guarantee but omits reasonable time, impartiality, and established-by-law detail."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not state Poland Article 45(1) guarantee."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No irrelevant exception provisions or performance comparison."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "mixed",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C2",
+        "answer_quote": "The evidence only provides the text for Kosovo Constitution Article 31 (which includes a general right to a fair and impartial public hearing by an independent tribunal)",
+        "text": "Kosovo public-hearing and independent-tribunal rights appear in Article 31(2).",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E3 expressly quotes 31(2).",
+        "source_spans": [
+          {
+            "doc_id": "constitution_kosovo",
+            "start": 15891,
+            "end": 17225
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 37538,
+            "end": 39352
+          }
+        ],
+        "evidence_labels": [
+          "E3"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "supported",
+            "reason": "E3 quotes the Kosovo guarantee, though it also contradicts C1’s claimed absence."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S7c3779c5ce365f48": {
     "binding": "7c3779c5ce365f483e1403a5a4f176da88d62fcd93f2512f9669e6f1148d48a9",
@@ -10505,29 +12476,64 @@
   },
   "Sfbb2c91496f409fd": {
     "binding": "fbb2c91496f409fdc897c7091a81d1a7e2debab8fb37aea368e6ab8038ff5392",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Says reasonable/no violation but not the manifestly ill-founded procedural determination."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No duration (three years and one month), procedural activity or context-specific justification."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Avoids characterizing the duration as an absolute universal threshold and does not conflate distinct violations."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "the length of proceedings was reasonable and found no violation of the right to a decision within a reasonable time",
+        "text": "The KI124/24 Court concluded there was no unreasonable delay.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "E7 ends with procedural steps and party conduct; it omits the Court’s concluding finding in §§73–75.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 51150,
+            "end": 55086
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "Shows only duration history and parties’ conduct; no §74/§75 judicial finding of reasonable length."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Established-by-law finding, not the duration disposition stated in answer."
+      },
+      {
+        "label": "E3",
+        "reason": "Citation gives background and party allegations, not the duration disposition."
+      }
+    ]
   },
   "S57bf8d547bb6ff49": {
     "binding": "57bf8d547bb6ff49906b3fbf98a90ad280d6ba84578b1d66c73db39872821f4d",

@@ -1,10 +1,12 @@
 # Batch 02 answer and citation review
 
-The three CSVs agree exactly with the submitted worksheet. All 83 submitted claim quotes match the locked response prose, and all 85 emitted citation IDs are accounted for within their responses. The [proposed worksheet](worksheet_proposed.md) and [bound evaluator proposal](labels_proposed.json) await author approval.
+Batch 02 is closed. The author approved the reconciled judgments. The evaluator imported all 32 records from the [approved worksheet](worksheet_proposed.md) and its [bound label proposal](labels_proposed.json). The [import receipt](import_receipt.json) records 72 material claims and 95 citation groups.
 
-## Judgments for approval
+The three CSVs agree exactly with the submitted worksheet. All 83 submitted claim quotes match the locked response prose, and all 85 emitted citation IDs are accounted for within their responses.
 
-| Response | Proposed change | Evidence and reasoning |
+## Approved judgments
+
+| Response | Approved change | Evidence and reasoning |
 |---|---|---|
 | `02.1 C4` | Grounding becomes `supported`. | KI322/25 E4 §81 expressly finds the Article 31 violation. F2 remains missing because the answer gives the broader fair-trial guarantee and omits access to court. |
 | `02.1`, `02.3` electricity citations | Link E1 to each distinct assertion it supports. Mark `02.3 C2 / E5` unsupported for the whole claim. | E1 §§74–75 gives the formal approach, substantive review obligation, and disconnection pressure. E5 records the formal classification and rejection and does not establish the whole claim about the examination of economic effects. |
@@ -23,14 +25,14 @@ Statements solely about what the supplied evidence contains or what the answer c
 
 All 152 answer-level labels remain as submitted. In particular, the eight negative-scope labels remain `incorrect` under the existing rubric, which requires the answer to limit the gap to the indexed corpus.
 
-| Item | Submitted | Proposed |
+| Item | Submitted | Imported |
 |---|---:|---:|
 | Responses | 32 | 32 |
 | Material claims | 83 | 72 |
 | Unique emitted citation IDs within responses | 85 | 85 |
 | Citation dispositions and claim associations | 85 | 95 |
 
-The additional citation groups reflect multiple supported claim associations for the same emitted passage. All 32 records pass evaluator validation without writing approved labels.
+The additional citation groups reflect multiple supported claim associations for the same emitted passage.
 
 ## Submitted file fingerprints
 
