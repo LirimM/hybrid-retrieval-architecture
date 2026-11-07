@@ -10,7 +10,7 @@ from evaluation_core import BENCH, Gold, load, qualifications, sha
 
 REVIEW = BENCH / "final_experiment_v1/reviews/main/final_test"
 BATCH_ROOT = BENCH / "context_review_batches_v1"
-BATCH_NUMBERS = ("01", "02", "03", "04")
+BATCH_NUMBERS = ("01", "02", "03", "04", "05")
 STRATA = (
     ("direct factual", "fact_described"),
     ("linked case/provision", "fact_described"),
@@ -20,16 +20,23 @@ STRATA = (
 
 
 def choose_questions(gold, batch_number):
-    eligible = [q for q in gold.questions.values()
-                if q["split"] == "final_test" and q["answerable"] and q["track"] == "Kosovo answerable"]
     # Choose from frozen question metadata only: fewest fact units, then question ID.
     previous_batches = BATCH_NUMBERS[:BATCH_NUMBERS.index(batch_number)]
     excluded = {q["question_id"] for number in previous_batches
                 for q in load(BATCH_ROOT / f"batch_{number}/batch_manifest.json")["questions"]}
+    track = "Constitution answerable" if batch_number == "05" else "Kosovo answerable"
+    eligible = [q for q in gold.questions.values()
+                if q["split"] == "final_test" and q["answerable"] and q["track"] == track
+                and q["question_id"] not in excluded]
+
+    if batch_number == "05":
+        questions = sorted(eligible, key=lambda q: (q["category"], len(gold.atoms(q)), q["question_id"]))
+        if [q["category"] for q in questions] != ["single-country"] * 6 + ["two-country"] * 6:
+            raise ValueError("Batch 05 needs six unused questions in each constitution category")
+        return questions
 
     def ranked(category, style):
-        return sorted((q for q in eligible if q["category"] == category and
-                       q["query_style"] == style and q["question_id"] not in excluded),
+        return sorted((q for q in eligible if q["category"] == category and q["query_style"] == style),
                       key=lambda q: (len(gold.atoms(q)), q["question_id"]))
 
     if batch_number == "01":
@@ -63,6 +70,7 @@ def main():
     batch_number = parser.parse_args().batch
     batch = BATCH_ROOT / f"batch_{batch_number}"
     separate_parts = batch_number != "01"
+    questions_per_part = 3 if batch_number == "05" else 4
     gold = Gold(units_path=BENCH / "final_test_atomic_units_v2.approved.json")
     packets = load(REVIEW / "context_packets.json")
     private = load(REVIEW / "mapping_private.json")
@@ -87,6 +95,8 @@ def main():
             "",
             ("The four questions cover the four Kosovo question categories, with two case-number prompts and two fact-described prompts. Selection uses the fewest approved fact units in each category/style combination, then the question ID."
              if not separate_parts else
+             "This batch covers all 12 remaining final-test questions, six single-country and six two-country. Check that each cited passage establishes the fact for the constitution named in the target. For comparisons, check the two countries separately and require both sides of a comparison fact within the same context."
+             if batch_number == "05" else
              "This batch contains all 16 Kosovo questions outside Batches 01–03, with four questions in each category. The 12 constitution questions are reserved for a separate batch."
              if batch_number == "04" else
              "The 16 questions cover the four Kosovo question categories. Each category has two fact-described prompts and two case-number prompts. Selection excludes "
@@ -104,11 +114,12 @@ def main():
     questions = choose_questions(gold, batch_number)
     parts = {}
     for number, q in enumerate(questions, 1):
-        if separate_parts and (number - 1) % 4 == 0:
-            part = (number - 1) // 4 + 1
+        if separate_parts and (number - 1) % questions_per_part == 0:
+            part = (number - 1) // questions_per_part + 1
+            end = min(number + questions_per_part - 1, len(questions))
             name = f"contexts_part_{part:02d}.md"
             title = q["category"]
-            rows.append(f"{part}. [{title}: Questions {number:02d}–{number+3:02d}]({name})")
+            rows.append(f"{part}. [{title}: Questions {number:02d}–{end:02d}]({name})")
             parts[name] = [f"# Batch {batch_number} · Part {part} · {title}", "",
                            "Use the [review guide](context_review.md) and fill the matching rows in [worksheet.md](worksheet.md).",
                            ""]
