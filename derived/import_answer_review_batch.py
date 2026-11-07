@@ -6,7 +6,7 @@ import json
 
 from evaluation_core import binding, canonical, semantic, sha
 from import_context_review_batch import replace_labels
-from prepare_answer_review_batch import BATCH_ROOT, BENCH, REVIEW, STRATA, Gold, load, load_final_bundle, protect_write
+from prepare_answer_review_batch import BATCH_NUMBERS, BATCH_ROOT, BENCH, REVIEW, Gold, load, load_final_bundle, protect_write
 
 
 def review_text_hash(path):
@@ -15,7 +15,7 @@ def review_text_hash(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--batch", choices=STRATA, required=True)
+    parser.add_argument("--batch", choices=BATCH_NUMBERS, required=True)
     parser.add_argument("--apply", action="store_true", help="Import after the author approves the proposal")
     args = parser.parse_args()
     batch = BATCH_ROOT / f"batch_{args.batch}"
