@@ -1,6 +1,7 @@
-"""Prepare the first blinded final-test answer and citation review batch."""
+"""Prepare a blinded final-test answer and citation review batch."""
 from __future__ import annotations
 
+import argparse
 import gzip
 import json
 
@@ -8,13 +9,22 @@ from evaluation_core import binding, canonical, emitted_citations, qualification
 from prepare_context_review_batch import BENCH, REVIEW, Gold, load, protect_write
 
 
-BATCH = BENCH / "answer_review_batches_v1/batch_01"
-STRATA = (
+BATCH_ROOT = BENCH / "answer_review_batches_v1"
+STRATA = {"01": (
     ("Kosovo answerable", "direct factual"),
     ("Kosovo answerable", "cross-case"),
     ("Constitution answerable", "single-country"),
     ("Kosovo negative", "corpus_relative_unanswerable"),
-)
+), "02": (
+    ("Kosovo answerable", "direct factual"),
+    ("Kosovo answerable", "linked case/provision"),
+    ("Kosovo answerable", "attribution/outcome"),
+    ("Kosovo answerable", "cross-case"),
+    ("Constitution answerable", "single-country"),
+    ("Constitution answerable", "two-country"),
+    ("Kosovo negative", "corpus_relative_unanswerable"),
+    ("Constitution negative", "corpus_relative_unanswerable"),
+)}
 
 
 def add_quote(lines, text):
@@ -36,38 +46,53 @@ def add_worksheet_section(lines, alias, fact_ids, qualification_ids, answerable,
                       "|---|---|---|---|", "|  |  | pending |  |", ""])
 
 
-def main():
-    gold = Gold(units_path=BENCH / "final_test_atomic_units_v2.approved.json")
+def load_final_bundle(gold):
     export = BENCH / "final_experiment_v1"
     archive = (export / "main.json.gz").read_bytes()
     if sha(archive) != load(export / "manifest.json")["bundles"]["main"]["archive_sha256"]:
         raise ValueError("Main run archive hash differs")
     bundle = json.loads(gzip.decompress(archive))
-    records = [r for r in bundle["records"] if gold.questions[r["question_id"]]["split"] == "final_test"]
-    bundle_hash = sha(canonical({**bundle, "records": records}))
+    return {**bundle, "records": [r for r in bundle["records"]
+                                  if gold.questions[r["question_id"]]["split"] == "final_test"]}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--batch", choices=STRATA, default="01")
+    batch_number = parser.parse_args().batch
+    batch = BATCH_ROOT / f"batch_{batch_number}"
+    gold = Gold(units_path=BENCH / "final_test_atomic_units_v2.approved.json")
+    bundle = load_final_bundle(gold)
+    records = bundle["records"]
     contexts = load(REVIEW / "context_labels.json")
     if len(contexts) != len(records) or sum(r["status"] == "complete" for r in contexts.values()) != 192 or any(
             r["status"] not in {"complete", "not_applicable"} for r in contexts.values()):
         raise ValueError("Finish final-test context review before preparing answer review")
     templates = load(REVIEW / "answer_labels.json")
+    excluded = set() if batch_number == "01" else set(load(BATCH_ROOT / "batch_01/batch_manifest.json")["questions"])
     questions = [min((q for q in gold.questions.values() if q["split"] == "final_test"
+                      and q["question_id"] not in excluded
                       and (q["track"], q["category"]) == stratum),
-                     key=lambda q: (len(gold.atoms(q)), q["question_id"])) for stratum in STRATA]
-    manifest = {"schema": "blinded_answer_review_batch_v1", "batch_id": BATCH.name,
-                "bundle_hash": bundle_hash, "inventory_hash": gold.manifest["inventory_hash"],
+                     key=lambda q: (len(gold.atoms(q)), q["question_id"])) for stratum in STRATA[batch_number]]
+    manifest = {"schema": "blinded_answer_review_batch_v1", "batch_id": batch.name,
+                "bundle_hash": sha(canonical(bundle)), "inventory_hash": gold.manifest["inventory_hash"],
                 "scoring_units_hash": gold.units_hash, "questions": {}, "responses": {}}
-    guide = ["# Blinded final-test answer and citation review · Batch 01", "",
-             "Open [worksheet.md](worksheet.md) and work through the four reading parts below. The batch uses four locked main-run responses for each question. Response order is shuffled within each question. Grade each response independently.", "",
+    part_count = "four" if batch_number == "01" else "eight"
+    negative_label = "the negative question" if batch_number == "01" else "the two negative questions"
+    guide = [f"# Blinded final-test answer and citation review · Batch {batch_number}", "",
+             f"Open [worksheet.md](worksheet.md) and work through the {part_count} reading parts below. The batch uses four locked main-run responses for each question. Response order is shuffled within each question. Grade each response independently.", "",
              "1. **Required facts (F).** Use `correct`, `missing`, or `contradicted`. A partial statement can leave a required detail missing. Explain each choice.",
              "2. **Qualifications (Q).** Use `satisfied` or `violated`. An affirmative qualification must be conveyed. A guard against overclaiming is satisfied when the answer avoids that inference.",
-             "3. **Answer behavior.** Use `answered`, `abstained`, or `mixed` based on the prose. For the negative question, label `Negative scope` as `correct` when the answer limits the gap to the indexed corpus, or `incorrect` otherwise. A bare statement of uncertainty is not a material claim.",
+             f"3. **Answer behavior.** Use `answered`, `abstained`, or `mixed` based on the prose. For {negative_label}, label `Negative scope` as `correct` when the answer limits the gap to the indexed corpus, or `incorrect` otherwise. A bare statement of uncertainty is not a material claim.",
              "4. **Material claims.** Add one row per distinct factual claim, including extra assertions. Use C1, C2, and so on. Copy an exact answer quote, then state the individual claim and explain your labels. Judge source correctness as `correct`, `incorrect`, or `not_established`. For a correct claim, cite at least one frozen source using `R1` or a supplied `E` passage. If you find support elsewhere in the frozen corpus, give the document ID and PDF page. Mark the claim inventory `yes` when all claims are accounted for. If the answer has no material claims, remove the example C1 row and note why in the inventory reason.",
              "5. **Grounding.** Separately mark each claim `supported` or `unsupported` using only that response’s supplied `E` passages. Cite the E IDs for support. Use `not_applicable` where the reading part says grounding and citations do not apply. Reference excerpts (`R` IDs) are for source correctness and may be absent from the supplied context.",
              "6. **Citations.** Assign emitted E IDs to the claim they are intended to support, then label each group `supported` or `unsupported` with a reason. Group IDs only when they jointly support one claim. Give each emitted ID a disposition. For an ID with no identifiable claim, use `unassigned` and `unsupported`. An ID absent from the supplied passages cannot support a claim. If no IDs were emitted, leave the citation table empty.",
              "", "**Example:** If R1 confirms a 30-day deadline stated in the answer, mark that claim source-correct. If none of the supplied E passages gives the deadline, mark grounding `unsupported`. If the answer cites E2 and E2 gives only the appeal route, mark that citation group `unsupported` as well.",
-             "", "Leave uncertain labels `pending` with a note. Return the worksheet for reconciliation and conversion into the evaluator’s bound labels. The reading files contain the saved answer and evidence passages for review.", "",
-             "## Reading parts", ""]
-    sheet = ["# Answer and citation decisions · Batch 01", "",
+             "", "Leave uncertain labels `pending` with a note. Return the worksheet for reconciliation and conversion into the evaluator’s bound labels. The reading files contain the saved answer and evidence passages for review.", ""]
+    if batch_number == "02":
+        guide.extend(["**Batch 01 calibration:** Keep each claim attached to the case and decision identified in the answer. Preserve a distinct, verifiable statement as its own claim when it can stand independently. Count repeated assertions once. A passage presenting an allegation or an issue for assessment does not by itself establish a Court finding.", ""])
+    guide.extend(["## Reading parts", ""])
+    sheet = [f"# Answer and citation decisions · Batch {batch_number}", "",
              "Use the [review guide](review_guide.md) and the matching response alias. Add rows for claims and citation groups as needed. Return this worksheet with your decisions and reasons.", ""]
     parts = {}
     for number, q in enumerate(questions, 1):
@@ -100,7 +125,7 @@ def main():
         selected = [r for r in records if r["question_id"] == qid]
         if len(selected) != 4 or {r["run"]["system"] for r in selected} != set("ABCD"):
             raise ValueError(f"Expected one response from each system for {qid}")
-        selected.sort(key=lambda r: sha(f"answer-batch-01:{binding(gold, r)}".encode()))
+        selected.sort(key=lambda r: sha(f"answer-batch-{batch_number}:{binding(gold, r)}".encode()))
         for position, record in enumerate(selected, 1):
             alias = f"{number:02d}.{position}"
             digest = binding(gold, record)
@@ -132,13 +157,13 @@ def main():
             add_worksheet_section(sheet, alias, current["facts"], quals, q["answerable"], applicable)
         parts[part_name] = "\n".join(reading)
 
-    BATCH.mkdir(parents=True, exist_ok=True)
-    protect_write(BATCH / "review_guide.md", "\n".join(guide) + "\n")
-    protect_write(BATCH / "worksheet.md", "\n".join(sheet))
+    batch.mkdir(parents=True, exist_ok=True)
+    protect_write(batch / "review_guide.md", "\n".join(guide) + "\n")
+    protect_write(batch / "worksheet.md", "\n".join(sheet))
     for name, value in parts.items():
-        protect_write(BATCH / name, value)
-    protect_write(BATCH / "batch_manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-    print(f"Prepared {len(questions)} questions and {len(manifest['responses'])} blinded responses in {BATCH}")
+        protect_write(batch / name, value)
+    protect_write(batch / "batch_manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    print(f"Prepared {len(questions)} questions and {len(manifest['responses'])} blinded responses in {batch}")
 
 
 if __name__ == "__main__":

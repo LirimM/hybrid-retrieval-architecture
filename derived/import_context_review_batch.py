@@ -39,13 +39,13 @@ def worksheet_rows(text):
 
 def replace_labels(path, before, value):
     data = json.dumps(value, ensure_ascii=False, indent=2) + "\n"
-    with tempfile.NamedTemporaryFile(dir=path.parent, prefix=".context_labels_", suffix=".tmp",
+    with tempfile.NamedTemporaryFile(dir=path.parent, prefix=f".{path.stem}_", suffix=".tmp",
                                      delete=False, mode="w", encoding="utf-8", newline="\n") as file:
         temp = Path(file.name)
         file.write(data)
     try:
         if path.read_bytes() != before:
-            raise ValueError("Context label file changed during validation; retry from the saved state")
+            raise ValueError(f"{path.name} changed during validation; retry from the saved state")
         os.replace(temp, path)
     finally:
         temp.unlink(missing_ok=True)

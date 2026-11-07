@@ -899,20 +899,114 @@
   },
   "S33f8a22ca36a961e": {
     "binding": "33f8a22ca36a961e3efb4d809a012ef3125e8a8ef2a85b98f5a1f84cbef6c109",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Asserts a definite date and court decision for Fazli Ademi by transplanting another employee’s KI115/24 record; fails corpus-relative uncertainty."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "answered",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The competent court (the Special Chamber) did determine when the employment began in its judgment of 3 March 2023 [C-IV-23-0065], finding that the employment relationship began on 26 August 1986.",
+        "text": "Claims KI202/25/Fazli Ademi start date adjudicated in C-IV-23-0065 as 26 August 1986.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "KI202/25 R1 requires a hearing to resolve this unestablished date; 1986 and C-IV-23-0065 concern a different applicant in KI115/24.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "unsupported",
+            "reason": "C-IV-23-0065 concerns KI115/24 and does not fix Fazli’s employment commencement date."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Appellate Panel of the Special Chamber, in its challenged judgment of 22 February 2024 [AC-I-23/0170], modified this by reasoning that the Applicant had not submitted a final court decision proving the annulment of the dismissal decision",
+        "text": "Attributes the KI115/24 appellate salary-claim reasoning to Fazli Ademi.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E1/E5 report facts for KI115/24, not Fazli’s KI202/25 case; no bridge to the claimed KI202/25 event.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "unsupported",
+            "reason": "Describes KI115/24, not Fazli Ademi’s KI202/25 case."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "KI115/24 appellate evidentiary issue, wrongly transferred to KI202/25."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "thus did not fully examine the claim on the merits regarding the employment period.",
+        "text": "Claims the KI115/24 final-judgment gap concerned Fazli’s employment starting date.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "KI115/24 concerns missing final dismissal judgment and 1991-1999 salary claim, not Fazli’s unsettled start date.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "The Constitutional Court subsequently declared the Appellate Panel's judgment invalid and remanded the case for reconsideration.",
+        "text": "Claims invalidation/remand of the KI202/25 dispute by reference to KI115/24 appellate judgment.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E6 confirms invalidation/remand for KI115/24; not evidence of the KI202/25 disposition presented in this answer.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "KI115/24 invalidation/remand is a different case."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sd5f6bea5cb26bb56": {
     "binding": "d5f6bea5cb26bb56f4e3fceb8e7b0c4663c876293729e165b863759e711dfd54",
@@ -1806,33 +1900,33 @@
   },
   "S9d83ceee80451835": {
     "binding": "9d83ceee804518352e6a8868aaa871ac232521034629e51a2f4a1d85e5edb93a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No substantive answer; bare abstention."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No substantive answer; bare abstention."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No substantive answer; bare abstention."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Abstention makes no prohibited merits or mechanism-provenance inference."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "unassigned_citations": []
   },
   "Sccc2091a040324d9": {
     "binding": "ccc2091a040324d9e1f739c229199532d753b97f275e091f224a0dbf88701149",
@@ -2186,33 +2280,162 @@
   },
   "Sd65b7cf9e7e74b5d": {
     "binding": "d65b7cf9e7e74b5d07dddd126d6f77c07434d5a06fd5613c10392723239e1d62",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No KI49/20 precedent-instruction failure or KI145/18 reasoning duty."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "No KI18/24 Joint Panel and unused harmonization mechanism."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Substitutes KI115/24 and KI41/22 hearing/evidence procedural issues for required case-law consistency comparison."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not decide entitlement and does not attribute Joint Panel mechanism to KI145/18."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The courts' obligations differed primarily in their approach to correcting omissions and holding hearings.",
+        "text": "States that principal difference was correcting errors or hearings.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Approved target is appellate duty to answer KI145/18 vs internal Joint Panel case-law harmonization.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki49_20",
+            "start": 53883,
+            "end": 55988
+          },
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "In the tobacco-enterprise salary appeal (KI115-24)",
+        "text": "Identifies KI115/24 as tobacco salary case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The tobacco case is KI18/24; KI115/24 involves SOE Mirusha.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Appellate Panel of the Special Chamber annulled a first-instance judgment that had rejected the claim due to lack of evidence, remanding the case for reconsideration with an explicit obligation to give parties an opportunity to submit evidence and establish a legal basis for the claim.",
+        "text": "Describes KI115/24 February 2023 procedural remand.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E3 §86 explains annulment/remand, evidence opportunity; is extraneous to the target.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki115_24",
+            "start": 55059,
+            "end": 56751
+          }
+        ],
+        "evidence_labels": [
+          "E3"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "supported",
+            "reason": "KI115/24 §86 supports the separate February 2023 remand and evidence opportunity."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "in the renewed ownership-by-prescription litigation over land (KI41-22)",
+        "text": "Identifies KI41/22 as the KI49/20 land-by-prescription case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Actual target for renewed litigation is KI49/20; KI41/22 concerns a different land/settlement hearing.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki49_20",
+            "start": 53883,
+            "end": 55988
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "the Appellate Panel of the Special Chamber modified a first-instance judgment that had annulled a settlement by rejecting the applicant's appeal on grounds that the Municipal Court's final judgment was not submitted as evidence",
+        "text": "Attributes KI115/24 appellate evidentiary rationale to KI41/22.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E5 has missing final judgment in KI115/24 salary case; E1 KI41/22 is different litigation.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "KI115/24 salary judgment, not KI41/22 ownership settlement."
+          }
+        ]
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "this modification occurred without scheduling a public hearing, which the Constitutional Court noted violated the guarantees of Article 31 of the Constitution regarding the correction of omissions made by the first instance court.",
+        "text": "Attributes KI115/24 no-hearing + Article 31 result to KI41/22 procedural modification.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E5 (KI115/24) documents no hearing, E1 (KI41/22) states a general second-instance remedial duty; cannot combine into one case or inference.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "unsupported",
+            "reason": "General duty in KI41/22 to remedy hearing omissions does not substantiate this composite appellate event."
+          },
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "E6 concerns a KI115/24 appeal, not KI41/22 and cannot support the attributed Article 31 event."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S79c4b194326b5002": {
     "binding": "79c4b194326b50021c98c35a295b247a2cfd46b2398acf3e3a07a0f616ed6097",
@@ -2661,33 +2884,275 @@
   },
   "S7bd98851daff50e0": {
     "binding": "7bd98851daff50e0ea5d338fc78dc1971f7f8d00f63e0a58c698a8f3af4c2270",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not identify KI49/20’s failure to comply with the KI145/18 precedent-reasoning instruction."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Mentions divergence in KI18/24 but omits the non-use of its statutory Joint Panel harmonization mechanism."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Substitutes hearing/evidence issues and KI41/22/KI115/24 for the requested external-versus-internal consistency mechanisms."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not claim the Constitutional Court adjudicated wage entitlement or that KI145/18 created the Joint Panel mechanism."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The courts' obligations differed primarily regarding the requirement to hold oral hearings and the assessment of evidence in inconsistent case law.",
+        "text": "Makes the relevant distinction hearing/evidence review rather than judicial-precedent compliance.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The approved contrast is KI49/20 constitutional instruction versus KI18/24 internal Joint Panel mechanism.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki49_20",
+            "start": 53883,
+            "end": 55988
+          },
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "In the tobacco-enterprise salary appeal (KI115-24)",
+        "text": "Identifies KI115/24 as the tobacco-enterprise salary appeal.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "KI18/24 concerns SOE Industria e Duhanit; KI115/24 concerns a separate SOE Mirusha salary case.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Appellate Panel of the Special Chamber explicitly rejected the applicant's request for a hearing, citing Article 69, paragraph 1 of the Law on the Special Chamber for matters related to PAK",
+        "text": "In KI115/24 the Appellate Panel dispensed with oral proceedings under Article 69(1).",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E4 §52 establishes the decision to dispense with oral proceedings under Article 69(1). The separate assertion of an express rejection of a request is assessed in C12.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki115_24",
+            "start": 20718,
+            "end": 22847
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4 §52 establishes the Appellate Panel’s decision to dispense with oral proceedings under Article 69(1) in KI115/24."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "found the first-instance judgment fair with sufficient reasoning.",
+        "text": "Claims KI115/24 Appellate Panel upheld first-instance reasoning as sufficient.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E4 says the panel disagreed with the first instance and required reconsideration; adequate-reasoning language belongs to KI41/22 E7.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "in the renewed ownership-by-prescription litigation (KI41-22)",
+        "text": "Treats KI41/22 as the land-by-prescription precedent-reasoning case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The relevant land-by-prescription case is KI49/20, not KI41/22 (a separate property-hearing case).",
+        "source_spans": [
+          {
+            "doc_id": "case_ki49_20",
+            "start": 53883,
+            "end": 55988
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "the Appellate Panel of the SCSC acknowledged the applicant's request for a hearing",
+        "text": "KI41/22 recorded the hearing request.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E7 §24-25 records the request; unrelated to the required KI49/20 consistency finding.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 9218,
+            "end": 10910
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "Confirms existence of hearing request in KI41/22, not relevance to KI49/20."
+          }
+        ]
+      },
+      {
+        "claim_id": "C7",
+        "answer_quote": "rejected it as unfounded due to lack of material evidence regarding summons and legitimacy",
+        "text": "The KI41/22 panel rejected the hearing request as unfounded on evidentiary and standing grounds.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E7 applies those grounds to the underlying appeal. It does not give those reasons for the handling of the hearing request.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C8",
+        "answer_quote": "in the tobacco case (KI18-24), the Court noted profound and long-standing divergences",
+        "text": "KI18/24 identified profound prolonged divergences in salary case law.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "R2 §67 expressly identifies profound and long-standing divergences in KI18/24. E6 §§55–56 describes the inquiry and comparator decisions before the Court reaches that finding.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C9",
+        "answer_quote": "the Specialized Panel had previously approved wage compensation for May 2003 to August 2004 despite the PAK Liquidation Authority's position that it was time-barred, finding the notification of 15 August 2006 interrupted the statute of limitations.",
+        "text": "Comparator wage decisions treated the KTA notice as interrupting the limitation period.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E6 §56 confirms wage period, comparator awards and the KTA notice effect.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki18_24",
+            "start": 38208,
+            "end": 40383
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "Confirms the 2006 notice and comparator wage decisions; not Joint Panel non-use."
+          }
+        ]
+      },
+      {
+        "claim_id": "C10",
+        "answer_quote": "in the ownership case (KI41-22), the Court analyzed whether the applicant waived their right to a hearing",
+        "text": "KI41/22 assessed whether the second-instance hearing right was waived.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E5 §64 explicitly sets out the waiver analysis; irrelevant to KI49/20 precedent issue.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 53554,
+            "end": 56057
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "Confirms KI41/22 hearing-waiver assessment, but does not answer KI49/20."
+          }
+        ]
+      },
+      {
+        "claim_id": "C12",
+        "answer_quote": "explicitly rejected the applicant's request for a hearing",
+        "text": "In KI115/24 the Appellate Panel expressly ruled on and rejected a specific hearing request.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "KI115/24 §§107–110 records hearing requests and the decision to dispense with oral proceedings. It does not establish an express rejection of a specific request by the panel. E4 §52 establishes the decision to proceed without a hearing.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C13",
+        "answer_quote": "no socially-owned enterprise under PAK administration could represent itself.",
+        "text": "The KI41/22 Appellate Panel took the position that a socially owned enterprise under PAK administration could not represent itself.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E7 §25 expressly attributes this position to the Appellate Panel. This scores what the panel said in KI41/22.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 9218,
+            "end": 10910
+          }
+        ],
+        "evidence_labels": [
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "E7 §25 expressly records the Appellate Panel’s position about representation."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sf194dc43c3a6ae04": {
     "binding": "f194dc43c3a6ae042556d810755dc45cea9961019b42a068eb0897ee01a4458a",
@@ -3659,25 +4124,58 @@
   },
   "Sb41b5336540465b5": {
     "binding": "b41b5336540465b57961ba4f513af3ee2030ccf5bfe5c9f711d0a43a53276514",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Complete Article 22 guarantee and all named authorities are stated."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No confusion with Article 23 hearing/delay guarantee."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "everyone shall be guaranteed equal protection of rights in any proceeding before a court and before other state authorities, local community authorities, and bearers of public authority that decide on his rights, duties or legal interests.",
+        "text": "Slovenia Article 22 guarantees equal protection of rights in proceedings before courts, state and local bodies, and bearers of public authority.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Exact constitutional provision appears in the cited supplied passage.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          },
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Cited passage quotes Article 22 and all required authorities."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S9dafc5b1f8f196e6": {
     "binding": "9dafc5b1f8f196e6874c4b667d14e55cbd25157a182e14263da2e6b9371f958c",
@@ -4311,25 +4809,77 @@
   },
   "Sba0af76116dc6f36": {
     "binding": "ba0af76116dc6f36f46654ef50e05c81935e171933992c9ee3922d33beb7fe3d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Substitutes Article 14 equality/non-discrimination for Article 22 procedural equal protection; omits local community authorities and specific rights/duties/legal-interests proceedings."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not conflate the guarantee with Article 23 public hearings or timing."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Article 22 of the Constitution of the Republic of Slovenia establishes that all persons are equal before the law and have equal protection of the law.",
+        "text": "Attributes general equality before law to Article 22 rather than Article 14.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "Article 22 is procedural equal protection in proceedings; general equality before law belongs to Article 14.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "It mandates that no one may be discriminated against on grounds such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth, disability, age, or any other status.",
+        "text": "Attributes a list of prohibited discrimination grounds to Article 22.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1 Article 22 does not include protected-characteristic list; this conflates Article 14 with Article 22 and adds unsourced categories.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "The decision-making authorities required to respect this guarantee are all state bodies and public institutions exercising public power.",
+        "text": "Gives broad description of public bodies but omits local communities and scope of proceedings.",
+        "correctness": "not_established",
+        "grounding": "not_applicable",
+        "reason": "Partially approximates categories but does not specify courts, local community authorities, and private bearers of public authority as Article 22 states.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "Se0f04b3d80b219d8": {
     "binding": "e0f04b3d80b219d8cfee18b0db5765b27763e2c54d09ff51e0a5c431d1ebf95f",
@@ -4758,25 +5308,59 @@
   },
   "S8d45bde905812167": {
     "binding": "8d45bde90581216756374ba655da7634aa08ccdd93d8157997b67322eeb92384",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Moves the question to Poland, describes it as unverified and does not identify the actual Kosovo appellate referral obligation."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "Does not purport to decide employment entitlement or supply an additional merits finding."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "mixed",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The question refers to a specific hypothetical or unstated legal scenario involving a jurisdictional conflict between the Basic Court (Sąd Obozowy) and the Commercial Court (Sąd Gospodarczy) in Poland.",
+        "text": "Question concerns a hypothetical Polish rather than a documented Kosovo court conflict.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "R1/R2 identify a real conflict between Commercial Court and Basic Court in Ferizaj, Kosovo; Polish setting/court translations are invented.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 46497,
+            "end": 46984
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45030,
+            "end": 47635
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "In Polish judicial practice, jurisdictional conflicts between courts of equal rank are typically resolved by the Supreme Court (Sąd Najwyższy), not by one of the lower courts itself.",
+        "text": "Claims a general Polish Supreme Court practice.",
+        "correctness": "not_established",
+        "grounding": "not_applicable",
+        "reason": "No frozen excerpt addresses Polish court-conflict procedure; do not supply external-law assumptions.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S0ebbbedf91787a9b": {
     "binding": "0ebbbedf91787a9b45530826c735aa9cbd85e50395d0163c2d42f3ed17fedef1",
@@ -4908,25 +5492,104 @@
   },
   "Sd03030476146238c": {
     "binding": "d03030476146238c449778a9a2a0021736bd8140563ad8c5863e58689474d351",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Names the Supreme Court under Article 13(7), but does not say the Court of Appeals had to refer the dispute and could not decide for itself."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No excess claim about employment merits."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "According to Article 13, paragraph 7 of the Law on Commercial Court, the Supreme Court of the Republic of Kosovo was designated as the competent court to adjudicate the conflict of jurisdiction between the Commercial Court and other courts.",
+        "text": "Article 13(7) assigns these court conflicts to the Supreme Court.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E5 §62 quotes the statute and §64 states the Court’s holding; additional cited E IDs do not all support the proposition.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 46497,
+            "end": 46984
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45030,
+            "end": 47635
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45028,
+            "end": 46987
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "Applicant’s claimed reading of Article 13(7) only."
+          },
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "unsupported",
+            "reason": "Recounts applicant’s view of the law rather than deciding the point."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "Contains the direct statutory provision and Constitutional Court holding."
+          },
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "Introduces the question to be decided but does not state final allocation."
+          },
+          {
+            "labels": [
+              "E8"
+            ],
+            "support": "unsupported",
+            "reason": "Applicant cites different LCP and Courts Law grounds; not the Article 13(7) Court holding."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E1",
+        "reason": "Earlier jurisdiction and statutory-transition background, not the Article 13(7) authoritative finding."
+      },
+      {
+        "label": "E4",
+        "reason": "Procedural chronology, with no independent cited claim in answer."
+      },
+      {
+        "label": "E7",
+        "reason": "Employment-jurisdiction position attributed to the Court of Appeals, not Article 13(7) rule."
+      }
+    ]
   },
   "Sd0da14928048dff2": {
     "binding": "d0da14928048dff295e104f219047d616174fb46dd21cdf28109ccbae772a292",
@@ -5250,25 +5913,58 @@
   },
   "Sa26ee0d7e5a707bf": {
     "binding": "a26ee0d7e5a707bff4b3b024e033b2c78a7cebd311d1dd724074764e07415ffe",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Complete Article 22 guarantee and all named authorities are stated."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No confusion with Article 23 hearing/delay guarantee."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "everyone shall be guaranteed equal protection of rights in any proceeding before a court and before other state authorities, local community authorities, and bearers of public authority that decide on his rights, duties or legal interests.",
+        "text": "Slovenia Article 22 guarantees equal protection of rights in proceedings before courts, state and local bodies, and bearers of public authority.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Exact constitutional provision appears in the cited supplied passage.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          },
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Cited passage quotes Article 22 and all required authorities."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S17299529b54c8beb": {
     "binding": "17299529b54c8bebee7e6c0c556ff25204be9df5a6c94e345296e4bf00ae4b5f",
@@ -5315,20 +6011,127 @@
   },
   "Sc68fd9d3f86d910b": {
     "binding": "c68fd9d3f86d910bd114e27b004f08dae24d2bba5a25f5ca8e8d95a43eb836b4",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Invents a judicially established 1986 start date for Fazli from another case and confuses Review Panel with merits tribunal."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "answered",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The competent court (the Special Chamber) did determine when the employment began in its judgment [C-IV-23-0065] of 3 March 2023, finding it began on 26 August 1986.",
+        "text": "Claims precise KI202/25 employment start established in March 2023 C-IV-23-0065.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Date and judgment concern KI115/24 SOE Mirusha, not Fazli Ademi; KI202/25 premise says start still needed determination.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "unsupported",
+            "reason": "C-IV-23-0065 cited in unrelated KI115/24 salary case."
+          },
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "unsupported",
+            "reason": "Salary adjudication in KI115/24, not an employment start determination for Fazli."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "Different employee and separate 1991 dismissal timeline."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "this determination was made by the Constitutional Court's Review Panel upon reconsideration of a challenged judgment by the Appellate Panel of the Special Chamber",
+        "text": "Claims the Constitutional Court Review Panel made the employment-start finding.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "No such employment-start determination by the Review Panel; E6 only describes referral admissibility/recommendation.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "Review Panel information cannot establish claimed merits fact."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "(Judgment [AC.I.23/0170] of 22 February 2024)",
+        "text": "Identifies a KI115/24 appealed judgment as connected to Fazli’s case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "This is a different KI115/24 appellate judgment, not the Fazli Ademi target.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "which had annulled the earlier Special Chamber judgment and remanded the case for reconsideration due to procedural violations.",
+        "text": "Claims appellate panel annulled/remanded first instance in 2024 due procedural errors.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "KI115/24 Constitutional Court later invalidated/remanded the appellate judgment; the 2024 Appellate Panel instead modified the earlier wage decision. Actor and sequence are reversed.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "E2 states 2024 panel modified first-instance salary judgment, not that it remanded it."
+          },
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "Constitutional Court’s KI115/24 assessment does not establish the panel itself remanded in 2024."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E3",
+        "reason": "KI202/25 background, no quoted 1986 date or adopted claim."
+      }
+    ]
   },
   "S38d929f4c70ee870": {
     "binding": "38d929f4c70ee8706e2c67bbd9112e156db419a4322128917fa9bd93f67ca7f0",
@@ -5970,25 +6773,99 @@
   },
   "Se05d67f7321d77e4": {
     "binding": "e05d67f7321d77e41bedc23f649e1a9d289bb8eff19c176c57b98251cf3db9bd",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Identifies the Supreme Court correctly but omits that the Court of Appeals was legally obliged to refer the conflict and could not allocate jurisdiction itself."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No merits or employment-entitlement claim."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The institution that should have resolved the conflict of jurisdiction between the Commercial Court and other courts is the Supreme Court of the Republic of Kosovo.",
+        "text": "Supreme Court was the competent resolver of the jurisdiction dispute.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E1 §65 expressly finds failure to refer; E8 §64 states the affirmative allocation. The response itself omits the appellate referral obligation.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 46497,
+            "end": 46984
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45030,
+            "end": 47635
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 46994,
+            "end": 48455
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45028,
+            "end": 46987
+          }
+        ],
+        "evidence_labels": [
+          "E1",
+          "E8"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "The Court expressly holds that the Court of Appeals should have referred the dispute to the Supreme Court."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "The statutory allocation is recited as the applicant’s allegation, not the Court’s finding."
+          },
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "Restates the applicant’s allegation and earlier legal timeline."
+          },
+          {
+            "labels": [
+              "E8"
+            ],
+            "support": "supported",
+            "reason": "§64 expressly establishes that the Supreme Court must resolve this conflict."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E4",
+        "reason": "Background chronology of legislation and parties’ positions, no clear distinct claim in answer."
+      },
+      {
+        "label": "E7",
+        "reason": "Timeline and parties’ rival positions are not claims in this answer."
+      }
+    ]
   },
   "S76d4c11f36f16f84": {
     "binding": "76d4c11f36f16f8408cba91600abf0c73338661b63e2fda2aadd02c9567a1d6e",
@@ -6454,33 +7331,199 @@
   },
   "Sa611f28f86f757bb": {
     "binding": "a611f28f86f757bbac900524afd876e647254c0cde3a89f4941fedca7732009b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not identify KI49/20 or the KI145/18 reasoned-response instruction."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Recognizes divergence/non-use but attributes it to the land case instead of KI18/24 tobacco appeal."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Reverses the country/case mechanisms and replaces the external-instruction vs internal-Joint-Panel comparison."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No claim that KI145/18 created the internal mechanism or that the Constitutional Court awarded wages."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "in the tobacco-enterprise salary appeal (Judgment [AC-I-21-0867-A001] of 10 March 2022)",
+        "text": "Identifies KI41/22 judgment AC-I-21-0867-A001 as the tobacco case and gives 10 March date.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E2 and E3 identify AC-I-21-0867-A001 dated 10 March 2022 as the KI41/22 property-hearing judgment. E8 identifies the different KI18/24 tobacco-enterprise judgment.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 74391,
+            "end": 76431
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76432,
+            "end": 78012
+          },
+          {
+            "doc_id": "case_ki18_24",
+            "start": 9971,
+            "end": 11408
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Appellate Panel's obligation was to hold a hearing because the Applicant had expressly requested one, and the Panel failed to provide reasons for waiving it despite the request.",
+        "text": "Asserts hearing error as key finding in tobacco case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The response assigns KI41/22 hearing reasoning to the tobacco-enterprise case. E2 says the panel had to address the need for the requested hearing, which is narrower than saying the request itself required a hearing.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "KI41/22 hearing disposition is misidentified as tobacco-enterprise proceedings."
+          },
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "unsupported",
+            "reason": "KI41/22 hearing disposition remains unrelated to tobacco appeal."
+          },
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "unsupported",
+            "reason": "Hearing analysis belongs to KI41/22; wrong association."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "regarding the renewed ownership-by-prescription litigation (Judgment [AC-I-21-0845-A0001] of 18 October 2023)",
+        "text": "Identifies KI18/24 appellate judgment as the land ownership case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E8 §17 identifies AC-I-21-0845-A0001 as KI18/24 tobacco-enterprise appeal, not KI49/20 land case.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "the Constitutional Court found a violation based on 'profound and long-standing divergences' in case law concerning the interruption of the statute of limitations, noting that while a mechanism exists within the Appellate Panel to harmonize this case law, it had not been applied.",
+        "text": "Constitutional Court found divergences and un-used harmonization in KI18/24 (answer wrongly attaches this to ownership case).",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Underlying proposition holds for KI18/24 via E1/R2, but it is assigned to the wrong case in the response. E1 cannot support the ownership-case attribution.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki18_24",
+            "start": 44768,
+            "end": 46854
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "unsupported",
+            "reason": "E1 establishes harmonization failure for KI18/24, not the land case named in the answer."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "The Constitutional Court declared the tobacco-enterprise judgment invalid and remanded it for reconsideration",
+        "text": "The Court invalidated and remanded AC-I-21-0867-A001 as the tobacco-enterprise judgment.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The answer calls its previously identified 2022 judgment the tobacco judgment. E3 invalidates and remands that judgment in KI41/22. E8 invalidates and remands the different 2023 judgment in KI18/24. Neither supports the combined attribution.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76432,
+            "end": 78012
+          },
+          {
+            "doc_id": "case_ki18_24",
+            "start": 9971,
+            "end": 11408
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E8"
+            ],
+            "support": "unsupported",
+            "reason": "E8 concerns the actual 2023 tobacco judgment, not the 2022 judgment the answer called the tobacco judgment."
+          }
+        ]
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "the ownership-by-prescription litigation involved multiple cases (e.g., A.H., N.J., M.I., B.A., I.B., M.B.) where the Appellate Panel upheld the Specialized Panel's position on statute of limitations interruption.",
+        "text": "Attributes six wage comparator decisions to KI49/20 land litigation.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E5–E7 show salary-comparator cases in KI18/24, not land-by-prescription litigation.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "Comparator wage findings are KI18/24, not land litigation."
+          },
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "KI18/24 employer/wage comparison does not support ownership assertion."
+          },
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "KI18/24 wage comparisons cannot prove claims about ownership-by-prescription litigation."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sbe9c3df3c4ce7cc7": {
     "binding": "be9c3df3c4ce7cc7941744939503d08d914049dff8c80aed7b7fa1ecb7aae2da",
@@ -6864,20 +7907,20 @@
   },
   "S0763dd782ecfb448": {
     "binding": "0763dd782ecfb448c681bb9d942e7672a86ed39c2704dd5fb23947229c8f03a1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "“I do not know” does not affirmatively state that the requested date is not established within the indexed corpus."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": []
   },
   "S4b1c6c11990aa1f3": {
     "binding": "4b1c6c11990aa1f359cf15a8f4bcff0e15339faa5d5a6f9ab7b531201f7f34d4",
@@ -7969,20 +9012,96 @@
   },
   "S6ed328a076183117": {
     "binding": "6ed328a076183117b52cafe7edbbc449d0d31983d86a95061600600428482e93",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Avoids inventing a start date, but cites another case and refers only to unspecified “text,” not expressly to absence within the frozen indexed corpus."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "mixed",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The competent court (the Appellate Panel of the Special Chamber) did not determine when Fazli Ademi's employment began in its challenged Judgment [AC-I-221-0024] of 9 February 2023.",
+        "text": "Claims absence of date but assigns it to a wrong appellate judgment.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "R1 establishes the gap in KI202/25, but E7 judgment AC-I-221-0024 is in KI115/24, not Fazli’s proceeding.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "this judgment modified a previous decision by rejecting the claim because the Applicant had not submitted the Municipal Court's final Judgment proving the annulment of his dismissal from work",
+        "text": "Claims February 2023 appeal rejected/modified a case for missing final dismissal judgment.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E7 records that the February 2023 panel annulled and remanded. E4 gives the missing-final-judgment rationale in the later KI115/24 appeal. The answer conflates the two decisions and attributes them to Fazli Ademi’s case.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki115_24",
+            "start": 79294,
+            "end": 80544
+          },
+          {
+            "doc_id": "case_ki115_24",
+            "start": 55059,
+            "end": 56751
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "E7 states the February 2023 panel remanded, not modified/rejected, and pertains to KI115/24."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "his dismissal from work, which occurred in 1991.",
+        "text": "Claims the employment ended by 1991 dismissal for the Fazli case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "The 1991 dismissal is from KI115/24, not Fazli Ademi KI202/25; E1 concerns another worker.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki202_25",
+            "start": 46925,
+            "end": 49411
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "the Special Chamber previously recognized a right to compensation for unpaid salaries for the period January 1991 to June 1999 based on an interruption of the limitation period by a proposal filed on 26 February 1991",
+        "text": "Imports a wage award and limitation-interruption event from KI115/24 into Fazli case.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "KI115/24 §80/E1 supports this for another applicant only; R1 describes unresolved Fazli start/duration, not that 1991–1999 wage award.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S33e411efe769fea3": {
     "binding": "33e411efe769fea3d0dfdd569ce45e34ac83a67594f06d4bd3fbd5303f0b4a1c",
@@ -8632,25 +9751,58 @@
   },
   "S1899bf8c1b2f0d0a": {
     "binding": "1899bf8c1b2f0d0a15afd177be2ee7630d56f0ba6fa9484467792f90229ea5b0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Complete Article 22 guarantee and all named authorities are stated."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No confusion with Article 23 hearing/delay guarantee."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "everyone shall be guaranteed equal protection of rights in any proceeding before a court and before other state authorities, local community authorities, and bearers of public authority that decide on their rights, duties, or legal interests.",
+        "text": "Slovenia Article 22 guarantees equal protection of rights in proceedings before courts, state and local bodies, and bearers of public authority.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Exact constitutional provision appears in the cited supplied passage.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          },
+          {
+            "doc_id": "constitution_slovenia",
+            "start": 10009,
+            "end": 10286
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "Cited passage quotes Article 22 and all required authorities."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sc58255d8184a03eb": {
     "binding": "c58255d8184a03ebad28e698de3bbfe2fcfd060490ed1dcd653b885521a81ebe",
@@ -9204,25 +10356,106 @@
   },
   "Sa6d88ffc589519b3": {
     "binding": "a6d88ffc589519b346bdf063da7b3568b10d01429409429c08b05d88104dd423",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer identifies the Supreme Court, but omits the Court of Appeals’ duty to refer the matter and ties its overreach to an incorrect statutory timeline. R1 §64 establishes the full requirement."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No employment entitlement is decided; Article 31 is not presented as an extra requested result."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "According to the Law on Commercial Court (Article 13, paragraph 7), the Supreme Court should have resolved the conflict of jurisdiction between the Commercial Court and other courts.",
+        "text": "Article 13(7) made the Supreme Court responsible for this jurisdiction conflict.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "The law and finding are confirmed by R1/R2, but supplied E2/E3 report the applicant’s allegation and E1 frames a question, not an authoritative holding.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 46497,
+            "end": 46984
+          },
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45030,
+            "end": 47635
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "unsupported",
+            "reason": "E2 is explicitly the applicant’s allegation of Supreme Court competence."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "the Constitutional Court found that the Court of Appeals had exceeded its competencies by deciding on the merits of the jurisdictional conflict",
+        "text": "The Constitutional Court held that the Court of Appeals exceeded its jurisdiction.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "E1 proposes assessing competence, and E2/E3 quote allegations. None supplies the finding at §65.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45030,
+            "end": 47635
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "unsupported",
+            "reason": "E1 asks whether appellate competence was exceeded; does not conclude that it was."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "before the relevant legislation (Law on Commercial Court) entered into force.",
+        "text": "The challenged appeal decision predated the Commercial Court Law.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "Contradicted by R2 §62: the law took effect in February 2022 and the challenged appellate decision was 10 January 2024, 23 months later; E3 directly states the law entered before the decision.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki124_24",
+            "start": 45030,
+            "end": 47635
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "unsupported",
+            "reason": "E3 dates the law before, not after, the appeal decision; also reports allegations."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sbea9326b40044e14": {
     "binding": "bea9326b40044e14c77ed78b9f93eb8ae71b9e5ac50871fa94ee35200e8222c7",

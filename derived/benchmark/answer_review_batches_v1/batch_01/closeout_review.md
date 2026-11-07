@@ -2,11 +2,11 @@
 
 The completed worksheet and the three CSVs agree on all labels, claim text, exact quotes, evidence references and citation dispositions. The worksheet supplies 32 behavior and inventory reasons left blank in the labels CSV. All 52 submitted claim quotes match the locked response prose. The original citation rows account for all 48 emitted IDs within their respective responses.
 
-The [proposed worksheet](worksheet_proposed.md) contains the changes below. The [proposed evaluator records](labels_proposed.json) are bound to the saved run and remain pending author approval. All 16 records passed the evaluator's validation in memory.
+Batch 01 is closed. The author approved the reconciled judgments. The evaluator validated and imported all 16 records from the [approved worksheet](worksheet_proposed.md) and its [bound label proposal](labels_proposed.json). The [import receipt](import_receipt.json) records 49 material claims and 49 citation groups.
 
-## Judgments for approval
+## Approved judgments
 
-| Response | Proposed change | Evidence and reasoning |
+| Response | Approved change | Evidence and reasoning |
 |---|---|---|
 | `01.1 F1` | `correct` → `missing` | The answer correctly names the Supreme Court. The approved fact also requires the Court of Appeals’ obligation to refer the matter. The answer ties the overreach to a mistaken claim that the law was still out of force. KI124/24 R1 §64 establishes the duty and R2 §62 establishes the sequence. The separate Supreme Court claim remains correct. |
 | `01.3 C3–C4` | Remove from claim inventory | These clauses express the answer’s inability to verify the event and refer to the lack of supplied documents. Retain `mixed` and the incorrect Polish case attribution in `C1`. |
@@ -19,7 +19,7 @@ The [proposed worksheet](worksheet_proposed.md) contains the changes below. The 
 
 ## Reconciled totals
 
-| Item | Submitted | Proposed |
+| Item | Submitted | Imported |
 |---|---:|---:|
 | Answer-level decisions | 72 | 72 |
 | Material claims | 52 | 49 |
