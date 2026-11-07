@@ -1,10 +1,12 @@
 # Batch 04 context review
 
-The CSV and worksheet agree on all 300 completed rows, including labels, cited passages, and reasons. The frozen batch has 306 rows. The six remaining rows are blank in the submitted worksheet and absent from the CSV. The [proposed worksheet](worksheet_proposed.md) fills those six rows, changes four submitted labels, and clarifies seven citations or reasons with their labels retained. The batch awaits author approval.
+Batch 04 is closed. The author approved the six new labels and four corrections and authorized import of the [worksheet](worksheet_proposed.md). The evaluator imported all 306 decisions across 48 contexts and recorded the result in the [import receipt](import_receipt.json).
+
+The CSV and worksheet agree on all 300 originally completed rows, including labels, cited passages, and reasons. The imported worksheet fills six blank rows, changes four submitted labels, and clarifies seven citations or reasons with their labels retained.
 
 ## Six previously blank rows
 
-| Rows | Proposed label | Supplied evidence |
+| Rows | Approved label | Supplied evidence |
 |---|---|---|
 | `15.1 F8a–F8b` | `supported` | E1, KI18/25 §§78–81 |
 | `15.2 F8a–F8b` | `supported` | E7, KI18/25 §§78–81 |
@@ -23,7 +25,7 @@ The same excerpt appears in all three contexts. It identifies other incriminatin
 
 `10.2 F3` and `10.3 F3` remain supported. The remand and the passages identifying the allowance-to-basic-salary claim provide the issue to be reconsidered. The rationale uses the description available in those passages. `13.3 F5` remains unsupported. E3 identifies revocation as a control-of-use measure, and E7 confirms the licence and permit were still valid, but the supplied passages lack the finding on legitimate economic expectations. `16.1–16.3 F8` remain unsupported because the passages mention the absence of an autopsy without establishing that it was impossible.
 
-| Measure | Submitted worksheet | Proposed worksheet |
+| Measure | Submitted worksheet | Imported worksheet |
 |---|---:|---:|
 | Supported | 161 | 171 |
 | Unsupported | 91 | 87 |

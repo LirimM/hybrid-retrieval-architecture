@@ -69,68 +69,81 @@
   },
   "S6d78c70db422b2bd": {
     "binding": "6d78c70db422b2bda16be3fb71894d6df8f8a6cc45b2d8f9df10687635b1ecf5",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court rejects non-disclosure for want of exceptional/specific justification.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds Article 31 access-to-court infringement.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative invalidation of this Supreme Court revision appears.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative remand of the revision for reconsideration appears.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-disclosure and access-to-court issues are distinct; this qualification blocks treating anonymity rejection as a property-title decision.",
         "evidence_labels": []
       }
     }
   },
   "S8b9ea3d597af00e8": {
     "binding": "8b9ea3d597af00e87b14251113c7a25ae5bfb39d4a63671a871a8cd1a5673cd9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative text identifies the dated Ministry decision and the Court of Appeals decision upholding it.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court recognises the resulting administrative determination as final and binding/res judicata.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court lists four subsequent acts inconsistent with Article 31.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court lists the same four acts as inconsistent with Article 46.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents collapsing separate Article 31 finality and Article 46 property findings or inferring a compensation award.",
         "evidence_labels": []
       }
     }
@@ -279,39 +292,49 @@
   },
   "S18af0540199240c8": {
     "binding": "18af0540199240c8bf8543e1a0dbeae755a671b04df5d0674b8b6075abf79118",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court treats the identified AmCham award as final, binding and res judicata.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates enforcement order P.2054/17.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates the second-instance decision 1170/24.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates first-instance decision 1033/22.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates Appeals decision 4647/20.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guard prevents treating invalidated enforcement acts as annulment of the arbitration award or reopening the commercial merits.",
         "evidence_labels": []
       }
     }
@@ -464,59 +487,65 @@
   },
   "Scdf3d9ef0b265fd9": {
     "binding": "cdf3d9ef0b265fd9f84d791b3cf9790b3ab9793d5ed6d74b478659b16da3d9ea",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The relevant item is Shtime Municipality’s undisclosed appeal response.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Article 187(2) required service of that response on the opposing party.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The applicant was disadvantaged by non-notification under adversarial-proceedings principles.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No KI113/25 Ministry clarification obtained by the deciding court is present.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No Court finding states that a ministry clarification was received after the hearing.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No evidence establishes the substance of the clarification about allowance entitlement.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No finding establishes its influence on the Supreme Court’s reasoning.",
         "evidence_labels": []
       },
       "F8": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. The failure to send that opinion for comment is unproven.",
         "evidence_labels": []
       },
       "F9": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. Only one side of the comparison is present; the Ministry-of-Health opinion is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a guard against alleging decisive reliance on the municipal response or conflating different remedy questions; no separate support is necessary.",
         "evidence_labels": []
       }
     }
@@ -622,39 +651,39 @@
   },
   "S839efbf1df1bc541": {
     "binding": "839efbf1df1bc5419831251dc928c4d32592a071af3aa8394ca5e40ef56f018c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court finding establishes that this employee’s employment relationship was undisputed.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No evidence establishes the need to hear the applicant and Liquidation Authority about employment start/duration in KI202/25.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Article 31 no-hearing violation in this specific case is absent.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative order invalidates this case’s appellate judgment.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative remand of this case’s appellate judgment is shown.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification guards against misdescribing the €12,016.90 claim as an award or confusing it with the distinct €1,000.74 issue; no affirmative support is needed.",
         "evidence_labels": []
       }
     }
@@ -744,29 +773,33 @@
   },
   "S0bfc833795b9f260": {
     "binding": "0bfc833795b9f26090620055326ca3272b81cbe3ecb64b4f2ae5865342162fe2",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court declares the specifically identified CML no.13/2024 judgment invalid.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court’s proceedings summary in KI113/25 paragraph 9 expressly records its decision to remand judgment CML no. 13/2024. The judgment number is visible before the passage cuts off.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied passages do not establish that the COVID-19 allowance merits remain for regular courts.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification excludes a constitutional award or substantive ruling on allowance entitlement; it is not a separately demanded answer unit.",
         "evidence_labels": []
       }
     }
@@ -993,29 +1026,36 @@
   },
   "S66b4822bfcafbdd6": {
     "binding": "66b4822bfcafbdd6b30da06eaa86875e68364bd07ec6c299701dbfd26472a205",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court declares the specifically identified CML no.13/2024 judgment invalid.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court remands that Supreme Court judgment for reconsideration.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E6 remands the judgment for reconsideration. E7 identifies the issue as the claim for allowances to basic salary and names Government Decision 18/38 in the related proceedings.",
+        "evidence_labels": [
+          "E6",
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification excludes a constitutional award or substantive ruling on allowance entitlement; it is not a separately demanded answer unit.",
         "evidence_labels": []
       }
     }
@@ -1051,39 +1091,49 @@
   },
   "Sf9a93e8d3d4bfd43": {
     "binding": "f9a93e8d3d4bfd4331b250edf079410d04a15edd641c02195c4d58d09f25f8e3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court treats the identified AmCham award as final, binding and res judicata.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates enforcement order P.2054/17.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates the second-instance decision 1170/24.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates first-instance decision 1033/22.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates Appeals decision 4647/20.",
+        "evidence_labels": [
+          "E5"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guard prevents treating invalidated enforcement acts as annulment of the arbitration award or reopening the commercial merits.",
         "evidence_labels": []
       }
     }
@@ -1155,29 +1205,31 @@
   },
   "S56559cb4a679abf3": {
     "binding": "56559cb4a679abf36ff38abba0a07cc9477c7e8f89c64563edfab19d9d0895f7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative clause declaring the late-filing rejection invalid appears.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative remand clause appears; reporting the filing error does not establish disposition.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court reserves the substance of the complaint for the Appellate Prosecution Office.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This avoids treating reopening of a prosecutor appeal as a successful underlying criminal complaint and avoids inconsistent translations of decision identifiers.",
         "evidence_labels": []
       }
     }
@@ -1706,34 +1758,42 @@
   },
   "S106e703ad0c1113b": {
     "binding": "106e703ad0c1113ba0e43a7308f290b68f0df05e810611be4ca3da4bb12ccc70",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says T.R.’s prior authorisation was not revoked.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "A.Q. was proposed as second counsel and already acted for a co-accused in the same proceeding.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Article 54 prohibits common counsel for two defendants to prevent conflicting interests.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court notes the applicant retained counsel; the restriction was only partial.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guard prevents assuming all representation was denied or any decision on the criminal charge; those are not separately requested facts.",
         "evidence_labels": []
       }
     }
@@ -2086,39 +2146,39 @@
   },
   "Se102d9439a807a8f": {
     "binding": "e102d9439a807a8fdba4ecfd61277f36f4501d0857698b300b629c9e2568711c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court finding establishes that this employee’s employment relationship was undisputed.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No evidence establishes the need to hear the applicant and Liquidation Authority about employment start/duration in KI202/25.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Article 31 no-hearing violation in this specific case is absent.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative order invalidates this case’s appellate judgment.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative remand of this case’s appellate judgment is shown.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification guards against misdescribing the €12,016.90 claim as an award or confusing it with the distinct €1,000.74 issue; no affirmative support is needed.",
         "evidence_labels": []
       }
     }
@@ -2219,39 +2279,50 @@
   },
   "Sf2c7bd3cf28285c2": {
     "binding": "f2c7bd3cf28285c2ad0466aec373ce7165a5b74f74541903ef645dedd7671d4a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court treats the conditional hearing request as genuine, not an implied waiver.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court records that neither SCSC instance held a hearing.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court identifies contested factual and legal issues, not an exclusively legal review.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Appellate Panel neither addressed the request nor adequately justified dispensing with oral proceedings.",
+        "evidence_labels": [
+          "E3",
+          "E4"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds an Article 31 hearing violation.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a case-specific limitation against inferring a universal appellate-hearing rule or deciding property merits.",
         "evidence_labels": []
       }
     }
@@ -2514,39 +2585,48 @@
   },
   "S3b51e5c67f42afbb": {
     "binding": "3b51e5c67f42afbba3e8c2ddf7fe379591252085938fa007dcf41fe8724ea6b3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The specific 17 July request and 21 July emailed draft translation are not established by the supplied passages.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court describes the untranslated later audit/appeal materials and Albanian-only judicial proceedings.",
+        "evidence_labels": [
+          "E1",
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds no waiver of the requested official language.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause holds a violation of Article 5.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause holds a violation of Article 31.",
+        "evidence_labels": [
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification prevents inferring that no draft was ever translated or that later compliance occurred; it is an overclaim guard, not an additional fact required in the answer.",
         "evidence_labels": []
       }
     }
@@ -2586,59 +2666,65 @@
   },
   "Sc7732827db4b0d62": {
     "binding": "c7732827db4b0d626a64cf5738ae2df1f5ef7c3c29cbe3b1b90094907718ddbd",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The relevant item is Shtime Municipality’s undisclosed appeal response.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Article 187(2) required service of that response on the opposing party.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The applicant was disadvantaged by non-notification under adversarial-proceedings principles.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No KI113/25 Ministry clarification obtained by the deciding court is present.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No Court finding states that a ministry clarification was received after the hearing.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No evidence establishes the substance of the clarification about allowance entitlement.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No finding establishes its influence on the Supreme Court’s reasoning.",
         "evidence_labels": []
       },
       "F8": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. The failure to send that opinion for comment is unproven.",
         "evidence_labels": []
       },
       "F9": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. Only one side of the comparison is present; the Ministry-of-Health opinion is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a guard against alleging decisive reliance on the municipal response or conflating different remedy questions; no separate support is necessary.",
         "evidence_labels": []
       }
     }
@@ -2674,44 +2760,57 @@
   },
   "Sf194dc43c3a6ae04": {
     "binding": "f194dc43c3a6ae042556d810755dc45cea9961019b42a068eb0897ee01a4458a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court expressly calls the minor’s testimony unlawfully obtained under the Criminal Procedure Code.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court identifies guilty plea, border/video records and intercepted conversations as additional evidence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says this testimony was not the sole or decisive evidence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds noncompliance with Article 31 on the testimony issue.",
+        "evidence_labels": [
+          "E5",
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The constitutional finding is expressly declaratory.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Supreme Court criminal judgment remains effective; no annulment was ordered.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification prevents treating inadmissible testimony as acceptable or requiring retrial; it is not an additional requested factual finding.",
         "evidence_labels": []
       }
     }
@@ -2982,49 +3081,55 @@
   },
   "S049782a23fdb220d": {
     "binding": "049782a23fdb220dcadb6ca3b60bb98cb267daa373c43684e032b99316e96807",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki159_20. No affirmative finding confirms that trademark registration was left in force.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki159_20. The specific trademark-signs dispute and exclusion of another producer are not established.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki159_20. A lower-court position alone does not establish the Constitutional Court’s non-arbitrariness conclusion.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki159_20. There is no Constitutional Court finding rejecting Article 46 interference in KI159/20.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Evidence of licence revocation does not itself establish the complete control-of-property and legitimate-expectations classification.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E3 paragraph 249 identifies the lack of compensation or a transition period. E1 paragraph 250 gives the Court’s resulting disproportionality assessment.",
+        "evidence_labels": [
+          "E1",
+          "E3"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds an Article 46 violation in the licence dispute.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification excludes cancellation of the trademark, equipment confiscation, licence-expiry calculations, and universal licensing generalisations.",
         "evidence_labels": []
       }
     }
@@ -3093,157 +3198,184 @@
   },
   "Sbe5811b5482cad05": {
     "binding": "be5811b5482cad05ac2a37afef65283057658c64cd3c66b10a3438a4a4f148a2",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI111/25 paragraph 150 places death during the suspension, and paragraphs 130 and 131 distinguish the suspended execution of imprisonment and future return to custody from ongoing legal supervision.",
+        "evidence_labels": [
+          "E5",
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "State authorities provided medical care during custody.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "A diagnosis or treatment history alone does not establish a known fatal cause of death.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Court’s case-specific decision not to trigger an independent-investigation duty is missing.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Prosecutors undertook an investigation of alleged medical negligence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Additional specialist expert evidence was obtained.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E2 records that the applicant used available remedies to raise objections to the expert material. E4 confirms that the Appellate Prosecution Office considered the appeal.",
+        "evidence_labels": [
+          "E2",
+          "E4"
+        ]
       },
       "F8": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "A request for autopsy, or a reference to an unspecified forensic examination, does not conclusively establish why autopsy was impossible.",
         "evidence_labels": []
       },
       "F9": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Other investigative material was available despite the absence of autopsy.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F10": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Constitutional Court’s no-institutional-failure assessment is not shown.",
         "evidence_labels": []
       },
       "F11": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Constitutional Court’s Article 25 non-violation finding is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The comparison is case-specific; this guards against a general no-duty rule, a civil medical-liability ruling, or making autopsy universally mandatory.",
         "evidence_labels": []
       }
     }
   },
   "Sc9f4c11856d68540": {
     "binding": "c9f4c11856d68540e22f565aa0850f0ae99190712ef8b00988c1f2256552b559",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The relevant item is Shtime Municipality’s undisclosed appeal response.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Article 187(2) required service of that response on the opposing party.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The applicant was disadvantaged by non-notification under adversarial-proceedings principles.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No KI113/25 Ministry clarification obtained by the deciding court is present.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No Court finding states that a ministry clarification was received after the hearing.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No evidence establishes the substance of the clarification about allowance entitlement.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No finding establishes its influence on the Supreme Court’s reasoning.",
         "evidence_labels": []
       },
       "F8": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. The failure to send that opinion for comment is unproven.",
         "evidence_labels": []
       },
       "F9": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. Only one side of the comparison is present; the Ministry-of-Health opinion is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a guard against alleging decisive reliance on the municipal response or conflating different remedy questions; no separate support is necessary.",
         "evidence_labels": []
       }
     }
   },
   "Sd518f67627dd4b46": {
     "binding": "d518f67627dd4b4682dfc9193740fc8b66c41dbf33e993196b16a6f7e846aad8",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI129/22 paragraphs 98 and 100 identify the applicant’s Article 190 objection and set out the ordinary eight-month limit.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says the appellate court failed to address this essential legal objection.",
+        "evidence_labels": [
+          "E5",
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court holds that lack of review contravened Article 29(4) and ECHR Article 5(4).",
+        "evidence_labels": [
+          "E5"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification disallows an unmade finding that eight months was necessarily unlawful; exceptional statutory extensions are outside this answer.",
         "evidence_labels": []
       }
     }
@@ -3299,39 +3431,48 @@
   },
   "S07013ae2150cb303": {
     "binding": "07013ae2150cb303486069e0b6217fb1f0895ed2654822cd996a7ba8113f99ba",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The specific 17 July request and 21 July emailed draft translation are not established by the supplied passages.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court describes the untranslated later audit/appeal materials and Albanian-only judicial proceedings.",
+        "evidence_labels": [
+          "E2",
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds no waiver of the requested official language.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause holds a violation of Article 5.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause holds a violation of Article 31.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification prevents inferring that no draft was ever translated or that later compliance occurred; it is an overclaim guard, not an additional fact required in the answer.",
         "evidence_labels": []
       }
     }
@@ -3377,39 +3518,49 @@
   },
   "S1a5281c6207aef52": {
     "binding": "1a5281c6207aef529a4aaa55973ab02cbaca9c8869674e0abc7ec25580f884bf",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court treats the identified AmCham award as final, binding and res judicata.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates enforcement order P.2054/17.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates the second-instance decision 1170/24.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates first-instance decision 1033/22.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The enacting clause invalidates Appeals decision 4647/20.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guard prevents treating invalidated enforcement acts as annulment of the arbitration award or reopening the commercial merits.",
         "evidence_labels": []
       }
     }
@@ -3691,34 +3842,36 @@
   },
   "S9dafc5b1f8f196e6": {
     "binding": "9dafc5b1f8f196e6874c4b667d14e55cbd25157a182e14263da2e6b9371f958c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The dated Ministry A-188/18 decision and Appeals decision 4881/19 are not established together.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court recognises the resulting administrative determination as final and binding/res judicata.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The full four acts and the Article 31 incompatibility holding are missing.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The full four acts and the Article 46 incompatibility holding are missing.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents collapsing separate Article 31 finality and Article 46 property findings or inferring a compensation award.",
         "evidence_labels": []
       }
     }
@@ -3852,29 +4005,31 @@
   },
   "Sce99b940ea7dbc26": {
     "binding": "ce99b940ea7dbc2670c17c0fd4bbcaa63bc49766eb6e94297fed5af70fd27765",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative clause declaring the late-filing rejection invalid appears.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative remand clause appears; reporting the filing error does not establish disposition.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court reserves the substance of the complaint for the Appellate Prosecution Office.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This avoids treating reopening of a prosecutor appeal as a successful underlying criminal complaint and avoids inconsistent translations of decision identifiers.",
         "evidence_labels": []
       }
     }
@@ -3922,73 +4077,92 @@
   },
   "S8fd0896333c40f88": {
     "binding": "8fd0896333c40f88504f8204c23de5885710e5dd8f138c53d38d0f2f78aae20e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says T.R.’s prior authorisation was not revoked.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "A.Q. was proposed as second counsel and already acted for a co-accused in the same proceeding.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Article 54 prohibits common counsel for two defendants to prevent conflicting interests.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court notes the applicant retained counsel; the restriction was only partial.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guard prevents assuming all representation was denied or any decision on the criminal charge; those are not separately requested facts.",
         "evidence_labels": []
       }
     }
   },
   "Scc418a02a93bf123": {
     "binding": "cc418a02a93bf12300b68fa1a392a9779ecc908da9114e2ea2d335f0816e418e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court expressly states that the employment relationship itself was undisputed.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court required a hearing on employment start and duration with both the applicant and Liquidation Authority.",
+        "evidence_labels": [
+          "E1",
+          "E7"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The absence of a required hearing infringed Article 31.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause invalidated the Appellate Panel judgment.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause remanded that judgment for reconsideration.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification guards against misdescribing the €12,016.90 claim as an award or confusing it with the distinct €1,000.74 issue; no affirmative support is needed.",
         "evidence_labels": []
       }
     }
@@ -4665,78 +4839,99 @@
   },
   "S25216d3bf298f96e": {
     "binding": "25216d3bf298f96e213869f78f44773638660595313b15c9d7795308738b6a47",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative text identifies the dated Ministry decision and the Court of Appeals decision upholding it.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court recognises the resulting administrative determination as final and binding/res judicata.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court lists four subsequent acts inconsistent with Article 31.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court lists the same four acts as inconsistent with Article 46.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents collapsing separate Article 31 finality and Article 46 property findings or inferring a compensation award.",
         "evidence_labels": []
       }
     }
   },
   "S179d4d44db045ea9": {
     "binding": "179d4d44db045ea9565711d970ecf0a25aff7649a5d0639842252347247f0d85",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court expressly calls the minor’s testimony unlawfully obtained under the Criminal Procedure Code.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court identifies guilty plea, border/video records and intercepted conversations as additional evidence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says this testimony was not the sole or decisive evidence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds noncompliance with Article 31 on the testimony issue.",
+        "evidence_labels": [
+          "E3",
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The constitutional finding is expressly declaratory.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Supreme Court criminal judgment remains effective; no annulment was ordered.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification prevents treating inadmissible testimony as acceptable or requiring retrial; it is not an additional requested factual finding.",
         "evidence_labels": []
       }
     }
@@ -4964,39 +5159,50 @@
   },
   "S2a98c6105d5fbfa1": {
     "binding": "2a98c6105d5fbfa169c22f9161c2b86ad0421718bf0311eab5916513146b5ed9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court treats the conditional hearing request as genuine, not an implied waiver.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court records that neither SCSC instance held a hearing.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court identifies contested factual and legal issues, not an exclusively legal review.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Appellate Panel neither addressed the request nor adequately justified dispensing with oral proceedings.",
+        "evidence_labels": [
+          "E2",
+          "E5"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds an Article 31 hearing violation.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a case-specific limitation against inferring a universal appellate-hearing rule or deciding property merits.",
         "evidence_labels": []
       }
     }
@@ -5172,39 +5378,50 @@
   },
   "S5b274e840e7726f3": {
     "binding": "5b274e840e7726f311529e804a7ea62e3f5aed01477a822cf2e30c29345843b3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court treats the conditional hearing request as genuine, not an implied waiver.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court records that neither SCSC instance held a hearing.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court identifies contested factual and legal issues, not an exclusively legal review.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Appellate Panel neither addressed the request nor adequately justified dispensing with oral proceedings.",
+        "evidence_labels": [
+          "E1",
+          "E4"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds an Article 31 hearing violation.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a case-specific limitation against inferring a universal appellate-hearing rule or deciding property merits.",
         "evidence_labels": []
       }
     }
@@ -5326,29 +5543,34 @@
   },
   "S38d929f4c70ee870": {
     "binding": "38d929f4c70ee8706e2c67bbd9112e156db419a4322128917fa9bd93f67ca7f0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The applicant raised the Article 190 detention-duration objection, including the ordinary eight-month period.",
+        "evidence_labels": [
+          "E3",
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says the appellate court failed to address this essential legal objection.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court holding of Article 29(4)/ECHR Article 5(4) violation appears.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification disallows an unmade finding that eight months was necessarily unlawful; exceptional statutory extensions are outside this answer.",
         "evidence_labels": []
       }
     }
@@ -5496,59 +5718,74 @@
   },
   "S132aad862fc978f7": {
     "binding": "132aad862fc978f7ac7f39bc11bcd2c99f113c24cf337428129e8146bdf5d43a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court has found Article 36 privacy infringed by the retroactively extracted SMS messages.",
+        "evidence_labels": [
+          "E2",
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The defendant could challenge the SMS material.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Those messages were not sole or decisive in the criminal verdict.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The trial as a whole was not found unfair under Article 31 in the SMS case.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court passage identifies the seven-year statutory minimum and ten-year exception threshold as the basis of exemption.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Discussion of inadmissibility or a party’s allegation is not the Court’s express unlawful-obtainment finding.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Constitutional Court finds Article 31 noncompliance regarding the minor’s testimony.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F8a": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI18/25 paragraphs 78 to 81 identify other incriminating evidence and explain why the Court limited relief to a declaratory finding.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F8b": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI18/25 paragraph 81 expressly leaves the challenged Supreme Court judgment in force.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents equating privacy with Article 31, excusing the unlawful minor testimony because of corroboration, or relying on an inconsistent English operative label.",
         "evidence_labels": []
       }
     }
@@ -6139,69 +6376,90 @@
   },
   "S8356900482ab867e": {
     "binding": "8356900482ab867e18ff1641c733991e577703b5e72a1d8eb0f36fed5083b732",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The prisoner was not de facto in state custody after suspension of sentence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "State authorities provided medical care during custody.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The fatal disease and cause of death were known.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds the alleged independent-investigation duty was not triggered here.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Prosecutors undertook an investigation of alleged medical negligence.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI19/26 paragraphs 19 and 20 distinguish the urologist’s report from the expert report obtained from specialists in the relevant fields on the injured party’s proposal.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The affected parties had routes to challenge the evidence and prosecutorial decision.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F8": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "A request for autopsy, or a reference to an unspecified forensic examination, does not conclusively establish why autopsy was impossible.",
         "evidence_labels": []
       },
       "F9": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Other investigative material was available despite the absence of autopsy.",
+        "evidence_labels": [
+          "E7",
+          "E3"
+        ]
       },
       "F10": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds no institutional investigative failure on these facts.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F11": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court concludes the Article 25 procedural allegation was ungrounded.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The comparison is case-specific; this guards against a general no-duty rule, a civil medical-liability ruling, or making autopsy universally mandatory.",
         "evidence_labels": []
       }
     }
@@ -6313,44 +6571,57 @@
   },
   "S08a6e081b3e157b8": {
     "binding": "08a6e081b3e157b8ddf3bd2375464e3f03790a5633dfaa2b50b6f45a7154e46c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court expressly calls the minor’s testimony unlawfully obtained under the Criminal Procedure Code.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court identifies guilty plea, border/video records and intercepted conversations as additional evidence.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says this testimony was not the sole or decisive evidence.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds noncompliance with Article 31 on the testimony issue.",
+        "evidence_labels": [
+          "E6",
+          "E7"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The constitutional finding is expressly declaratory.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Supreme Court criminal judgment remains effective; no annulment was ordered.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification prevents treating inadmissible testimony as acceptable or requiring retrial; it is not an additional requested factual finding.",
         "evidence_labels": []
       }
     }
@@ -6501,69 +6772,86 @@
   },
   "Sca562d2b4cf7a73f": {
     "binding": "ca562d2b4cf7a73fba1800f4997a765b6af5373f7f51cdef1bcea82311410b8a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The prisoner was not de facto in state custody after suspension of sentence.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "State authorities provided medical care during custody.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The fatal disease and cause of death were known.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds the alleged independent-investigation duty was not triggered here.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Prosecutors undertook an investigation of alleged medical negligence.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI19/26 paragraphs 19 and 20 distinguish the urologist’s report from the expert report obtained from specialists in the relevant fields on the injured party’s proposal.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E6 records the appeal challenging the urologist’s report and E5 confirms that the appeal was examined.",
+        "evidence_labels": [
+          "E5",
+          "E6"
+        ]
       },
       "F8": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "A request for autopsy, or a reference to an unspecified forensic examination, does not conclusively establish why autopsy was impossible.",
         "evidence_labels": []
       },
       "F9": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI19/26 paragraph 20 records expert evidence, witness evidence and examination of the defendant.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F10": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Constitutional Court’s no-institutional-failure assessment is not shown.",
         "evidence_labels": []
       },
       "F11": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Constitutional Court’s Article 25 non-violation finding is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The comparison is case-specific; this guards against a general no-duty rule, a civil medical-liability ruling, or making autopsy universally mandatory.",
         "evidence_labels": []
       }
     }
@@ -6620,29 +6908,31 @@
   },
   "S1d9a568465e32f9d": {
     "binding": "1d9a568465e32f9d620443dd26c69ffcd2e26163117c57c147e5bdae973d50f9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative clause declaring the late-filing rejection invalid appears.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No operative remand clause appears; reporting the filing error does not establish disposition.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court reserves the substance of the complaint for the Appellate Prosecution Office.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This avoids treating reopening of a prosecutor appeal as a successful underlying criminal complaint and avoids inconsistent translations of decision identifiers.",
         "evidence_labels": []
       }
     }
@@ -6825,34 +7115,43 @@
   },
   "S1ed2177c91678758": {
     "binding": "1ed2177c91678758ad139ee0468ff869f8a27e1d78f3e00e73fc74c257b12cb9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court rejects non-disclosure for want of exceptional/specific justification.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds Article 31 access-to-court infringement.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause invalidates the Supreme Court revision decision.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause remands that decision for reconsideration.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-disclosure and access-to-court issues are distinct; this qualification blocks treating anonymity rejection as a property-title decision.",
         "evidence_labels": []
       }
     }
@@ -7139,39 +7438,44 @@
   },
   "S2e67a5e718574fc9": {
     "binding": "2e67a5e718574fc95c4296cf1885cde90db49e55881ca013e0cb5305e53c39eb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The specific 17 July request and 21 July emailed draft translation are not established by the supplied passages.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court describes the untranslated later audit/appeal materials and Albanian-only judicial proceedings.",
+        "evidence_labels": [
+          "E1",
+          "E7"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds no waiver of the requested official language.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court holding of an Article 5 violation appears in this context.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court holding of an Article 31 violation appears in this context.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This qualification prevents inferring that no draft was ever translated or that later compliance occurred; it is an overclaim guard, not an additional fact required in the answer.",
         "evidence_labels": []
       }
     }
@@ -7212,34 +7516,43 @@
   },
   "Scb60ed4d7f63a2e6": {
     "binding": "cb60ed4d7f63a2e6b4f5ac0f7f368e2c1a277d9c7d7a55d35ed10fc73a80cf00",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says T.R.’s prior authorisation was not revoked.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "A.Q. was proposed as second counsel and already acted for a co-accused in the same proceeding.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Article 54 prohibits common counsel for two defendants to prevent conflicting interests.",
+        "evidence_labels": [
+          "E2",
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court notes the applicant retained counsel; the restriction was only partial.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guard prevents assuming all representation was denied or any decision on the criminal charge; those are not separately requested facts.",
         "evidence_labels": []
       }
     }
@@ -7363,29 +7676,36 @@
   },
   "S315586584b101bad": {
     "binding": "315586584b101bad99c15f1da4d13370ea0c8c7f5a25884b890532715eabf68a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The applicant raised the Article 190 detention-duration objection, including the ordinary eight-month period.",
+        "evidence_labels": [
+          "E4",
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court says the appellate court failed to address this essential legal objection.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court holds that lack of review contravened Article 29(4) and ECHR Article 5(4).",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification disallows an unmade finding that eight months was necessarily unlawful; exceptional statutory extensions are outside this answer.",
         "evidence_labels": []
       }
     }
@@ -7576,49 +7896,51 @@
   },
   "Sd13483ede985b74d": {
     "binding": "d13483ede985b74d6dfe22e8e84737b11cc1a0630192f986a8c734786a8115bc",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No affirmative finding confirms that trademark registration was left in force.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The dispute concerns excluding another producer from signs with national symbolism.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "A lower-court position alone does not establish the Constitutional Court’s non-arbitrariness conclusion.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no Constitutional Court finding rejecting Article 46 interference in KI159/20.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Evidence of licence revocation does not itself establish the complete control-of-property and legitimate-expectations classification.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Court’s lack-of-compensation/transition proportionality finding is absent.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Constitutional Court’s Article 46 infringement finding is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification excludes cancellation of the trademark, equipment confiscation, licence-expiry calculations, and universal licensing generalisations.",
         "evidence_labels": []
       }
     }
@@ -7742,34 +8064,43 @@
   },
   "S4f0778e632375379": {
     "binding": "4f0778e632375379f4156f2dab641e4472d7fe277098e66940df690309439fff",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court rejects non-disclosure for want of exceptional/specific justification.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court finds Article 31 access-to-court infringement.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause invalidates the Supreme Court revision decision.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The operative clause remands that decision for reconsideration.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-disclosure and access-to-court issues are distinct; this qualification blocks treating anonymity rejection as a property-title decision.",
         "evidence_labels": []
       }
     }
@@ -8075,29 +8406,36 @@
   },
   "S246c448126a24378": {
     "binding": "246c448126a24378e7ad63d846721a132cecc52be4626995459c4e7080132130",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court declares the specifically identified CML no.13/2024 judgment invalid.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court remands that Supreme Court judgment for reconsideration.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "E4 remands the judgment for reconsideration. E5 identifies the issue as the claim for allowances to basic salary and names Government Decision 18/38 in the related proceedings.",
+        "evidence_labels": [
+          "E4",
+          "E5"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification excludes a constitutional award or substantive ruling on allowance entitlement; it is not a separately demanded answer unit.",
         "evidence_labels": []
       }
     }
@@ -8216,29 +8554,34 @@
   },
   "Se7804d9f76804d33": {
     "binding": "e7804d9f76804d330fb84cabc7aeca48c6248b32027b19327ee06138d080d69e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court confirms failure to answer the KI145/18 instructions concerning inconsistent prior case law.",
+        "evidence_labels": [
+          "E4",
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The omission is found to breach Article 31.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Mention of Article 24, or its treatment in KI145/18, is not evidence that KI49/20 declined separate examination.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-examination is not non-violation and KI49/20 is not a ruling on the underlying substantive property/ownership claim; this is a guard against further inference.",
         "evidence_labels": []
       }
     }
@@ -8344,59 +8687,65 @@
   },
   "S944c9acade9f83b5": {
     "binding": "944c9acade9f83b566fd84ace7839cf4dae993d087783744505e24e7f3554095",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. A litigant’s assertion or summary does not establish that the Court found an Article 36 privacy violation.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. The Court’s finding that the SMS messages could be contested is missing.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. The Court does not establish that the SMS evidence was non-decisive.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. No complete overall Article 31 fairness assessment for the SMS case is shown.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court passage identifies the seven-year statutory minimum and ten-year exception threshold as the basis of exemption.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Discussion of inadmissibility or a party’s allegation is not the Court’s express unlawful-obtainment finding.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Constitutional Court finds Article 31 noncompliance regarding the minor’s testimony.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F8a": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI18/25 paragraphs 78 to 81 identify other incriminating evidence and explain why the Court limited relief to a declaratory finding.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F8b": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI18/25 paragraph 81 expressly leaves the challenged Supreme Court judgment in force.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents equating privacy with Article 31, excusing the unlawful minor testimony because of corroboration, or relying on an inconsistent English operative label.",
         "evidence_labels": []
       }
     }
@@ -8422,59 +8771,74 @@
   },
   "S3d233b19a9d6bdb1": {
     "binding": "3d233b19a9d6bdb1047bc0e63ad96204c91e06e1b1a04d2f38e619623d364e9d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court has found Article 36 privacy infringed by the retroactively extracted SMS messages.",
+        "evidence_labels": [
+          "E3",
+          "E8"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The defendant could challenge the SMS material.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Those messages were not sole or decisive in the criminal verdict.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The trial as a whole was not found unfair under Article 31 in the SMS case.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court passage identifies the seven-year statutory minimum and ten-year exception threshold as the basis of exemption.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Discussion of inadmissibility or a party’s allegation is not the Court’s express unlawful-obtainment finding.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Constitutional Court finds Article 31 noncompliance regarding the minor’s testimony.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F8a": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI18/25 paragraphs 78 to 81 identify other incriminating evidence and explain why the Court limited relief to a declaratory finding.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F8b": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "KI18/25 paragraph 81 expressly leaves the challenged Supreme Court judgment in force.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents equating privacy with Article 31, excusing the unlawful minor testimony because of corroboration, or relying on an inconsistent English operative label.",
         "evidence_labels": []
       }
     }
@@ -8721,29 +9085,34 @@
   },
   "Sd317e4c60f23e931": {
     "binding": "d317e4c60f23e9317b5c99cc49029e1b0bae5b6db0743b53ecea935188b88c75",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The Court confirms failure to answer the KI145/18 instructions concerning inconsistent prior case law.",
+        "evidence_labels": [
+          "E3",
+          "E6"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The omission is found to breach Article 31.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Mention of Article 24, or its treatment in KI145/18, is not evidence that KI49/20 declined separate examination.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-examination is not non-violation and KI49/20 is not a ruling on the underlying substantive property/ownership claim; this is a guard against further inference.",
         "evidence_labels": []
       }
     }
@@ -9248,49 +9617,51 @@
   },
   "Sbea9326b40044e14": {
     "binding": "bea9326b40044e14c77ed78b9f93eb8ae71b9e5ac50871fa94ee35200e8222c7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No affirmative finding confirms that trademark registration was left in force.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The dispute concerns excluding another producer from signs with national symbolism.",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "A lower-court position alone does not establish the Constitutional Court’s non-arbitrariness conclusion.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no Constitutional Court finding rejecting Article 46 interference in KI159/20.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Evidence of licence revocation does not itself establish the complete control-of-property and legitimate-expectations classification.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Court’s lack-of-compensation/transition proportionality finding is absent.",
         "evidence_labels": []
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Constitutional Court’s Article 46 infringement finding is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification excludes cancellation of the trademark, equipment confiscation, licence-expiry calculations, and universal licensing generalisations.",
         "evidence_labels": []
       }
     }
@@ -9371,29 +9742,29 @@
   },
   "S72fe90193762ac99": {
     "binding": "72fe90193762ac997c31fb00fd03ff5c385aada58809d5e6f41f043da3cf6623",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Court’s second-judgment finding of failure to comply with KI145/18 is absent or the passage only describes earlier allegations.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Court holding in KI49/20 establishes Article 31 infringement in this context.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Mention of Article 24, or its treatment in KI145/18, is not evidence that KI49/20 declined separate examination.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Non-examination is not non-violation and KI49/20 is not a ruling on the underlying substantive property/ownership claim; this is a guard against further inference.",
         "evidence_labels": []
       }
     }
