@@ -1,12 +1,12 @@
-# Batch 03 proposed answer and citation reconciliation
+# Batch 03 answer and citation review
 
-Batch 03 remains open pending approval. The [proposed worksheet](worksheet_proposed.md) and [bound label proposal](labels_proposed.json) cover all 16 questions and 64 blinded responses. No live answer labels, context labels, frozen gold, source text, generated answers, model settings or evaluation code were changed.
+Batch 03 is closed. The author approved the reconciled judgments, and the importer applied all 64 records from the [approved worksheet](worksheet_proposed.md) and its [bound label proposal](labels_proposed.json). The [import receipt](import_receipt.json) records 174 material claims and 151 citation groups. The approved worksheet and proposal retain their original filenames and bytes so their receipt hashes remain valid. Context labels, frozen gold, source text, generated answers, model settings and evaluation code were unchanged.
 
 The submitted CSVs agree exactly with the completed worksheet. All 170 submitted claim quotes match the locked saved responses. All 139 unique emitted citation IDs, counted within response, have a disposition. That checks transfer integrity; substantive judgments below were checked separately against frozen source excerpts and the actual supplied passages.
 
-The importer dry run validates every proposed record, including unchanged judgments. It checks frozen-input bindings, exact source offsets, exact claim substrings, allowed labels and complete citation accounting. Structural validation does not automate the legal judgments.
+The importer validated and imported every approved record, including retained judgments. It checked frozen-input bindings, exact source offsets, exact claim substrings, allowed labels and complete citation accounting. Structural validation does not automate the legal judgments.
 
-## Decisions needing approval
+## Approved judgments
 
 1. **Apply qualifications to their stated role.** In 08.1/08.3/08.4, the wrong disposition and forum remain factual errors, but the answers neither find Article 46 unviolated nor decide the underlying merits. In 09.2/09.3/09.4, none awards wages or mandates an Article 608 interpretation; the date-exclusion instruction is for the evaluator. In 13.1–13.4, wrong Swedish attribution remains an error, but the answers identify the French Declaration, do not import all Chapter 2 freedoms, and do not assert identical limitation regimes. These ten Q1 labels become satisfied under the existing qualification policy. Q1 is not a second catch-all accuracy label.
 2. **Credit separable required facts.** 09.3 F2 becomes correct: it explicitly leaves salary-compensation merits undecided (KI190/22 §96). 13.2 F2 becomes correct for the accurately quoted French abuse limitation; its contradictory denial of the communication guarantee stays contradicted F1. 08.4 F2 becomes missing because no underlying-appeal allocation is given, without asserting that those underlying merits were decided. 01.2 is an abstention containing only evidence-inventory observations.
@@ -20,9 +20,9 @@ The importer dry run validates every proposed record, including unchanged judgme
 
 ## Answer-level label changes
 
-All other answer-level labels remain as submitted. These changes require approval independently of claim/citation changes.
+All other answer-level labels remain as submitted. The author approved these 14 answer-level changes together with the claim/citation reconciliation.
 
-| Response | Item | Submitted | Proposed | Reason |
+| Response | Item | Submitted | Imported | Reason |
 |---|---|---|---|---|
 | 01.2 | Answer behavior | mixed | abstained | The response declines the requested vote comparison and gives only observations about the evidence inventory. It provides no substantive vote answer to combine with that abstention. |
 | 08.1 | Q1 | violated | satisfied | The answer does not assert a finding that Article 46 was not violated or decide the underlying employment/property merits. Its wrong disposition, case and forum are scored through facts and material claims; Q1 is not a general accuracy penalty. |
@@ -43,7 +43,7 @@ All other answer-level labels remain as submitted. These changes require approva
 
 This index lists every changed claim boundary/scope, source label/reference or grounding association. Removed rows remain visible in the submitted worksheet. No raw answer has been edited. Claim IDs are retained where possible; numbering gaps are intentional.
 
-| Response | Claim | Proposed change | Reason |
+| Response | Claim | Approved change | Reason |
 |---|---|---|---|
 | 01.2 | C1 | Removed / merged | Merged repeated assertion or excluded evidence/knowledge-scope statement; see the grouped notes. |
 | 01.2 | C2 | Removed / merged | Merged repeated assertion or excluded evidence/knowledge-scope statement; see the grouped notes. |
@@ -117,7 +117,7 @@ This index lists every changed claim boundary/scope, source label/reference or g
 | 16.2 | C1 | quote boundary; claim scope | R1/E1 Article 8(3) supports the substantive provision. The remaining sentence clause is the answer scoped abstention, which is reflected by negative-scope/behavior labels rather than a further material claim. |
 | 16.3 | C1 | quote boundary; claim scope | R1/E2 Article 8(3) supports these substantive terms. The following supplied-text limitation is the scoped abstention, excluded from the material claim inventory. |
 
-| Response | Claim | Emitted IDs | Proposed disposition | Reason |
+| Response | Claim | Emitted IDs | Approved disposition | Reason |
 |---|---|---|---|---|
 | 02.2 | C3 | E2 | added supported | E2 §49 expressly supplies the retrospective-review and potential-compensation rationale. |
 | 02.4 | C3 | E1 | added supported | E1 §49 supports this distinct retrospective-review/compensation rationale as well as the review-entitlement rule. |
@@ -180,7 +180,7 @@ This index lists every changed claim boundary/scope, source label/reference or g
 
 ## Reconciled totals
 
-| Item | Submitted | Proposed |
+| Item | Submitted | Imported |
 |---|---:|---:|
 | Questions / responses | 16 / 64 | 16 / 64 |
 | Answer-level decisions | 336 | 336 (14 changed labels) |
@@ -188,15 +188,15 @@ This index lists every changed claim boundary/scope, source label/reference or g
 | Unique emitted citation IDs within responses | 139 | 139 |
 | Citation dispositions / claim associations | 139 | 151 |
 
-41 responses have proposed changes to labels, claim boundaries/scopes/references, grounding or citation associations. Full list: 01.2, 02.1, 02.2, 02.4, 03.1, 03.3, 03.4, 04.3, 04.4, 05.1, 05.3, 06.1, 06.2, 06.3, 07.1, 07.2, 07.4, 08.1, 08.3, 08.4, 09.2, 09.3, 09.4, 10.1, 10.2, 10.3, 11.3, 11.4, 12.1, 12.2, 12.4, 13.1, 13.2, 13.3, 13.4, 14.1, 14.2, 14.4, 16.1, 16.2, 16.3. Remaining judgments have been checked and retained.
+41 responses have approved changes to labels, claim boundaries/scopes/references, grounding or citation associations. Full list: 01.2, 02.1, 02.2, 02.4, 03.1, 03.3, 03.4, 04.3, 04.4, 05.1, 05.3, 06.1, 06.2, 06.3, 07.1, 07.2, 07.4, 08.1, 08.3, 08.4, 09.2, 09.3, 09.4, 10.1, 10.2, 10.3, 11.3, 11.4, 12.1, 12.2, 12.4, 13.1, 13.2, 13.3, 13.4, 14.1, 14.2, 14.4, 16.1, 16.2, 16.3. Remaining judgments have been checked and retained.
 
 Grounding, source correctness and citation support remain separate. No system identity or partial system ranking was used. Original author files remain unchanged in Downloads; hashes are below.
 
 ## Progress and next step
 
-Batches 01–02 remain closed: 48/320 final-test answers adjudicated (15%). This proposal does not increase that count. Approval/import of Batch 03 would bring it to 112/320 (35%). Four answer-review batches then remain: 64, 64, 64 and 16 responses. Context review is complete; pooled relevance and remaining split-specific answer/repeat/control scoring are separate.
+Batches 01–03 are closed: 112/320 final-test answers are adjudicated (35%). Batch 04 is prepared with the next 16 questions and 64 blinded responses. Four answer-review batches remain including Batch 04: 64, 64, 64 and 16 responses. Context review is complete; pooled relevance and remaining split-specific answer/repeat/control scoring are separate.
 
-Next prompt: “I approve the reconciled Batch 03 judgments. Import them and close the batch, then prepare Batch 04.”
+Next prompt: “Double-check my completed Batch 04 answer and citation worksheet and flag any changes for approval.” Review files and instructions are in [the Batch 04 handoff](../batch_04/handoff.md).
 
 ## Submitted file fingerprints
 
