@@ -75,7 +75,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Full operational-performance collection | `██████████` 100% | 160 responses, 20 per system/condition; cold unloads verified, timings and memory archived |
 | Final benchmark measurement | `██████████` Collection 100% | 480 fresh main answers, 240 repeats, 600 controls (96 oracle generations) and 160 performance responses exported; semantic accuracy and relevance remain pending new adjudication. See `derived/benchmark/final_experiment_v1/README.md` |
 | Final-test context adjudication | `██████████` 100% | Batches 01–05 closed, with all 192 contexts reviewed and 77 sufficient. Batch 05 added the last 36 constitution contexts |
-| Fresh main answer adjudication | `░░░░░░░░░░` 0% | 480 answer review packets prepared across the three splits, including 320 final-test answers |
+| Fresh main answer adjudication | `░░░░░░░░░░` 0% | 480 answer review packets prepared across the three splits. The first blinded worksheet covers 16 of the 320 final-test responses |
 | Fresh pooled-relevance grading | `░░░░░░░░░░` 0% | 1,605 per-question pooled passage grades pending across the three main splits; 1,037 belong to final test |
 
 ## Completed in this milestone
@@ -203,7 +203,7 @@ current status.
 ## Remaining implementation sequence
 
 1. Read `derived/benchmark/final_experiment_summary_v1/README.md` for the verified mechanical results and review workload. Collection is finished; retain the locked outputs and original preparation/pause/recovery records.
-2. Prepare the first blinded batch for answer and citation review, then grade pooled relevance. The [Batch 05 closeout](derived/benchmark/context_review_batches_v1/batch_05/closeout_review.md) records completion of final-test context review. Pilot, development, repeats and oracle answers remain separate.
+2. Review the [first blinded answer and citation batch](derived/benchmark/answer_review_batches_v1/batch_01/review_guide.md), then validate the submitted labels before preparing larger batches. After answer and citation review, grade pooled relevance. The [Batch 05 closeout](derived/benchmark/context_review_batches_v1/batch_05/closeout_review.md) records completion of final-test context review. Pilot, development, repeats and oracle answers remain separate.
 3. Score completed bound labels to obtain answer accuracy, fact F1, grounding, citation support, scoped abstention, semantic context sufficiency and nDCG. Export split-specific tables, paired uncertainty and thesis figures. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce

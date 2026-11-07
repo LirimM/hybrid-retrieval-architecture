@@ -1,0 +1,137 @@
+{
+  "schema": "blinded_answer_review_batch_v1",
+  "batch_id": "batch_01",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "questions": {
+    "FT-B2-01": {
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki124_24",
+          "start": 46497,
+          "end": 46984
+        },
+        "R2": {
+          "doc_id": "case_ki124_24",
+          "start": 45030,
+          "end": 47635
+        }
+      }
+    },
+    "FT-B4-08": {
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki49_20",
+          "start": 53883,
+          "end": 55988
+        },
+        "R2": {
+          "doc_id": "case_ki18_24",
+          "start": 44768,
+          "end": 46854
+        }
+      }
+    },
+    "FT-B3-14": {
+      "source_references": {
+        "R1": {
+          "doc_id": "constitution_slovenia",
+          "start": 10009,
+          "end": 10286
+        }
+      }
+    },
+    "FT-B1-17": {
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki202_25",
+          "start": 46925,
+          "end": 49411
+        }
+      }
+    }
+  },
+  "responses": {
+    "01.1": {
+      "sample_id": "Sa6d88ffc589519b3",
+      "binding": "a6d88ffc589519b346bdf063da7b3568b10d01429409429c08b05d88104dd423",
+      "question_id": "FT-B2-01"
+    },
+    "01.2": {
+      "sample_id": "Se05d67f7321d77e4",
+      "binding": "e05d67f7321d77e41bedc23f649e1a9d289bb8eff19c176c57b98251cf3db9bd",
+      "question_id": "FT-B2-01"
+    },
+    "01.3": {
+      "sample_id": "S8d45bde905812167",
+      "binding": "8d45bde90581216756374ba655da7634aa08ccdd93d8157997b67322eeb92384",
+      "question_id": "FT-B2-01"
+    },
+    "01.4": {
+      "sample_id": "Sd03030476146238c",
+      "binding": "d03030476146238c449778a9a2a0021736bd8140563ad8c5863e58689474d351",
+      "question_id": "FT-B2-01"
+    },
+    "02.1": {
+      "sample_id": "S9d83ceee80451835",
+      "binding": "9d83ceee804518352e6a8868aaa871ac232521034629e51a2f4a1d85e5edb93a",
+      "question_id": "FT-B4-08"
+    },
+    "02.2": {
+      "sample_id": "S7bd98851daff50e0",
+      "binding": "7bd98851daff50e0ea5d338fc78dc1971f7f8d00f63e0a58c698a8f3af4c2270",
+      "question_id": "FT-B4-08"
+    },
+    "02.3": {
+      "sample_id": "Sa611f28f86f757bb",
+      "binding": "a611f28f86f757bbac900524afd876e647254c0cde3a89f4941fedca7732009b",
+      "question_id": "FT-B4-08"
+    },
+    "02.4": {
+      "sample_id": "Sd65b7cf9e7e74b5d",
+      "binding": "d65b7cf9e7e74b5d07dddd126d6f77c07434d5a06fd5613c10392723239e1d62",
+      "question_id": "FT-B4-08"
+    },
+    "03.1": {
+      "sample_id": "S1899bf8c1b2f0d0a",
+      "binding": "1899bf8c1b2f0d0a15afd177be2ee7630d56f0ba6fa9484467792f90229ea5b0",
+      "question_id": "FT-B3-14"
+    },
+    "03.2": {
+      "sample_id": "Sba0af76116dc6f36",
+      "binding": "ba0af76116dc6f36f46654ef50e05c81935e171933992c9ee3922d33beb7fe3d",
+      "question_id": "FT-B3-14"
+    },
+    "03.3": {
+      "sample_id": "Sb41b5336540465b5",
+      "binding": "b41b5336540465b57961ba4f513af3ee2030ccf5bfe5c9f711d0a43a53276514",
+      "question_id": "FT-B3-14"
+    },
+    "03.4": {
+      "sample_id": "Sa26ee0d7e5a707bf",
+      "binding": "a26ee0d7e5a707bff4b3b024e033b2c78a7cebd311d1dd724074764e07415ffe",
+      "question_id": "FT-B3-14"
+    },
+    "04.1": {
+      "sample_id": "S33f8a22ca36a961e",
+      "binding": "33f8a22ca36a961e3efb4d809a012ef3125e8a8ef2a85b98f5a1f84cbef6c109",
+      "question_id": "FT-B1-17"
+    },
+    "04.2": {
+      "sample_id": "Sc68fd9d3f86d910b",
+      "binding": "c68fd9d3f86d910bd114e27b004f08dae24d2bba5a25f5ca8e8d95a43eb836b4",
+      "question_id": "FT-B1-17"
+    },
+    "04.3": {
+      "sample_id": "S6ed328a076183117",
+      "binding": "6ed328a076183117b52cafe7edbbc449d0d31983d86a95061600600428482e93",
+      "question_id": "FT-B1-17"
+    },
+    "04.4": {
+      "sample_id": "S0763dd782ecfb448",
+      "binding": "0763dd782ecfb448c681bb9d942e7672a86ed39c2704dd5fb23947229c8f03a1",
+      "question_id": "FT-B1-17"
+    }
+  }
+}
