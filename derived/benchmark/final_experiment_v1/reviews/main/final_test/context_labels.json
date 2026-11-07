@@ -1,29 +1,35 @@
 {
   "S830686195d4779d7": {
     "binding": "830686195d4779d78e4a4b21230550e192453093dbcb180f03fc9309288635b1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "France Article 66 explicitly prohibits arbitrary detention.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "France Article 66 names the Judicial Authority as guardian of individual freedom, enforcing the safeguard under conditions set by statute.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "France Article 66-1 explicitly prohibits death sentences.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification bars additional sentencing or criminal-procedure claims not asked about; no affirmative fact must be established.",
         "evidence_labels": []
       }
     }
@@ -578,39 +584,39 @@
   },
   "Sf804e035cb4644cc": {
     "binding": "f804e035cb4644cc53e508f36c690bfb3766dfe292684beb58882631e8ee80a1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Kosovo KI121/22 passages occur; Czech Charter Article 36(1) is absent.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Kosovo KI121/22 passages occur; Czech Charter Article 36(2) is absent.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Netherlands Constitution Article 17 (“court established by law”) passage appears; other Netherlands articles and Kosovo cases do not establish this.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Netherlands Constitution Article 18(1) provision on representation in legal/administrative proceedings appears.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Netherlands Constitution Article 18(2) legal-aid provision appears.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only safeguards attribution to the Czech Charter and prevents treating Czech Article 36 as a Netherlands-style legal-aid provision; no separate requested affirmative fact.",
         "evidence_labels": []
       }
     }
@@ -1277,44 +1283,48 @@
   },
   "S149430a59d6b2814": {
     "binding": "149430a59d6b2814ba90b2723f02a3746a78a82e04b96ac8ab9f321031036738",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Denmark Section 71(1) says personal liberty is inviolable.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Denmark Section 71(1) protects Danish subjects from deprivation of liberty due to political/religious convictions or descent.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Danish Section 71(1) is supplied; the requirement that deprivation of liberty have a legal basis in Section 71(2) is absent.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Danish Section 71(1) appears; the 24-hour presentation-to-a-judge requirement of Section 71(3) is absent.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no Danish Section 71(3) passage requiring a reasoned judicial ruling within three days when not released immediately.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Danish Section 71(3) bail-decision provision appears.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The affirmative Greenland statutory exception in Denmark Section 71(3) is not in the supplied excerpts. Its exact content cannot be verified; avoid universalizing the other provisions.",
         "evidence_labels": []
       }
     }
@@ -1478,29 +1488,35 @@
   },
   "S878cdf78eb46055a": {
     "binding": "878cdf78eb46055a602251f77ec1aa90909b528ae876bdf6925205267f0b7583",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The French Declaration Article 11 passage guarantees free communication of ideas/opinions and liberty to speak, write and publish.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The same French Declaration Article 11 limits misuse of expression to cases of abuse determined by law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Sweden Instrument of Government Chapter 2 Article 1 provides expression vis-à-vis public institutions orally, pictorially, in writing or by any other means.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents treating Declaration Article 11 as the 1958 Constitution’s Article 11 and prevents importing Sweden’s other expression freedoms or claiming identical restrictions; no extra operative fact is requested.",
         "evidence_labels": []
       }
     }
@@ -1675,29 +1691,35 @@
   },
   "S0dcbb79df19dd668": {
     "binding": "0dcbb79df19dd668c9b3e0d5ef63c8745ec29126b53c16fd4b6f295f6f83a248",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "France Article 66 explicitly prohibits arbitrary detention.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "France Article 66 names the Judicial Authority as guardian of individual freedom, enforcing the safeguard under conditions set by statute.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "France Article 66-1 explicitly prohibits death sentences.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification bars additional sentencing or criminal-procedure claims not asked about; no affirmative fact must be established.",
         "evidence_labels": []
       }
     }
@@ -1970,24 +1992,26 @@
   },
   "S5f347399003f37d7": {
     "binding": "5f347399003f37d7a57e7fc06fe5cb78b878021776f22bce3cf000a656d8a066",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The passage explicitly quotes Kosovo Article 31(2): a fair, impartial, public hearing within a reasonable time before an independent and impartial tribunal established by law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No passage from Poland appears, so the Polish Article 45(1) half of the comparison is missing entirely.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This merely excludes provisions outside Kosovo 31(2) and Poland 45(1) and any comparative claim about real-world enforcement.",
         "evidence_labels": []
       }
     }
@@ -2073,49 +2097,63 @@
   },
   "Sd9ffb7967a1df38d": {
     "binding": "d9ffb7967a1df38d0f4f0e1cbfacbb4d6e718801964646cfc395f9cd36020415",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 expressly states Belgians are equal before law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 makes Belgians eligible for civil and military service subject to exceptions created by statute for particular cases.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 expressly guarantees equality between women and men.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 10bis(1) expressly provides that Luxembourgers are equal before law.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 10bis(2) leaves the admissibility of non-Luxembourgers to civil/military employment to law.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 11(2) expressly declares women and men equal in rights and duties.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 11(2) requires the state actively to promote removal of impediments to women–men equality.",
+        "evidence_labels": [
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This bars country-wide effectiveness or general nationality-rights claims and unnecessary Belgium Article 11 material; no additional affirmative fact is needed.",
         "evidence_labels": []
       }
     }
@@ -2329,73 +2367,81 @@
   },
   "S1c034ea2ea6cb7e8": {
     "binding": "1c034ea2ea6cb7e8bca922b15e7d85c7b63185235ac69ffdc34ca48ba64b7029",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Czech Charter Article 36(1) allows assertion of rights by prescribed procedure before an independent and impartial court or in specified cases another body.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Czech Charter Article 36(2) allows review of public-administration decisions, subject to statutory conditions, but protects court review of Charter fundamental rights.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The only Netherlands excerpt is Article 36 on the King temporarily relinquishing the royal prerogative, not Article 17.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The only Netherlands excerpt is Article 36 on royal prerogative, not Article 18(1) representation.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The only Netherlands excerpt is Article 36 on royal prerogative, not Article 18(2) legal aid.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only safeguards attribution to the Czech Charter and prevents treating Czech Article 36 as a Netherlands-style legal-aid provision; no separate requested affirmative fact.",
         "evidence_labels": []
       }
     }
   },
   "Sa4945af04a129453": {
     "binding": "a4945af04a129453558fffa0d6ce9ce321ce03b9563d37d117b12818113ec7c6",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Denmark Section 65(1) passage appears; the retrieved Section 65 material comes from other constitutions and cannot prove the Danish publicity/orality guarantee.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Netherlands Article 121 requires public trials except cases laid down by Act of Parliament.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Netherlands Article 121 requires judgments to specify the grounds on which they are based.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Netherlands Article 121 excerpt ends after “Judgments shall be” and never states publicly pronounced, so the complete required duty is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guards against equating Denmark’s maximal-publicity formulation with the Netherlands statutory-exception wording or transferring Dutch reasons duties to Denmark.",
         "evidence_labels": []
       }
     }
@@ -2450,29 +2496,35 @@
   },
   "Se25d8b63e27fd330": {
     "binding": "e25d8b63e27fd33020ce5e5c82519a345982a0fc7861d73ece6a1e25f142c11c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The French Declaration Article 11 passage guarantees free communication of ideas/opinions and liberty to speak, write and publish.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The same French Declaration Article 11 limits misuse of expression to cases of abuse determined by law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Sweden Instrument of Government Chapter 2 Article 1 provides expression vis-à-vis public institutions orally, pictorially, in writing or by any other means.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents treating Declaration Article 11 as the 1958 Constitution’s Article 11 and prevents importing Sweden’s other expression freedoms or claiming identical restrictions; no extra operative fact is requested.",
         "evidence_labels": []
       }
     }
@@ -2988,24 +3040,28 @@
   },
   "S847f4396f16cef8c": {
     "binding": "847f4396f16cef8c10006318764c56fee112fea86bd2b43456a3fce133604a4d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to handle affairs impartially, fairly and within a reasonable time.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to give reasons for decisions as provided by Act.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a scope guard: Article XXVIII judicial-trial and Article XXIV(2) compensation rights must not be appended to the Article XXIV(1) answer.",
         "evidence_labels": []
       }
     }
@@ -3164,34 +3220,42 @@
   },
   "S9c83385d75b654ce": {
     "binding": "9c83385d75b654ced0a326558b72cf288992935b91e8756f21581277532c08d6",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) explicitly states nationals are equal before the law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) excludes privileges based on birth, sex, estate, class or religion.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) explicitly prohibits disability discrimination.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) commits the Federation, Länder and municipalities to equal treatment of disabled and non-disabled people in all everyday life spheres.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This limits the answer to Austria Article 7(1), excluding separate Article 7(2) gender-promotion and assertions about current law.",
         "evidence_labels": []
       }
     }
@@ -3626,34 +3690,42 @@
   },
   "Sfe85fa49cd7e5dee": {
     "binding": "fe85fa49cd7e5deec8e725121eae18aeb2dc93cd598a7989384654ad12911c99",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) explicitly states nationals are equal before the law.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) excludes privileges based on birth, sex, estate, class or religion.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) explicitly prohibits disability discrimination.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) commits the Federation, Länder and municipalities to equal treatment of disabled and non-disabled people in all everyday life spheres.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This limits the answer to Austria Article 7(1), excluding separate Article 7(2) gender-promotion and assertions about current law.",
         "evidence_labels": []
       }
     }
@@ -3823,19 +3895,21 @@
   },
   "Sb41b5336540465b5": {
     "binding": "b41b5336540465b57961ba4f513af3ee2030ccf5bfe5c9f711d0a43a53276514",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Slovenia Article 22 expressly guarantees equal protection in proceedings before courts, other state authorities, local community authorities, and bearers of public authority deciding rights, duties or legal interests.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only prevents confusing Slovenia Article 22 equal protection with Article 23 public-trial or reasonable-time guarantees; neither is part of the requested fact.",
         "evidence_labels": []
       }
     }
@@ -4197,24 +4271,28 @@
   },
   "S18d720a2f798780d": {
     "binding": "18d720a2f798780d6f87c161798cd74369d61c4dc54e0f660d80b7f4ab3319b2",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to handle affairs impartially, fairly and within a reasonable time.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to give reasons for decisions as provided by Act.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a scope guard: Article XXVIII judicial-trial and Article XXIV(2) compensation rights must not be appended to the Article XXIV(1) answer.",
         "evidence_labels": []
       }
     }
@@ -4569,24 +4647,28 @@
   },
   "S5ecbba3ccdaa88e2": {
     "binding": "5ecbba3ccdaa88e246e7924a9542c1a88b08f011aac33d39114150138f2af1b3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Bulgaria Article 56 provides legal defence when rights or legitimate interests are violated or endangered.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Bulgaria Article 56 provides entitlement to be accompanied by counsel before a State agency.",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification simply bars inferring a guaranteed result or universal free legal representation from Bulgaria Article 56.",
         "evidence_labels": []
       }
     }
@@ -4628,24 +4710,24 @@
   },
   "Sab830d48694b5280": {
     "binding": "ab830d48694b5280ac6ef46925bb3bf1b5c64d0b51bdcec5875c05c919014303",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No supplied passage from Hungary Article XXIV(1) establishes impartial, fair administrative handling within a reasonable time; the excerpts concern other articles and transitional provisions.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Article XXIV(1) duty to give reasons appears. The retrieved Hungarian sections address unrelated matters.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This is a scope guard: Article XXVIII judicial-trial and Article XXIV(2) compensation rights must not be appended to the Article XXIV(1) answer.",
         "evidence_labels": []
       }
     }
@@ -4704,49 +4786,63 @@
   },
   "S1612b7fa522992c7": {
     "binding": "1612b7fa522992c7f57ec2899f4d3ed7ee4a5dc20f3718605f3680bb803cae04",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 expressly states Belgians are equal before law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 makes Belgians eligible for civil and military service subject to exceptions created by statute for particular cases.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 expressly guarantees equality between women and men.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 10bis(1) expressly provides that Luxembourgers are equal before law.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 10bis(2) leaves the admissibility of non-Luxembourgers to civil/military employment to law.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 11(2) expressly declares women and men equal in rights and duties.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 11(2) requires the state actively to promote removal of impediments to women–men equality.",
+        "evidence_labels": [
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This bars country-wide effectiveness or general nationality-rights claims and unnecessary Belgium Article 11 material; no additional affirmative fact is needed.",
         "evidence_labels": []
       }
     }
@@ -5428,63 +5524,69 @@
   },
   "Sb610848c0e6e51b4": {
     "binding": "b610848c0e6e51b40c0056dacc60293d873062165dbb4253b86d7a86e505f42f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Denmark Section 71(1) says personal liberty is inviolable.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Denmark Section 71(1) protects Danish subjects from deprivation of liberty due to political/religious convictions or descent.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Danish Section 71(1) is supplied; the requirement that deprivation of liberty have a legal basis in Section 71(2) is absent.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Danish Section 71(1) appears; the 24-hour presentation-to-a-judge requirement of Section 71(3) is absent.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no Danish Section 71(3) passage requiring a reasoned judicial ruling within three days when not released immediately.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Danish Section 71(3) bail-decision provision appears.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The affirmative Greenland statutory exception in Denmark Section 71(3) is not in the supplied excerpts. Its exact content cannot be verified; avoid universalizing the other provisions.",
         "evidence_labels": []
       }
     }
   },
   "Sa26ee0d7e5a707bf": {
     "binding": "a26ee0d7e5a707bff4b3b024e033b2c78a7cebd311d1dd724074764e07415ffe",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Slovenia Article 22 expressly guarantees equal protection in proceedings before courts, other state authorities, local community authorities, and bearers of public authority deciding rights, duties or legal interests.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only prevents confusing Slovenia Article 22 equal protection with Article 23 public-trial or reasonable-time guarantees; neither is part of the requested fact.",
         "evidence_labels": []
       }
     }
@@ -5660,58 +5762,72 @@
   },
   "S1642415f74ce11af": {
     "binding": "1642415f74ce11af56f5c001e6a7eb874a692e8a54a1186a5114aa85bf3eddfc",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Italy Article 24 allows all persons legal action to protect individual rights and legitimate interests.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Italy Article 24 declares the right to defence inviolable at each stage and instance of proceedings.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Italy Article 24 assures the indigent appropriate means of legal action and defence in all courts.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Germany Basic Law Article 19(4) provides court recourse for public-authority rights violations and ordinary-court jurisdiction where no other jurisdiction is established.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Germany Article 19(4) explicitly preserves Article 10(2), second sentence. The Italy/Germany provisions should not be treated as identical or as evidence that Germany lacks legal aid.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
   "S94717489901effe9": {
     "binding": "94717489901effe93c81382238f3014e9b595e1e08826b21090989b47ccef138",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Bulgaria Article 56 provides legal defence when rights or legitimate interests are violated or endangered.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Bulgaria Article 56 provides entitlement to be accompanied by counsel before a State agency.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification simply bars inferring a guaranteed result or universal free legal representation from Bulgaria Article 56.",
         "evidence_labels": []
       }
     }
@@ -5891,39 +6007,43 @@
   },
   "S066e593b626c98c2": {
     "binding": "066e593b626c98c269822395dc320d1c0c595933913eee6a2bed8ea3ddc87047",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Czech Charter Article 36(1) allows assertion of rights by prescribed procedure before an independent and impartial court or in specified cases another body.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Czech Charter Article 36(2) allows review of public-administration decisions, subject to statutory conditions, but protects court review of Charter fundamental rights.",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The retrieved Dutch article is Article 142 (E1), not Article 17. No court-established-by-law guarantee in a Netherlands passage.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The retrieved Dutch article is Article 142 (E1), not Article 18(1); it does not establish legal/administrative representation.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The retrieved Dutch article is Article 142 (E1), not Article 18(2); it does not address statutory legal aid.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only safeguards attribution to the Czech Charter and prevents treating Czech Article 36 as a Netherlands-style legal-aid provision; no separate requested affirmative fact.",
         "evidence_labels": []
       }
     }
@@ -6056,29 +6176,29 @@
   },
   "S984e0db9bcb24f39": {
     "binding": "984e0db9bcb24f39a2403bc646c2576918761bfc1f467991aec828f9ac10e47f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No France Article 66 passage appears; a Kosovo right-to-life excerpt cannot establish France’s arbitrary-detention protection.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No France Article 66 passage identifying the Judicial Authority as guardian of liberty appears.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No France Article 66-1 passage appears; the Kosovo capital-punishment prohibition is not evidence for France.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification bars additional sentencing or criminal-procedure claims not asked about; no affirmative fact must be established.",
         "evidence_labels": []
       }
     }
@@ -6266,35 +6386,45 @@
   },
   "S6c9f0464c30767be": {
     "binding": "6c9f0464c30767be39481783672f201493d3c210532d2944818bfc6162170f1a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Italy Article 24 allows all persons legal action to protect individual rights and legitimate interests.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Italy Article 24 declares the right to defence inviolable at each stage and instance of proceedings.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Italy Article 24 assures the indigent appropriate means of legal action and defence in all courts.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Germany Basic Law Article 19(4) provides court recourse for public-authority rights violations and ordinary-court jurisdiction where no other jurisdiction is established.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Germany Article 19(4) explicitly preserves Article 10(2), second sentence. The Italy/Germany provisions should not be treated as identical or as evidence that Germany lacks legal aid.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
@@ -6681,34 +6811,38 @@
   },
   "S766ede4acdfd1f69": {
     "binding": "766ede4acdfd1f693cc12e6d66f77f53b39fd2e70d8826bf59aee752120e9830",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Denmark Section 65(1) passage appears; the retrieved Section 65 material comes from other constitutions and cannot prove the Danish publicity/orality guarantee.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Netherlands Article 121 requires public trials except cases laid down by Act of Parliament.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Netherlands Article 121 requires judgments to specify the grounds on which they are based.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Netherlands Article 121 excerpt ends after “Judgments shall be” and never states publicly pronounced, so the complete required duty is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guards against equating Denmark’s maximal-publicity formulation with the Netherlands statutory-exception wording or transferring Dutch reasons duties to Denmark.",
         "evidence_labels": []
       }
     }
@@ -7482,34 +7616,34 @@
   },
   "Sb30a6fa01acc6188": {
     "binding": "b30a6fa01acc61887999dc836ade5ecceef45308e3b1df13c154bbf221e8e2aa",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Italy Constitution Article 24 excerpt appears; rights-remedy discussion from other jurisdictions cannot establish Italy’s general access-to-action right.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Italy Article 24 passage establishes the inviolable right to defence at every procedural stage.",
         "evidence_labels": []
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Italy Article 24 passage establishes measures for indigent persons.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Germany Basic Law Article 19(4) excerpt appears on remedies against public authorities.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The affirmative Germany Article 19(4) reference preserving the Article 10(2) exception is absent; unrelated passages cannot establish this qualification.",
         "evidence_labels": []
       }
     }
@@ -8442,34 +8576,38 @@
   },
   "Sd495e3e839e5544e": {
     "binding": "d495e3e839e5544ebb6a18aeb0fac18a8871d5bf11c4f57a8d2c9d571d7103e6",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Denmark Section 65(1) passage appears; the retrieved Section 65 material comes from other constitutions and cannot prove the Danish publicity/orality guarantee.",
         "evidence_labels": []
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Netherlands Article 121 requires public trials except cases laid down by Act of Parliament.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Netherlands Article 121 requires judgments to specify the grounds on which they are based.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The Netherlands Article 121 excerpt ends after “Judgments shall be” and never states publicly pronounced, so the complete required duty is absent.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This guards against equating Denmark’s maximal-publicity formulation with the Netherlands statutory-exception wording or transferring Dutch reasons duties to Denmark.",
         "evidence_labels": []
       }
     }
@@ -8525,29 +8663,33 @@
   },
   "S403854743a4a77f0": {
     "binding": "403854743a4a77f01f7f06bc4280df8fbac065275f205352f0009dc77f803126",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The French Declaration Article 11 passage guarantees free communication of ideas/opinions and liberty to speak, write and publish.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The same French Declaration Article 11 limits misuse of expression to cases of abuse determined by law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Sweden E3/E4 govern the media-specific Fundamental Law on Freedom of Expression (mainly Swedish citizens) and E8 governs limits; none supplies the full everyone/oral/pictorial/written-or-otherwise wording of the Instrument of Government.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This prevents treating Declaration Article 11 as the 1958 Constitution’s Article 11 and prevents importing Sweden’s other expression freedoms or claiming identical restrictions; no extra operative fact is requested.",
         "evidence_labels": []
       }
     }
@@ -8638,49 +8780,63 @@
   },
   "Sbe19b02d35ac6694": {
     "binding": "be19b02d35ac6694ce3238aa72d69523fe733b5f932c743f44f5afe3231854b6",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 expressly states Belgians are equal before law.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 makes Belgians eligible for civil and military service subject to exceptions created by statute for particular cases.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Belgium Article 10 expressly guarantees equality between women and men.",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 10bis(1) expressly provides that Luxembourgers are equal before law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 10bis(2) leaves the admissibility of non-Luxembourgers to civil/military employment to law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 11(2) expressly declares women and men equal in rights and duties.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "F7": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Luxembourg Article 11(2) requires the state actively to promote removal of impediments to women–men equality.",
+        "evidence_labels": [
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This bars country-wide effectiveness or general nationality-rights claims and unnecessary Belgium Article 11 material; no additional affirmative fact is needed.",
         "evidence_labels": []
       }
     }
@@ -9029,19 +9185,21 @@
   },
   "S1899bf8c1b2f0d0a": {
     "binding": "1899bf8c1b2f0d0a15afd177be2ee7630d56f0ba6fa9484467792f90229ea5b0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Slovenia Article 22 expressly guarantees equal protection in proceedings before courts, other state authorities, local community authorities, and bearers of public authority deciding rights, duties or legal interests.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This only prevents confusing Slovenia Article 22 equal protection with Article 23 public-trial or reasonable-time guarantees; neither is part of the requested fact.",
         "evidence_labels": []
       }
     }
@@ -9061,24 +9219,28 @@
   },
   "Se59f5aaf0dfe29af": {
     "binding": "e59f5aaf0dfe29af5101d78f371d0da8ecec6fbc614788a1765c2ab95cd90c6d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Bulgaria Article 56 provides legal defence when rights or legitimate interests are violated or endangered.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Bulgaria Article 56 provides entitlement to be accompanied by counsel before a State agency.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "The qualification simply bars inferring a guaranteed result or universal free legal representation from Bulgaria Article 56.",
         "evidence_labels": []
       }
     }
@@ -9119,34 +9281,42 @@
   },
   "S8316adeb766d4dcd": {
     "binding": "8316adeb766d4dcd5ceea24f72bade54a7b0ebd72411b679d0588846b332d944",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) explicitly states nationals are equal before the law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) excludes privileges based on birth, sex, estate, class or religion.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) explicitly prohibits disability discrimination.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Austria Article 7(1) commits the Federation, Länder and municipalities to equal treatment of disabled and non-disabled people in all everyday life spheres.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This limits the answer to Austria Article 7(1), excluding separate Article 7(2) gender-promotion and assertions about current law.",
         "evidence_labels": []
       }
     }
@@ -9310,24 +9480,26 @@
   },
   "S28109e9dc726f7a7": {
     "binding": "28109e9dc726f7a7a46f112a690cc91d63d011039a454e8bafd94dfd43d71d9b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The passage explicitly quotes Kosovo Article 31(2): a fair, impartial, public hearing within a reasonable time before an independent and impartial tribunal established by law.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Polish Article 31 (E3) concerns limitations on rights, not the independent, competent court/without-undue-delay rule in Poland Article 45(1); other Article 45 is Czech.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This merely excludes provisions outside Kosovo 31(2) and Poland 45(1) and any comparative claim about real-world enforcement.",
         "evidence_labels": []
       }
     }
@@ -9496,68 +9668,74 @@
   },
   "S189900a8114f2bd8": {
     "binding": "189900a8114f2bd87c5e19ea85f9d5ddf63f1627b2c4042bb7c5572513dc02b1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "The passage explicitly quotes Kosovo Article 31(2): a fair, impartial, public hearing within a reasonable time before an independent and impartial tribunal established by law.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Kosovo judgment passages appear; no Polish Article 45(1) passage establishes the Polish formulation.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "This merely excludes provisions outside Kosovo 31(2) and Poland 45(1) and any comparative claim about real-world enforcement.",
         "evidence_labels": []
       }
     }
   },
   "S7c3779c5ce365f48": {
     "binding": "7c3779c5ce365f483e1403a5a4f176da88d62fcd93f2512f9669e6f1148d48a9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Denmark Section 71(1) says personal liberty is inviolable.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F2": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Denmark Section 71(1) protects Danish subjects from deprivation of liberty due to political/religious convictions or descent.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "F3": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Danish Section 71(1) is supplied; the requirement that deprivation of liberty have a legal basis in Section 71(2) is absent.",
         "evidence_labels": []
       },
       "F4": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "Only Danish Section 71(1) appears; the 24-hour presentation-to-a-judge requirement of Section 71(3) is absent.",
         "evidence_labels": []
       },
       "F5": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "There is no Danish Section 71(3) passage requiring a reasoned judicial ruling within three days when not released immediately.",
         "evidence_labels": []
       },
       "F6": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "No Danish Section 71(3) bail-decision provision appears.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The affirmative Greenland statutory exception in Denmark Section 71(3) is not in the supplied excerpts. Its exact content cannot be verified; avoid universalizing the other provisions.",
         "evidence_labels": []
       }
     }

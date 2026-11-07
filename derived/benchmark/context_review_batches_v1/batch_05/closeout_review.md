@@ -1,8 +1,10 @@
 # Batch 05 context review
 
-The submitted CSV and worksheet agree on all 165 decisions, including labels, cited passages, and reasons. Every row matches a fact or qualification in the frozen [Batch 05 reading packet](context_review.md). The passage check found no label changes. The import dry run validated 165 decisions across 36 contexts.
+Batch 05 is closed. The evaluator imported all 165 decisions across 36 contexts from the [verified worksheet](batch_05_worksheet_completed.md) and recorded the result in the [import receipt](import_receipt.json). This completes final-test context adjudication. Across Batches 01–05, 192 contexts were reviewed and 77 were sufficient.
 
-| Measure | Verified submission |
+The submitted CSV and worksheet agree on all 165 decisions, including labels, cited passages, and reasons. Every row matches a fact or qualification in the frozen [Batch 05 reading packet](context_review.md). The passage check found no label changes.
+
+| Measure | Imported submission |
 |---|---:|
 | Supported | 89 |
 | Unsupported | 46 |
