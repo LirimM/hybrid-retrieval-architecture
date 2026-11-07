@@ -10,7 +10,7 @@ from evaluation_core import BENCH, Gold, load, qualifications, sha
 
 REVIEW = BENCH / "final_experiment_v1/reviews/main/final_test"
 BATCH_ROOT = BENCH / "context_review_batches_v1"
-BATCH_NUMBERS = ("01", "02", "03")
+BATCH_NUMBERS = ("01", "02", "03", "04")
 STRATA = (
     ("direct factual", "fact_described"),
     ("linked case/provision", "fact_described"),
@@ -36,11 +36,15 @@ def choose_questions(gold, batch_number):
         return [ranked(category, style)[0] for category, style in STRATA]
     questions = []
     for category, _ in STRATA:
+        category_questions = []
         for style in ("fact_described", "explicit_case_id"):
-            selected = ranked(category, style)[:2]
-            if len(selected) != 2:
+            selected = ranked(category, style)
+            if batch_number != "04" and len(selected) < 2:
                 raise ValueError(f"Batch {batch_number} needs two unused {category} questions with style {style}")
-            questions.extend(selected)
+            category_questions.extend(selected if batch_number == "04" else selected[:2])
+        if len(category_questions) != 4:
+            raise ValueError(f"Batch {batch_number} needs four {category} questions")
+        questions.extend(category_questions)
     return questions
 
 
@@ -83,6 +87,8 @@ def main():
             "",
             ("The four questions cover the four Kosovo question categories, with two case-number prompts and two fact-described prompts. Selection uses the fewest approved fact units in each category/style combination, then the question ID."
              if not separate_parts else
+             "This batch contains all 16 Kosovo questions outside Batches 01–03, with four questions in each category. The 12 constitution questions are reserved for a separate batch."
+             if batch_number == "04" else
              "The 16 questions cover the four Kosovo question categories. Each category has two fact-described prompts and two case-number prompts. Selection excludes "
              f"{'Batch 01' if batch_number == '02' else 'Batches 01 and 02'} and uses the fewest approved fact units in each category and style, then the question ID."),
             ""]

@@ -74,7 +74,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Full retrieval-control collection | `██████████` 100% | 600 requests: 480 retrieval-only, 96 oracle generations, 24 negative-oracle N/A requests; source spans and evidence budgets verified |
 | Full operational-performance collection | `██████████` 100% | 160 responses, 20 per system/condition; cold unloads verified, timings and memory archived |
 | Final benchmark measurement | `██████████` Collection 100% | 480 fresh main answers, 240 repeats, 600 controls (96 oracle generations) and 160 performance responses exported; semantic accuracy and relevance remain pending new adjudication. See `derived/benchmark/final_experiment_v1/README.md` |
-| Final-test context adjudication | `█████▋░░░░` 56.25% | Batches 01–03 closed, with 108 of 192 contexts reviewed and 36 sufficient. Batch 03 added 48 reviewed contexts, including 19 sufficient |
+| Final-test context adjudication | `█████▋░░░░` 56.25% | Batches 01–03 closed, with 108 of 192 contexts reviewed and 36 sufficient. Batch 04 was checked, with six missing labels and four corrections proposed for approval |
 | Fresh main answer adjudication | `░░░░░░░░░░` 0% | 480 answer review packets prepared across the three splits, including 320 final-test answers |
 | Fresh pooled-relevance grading | `░░░░░░░░░░` 0% | 1,605 per-question pooled passage grades pending across the three main splits; 1,037 belong to final test |
 
@@ -203,7 +203,7 @@ current status.
 ## Remaining implementation sequence
 
 1. Read `derived/benchmark/final_experiment_summary_v1/README.md` for the verified mechanical results and review workload. Collection is finished; retain the locked outputs and original preparation/pause/recovery records.
-2. Prepare the next blinded batch for the 84 pending final-test contexts across 16 Kosovo and 12 constitution questions. The [Batch 03 closeout](derived/benchmark/context_review_batches_v1/batch_03/closeout_review.md) records its 48 completed context judgments. Complete context review before reviewing answers and citations and grading pooled relevance. Pilot, development, repeats and oracle answers remain separate.
+2. Approve and import the [Batch 04 review](derived/benchmark/context_review_batches_v1/batch_04/closeout_review.md), which covers all 16 remaining Kosovo questions and their 48 contexts. Then review the 36 contexts for the 12 constitution questions. Complete context review before reviewing answers and citations and grading pooled relevance. Pilot, development, repeats and oracle answers remain separate.
 3. Score completed bound labels to obtain answer accuracy, fact F1, grounding, citation support, scoped abstention, semantic context sufficiency and nDCG. Export split-specific tables, paired uncertainty and thesis figures. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce
