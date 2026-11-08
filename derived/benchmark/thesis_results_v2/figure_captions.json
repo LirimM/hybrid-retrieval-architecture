@@ -1,0 +1,30 @@
+[
+  {
+    "id": "01_kosovo_cd_overview",
+    "caption": "Knowledge graph domain evaluation on 52 answerable Kosovo questions. Complete evidence is the prespecified AllEvidence@3000 endpoint; sufficient context, macro fact F1 and strict success are secondary. The primary paired interval excludes zero; answer-F1 and strict-success intervals include zero. Improved evidence retrieval translates into smaller answer-quality gains. All axes start at zero and use the same 0-100% scale."
+  },
+  {
+    "id": "02_kosovo_paired_effects",
+    "caption": "Prespecified D-C complete-evidence effect and descriptive secondary effects on answerable Kosovo questions. All axes use percentage points. Intervals are the existing paired case-family cluster bootstrap; conditional pair counts are shown. Intervals spanning zero do not establish an improvement for that metric. nDCG, with a different raw scale, is reported in Table 2.",
+    "copied_from": "thesis_results_v1/figures/03_kosovo_paired_effects"
+  },
+  {
+    "id": "03_answers_vs_llm",
+    "caption": "Main final-test answer quality. Fact F1 and strict success cover the same 64 answerable questions per system; corpus-relative abstention covers 16 separate negative questions. All F1 values are macro means. Bars show observed scores without confidence intervals.",
+    "copied_from": "thesis_results_v1/figures/01_answers_vs_llm"
+  },
+  {
+    "id": "04_overall_retrieval",
+    "caption": "Retrieval and final-context quality for B-D on all 64 answerable questions. nDCG uses the graded pooled relevance judgments. Evidence coverage and semantic sufficiency have separate definitions. The mixed-domain population is descriptive and does not replace the 52-question primary endpoint."
+  },
+  {
+    "id": "05_domain_results",
+    "caption": "Macro fact F1 by source domain. Kosovo has 52 answerable questions; constitutions have 12. D has the highest observed Kosovo F1, while C has the highest observed constitution F1. No new subgroup significance tests are implied.",
+    "copied_from": "thesis_results_v1/figures/05_domain_results"
+  },
+  {
+    "id": "06_latency",
+    "caption": "Controlled client-elapsed latency, with n=20 questions in each system-condition cell. Dots show medians and right ticks show 95th percentiles, not confidence limits. Measured deployment and caching conditions are held separate from the final-test accuracy population.",
+    "copied_from": "thesis_results_v1/figures/04_latency"
+  }
+]
