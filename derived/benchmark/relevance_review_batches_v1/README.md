@@ -18,11 +18,16 @@ the 16 approved grade changes and two reason-only clarifications.
 Batch 03 is [closed](batch_03/closeout.md): all 264 grades are imported, including
 the 21 approved changes; the other 243 submitted grades are retained.
 Final-test relevance is **779/1,037 grades complete (75.1%)**, with 48/64 question
-pools complete. Only Batch 04 remains: 16 questions and 258 passages.
+pools complete. Only Batch 04 remains: 16 questions and 258 passages. It has been
+[double-checked](batch_04/reconciliation_notes.md): 240 grades are retained;
+18 grade changes and two reason clarifications await approval. None are imported.
 
 1. Read [review_guide.md](review_guide.md).
-2. Open the [Batch 04 handoff](batch_04/handoff.md).
-3. Fill a copy of the [Batch 04 worksheet](batch_04/worksheet.md) using its four reading parts.
+2. Review the 18 changes and two reason clarifications in the [Batch 04 approval sheet](batch_04/reconciliation_notes.md).
+3. Approve or correct the [proposed worksheet](batch_04/worksheet_proposed.md).
+   There is no need to relabel the full batch. Approved import completes final-test
+   relevance review, enabling the final-test pooled nDCG@10 summary. Other splits,
+   repeats and controls remain separate.
 
 Give each P passage **one grade and a short reason**:
 
@@ -43,7 +48,7 @@ Uncertainty stays pending with a note; pending is never silently converted to 0.
 | 01 | 16 | 254 | Closed | [Closeout](batch_01/closeout.md) | [Approved snapshot](batch_01/worksheet_proposed.md) |
 | 02 | 16 | 261 | Closed | [Closeout](batch_02/closeout.md) | [Approved snapshot](batch_02/worksheet_proposed.md) |
 | 03 | 16 | 264 | Closed | [Closeout](batch_03/closeout.md) | [Approved snapshot](batch_03/worksheet_proposed.md) |
-| 04 | 16 | 258 | Ready for review | [Open](batch_04/handoff.md) | [Label](batch_04/worksheet.md) |
+| 04 | 16 | 258 | 18 grade changes and two reason clarifications awaiting approval | [Approval sheet](batch_04/reconciliation_notes.md) | [Proposal](batch_04/worksheet_proposed.md) |
 | Total | 64 | 1,037 | 779 complete | | |
 
 All four packs are prepared, so they can be reviewed consecutively without another
@@ -94,4 +99,4 @@ bindings and question memberships, preserves other pools, refuses changed prior
 adjudications, and records an import receipt. It does not infer relevance from
 gold overlap, similarity scores, previously reviewed answers or an LLM.
 
-Next prompt: “Double-check my completed pooled-relevance Batch 04 worksheet against the passages and approved references. Flag any proposed label changes for my approval.”
+Next prompt: “I approve the 18 pooled-relevance Batch 04 grade changes and two reason clarifications. Import the proposed worksheet, close final-test pooled-relevance review, and prepare the final-test metric summary with any remaining evaluation work clearly separated.”
