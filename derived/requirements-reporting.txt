@@ -1,0 +1,7 @@
+# Plotting-only packages: install with --no-deps --target derived/artifacts/reporting_dependencies_v1.
+# Existing experiment packages remain untouched; exact imported versions are recorded in the report validation.
+matplotlib==3.10.7
+contourpy==1.3.3
+cycler==0.12.1
+kiwisolver==1.4.9
+# SVG retains text (svg.fonttype=none); this export does not use optional font subsetting.

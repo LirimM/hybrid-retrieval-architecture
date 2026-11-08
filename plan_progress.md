@@ -80,6 +80,7 @@ Bars mark completed implementation gates, not a thesis-completion estimate. The 
 | Fresh pooled-relevance grading | `██████▍░░░` 64.6% | 1,037/1,605 grades imported across the three main splits. All four final-test batches closed; Batch 04 imported 258 judgments, including 18 approved grade changes and two reason clarifications. The 568 pilot/development grades remain separate and pending |
 | Final-test pooled-relevance grading | `██████████` 100% | All 1,037 grades and 64/64 pools complete. Four import receipts match the live labels; previous batches, source passages and frozen inputs unchanged |
 | Final-test adjudicated metric export | `██████████` 100% | All 320 answers, 192 contexts and 192 B–D ranking scores validated. New `final_test_results_v1` reports macro/micro metrics, separate 52-Kosovo/12-constitution/16-negative populations, paired uncertainty and pending work. Collection-time outputs and locked evaluator unchanged |
+| Thesis results presentation | `██████████` 100% | Ten Markdown/LaTeX tables, five PNG/SVG figures, captions, results prose and closure checklist in `derived/benchmark/thesis_results_v1`; B/C/D gains over A explicit. Repeat reuse remains a separate provenance-bound task |
 
 ## Completed in this milestone
 
@@ -202,13 +203,14 @@ current status.
 - [x] Complete main final-test answer claims and citation adjudication in separate bound labels. The raw generation-time `citation_support_checked=false` flag is preserved; source-checked review labels supply the evaluation judgments.
 - [x] Freeze system settings and collect the full fresh A–D, stability, retrieval-control and operational-performance experiment. Verify the exported measured records and mechanical metrics.
 - [x] Complete main final-test semantic answer/context/citation labels and pooled relevance; compute answer-quality and nDCG results with separate populations and explicit sample counts.
+- [x] Prepare thesis tables, vector/raster figures and results prose from certified saved metrics. Reconcile the 64-question answer scores, preserve the primary 52-question comparison and its uncertainty, report baseline gains over A, and audit all 240 repeat responses for review-input equivalence without importing labels. Document the remaining full-scope evaluation in `derived/benchmark/thesis_results_v1/closure_checklist.md`.
 - [ ] Finish the separate exploratory pilot/development and oracle semantic review; resolve whether exact-match repeat judgments can be reused with explicit binding/provenance before requesting duplicate manual work.
 
 ## Remaining implementation sequence
 
 1. Read the [current final-test result summary](derived/benchmark/final_test_results_v1/README.md) for the completed 80-question held-out comparison. All four relevance batches are closed and all 320 main final-test responses are scored. Preserve the original collection-time reports and locked generation artifacts.
 2. Use the [remaining-work inventory](derived/benchmark/final_test_results_v1/remaining_work.md) to prepare separate exploratory pilot/development and gold-context oracle review. The 40 exploratory main questions still have 160 pending answer reviews, 96 contexts and 568 passage grades; 96 oracle generations remain unscored. Repeat labels remain separate; verify exact answer/context/citation equivalence and provenance before proposing reuse. Retrieval-only controls and the 160 performance measurements already have mechanical results.
-3. Produce thesis tables/figures from the completed final-test metrics now, including the primary evidence-coverage contrast, secondary uncertainty and limitations. Add exploratory/control results as separately adjudicated. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
+3. Integrate the [prepared thesis tables and figures](derived/benchmark/thesis_results_v1/README.md), [results prose](derived/benchmark/thesis_results_v1/results_draft.md) and [closure checklist](derived/benchmark/thesis_results_v1/closure_checklist.md). Add exploratory/oracle results only after their separate adjudication. All 240 repeat responses have matching review inputs and pools in a read-only audit; implement explicit provenance-bound reuse before marking their native semantic work complete. Further system changes belong to a separately declared experiment; retain unknown manual curation time or clearly identified estimates.
 
 ## Reproduce
 
