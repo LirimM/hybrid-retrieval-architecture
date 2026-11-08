@@ -1,10 +1,10 @@
 # Batch 02 pooled-relevance reconciliation
 
-Status: awaiting approval. **245 grades retained; 16 grade changes proposed, plus two reason-only clarifications.** No Batch 02 judgments have been imported. Batch 01 remains closed and unchanged.
+Status: approved and closed. **245 grades retained; all 16 grade changes and two reason-only clarifications accepted.** All 261 reconciled judgments are imported. See the [closeout](closeout.md) and [import receipt](import_receipt.json). The bound proposal and worksheet retain their original preapproval flags as snapshots. Batch 01 remains closed and unchanged.
 
 All 261 submitted worksheet decisions match the CSV grades/reasons and the manifest question/source identities. The native shared top-ten pool and source character intervals/hashes validate. The substantive review applies the existing 0/1/2 rubric without using system identities, ranks, generated answers or desired comparison outcomes. Internal agreement of supplied files is an integrity check, not an independent human annotation.
 
-## Grade changes needing approval
+## Approved grade changes
 
 | Passage | Question | Submitted | Proposed | Source and reason |
 |---|---|---:|---:|---|
@@ -202,7 +202,7 @@ The supplied passage ends after section 62. The following separate paragraphs pr
 | 2 | 48 | 45 |
 | Total | 261 | 261 |
 
-Final-test relevance remains **254/1,037 imported (24.5%)**, from Batch 01. If this Batch 02 proposal is approved and imported, it becomes **515/1,037 (49.7%)**, with two packs (522 passages) remaining. The 320 completed final-test answer/citation reviews and 192 completed context reviews are unchanged.
+Batch 02 is closed. Final-test relevance is **515/1,037 imported (49.7%)**, across Batches 01–02, with two packs (522 passages) remaining. The 320 completed final-test answer/citation reviews and 192 completed context reviews are unchanged. The proposal validation record preserves the preimport checks; the closeout validation records the completed import.
 
 ## Files and next action
 
@@ -211,4 +211,4 @@ Final-test relevance remains **254/1,037 imported (24.5%)**, from Batch 01. If t
 - [Validation record](reconciliation_validation.json): integrity, source and preservation checks.
 - [Original submission copies](review_inputs/): all four provided files, preserved byte-for-byte.
 
-Next prompt: “I approve the 16 pooled-relevance Batch 02 grade changes and the two reason clarifications. Import the proposed worksheet, close the batch, and show me the Batch 03 review files.”
+Next: review [Batch 03](../batch_03/handoff.md), then return its completed worksheet for source-based checking before approval and import.
