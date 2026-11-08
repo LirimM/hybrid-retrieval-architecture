@@ -1,0 +1,1369 @@
+{
+  "schema": "pooled_relevance_reconciliation_proposal_v1",
+  "status": "pending_author_approval",
+  "batch_id": "batch_01",
+  "run": "main",
+  "split": "final_test",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "relevance_packets_sha256": "0bc3a52ff4bf21fbe6a2d5344ed5f50f02b35a4385bc5e6f5c420906aabe6700",
+  "guide_sha256": "54a3c043daa3266c2e7d256c2be523a1e830f4e3b01100fda0a5fc5dc975043f",
+  "batch_manifest_sha256": "78b958d17f9ceb024e9a4f8ebf4bb093543c71e3464a7945145b0a7aeb5105f9",
+  "submission_sha256": {
+    "pooled_relevance_batch_01_worksheet_completed.md": "56c62d2902e70ccc7ea6c8910a5da5845359ee67f24031ab4c760d855a4fd26e",
+    "pooled_relevance_batch_01_grades.csv": "95f7bff388b30591858445524e1bae9c795cc1c962f3ebd0387aa7fcd32e387f",
+    "pooled_relevance_batch_01_review_notes.md": "ce670b05cd8491d3774cbec4c5e80e7bce20396ce39e7802b56903e127e302ae",
+    "pooled_relevance_batch_01_validation_summary.md": "b40643f531db6b3fa1e8c1dbe90c78da709fa21e8393c84795442b1702705e47"
+  },
+  "submitted_worksheet_sha256": "56c62d2902e70ccc7ea6c8910a5da5845359ee67f24031ab4c760d855a4fd26e",
+  "proposed_worksheet_sha256": "a3a1d3081fe9762c86b947ee565a4ea0cab78d93df90e14ef58e37a8325d35bb",
+  "questions": 16,
+  "passages": 254,
+  "retained_grades": 251,
+  "proposed_grade_changes": 3,
+  "changes": {
+    "07.P04": {
+      "submitted": {
+        "question_id": "FT-B3-07",
+        "grade": 2,
+        "reason": "Summarizes erroneous Labour Law deadline computation denying the applicant Article 31 access."
+      },
+      "proposed": {
+        "question_id": "FT-B3-07",
+        "grade": 1,
+        "reason": "The opening finding continues paragraph 52 about precedent KI38/23, not KI121/24. Paragraphs 53-54 introduce the current assessment and the Supreme Court's challenged calculation; useful background, without a completed KI121/24 timing/access finding."
+      },
+      "source": {
+        "question_id": "FT-B3-07",
+        "passage_id": "417c562c4b6aa3c42c5ed047",
+        "doc_id": "case_ki121_24",
+        "start": 32618,
+        "end": 34753,
+        "page": 11,
+        "text_sha256": "47dffd61eb56f4b5eb6cecaaf79c3c6e3fe8fd602b9aeec3b6603174c9df492e"
+      },
+      "paragraphs": "End of section 52, then 53-54",
+      "basis": "The preceding page expressly identifies KI38/23. The first sentence on p.11 finishes that precedent account. Section 53 then says the Court will assess the present claim, and section 54 records the challenged Supreme Court approach. Neither supplies the current constitutional conclusion."
+    },
+    "10.P02": {
+      "submitted": {
+        "question_id": "FT-B2-02",
+        "grade": 2,
+        "reason": "Basic Court found the employment claim timely under Articles 78–79, but is not the constitutional ruling."
+      },
+      "proposed": {
+        "question_id": "FT-B2-02",
+        "grade": 1,
+        "reason": "Records the earlier Basic Court view that the claim was timely under Articles 78-79. It does not supply the employer's 15-day response period, the 5 May filing within the follow-up 30 days, or the Constitutional Court's finding on the Supreme Court's error."
+      },
+      "source": {
+        "question_id": "FT-B2-02",
+        "passage_id": "4b7a185291c601215bd1d4f4",
+        "doc_id": "case_ki121_24",
+        "start": 7238,
+        "end": 9439,
+        "page": 4,
+        "text_sha256": "3ee46b9389b27068793790b89d85fd6b72d6b8497dc479f956830cf454e885b1"
+      },
+      "paragraphs": "23-25",
+      "basis": "Section 24 reports the Basic Court outcome and a general assertion of timeliness. It does not establish a full requested timing fact or the Constitutional Court's correction. Section 25 records the continuing opposing appeal. Retain this as useful history rather than direct support."
+    },
+    "10.P09": {
+      "submitted": {
+        "question_id": "FT-B2-02",
+        "grade": 2,
+        "reason": "Court says wrong Labour Law deadline calculation denied access to justice."
+      },
+      "proposed": {
+        "question_id": "FT-B2-02",
+        "grade": 1,
+        "reason": "The opening finding continues paragraph 52 about precedent KI38/23, not KI121/24. Paragraphs 53-54 introduce the current assessment and the Supreme Court's challenged calculation; useful background, without a completed KI121/24 timing/access finding."
+      },
+      "source": {
+        "question_id": "FT-B2-02",
+        "passage_id": "417c562c4b6aa3c42c5ed047",
+        "doc_id": "case_ki121_24",
+        "start": 32618,
+        "end": 34753,
+        "page": 11,
+        "text_sha256": "47dffd61eb56f4b5eb6cecaaf79c3c6e3fe8fd602b9aeec3b6603174c9df492e"
+      },
+      "paragraphs": "End of section 52, then 53-54",
+      "basis": "This is exactly the same saved passage as 07.P04, paired with a different question. The preceding page identifies KI38/23, while sections 53-54 return to the current unresolved assessment. The same scope correction applies to this KI121/24 question."
+    }
+  },
+  "labels_proposed": {
+    "01.P01": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P02": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P03": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P04": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P05": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P06": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "Other document (constitution_sweden); does not establish Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P07": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P08": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P09": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P10": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P11": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "Other document (constitution_spain); does not establish Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P12": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P13": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P14": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P15": {
+      "question_id": "FT-B1-16",
+      "grade": 2,
+      "reason": "Quotes Article XXIV(1): authorities must act impartially, fairly and promptly and give statutory reasons."
+    },
+    "01.P16": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "01.P17": {
+      "question_id": "FT-B1-16",
+      "grade": 0,
+      "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+    },
+    "02.P01": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "This constitution_bulgaria excerpt addresses other provisions or background, not Bulgarian Article 56 defence and counsel."
+    },
+    "02.P02": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (case_ki18_25); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P03": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_albania); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P04": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_poland); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P05": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (case_ki180_25); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P06": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "This constitution_bulgaria excerpt addresses other provisions or background, not Bulgarian Article 56 defence and counsel."
+    },
+    "02.P07": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_belgium); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P08": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_greece); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P09": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "This constitution_bulgaria excerpt addresses other provisions or background, not Bulgarian Article 56 defence and counsel."
+    },
+    "02.P10": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (case_ki180_25); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P11": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_denmark); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P12": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_kosovo); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P13": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_croatia); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P14": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "This constitution_bulgaria excerpt addresses other provisions or background, not Bulgarian Article 56 defence and counsel."
+    },
+    "02.P15": {
+      "question_id": "FT-B3-15",
+      "grade": 2,
+      "reason": "Quotes Bulgarian Article 56: legal defence for threatened rights and counsel before a state agency."
+    },
+    "02.P16": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (case_ki180_25); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P17": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_finland); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P18": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "02.P19": {
+      "question_id": "FT-B3-15",
+      "grade": 0,
+      "reason": "Other document (constitution_slovenia); does not establish Bulgarian Article 56 defence and counsel."
+    },
+    "03.P01": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P02": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_finland); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P03": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_spain); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P04": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P05": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P06": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_slovenia); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P07": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (case_ki161_25); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P08": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_italy); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P09": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P10": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P11": {
+      "question_id": "FT-B4-15",
+      "grade": 2,
+      "reason": "Dutch Article 121 expressly requires public trials except statutory cases and reasoned judgments; excerpt ends before public pronouncement."
+    },
+    "03.P12": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_bulgaria); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P13": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_belgium); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P14": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_luxembourg); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P15": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P16": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "This constitution_netherlands excerpt addresses other provisions or background, not Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "03.P17": {
+      "question_id": "FT-B4-15",
+      "grade": 0,
+      "reason": "Other document (constitution_sweden); does not establish Denmark Section 65(1) or Dutch Article 121 public courts/judgments."
+    },
+    "04.P01": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki113_25); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P02": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P03": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P04": {
+      "question_id": "FT-B1-03",
+      "grade": 2,
+      "reason": "Court expressly rejects identity nondisclosure because no special justification was supplied."
+    },
+    "04.P05": {
+      "question_id": "FT-B1-03",
+      "grade": 1,
+      "reason": "Identifies the challenged Supreme Court decision and case setting, not its disposition."
+    },
+    "04.P06": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki49_20); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P07": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P08": {
+      "question_id": "FT-B1-03",
+      "grade": 2,
+      "reason": "Court finds the Supreme Court decision disproportionately impaired Article 31 access to court."
+    },
+    "04.P09": {
+      "question_id": "FT-B1-03",
+      "grade": 2,
+      "reason": "Dispositive clauses hold Article 31 violated and invalidate and remand the Supreme Court revision decision."
+    },
+    "04.P10": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_23); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P11": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki278_23); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P12": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki237_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P13": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P14": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki129_22); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P15": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "04.P16": {
+      "question_id": "FT-B1-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_23); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+    },
+    "05.P01": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki161_25); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P02": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki171_24); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P03": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki159_25); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P04": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P05": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P06": {
+      "question_id": "FT-B1-06",
+      "grade": 1,
+      "reason": "Explains earlier KI145/18 inadequate-reasons judgment, providing the prior procedural backdrop."
+    },
+    "05.P07": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P08": {
+      "question_id": "FT-B1-06",
+      "grade": 2,
+      "reason": "Specifies KI145/18 duty to answer divergent-case-law argument and the Article 31 reasoning guarantee."
+    },
+    "05.P09": {
+      "question_id": "FT-B1-06",
+      "grade": 1,
+      "reason": "Restates KI145/18 reasoning defect and divergence allegation; does not itself decide the repeated judgment."
+    },
+    "05.P10": {
+      "question_id": "FT-B1-06",
+      "grade": 1,
+      "reason": "Records the Court of Appeals attempted explanation about different prescription cases, before constitutional assessment."
+    },
+    "05.P11": {
+      "question_id": "FT-B1-06",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI49/20 and KI145/18 reasoning duty."
+    },
+    "05.P12": {
+      "question_id": "FT-B1-06",
+      "grade": 1,
+      "reason": "Records rehearing and renewed appellate decision following KI145/18; no final constitutional conclusion."
+    },
+    "05.P13": {
+      "question_id": "FT-B1-06",
+      "grade": 2,
+      "reason": "Identifies prior failure to answer comparable-case-law allegations and required repeated-proceedings reasoning."
+    },
+    "05.P14": {
+      "question_id": "FT-B1-06",
+      "grade": 1,
+      "reason": "States applicant’s complaint about failure to implement KI145/18; not yet the Court’s finding."
+    },
+    "05.P15": {
+      "question_id": "FT-B1-06",
+      "grade": 2,
+      "reason": "Court expressly finds that failure to address KI145/18 findings again violated Article 31."
+    },
+    "05.P16": {
+      "question_id": "FT-B1-06",
+      "grade": 2,
+      "reason": "Explains unmet KI145/18 reasoning duty and finds the repeated Court of Appeals decision violated Article 31."
+    },
+    "06.P01": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (constitution_italy); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P02": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki159_25); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P03": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (constitution_albania); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P04": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (constitution_czech); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P05": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (constitution_poland); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P06": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "This case_ki18_25 excerpt addresses other provisions or background, not KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P07": {
+      "question_id": "FT-B3-13",
+      "grade": 1,
+      "reason": "Introduces Court assessment of Articles 29 and 33 as additional claims; no substantive finding yet."
+    },
+    "06.P08": {
+      "question_id": "FT-B3-13",
+      "grade": 1,
+      "reason": "Records applicant’s derivative Articles 29/33 allegations, not a Court conclusion."
+    },
+    "06.P09": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki129_22); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P10": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki241_23); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P11": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki159_25); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P12": {
+      "question_id": "FT-B3-13",
+      "grade": 1,
+      "reason": "Describes declaratory Article 31 result, helpful context but does not dispose of Articles 29/33."
+    },
+    "06.P13": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki278_23); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P14": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki105_24); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P15": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (constitution_albania); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P16": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (case_ki106_25); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P17": {
+      "question_id": "FT-B3-13",
+      "grade": 0,
+      "reason": "Other document (constitution_italy); does not establish KI18/25 disposition of Articles 29 and 33."
+    },
+    "06.P18": {
+      "question_id": "FT-B3-13",
+      "grade": 2,
+      "reason": "Court expressly finds Articles 29 and 33 were not separately substantiated as violations."
+    },
+    "07.P01": {
+      "question_id": "FT-B3-07",
+      "grade": 1,
+      "reason": "Identifies the KIB medical-censor employment and termination chronology, not the deadline ruling."
+    },
+    "07.P02": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki106_25); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P03": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki19_26); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P04": {
+      "question_id": "FT-B3-07",
+      "grade": 1,
+      "reason": "The opening finding continues paragraph 52 about precedent KI38/23, not KI121/24. Paragraphs 53-54 introduce the current assessment and the Supreme Court's challenged calculation; useful background, without a completed KI121/24 timing/access finding."
+    },
+    "07.P05": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki02_23); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P06": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P07": {
+      "question_id": "FT-B3-07",
+      "grade": 2,
+      "reason": "Court expressly finds wrong appeal-deadline calculation violated Article 32 legal-remedy right."
+    },
+    "07.P08": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki168_22); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P09": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki113_25); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P10": {
+      "question_id": "FT-B3-07",
+      "grade": 1,
+      "reason": "Gives competing postal versus registration dates and legal mailing rule, but mainly reports allegations."
+    },
+    "07.P11": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki64_23); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P12": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki161_25); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P13": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki64_23); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P14": {
+      "question_id": "FT-B3-07",
+      "grade": 1,
+      "reason": "Sets out prosecutor’s timeliness assessment and appellant’s mailing claim before the Court’s resolution."
+    },
+    "07.P15": {
+      "question_id": "FT-B3-07",
+      "grade": 2,
+      "reason": "Court explains 15-day employer period and subsequent 30-day filing period and Article 31 violation."
+    },
+    "07.P16": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki04_24); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "07.P17": {
+      "question_id": "FT-B3-07",
+      "grade": 1,
+      "reason": "Provides directly analogous KIB deadline precedent KI38/23, but not the dispositive KI121/24 finding."
+    },
+    "07.P18": {
+      "question_id": "FT-B3-07",
+      "grade": 0,
+      "reason": "Other document (case_ki214_23); does not establish KI121/24 or KI272/23 operative filing deadlines and remedies."
+    },
+    "08.P01": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki49_20); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P02": {
+      "question_id": "FT-B3-10",
+      "grade": 2,
+      "reason": "Court expressly holds that Article 13(7) required Supreme Court referral; appellate self-resolution violated Article 31."
+    },
+    "08.P03": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P04": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki202_25); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P05": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (constitution_slovenia); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P06": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki115_24); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P07": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki121_23); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P08": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki171_24); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P09": {
+      "question_id": "FT-B3-10",
+      "grade": 1,
+      "reason": "Describes the KI159/25 jurisdiction complaint under the Special Chamber statute, but only as an allegation."
+    },
+    "08.P10": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P11": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki121_23); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P12": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "This case_ki159_25 excerpt addresses other provisions or background, not KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P13": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "Other document (case_ki49_20); does not establish KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "08.P14": {
+      "question_id": "FT-B3-10",
+      "grade": 0,
+      "reason": "This case_ki124_24 excerpt addresses other provisions or background, not KI124/24 or KI159/25 jurisdictional holdings."
+    },
+    "09.P01": {
+      "question_id": "FT-B4-09",
+      "grade": 2,
+      "reason": "Court notes that the Supreme Court did not assess the guidelines’ economic effects; establishes missing substantive review."
+    },
+    "09.P02": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Applicant alleges substantive review was avoided; assertion is not yet the Court’s finding."
+    },
+    "09.P03": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Records dismissal of the guidelines challenge and the applicant’s legal objections, not the Court’s holding."
+    },
+    "09.P04": {
+      "question_id": "FT-B4-09",
+      "grade": 2,
+      "reason": "Court identifies formalistic non-review and its duty to assess guidelines against Electricity Law Article 37(2)."
+    },
+    "09.P05": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Sets out case-specific civil-right/access-to-court criteria before examining the judicial omission."
+    },
+    "09.P06": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Limits KI168/22 judgment to interim-security procedure; ownership merits remain elsewhere."
+    },
+    "09.P07": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Gives applicant’s allegation that guideline review was wrongly avoided, not the final assessment."
+    },
+    "09.P08": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Identifies the ERO guideline challenge and issue under review, with no finding."
+    },
+    "09.P09": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Quotes statutory universal-supply thresholds and guidelines, explaining the disputed merits issue."
+    },
+    "09.P10": {
+      "question_id": "FT-B4-09",
+      "grade": 2,
+      "reason": "Court expressly finds extreme formalism and lack of merits review of the guidelines."
+    },
+    "09.P11": {
+      "question_id": "FT-B4-09",
+      "grade": 2,
+      "reason": "Court expressly finds inadequate reasons for denying the PAK/Petrol Kabashi interim measure."
+    },
+    "09.P12": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Details statutory interpretation dispute and review standards, short of a final finding."
+    },
+    "09.P13": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Summarizes the guidelines litigation and Supreme Court refusal, but not the Constitutional Court’s conclusion."
+    },
+    "09.P14": {
+      "question_id": "FT-B4-09",
+      "grade": 1,
+      "reason": "Explains Article 31 applicability to KI168/22 interim proceedings and applicant’s reasoning complaint."
+    },
+    "10.P01": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Presents Supreme Court timing calculation, applicant’s objection and statutory filing rule, not final assessment."
+    },
+    "10.P02": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Records the earlier Basic Court view that the claim was timely under Articles 78-79. It does not supply the employer's 15-day response period, the 5 May filing within the follow-up 30 days, or the Constitutional Court's finding on the Supreme Court's error."
+    },
+    "10.P03": {
+      "question_id": "FT-B2-02",
+      "grade": 0,
+      "reason": "Other document (case_ki106_25); does not establish KI121/24 Labour Law timeliness and Article 31 access."
+    },
+    "10.P04": {
+      "question_id": "FT-B2-02",
+      "grade": 2,
+      "reason": "Court expressly identifies missed 15-day response period and resulting denial of Article 31 access."
+    },
+    "10.P05": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Recounts the claim and appeals chronology with the access-to-court issue but not the final holding."
+    },
+    "10.P06": {
+      "question_id": "FT-B2-02",
+      "grade": 2,
+      "reason": "Court of Appeals expressly recognizes the 15-day employer-response and follow-up 30-day filing periods."
+    },
+    "10.P07": {
+      "question_id": "FT-B2-02",
+      "grade": 2,
+      "reason": "Constitutional Court finds the 5 May 2016 claim was filed within the statutory thirty days."
+    },
+    "10.P08": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Discusses a closely analogous KIB case KI38/23; useful precedent, not this case’s final finding."
+    },
+    "10.P09": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "The opening finding continues paragraph 52 about precedent KI38/23, not KI121/24. Paragraphs 53-54 introduce the current assessment and the Supreme Court's challenged calculation; useful background, without a completed KI121/24 timing/access finding."
+    },
+    "10.P10": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Shows the internal appeal and 5 May filing dates; no timeliness evaluation."
+    },
+    "10.P11": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Describes Supreme Court’s contrary 55-day calculation and dismissal without constitutional correction."
+    },
+    "10.P12": {
+      "question_id": "FT-B2-02",
+      "grade": 1,
+      "reason": "Applicant challenges missing explanation of statutory response and claim periods, not yet a Court finding."
+    },
+    "11.P01": {
+      "question_id": "FT-B3-01",
+      "grade": 1,
+      "reason": "Describes judicial-divergence doctrine and the need for harmonization mechanisms; no KI190/22 outcome."
+    },
+    "11.P02": {
+      "question_id": "FT-B3-01",
+      "grade": 0,
+      "reason": "Other document (case_ki115_24); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+    },
+    "11.P03": {
+      "question_id": "FT-B3-01",
+      "grade": 1,
+      "reason": "KI18/24 applies same divergence/mechanism test to a different applicant; relevant analogy only."
+    },
+    "11.P04": {
+      "question_id": "FT-B3-01",
+      "grade": 2,
+      "reason": "KI190/22 expressly identifies the available SCSC Joint Panel mechanism and that it was not used."
+    },
+    "11.P05": {
+      "question_id": "FT-B3-01",
+      "grade": 2,
+      "reason": "KI18/24 explicitly recounts KI190/22 finding of profound, lasting SCSC salary-case divergence."
+    },
+    "11.P06": {
+      "question_id": "FT-B3-01",
+      "grade": 1,
+      "reason": "Explains SCSC Joint Panel structure and use in a related KI18/24 case, not KI190/22 itself."
+    },
+    "11.P07": {
+      "question_id": "FT-B3-01",
+      "grade": 2,
+      "reason": "KI190/22 finds long-standing Appellate Panel divergences and an unused harmonization mechanism."
+    },
+    "11.P08": {
+      "question_id": "FT-B3-01",
+      "grade": 2,
+      "reason": "KI190/22 identifies contradictory SCSC salary-compensation judgments under Article 608."
+    },
+    "11.P09": {
+      "question_id": "FT-B3-01",
+      "grade": 0,
+      "reason": "Other document (case_ki161_25); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+    },
+    "11.P10": {
+      "question_id": "FT-B3-01",
+      "grade": 0,
+      "reason": "Other document (case_ki49_20); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+    },
+    "11.P11": {
+      "question_id": "FT-B3-01",
+      "grade": 0,
+      "reason": "Other document (case_ki64_23); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+    },
+    "11.P12": {
+      "question_id": "FT-B3-01",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+    },
+    "11.P13": {
+      "question_id": "FT-B3-01",
+      "grade": 0,
+      "reason": "Other document (case_ki171_24); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+    },
+    "11.P14": {
+      "question_id": "FT-B3-01",
+      "grade": 1,
+      "reason": "Case heading identifies KI190/22 and SCSC Appellate Panel but no divergence finding."
+    },
+    "12.P01": {
+      "question_id": "FT-B3-03",
+      "grade": 2,
+      "reason": "Supreme Court’s discussion uses employer disciplinary facts and alternative applicable law established in case materials."
+    },
+    "12.P02": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki171_24); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P03": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P04": {
+      "question_id": "FT-B3-03",
+      "grade": 2,
+      "reason": "Supreme Court states the lower-court facts were complete but substantive law wrongly applied."
+    },
+    "12.P05": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki18_24); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P06": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P07": {
+      "question_id": "FT-B3-03",
+      "grade": 1,
+      "reason": "Court sets Article 224/LCP jurisdictional framework and recounts substantive-law position; no ultimate holding."
+    },
+    "12.P08": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki159_25); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P09": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_23); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P10": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki161_25); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P11": {
+      "question_id": "FT-B3-03",
+      "grade": 2,
+      "reason": "Court states Supreme Court relied on lower-court factual findings and corrected their substantive-law approach."
+    },
+    "12.P12": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P13": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_23); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P14": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki49_20); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "12.P15": {
+      "question_id": "FT-B3-03",
+      "grade": 2,
+      "reason": "Court explicitly links established lower-court facts to substantive-law correction and quotes Article 224(1)."
+    },
+    "12.P16": {
+      "question_id": "FT-B3-03",
+      "grade": 0,
+      "reason": "Other document (case_ki190_22); does not establish KI106/25 lower-court facts and Article 224(1) revision."
+    },
+    "13.P01": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki113_25); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P02": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki41_22); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P03": {
+      "question_id": "FT-B4-03",
+      "grade": 1,
+      "reason": "KI04/24 discusses factual basis for reasonable-time complaint, not the vote counts."
+    },
+    "13.P04": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki121_24); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P05": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P06": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki111_25); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P07": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki115_24); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P08": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki159_25); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P09": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki124_24); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P10": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki156_20); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P11": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki237_24); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P12": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki190_22); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P13": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki172_23); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P14": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki156_20); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P15": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki172_23); does not establish KI04/24 separate judicial vote counts."
+    },
+    "13.P16": {
+      "question_id": "FT-B4-03",
+      "grade": 2,
+      "reason": "Operative KI04/24 clauses specify unanimous delay holding and 5–2 legal-certainty holding."
+    },
+    "13.P17": {
+      "question_id": "FT-B4-03",
+      "grade": 0,
+      "reason": "Other document (case_ki136_24); does not establish KI04/24 separate judicial vote counts."
+    },
+    "14.P01": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Quotes conflicting electricity statute and guidelines; relevant framework, not the judgment about review."
+    },
+    "14.P02": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Applicant details Article 37(2) criteria and alleged guidelines divergence, not Court’s determination."
+    },
+    "14.P03": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Applicant alleges non-review and excessive formalism; no dispositive finding."
+    },
+    "14.P04": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Records Supreme Court inadmissibility decision and relevant administrative-law basis."
+    },
+    "14.P05": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Applicant says Supreme Court did not address claims; still only a party allegation."
+    },
+    "14.P06": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Details Supreme Court guidelines dismissal and underlying legal issue, without constitutional holding."
+    },
+    "14.P07": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "States the disputed Article 37(2) criteria and how the applicant presented them."
+    },
+    "14.P08": {
+      "question_id": "FT-B1-04",
+      "grade": 2,
+      "reason": "Court finds Supreme Court did not assess guideline effects despite its substantive jurisdiction."
+    },
+    "14.P09": {
+      "question_id": "FT-B1-04",
+      "grade": 2,
+      "reason": "Court says Supreme Court improperly avoided substance and had to compare guidelines with Article 37(2)."
+    },
+    "14.P10": {
+      "question_id": "FT-B1-04",
+      "grade": 2,
+      "reason": "Court finds Article 31 violation because applicant was denied a merits answer on guideline legality."
+    },
+    "14.P11": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Explains applicant’s guidelines lawsuit; no Constitutional Court assessment."
+    },
+    "14.P12": {
+      "question_id": "FT-B1-04",
+      "grade": 2,
+      "reason": "Court rejects purely formal classification and finds Supreme Court omitted Article 37(2) analysis."
+    },
+    "14.P13": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Explains why guideline dispute engages civil rights and Article 31 court access; not final outcome."
+    },
+    "14.P14": {
+      "question_id": "FT-B1-04",
+      "grade": 1,
+      "reason": "Quotes Supreme Court’s informative-only rationale alongside conflicting statute and guidelines."
+    },
+    "15.P01": {
+      "question_id": "FT-B2-05",
+      "grade": 2,
+      "reason": "Dispositive KI168/22 ruling expressly holds Article 31 violation while leaving property merits to ordinary courts."
+    },
+    "15.P02": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Explains why Article 31 applies to interim relief and recounts applicant’s inadequate-reasons challenge."
+    },
+    "15.P03": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Gives PAK response and interim measure context; no Constitutional Court criticism yet."
+    },
+    "15.P04": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Applicants complain their decisive objections were omitted; allegation rather than judgment."
+    },
+    "15.P05": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Identifies the opposing appeal arguments and applicants’ objections relevant to the required explanation."
+    },
+    "15.P06": {
+      "question_id": "FT-B2-05",
+      "grade": 2,
+      "reason": "Court finds panel omitted objections to PAK and Petrol Kabashi appeals, including damage and standing."
+    },
+    "15.P07": {
+      "question_id": "FT-B2-05",
+      "grade": 0,
+      "reason": "Other document (case_ki04_24); does not establish KI168/22 inadequate reasons for denying security."
+    },
+    "15.P08": {
+      "question_id": "FT-B2-05",
+      "grade": 0,
+      "reason": "Other document (case_ki04_24); does not establish KI168/22 inadequate reasons for denying security."
+    },
+    "15.P09": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Shows how the Appellate Panel reflected and rejected objections, useful for locating the reasoning defect."
+    },
+    "15.P10": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Recounts interim-measure litigation and applicant’s reasoning challenge; not the final finding."
+    },
+    "15.P11": {
+      "question_id": "FT-B2-05",
+      "grade": 2,
+      "reason": "Constitutional Court’s summary explicitly declares Article 31 violated and appellate decision invalid."
+    },
+    "15.P12": {
+      "question_id": "FT-B2-05",
+      "grade": 0,
+      "reason": "Other document (case_ki04_24); does not establish KI168/22 inadequate reasons for denying security."
+    },
+    "15.P13": {
+      "question_id": "FT-B2-05",
+      "grade": 0,
+      "reason": "Other document (case_ki04_24); does not establish KI168/22 inadequate reasons for denying security."
+    },
+    "15.P14": {
+      "question_id": "FT-B2-05",
+      "grade": 1,
+      "reason": "Quotes appellate refusal and its stated rationale, but not Court’s criticism."
+    },
+    "15.P15": {
+      "question_id": "FT-B2-05",
+      "grade": 2,
+      "reason": "Court expressly finds inadequate reasons and failure to address decisive interim-relief arguments."
+    },
+    "15.P16": {
+      "question_id": "FT-B2-05",
+      "grade": 0,
+      "reason": "Other document (case_ki04_24); does not establish KI168/22 inadequate reasons for denying security."
+    },
+    "16.P01": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (constitution_france); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P02": {
+      "question_id": "FT-B3-06",
+      "grade": 2,
+      "reason": "Court expressly treats Article 54 within the Article 46 analysis and finds no Article 54 infringement."
+    },
+    "16.P03": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "This case_ki159_20 excerpt addresses other provisions or background, not KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P04": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P05": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P06": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P07": {
+      "question_id": "FT-B3-06",
+      "grade": 1,
+      "reason": "Court moves trademark allegations into Article 46 assessment, relevant to the treatment of Article 54."
+    },
+    "16.P08": {
+      "question_id": "FT-B3-06",
+      "grade": 1,
+      "reason": "Identifies the Supreme Court trademark ruling and registered-mark background, not Article 54 disposition."
+    },
+    "16.P09": {
+      "question_id": "FT-B3-06",
+      "grade": 1,
+      "reason": "Concludes Article 46 not violated, the predicate for subsequent Article 54 treatment; no separate Article 54 holding."
+    },
+    "16.P10": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P11": {
+      "question_id": "FT-B3-06",
+      "grade": 1,
+      "reason": "Sets out Article 54 and Article 46 claims and trademark context, without deciding them."
+    },
+    "16.P12": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (constitution_bulgaria); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P13": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P14": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P15": {
+      "question_id": "FT-B3-06",
+      "grade": 0,
+      "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+    },
+    "16.P16": {
+      "question_id": "FT-B3-06",
+      "grade": 1,
+      "reason": "Applicant’s trademark-rights allegations frame the property dispute, not the Article 54 finding."
+    }
+  },
+  "staged_batch_labels_sha256": "135c89fbcb3f1fbdfb3227cb614a07f441fb3d167dd732dad96ee5688fc52e01"
+}

@@ -12,6 +12,10 @@ and controls remain separate from this final-test main-run review.
 
 ## Start here
 
+Batch 01 has been submitted and checked. The [reconciliation approval sheet](batch_01/reconciliation_notes.md)
+retains 251 grades and proposes three changes from 2 to 1. The [proposed worksheet](batch_01/worksheet_proposed.md)
+is ready for approval; no native grades have been imported. After Batch 01 is closed, continue with Batch 02.
+
 1. Read [review_guide.md](review_guide.md).
 2. Open [Batch 01 handoff](batch_01/handoff.md).
 3. Fill [Batch 01 worksheet](batch_01/worksheet.md) using its four reading parts.
