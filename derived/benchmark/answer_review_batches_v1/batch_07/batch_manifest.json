@@ -1,0 +1,152 @@
+{
+  "schema": "blinded_answer_review_batch_v1",
+  "batch_id": "batch_07",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "questions": {
+    "FT-B4-05": {
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki266_24",
+          "start": 83450,
+          "end": 83903
+        },
+        "R2": {
+          "doc_id": "case_ki266_24",
+          "start": 84461,
+          "end": 85026
+        }
+      }
+    },
+    "FT-B3-12": {
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki129_22",
+          "start": 67880,
+          "end": 69129
+        }
+      }
+    },
+    "FT-B1-15": {
+      "source_references": {
+        "R1": {
+          "doc_id": "constitution_belgium",
+          "start": 3239,
+          "end": 3502
+        },
+        "R2": {
+          "doc_id": "constitution_luxembourg",
+          "start": 2175,
+          "end": 2379
+        },
+        "R3": {
+          "doc_id": "constitution_luxembourg",
+          "start": 2380,
+          "end": 2648
+        }
+      }
+    },
+    "FT-B4-19": {
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki41_22",
+          "start": 70499,
+          "end": 72765
+        },
+        "R2": {
+          "doc_id": "case_ki41_22",
+          "start": 3929,
+          "end": 5203
+        },
+        "R3": {
+          "doc_id": "case_ki41_22",
+          "start": 76896,
+          "end": 77385
+        }
+      }
+    }
+  },
+  "responses": {
+    "01.1": {
+      "sample_id": "S18af0540199240c8",
+      "binding": "18af0540199240c8bf8543e1a0dbeae755a671b04df5d0674b8b6075abf79118",
+      "question_id": "FT-B4-05"
+    },
+    "01.2": {
+      "sample_id": "Sa6c3633a26e29ed3",
+      "binding": "a6c3633a26e29ed35f5b0004de1bbcb3e30775b46a6c3428e89f1cccd9b5aee9",
+      "question_id": "FT-B4-05"
+    },
+    "01.3": {
+      "sample_id": "S1a5281c6207aef52",
+      "binding": "1a5281c6207aef529a4aaa55973ab02cbaca9c8869674e0abc7ec25580f884bf",
+      "question_id": "FT-B4-05"
+    },
+    "01.4": {
+      "sample_id": "Sf9a93e8d3d4bfd43",
+      "binding": "f9a93e8d3d4bfd4331b250edf079410d04a15edd641c02195c4d58d09f25f8e3",
+      "question_id": "FT-B4-05"
+    },
+    "02.1": {
+      "sample_id": "S8544f00b0d1914c5",
+      "binding": "8544f00b0d1914c5f34556ff57df7fbeb1afcf9de81b884c62276366745c3cb8",
+      "question_id": "FT-B3-12"
+    },
+    "02.2": {
+      "sample_id": "Sa4141ea947d9d3b3",
+      "binding": "a4141ea947d9d3b3bc8c073b990bab9c9ddd95db0f2a031ae147d14e15f75583",
+      "question_id": "FT-B3-12"
+    },
+    "02.3": {
+      "sample_id": "Sc2b0ee97fb38fe0a",
+      "binding": "c2b0ee97fb38fe0a77ceac43093428cc728999d2f3036d20584b5d5210feff90",
+      "question_id": "FT-B3-12"
+    },
+    "02.4": {
+      "sample_id": "S6c7df273ab39d855",
+      "binding": "6c7df273ab39d85534bcdee5c07b4b18123d8a8479dfb25fa4dd1e0a059157ef",
+      "question_id": "FT-B3-12"
+    },
+    "03.1": {
+      "sample_id": "S1612b7fa522992c7",
+      "binding": "1612b7fa522992c7f57ec2899f4d3ed7ee4a5dc20f3718605f3680bb803cae04",
+      "question_id": "FT-B1-15"
+    },
+    "03.2": {
+      "sample_id": "S897b74f61fae772c",
+      "binding": "897b74f61fae772c4f04d8e73e60e851480c289934c390efee2cf47bbd50dbbf",
+      "question_id": "FT-B1-15"
+    },
+    "03.3": {
+      "sample_id": "Sbe19b02d35ac6694",
+      "binding": "be19b02d35ac6694ce3238aa72d69523fe733b5f932c743f44f5afe3231854b6",
+      "question_id": "FT-B1-15"
+    },
+    "03.4": {
+      "sample_id": "Sd9ffb7967a1df38d",
+      "binding": "d9ffb7967a1df38d0f4f0e1cbfacbb4d6e718801964646cfc395f9cd36020415",
+      "question_id": "FT-B1-15"
+    },
+    "04.1": {
+      "sample_id": "S4d9b526b90a1d9e7",
+      "binding": "4d9b526b90a1d9e7748a4c18b3e06d9804f12d987562cd9cc1ab446b9069278c",
+      "question_id": "FT-B4-19"
+    },
+    "04.2": {
+      "sample_id": "S5e38067faa092b6c",
+      "binding": "5e38067faa092b6ceca51a2a7e5b8d163eaaa3a53db1545b5059f476cfa92da4",
+      "question_id": "FT-B4-19"
+    },
+    "04.3": {
+      "sample_id": "Scb0fcc196096a185",
+      "binding": "cb0fcc196096a185b23c78cf2ec7d035d93e1c064b173ee01ed4cd852ad6836d",
+      "question_id": "FT-B4-19"
+    },
+    "04.4": {
+      "sample_id": "S3470ac31d9baf94f",
+      "binding": "3470ac31d9baf94fb90d111d0307c368040d10d47fa766760a93516807396418",
+      "question_id": "FT-B4-19"
+    }
+  }
+}

@@ -1,14 +1,14 @@
-# Batches 05–06 proposed answer and citation reconciliation
+# Batches 05–06 approved answer and citation reconciliation
 
-Status: awaiting approval; both batches remain open. No scoring labels have been imported.
+Status: closed. The approved judgments have been imported for all **128 responses**, with **350 material claims and 464 citation groups**. See the [Batch 05 receipt](batch_05/import_receipt.json) and [Batch 06 receipt](batch_06/import_receipt.json). The changes below preserve the approved reconciliation record; no further approval is needed for these two batches.
 
 The completed submissions cover **32 final-test questions and 128 blinded main-run responses**. The three CSVs and two worksheets agree on 928 submitted answer-level decisions, 334 claims and 353 citation dispositions. Agreement between files is a formatting/integrity check; the substantive reconciliation below separately checks saved answers, actual supplied passages and frozen source references. The earlier blank-template report is superseded.
 
 Open [Batch 05 proposed worksheet](batch_05/worksheet_proposed.md) and [Batch 06 proposed worksheet](batch_06/worksheet_proposed.md). An alias such as **05/10.3** means Batch 05, response 10.3; native worksheet aliases restart within each batch. The complete changes are indexed below, so no full relabelling is requested.
 
-The proposal revises **40 existing answer-level labels**, restores **eight omitted F8a/F8b decisions**, and reconciles the claims and citation associations listed below. Both native importer dry runs passed: Batch 05 has 64 responses, 162 claims and 232 citation groups; Batch 06 has 64 responses, 188 claims and 232 citation groups. These are proposal counts, not imported results.
+The approved reconciliation revised **40 existing answer-level labels**, restored **eight omitted F8a/F8b decisions**, and reconciled the claims and citation associations listed below. Both native imports passed: Batch 05 has 64 responses, 162 claims and 232 citation groups; Batch 06 has 64 responses, 188 claims and 232 citation groups. The bound worksheets and JSON proposals are preserved unchanged as import inputs; their proposal/pending flags are historical, while the corresponding live labels are complete.
 
-## Judgments needing approval
+## Approved judgments
 
 1. **Credit complete facts only.** 05/02.4 omits Article 29(4); 05/07.3 omits the correct link to the earlier instructions; 05/08.3 identifies generic reconsideration without the remaining allowance entitlement; 05/10.2–4 omits the complete control-of-property/legitimate-expectation unit. 06/02.2 omits the later-document/proceeding distinction, while 06/02.4 explicitly states no waiver and should earn that unit. 06/03.2–3 does not name Article 31/ECHR 6 or a fair-trial right. 06/09.3–4 does not identify Article 187(2). 06/11.2 states a duty to provide care rather than actual provision of services. These are coverage judgments; extra false claims are scored independently.
 
@@ -544,13 +544,13 @@ A global emitted citation may support several distinct claims. Joint groups are 
 | Citation dispositions / claim groups | 353 | 464 |
 | Responses with a proposed label, claim or citation change | — | 89 |
 
-Both importer dry runs validated all 128 bound responses, exact quotes, source offsets, complete approved fact IDs (including F8a/F8b), citation accounting and frozen input hashes. Worksheet/JSON round-trip checks passed for every label, claim and citation cell. These checks validate structure and provenance, not automate legal judgments. Live answer/context labels remain byte-identical; neither batch has an import receipt.
+Both importers validated all 128 bound responses, exact quotes, source offsets, complete approved fact IDs (including F8a/F8b), citation accounting and frozen input hashes. Worksheet/JSON round-trip checks passed for every label, claim and citation cell. These checks validate structure and provenance, not automate legal judgments. Post-import checks confirm every imported row matches its approved proposal apart from the intended complete/human status fields, and each receipt matches the imported rows. The other 192 answer-label records, all context labels, frozen gold/scoring inputs, main-run archive and approved proposal files are unchanged.
 
 ## Progress and next step
 
-Batches 01–04 remain closed: **176/320 final-test main answers (55%)**. This pending proposal does not increase that count. Approval/import of both native batches would reach **304/320 (95%)**, leaving Batch 07 with four questions and 16 responses. Final-test context review is already complete. Pilot/development, repeats, oracle/control review and pooled relevance are separate; the full evaluation is not yet complete.
+Batches 01–06 are closed: **304/320 final-test main answers (95%)**. [Batch 07 is prepared](batch_07/handoff.md) for the last four existing final-test questions and 16 responses. Its samples exactly match the remaining pending answer labels, and the seven manifests cover all 80 final-test questions without overlap. Final-test context review is complete. Pilot/development, repeats, oracle/control review and pooled relevance are separate; the full evaluation is not yet complete.
 
-Next prompt: “I approve the reconciled Batch 05 and Batch 06 judgments. Import both proposed worksheets and close the batches, then prepare Batch 07.”
+Next prompt: “Double-check my completed Batch 07 answer and citation worksheet and flag any changes for approval.”
 
 ## Input fingerprints
 
@@ -565,9 +565,11 @@ Original Download files were read without modification.
 | batch_05_answer_review_worksheet_completed.md | 322d5d0a72cbab88b61bf97a82522de8733e7b10a586b008a93c89c4e066a223 |
 | batch_06_answer_review_worksheet_completed.md | d7cc57c69a3f1a9d4b08a8022ab9be2e40752033cd75010f2dbfe672124cbd9e |
 
-Native review label fingerprints before/after (unchanged):
+Native review label fingerprints at proposal validation, before the approved imports (the context file remains unchanged):
 
 | File | SHA-256 |
 |---|---|
 | answer_labels.json | 28a77ed8686d25fced8e28c3bb85723af628c1d0408819d1f87140952741a305 |
 | context_labels.json | 1d8e57dd3f0595a3a45347d593c63cf2de000b199c0d5bb5675626ae424cb953 |
+
+Native answer-label fingerprint after the approved imports: bce7e5cca7de47451445c4ecab35c82cb394c5f80474b0be7387cdde64e760d1.
