@@ -1,6 +1,6 @@
 # Batch 01 pooled-relevance reconciliation
 
-Status: awaiting approval. **251 grades retained; three changes proposed (2 to 1).** No native relevance judgments have been imported.
+Status: approved and closed. **251 grades retained; all three changes accepted (2 to 1).** All 254 reconciled judgments are imported. See the [closeout](closeout.md) and [import receipt](import_receipt.json). The approved proposal and worksheet retain their original preapproval flags as bound snapshots.
 
 The submitted worksheet and CSV agree on all 254 grades and reasons, and all question, passage, document, page and character-range identities match the bound manifest. This verifies transfer integrity; the substantive recommendations below come from checking passages against the question and approved reference facts under the unchanged 0/1/2 rubric.
 
@@ -85,6 +85,6 @@ This is exactly the same saved passage as 07.P04, paired with a different questi
 - [Submission copies](review_inputs/): original worksheet, CSV, notes and summary preserved byte-for-byte.
 - [Validation record](reconciliation_validation.json): source/binding checks and protected-file fingerprints.
 
-All 1,037 native final-test relevance grades remain pending. Batch 01 is checked but not closed. After approval and import, 254/1,037 final-test grades will be complete, with three packs (783 passages) remaining. The completed final-test answer and context reviews are unaffected.
+Batch 01 is closed: 254/1,037 native final-test relevance grades are complete, with three packs (783 passages) remaining. The completed final-test answer and context reviews are unaffected. The validation record above preserves the preimport checks; the closeout records the approved import.
 
-Next prompt: “I approve the three pooled-relevance Batch 01 changes. Import the proposed worksheet, close the batch, and show me the Batch 02 review files.”
+Next: review [Batch 02](../batch_02/handoff.md), then return its completed worksheet for source-based checking before approval and import.

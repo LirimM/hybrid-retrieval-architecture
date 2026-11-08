@@ -12,13 +12,13 @@ and controls remain separate from this final-test main-run review.
 
 ## Start here
 
-Batch 01 has been submitted and checked. The [reconciliation approval sheet](batch_01/reconciliation_notes.md)
-retains 251 grades and proposes three changes from 2 to 1. The [proposed worksheet](batch_01/worksheet_proposed.md)
-is ready for approval; no native grades have been imported. After Batch 01 is closed, continue with Batch 02.
+Batch 01 is [closed](batch_01/closeout.md): all 254 approved grades are imported, including the three
+accepted changes from 2 to 1. Final-test relevance is **254/1,037 grades complete (24.5%)**;
+three batches and 783 passages remain. Continue with Batch 02.
 
 1. Read [review_guide.md](review_guide.md).
-2. Open [Batch 01 handoff](batch_01/handoff.md).
-3. Fill [Batch 01 worksheet](batch_01/worksheet.md) using its four reading parts.
+2. Open [Batch 02 handoff](batch_02/handoff.md).
+3. Fill a copy of the [Batch 02 worksheet](batch_02/worksheet.md) using its four reading parts.
 
 Give each P passage **one grade and a short reason**:
 
@@ -34,17 +34,18 @@ Uncertainty stays pending with a note; pending is never silently converted to 0.
 
 ## Complete workload
 
-| Batch | Questions | Passages | Instructions | Worksheet |
-|---|---:|---:|---|---|
-| 01 | 16 | 254 | [Open](batch_01/handoff.md) | [Label](batch_01/worksheet.md) |
-| 02 | 16 | 261 | [Open](batch_02/handoff.md) | [Label](batch_02/worksheet.md) |
-| 03 | 16 | 264 | [Open](batch_03/handoff.md) | [Label](batch_03/worksheet.md) |
-| 04 | 16 | 258 | [Open](batch_04/handoff.md) | [Label](batch_04/worksheet.md) |
-| Total | 64 | 1,037 | | |
+| Batch | Questions | Passages | Status | Instructions | Worksheet |
+|---|---:|---:|---|---|---|
+| 01 | 16 | 254 | Closed | [Closeout](batch_01/closeout.md) | [Approved snapshot](batch_01/worksheet_proposed.md) |
+| 02 | 16 | 261 | Ready for review | [Open](batch_02/handoff.md) | [Label](batch_02/worksheet.md) |
+| 03 | 16 | 264 | Ready for review | [Open](batch_03/handoff.md) | [Label](batch_03/worksheet.md) |
+| 04 | 16 | 258 | Ready for review | [Open](batch_04/handoff.md) | [Label](batch_04/worksheet.md) |
+| Total | 64 | 1,037 | 254 complete | | |
 
 All four packs are prepared, so they can be reviewed consecutively without another
 preparation step. Return completed worksheets for reconciliation and approval.
-The original templates and native relevance labels remain ungraded. The batch
+Original templates remain intact. Native labels contain the 254 approved Batch 01 grades;
+the other 783 final-test grades remain pending. The batch
 manifests and [workload.json](workload.json) record technical identities and need
 no manual editing. No reviewer-name or review-date fields are requested.
 
@@ -89,4 +90,4 @@ bindings and question memberships, preserves other pools, refuses changed prior
 adjudications, and records an import receipt. It does not infer relevance from
 gold overlap, similarity scores, previously reviewed answers or an LLM.
 
-Next prompt: “Double-check my completed pooled-relevance Batch 01 worksheet and flag any changes for approval.”
+Next prompt: “Double-check my completed pooled-relevance Batch 02 worksheet against the passages and approved references. Flag any proposed label changes for my approval.”
