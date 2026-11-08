@@ -16,6 +16,10 @@ Batch 01 is [closed](batch_01/closeout.md): all 254 approved grades are imported
 accepted changes from 2 to 1. Final-test relevance is **254/1,037 grades complete (24.5%)**;
 three batches and 783 passages remain. Continue with Batch 02.
 
+Batch 02 has now been submitted and checked. The [approval sheet](batch_02/reconciliation_notes.md)
+proposes 16 grade changes and two reason-only clarifications, retaining 245 grades.
+The [proposed worksheet](batch_02/worksheet_proposed.md) is ready for approval; Batch 02 labels remain pending.
+
 1. Read [review_guide.md](review_guide.md).
 2. Open [Batch 02 handoff](batch_02/handoff.md).
 3. Fill a copy of the [Batch 02 worksheet](batch_02/worksheet.md) using its four reading parts.
