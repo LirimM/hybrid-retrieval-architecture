@@ -1,0 +1,1883 @@
+{
+  "schema": "pooled_relevance_reconciliation_proposal_v1",
+  "status": "pending_author_approval",
+  "batch_id": "batch_03",
+  "run": "main",
+  "split": "final_test",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "relevance_packets_sha256": "0bc3a52ff4bf21fbe6a2d5344ed5f50f02b35a4385bc5e6f5c420906aabe6700",
+  "guide_sha256": "54a3c043daa3266c2e7d256c2be523a1e830f4e3b01100fda0a5fc5dc975043f",
+  "batch_manifest_sha256": "a190b18a01227902e22bac9e3da95fb4277129db8f8d96fc7cf2ecf3a3cd46cb",
+  "submission_sha256": {
+    "pooled_relevance_batch_03_worksheet_completed.md": "cb470a41aa886a817a82d40ac4a14edd6d73afe2533dec282938cc8552384b31",
+    "pooled_relevance_batch_03_grades.csv": "b630d1eb19e6c0a9b57bce2136167e69112c8e9097bd9f6c8bc8cd61b1fb3749",
+    "pooled_relevance_batch_03_review_notes.md": "37d0e97f81766b6f781e35446f6591eaf2185eb3653682314e3d7011485e4385",
+    "pooled_relevance_batch_03_validation_summary.md": "70e1f187afabc551b6b24babffd28b4c29f2e2446c1c6cbf51d48e789f11196e"
+  },
+  "submitted_worksheet_sha256": "cb470a41aa886a817a82d40ac4a14edd6d73afe2533dec282938cc8552384b31",
+  "proposed_worksheet_sha256": "2bbd2e9830572437a6023a5a76176989f59487d4985c2c15dde63f2fa38afed1",
+  "questions": 16,
+  "passages": 264,
+  "retained_grades": 243,
+  "proposed_grade_changes": 21,
+  "reason_only_clarifications": 0,
+  "changes": {
+    "07.P09": {
+      "submitted": {
+        "question_id": "FT-B4-13",
+        "grade": 0,
+        "reason": "Same judgment, but this excerpt does not substantiate KI237/24 interim and hearing requests."
+      },
+      "proposed": {
+        "question_id": "FT-B4-13",
+        "grade": 1,
+        "reason": "Sections 4-5 record the actual KI237/24 interim-measure and Constitutional Court hearing requests. Useful background to the requested dispositions, but neither rejection nor the written-record rationale appears here."
+      },
+      "source": {
+        "question_id": "FT-B4-13",
+        "passage_id": "ecdc97fb99c1c1670739fc85",
+        "doc_id": "case_ki237_24",
+        "start": 804,
+        "end": 3186,
+        "page": 2,
+        "text_sha256": "4e2bb3fc39516cc35f1a713102c85cd4091ca54aac9e7da4c6a0d6db35342968"
+      },
+      "paragraphs": "4-5",
+      "requested_fact_ids": [],
+      "basis": "The submitted reason overlooks the two requests explicitly present in the passage. Their outcomes remain outside it."
+    },
+    "08.P05": {
+      "submitted": {
+        "question_id": "FT-B1-13",
+        "grade": 1,
+        "reason": "KI111/25 explains prisoners’ medical-care standards and suspension context, not final Article 25 outcome."
+      },
+      "proposed": {
+        "question_id": "FT-B1-13",
+        "grade": 2,
+        "reason": "Section 127 expressly finds detailed and frequent medical examinations provided to Nexhat Blakqori (F2). The passage also records sentence suspension; the final Article 25 conclusion is not needed for this one requested fact."
+      },
+      "source": {
+        "question_id": "FT-B1-13",
+        "passage_id": "cf8d1612029834d4b69671e8",
+        "doc_id": "case_ki111_25",
+        "start": 84044,
+        "end": 86781,
+        "page": 27,
+        "text_sha256": "85b4e26a1e590703fcd6ebbaed5ea72d47f37bfaafdd6da5d8685a4b084fe624"
+      },
+      "paragraphs": "127; 129-131",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "Grade 2 requires one requested fact, not the full comparison or final constitutional outcome. Section 127 is the Court's own assessment, not just a medical-care standard."
+    },
+    "08.P09": {
+      "submitted": {
+        "question_id": "FT-B1-13",
+        "grade": 1,
+        "reason": "Records challenge to the prosecution decision and contested expert evidence, without resolving them."
+      },
+      "proposed": {
+        "question_id": "FT-B1-13",
+        "grade": 2,
+        "reason": "Sections 19-20 record the actual appeal challenging expert validity and independence and its examination by the Appellate Prosecution Office (F7). The malpractice allegations are not credited as established facts."
+      },
+      "source": {
+        "question_id": "FT-B1-13",
+        "passage_id": "2caedf24117c5ee7966b468f",
+        "doc_id": "case_ki19_26",
+        "start": 9063,
+        "end": 11580,
+        "page": 4,
+        "text_sha256": "f0cd5b8240b7e0beb2194311f7a0b9b42c90dda5e69188a38a3b54ddb56750e6"
+      },
+      "paragraphs": "19-20",
+      "requested_fact_ids": [
+        "F7"
+      ],
+      "basis": "The act and consideration of an evidentiary challenge establish that opportunity; the challenge did not have to succeed."
+    },
+    "08.P15": {
+      "submitted": {
+        "question_id": "FT-B1-13",
+        "grade": 1,
+        "reason": "Establishes operative treatment and initiation of the medical-negligence investigation, but not final constitutional analysis."
+      },
+      "proposed": {
+        "question_id": "FT-B1-13",
+        "grade": 2,
+        "reason": "Section 54 records an actual Basic Prosecution investigation into suspected medical negligence, terminated on the collected evidence and upheld on appeal (F5). This does not establish the alleged negligence."
+      },
+      "source": {
+        "question_id": "FT-B1-13",
+        "passage_id": "7ea2d17b5862096a1807fb85",
+        "doc_id": "case_ki19_26",
+        "start": 47239,
+        "end": 49098,
+        "page": 15,
+        "text_sha256": "9caee412deccce4a192a45a6fc70d96df45b56403c877d7ee3c8ea42be4afea4"
+      },
+      "paragraphs": "54",
+      "requested_fact_ids": [
+        "F5"
+      ],
+      "basis": "The comparison expressly asks whether prosecutors actually investigated. That procedural fact is established even without the final Article 25 assessment."
+    },
+    "08.P16": {
+      "submitted": {
+        "question_id": "FT-B1-13",
+        "grade": 1,
+        "reason": "KI19/26 provides general principles of prosecutorial independence pertinent to investigation review."
+      },
+      "proposed": {
+        "question_id": "FT-B1-13",
+        "grade": 2,
+        "reason": "Sections 66-67 expressly find no institutional failure to determine responsibility and reject the Article 25 allegation as ungrounded (F10-F11). The earlier general principles do not cancel these case-specific findings."
+      },
+      "source": {
+        "question_id": "FT-B1-13",
+        "passage_id": "2e66035dd88153dd3b671b54",
+        "doc_id": "case_ki19_26",
+        "start": 58658,
+        "end": 61394,
+        "page": 18,
+        "text_sha256": "799651be9976d3e6e1a23aa71ad16a9c3285ac894e394032fc36275562aa7216"
+      },
+      "paragraphs": "66-67",
+      "requested_fact_ids": [
+        "F10",
+        "F11"
+      ],
+      "basis": "The submitted reason describes only the general-principles portion and misses the explicit findings at the end of the same passage."
+    },
+    "09.P07": {
+      "submitted": {
+        "question_id": "FT-B3-08",
+        "grade": 1,
+        "reason": "KI113/21 lists criminal-proceeding allegations and evidence disputes as context."
+      },
+      "proposed": {
+        "question_id": "FT-B3-08",
+        "grade": 2,
+        "reason": "The procedural account records that the applicant actually contested the retroactive SMS evidence before the Supreme Court and received a response (F2). The Supreme Court's assessment is not treated as the Constitutional Court's overall fair-trial conclusion."
+      },
+      "source": {
+        "question_id": "FT-B3-08",
+        "passage_id": "6c4d097bfe95be361847e51b",
+        "doc_id": "case_ki113_21",
+        "start": 16260,
+        "end": 18832,
+        "page": 7,
+        "text_sha256": "5c244ddf281221c559b70836c7b64b01d7e40aa5260190caacb6600f6ba57160"
+      },
+      "paragraphs": "Continuation of 34; 35(ii)",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "An allegation's substantive truth is distinct from the established fact that the applicant could and did raise the objection."
+    },
+    "09.P08": {
+      "submitted": {
+        "question_id": "FT-B3-08",
+        "grade": 1,
+        "reason": "KI113/21 analyzes circumstances of retroactive SMS extraction but does not settle overall fair-trial effect here."
+      },
+      "proposed": {
+        "question_id": "FT-B3-08",
+        "grade": 2,
+        "reason": "Sections 90-91 record challenges to retroactive SMS evidence at trial and on appeal, with responses from the ordinary courts (F2). The Constitutional Court's ultimate Article 31 finding is not supplied by this passage."
+      },
+      "source": {
+        "question_id": "FT-B3-08",
+        "passage_id": "934f93524d9a1993da61e2da",
+        "doc_id": "case_ki113_21",
+        "start": 81694,
+        "end": 83995,
+        "page": 29,
+        "text_sha256": "56e692301811fd53391e732e3afc702bd40facb26e16dcc91ded3cc793dd8f23"
+      },
+      "paragraphs": "90-91",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "The requested opportunity to contest the messages is directly evidenced; a complete fair-trial disposition is unnecessary for this fact."
+    },
+    "09.P10": {
+      "submitted": {
+        "question_id": "FT-B3-08",
+        "grade": 1,
+        "reason": "KI113/21 discusses other evidence and adversarial testing as context for its final conclusion."
+      },
+      "proposed": {
+        "question_id": "FT-B3-08",
+        "grade": 2,
+        "reason": "Section 128 expressly recalls the privacy violation from the retroactive interceptions as already found by the Court (F1). Section 126's sole-or-decisive discussion concerns witness C, not the SMS messages; it does not establish F3 for SMS."
+      },
+      "source": {
+        "question_id": "FT-B3-08",
+        "passage_id": "7a00e136a9ab0a9f812b3214",
+        "doc_id": "case_ki113_21",
+        "start": 108291,
+        "end": 110234,
+        "page": 37,
+        "text_sha256": "d6b9e75d09f817ad801629be2d66eafe7c72d9cffe9423b1ca212aece41f1fee"
+      },
+      "paragraphs": "126-128",
+      "requested_fact_ids": [
+        "F1"
+      ],
+      "basis": "The Court's own framing confirms its prior privacy finding. Grade 2 rests on that statement, not on transferring a finding about witness C to SMS evidence."
+    },
+    "10.P11": {
+      "submitted": {
+        "question_id": "FT-B3-09",
+        "grade": 0,
+        "reason": "Same judgment, but this excerpt does not substantiate the KI64/23 and KI04/24 implementation directions."
+      },
+      "proposed": {
+        "question_id": "FT-B3-09",
+        "grade": 1,
+        "reason": "Section 38 documents the original 4 August 2008 SCSC claim concerning the ENA factory, useful chronology for the long-running underlying proceedings. It gives no Constitutional Court implementation deadline or reporting order."
+      },
+      "source": {
+        "question_id": "FT-B3-09",
+        "passage_id": "a850d38de7d399520f1194f0",
+        "doc_id": "case_ki04_24",
+        "start": 13779,
+        "end": 16248,
+        "page": 6,
+        "text_sha256": "fd986cff428ce1ee6f8acbabed8b679be8d7bb33dd78be2b7b8b9d38ebad325e"
+      },
+      "paragraphs": "38-42",
+      "requested_fact_ids": [],
+      "basis": "The original merits-claim filing is relevant procedural background, like 10.P09's later chronology. It is not a direct implementation direction."
+    },
+    "11.P05": {
+      "submitted": {
+        "question_id": "FT-B1-07",
+        "grade": 1,
+        "reason": "Documents appellate prosecutor remand for additional investigation, relevant investigative background."
+      },
+      "proposed": {
+        "question_id": "FT-B1-07",
+        "grade": 2,
+        "reason": "Section 18 records that the prosecution used collected evidence to reach its decision, including statements from urologist S.K. and anaesthesiologist A.B. This directly documents alternative witness evidence being evaluated (F2), without supplying the Article 25 disposition."
+      },
+      "source": {
+        "question_id": "FT-B1-07",
+        "passage_id": "e2b1a216352d256937e1365e",
+        "doc_id": "case_ki19_26",
+        "start": 5717,
+        "end": 7358,
+        "page": 3,
+        "text_sha256": "38e177af8374aa63d49046bd2d2e78ba1009cccddfa6c71285c0004ec4f17f56"
+      },
+      "paragraphs": "17-18",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "The enumerated evidence was used in reaching the prosecutorial finding. The passage need not also resolve every autopsy/expert issue or state the final constitutional disposition."
+    },
+    "11.P08": {
+      "submitted": {
+        "question_id": "FT-B1-07",
+        "grade": 1,
+        "reason": "Prosecutorial decision evaluates medical evidence, without the Constitutional Court’s Article 25 disposition."
+      },
+      "proposed": {
+        "question_id": "FT-B1-07",
+        "grade": 2,
+        "reason": "Section 57 records the Court's account of the expert reports and witness evidence evaluated by prosecutors, including the multidisciplinary report confirming the earlier expert opinion (F2). It does not award a medical-causation finding by the Constitutional Court."
+      },
+      "source": {
+        "question_id": "FT-B1-07",
+        "passage_id": "3add49b75534d6c5fc55b921",
+        "doc_id": "case_ki19_26",
+        "start": 51285,
+        "end": 54206,
+        "page": 16,
+        "text_sha256": "ac384fedec7cd9e3d620d554cc6dfaa953a0c58b654414975d599f1c83690326"
+      },
+      "paragraphs": "57",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "Alternative expert/witness evidence is a requested fact in its own right. Missing the final Article 25 disposition does not reduce this direct support to background."
+    },
+    "11.P12": {
+      "submitted": {
+        "question_id": "FT-B1-07",
+        "grade": 1,
+        "reason": "Documents appellate challenge to expert reports, not its constitutional result."
+      },
+      "proposed": {
+        "question_id": "FT-B1-07",
+        "grade": 2,
+        "reason": "Sections 19-20 document the actual appeal challenging expert independence and composition and the Appellate Prosecution Office's response (F3). The challenge being unsuccessful does not erase the opportunity to make it."
+      },
+      "source": {
+        "question_id": "FT-B1-07",
+        "passage_id": "2caedf24117c5ee7966b468f",
+        "doc_id": "case_ki19_26",
+        "start": 9063,
+        "end": 11580,
+        "page": 4,
+        "text_sha256": "f0cd5b8240b7e0beb2194311f7a0b9b42c90dda5e69188a38a3b54ddb56750e6"
+      },
+      "paragraphs": "19-20",
+      "requested_fact_ids": [
+        "F3"
+      ],
+      "basis": "The passage establishes a completed evidentiary challenge, not the truth of the applicant's accusations against the experts."
+    },
+    "11.P13": {
+      "submitted": {
+        "question_id": "FT-B1-07",
+        "grade": 1,
+        "reason": "Explains prosecutor-independence principles relevant to reviewing the investigation, not case outcome."
+      },
+      "proposed": {
+        "question_id": "FT-B1-07",
+        "grade": 2,
+        "reason": "Sections 66-67 expressly find no institutional failure and reject the Article 25 allegation as ungrounded (F4). This is a case-specific constitutional conclusion alongside the general prosecutorial principles."
+      },
+      "source": {
+        "question_id": "FT-B1-07",
+        "passage_id": "2e66035dd88153dd3b671b54",
+        "doc_id": "case_ki19_26",
+        "start": 58658,
+        "end": 61394,
+        "page": 18,
+        "text_sha256": "799651be9976d3e6e1a23aa71ad16a9c3285ac894e394032fc36275562aa7216"
+      },
+      "paragraphs": "66-67",
+      "requested_fact_ids": [
+        "F4"
+      ],
+      "basis": "The submitted reason overlooks the explicit Article 25 conclusion at the end of the passage."
+    },
+    "13.P10": {
+      "submitted": {
+        "question_id": "FT-B4-01",
+        "grade": 0,
+        "reason": "Same judgment, but this excerpt does not substantiate KI124/24 delay-complaint disposition."
+      },
+      "proposed": {
+        "question_id": "FT-B4-01",
+        "grade": 1,
+        "reason": "Section 39 states the actual length-of-proceedings complaint, its alleged period and the asserted reasonable-time criteria. Useful background, but the applicant's requested violation finding is not the Court's disposition."
+      },
+      "source": {
+        "question_id": "FT-B4-01",
+        "passage_id": "205edb1d2e4387b4cb80b640",
+        "doc_id": "case_ki124_24",
+        "start": 24128,
+        "end": 26652,
+        "page": 8,
+        "text_sha256": "5dd9e37b34f524fd80fcdf1e45d25862ce8dd287736271479a23a796a6c6adb6"
+      },
+      "paragraphs": "39",
+      "requested_fact_ids": [],
+      "basis": "The passage directly frames the very complaint asked about. It remains background because it contains an allegation, not the final assessment."
+    },
+    "13.P12": {
+      "submitted": {
+        "question_id": "FT-B4-01",
+        "grade": 0,
+        "reason": "Different Kosovo case (ki73_24); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "proposed": {
+        "question_id": "FT-B4-01",
+        "grade": 1,
+        "reason": "Section 124 gives the reasonable-time principle that employment disputes merit particular expedition. Relevant doctrinal background to KI124/24, but the tax case's no-violation finding does not establish the target case's duration or disposition."
+      },
+      "source": {
+        "question_id": "FT-B4-01",
+        "passage_id": "49a6777dc9f7b6f436f85e49",
+        "doc_id": "case_ki73_24",
+        "start": 98180,
+        "end": 100484,
+        "page": 29,
+        "text_sha256": "7b7823b83881c38383dbd526e14a6225e2d765e613b98ba9a4d35b4164b4bff1"
+      },
+      "paragraphs": "124-126",
+      "requested_fact_ids": [],
+      "basis": "A different Kosovo case can supply useful general doctrine. Only the general employment-priority rule is credited here, not its tax-case application."
+    },
+    "14.P11": {
+      "submitted": {
+        "question_id": "FT-B2-06",
+        "grade": 0,
+        "reason": "Different Kosovo case (ki41_22); no evidence for KI177/22 notification and hearing choice."
+      },
+      "proposed": {
+        "question_id": "FT-B2-06",
+        "grade": 1,
+        "reason": "Section 86 explains that the SCSC Appellate Panel has full review jurisdiction and can remedy a missing lower-instance hearing. Useful hearing-rights background, but KI41/22 does not establish the transfer-notification failure or outcome in KI177/22."
+      },
+      "source": {
+        "question_id": "FT-B2-06",
+        "passage_id": "0da58ab814a861b005fe47ed",
+        "doc_id": "case_ki41_22",
+        "start": 74391,
+        "end": 76431,
+        "page": 22,
+        "text_sha256": "28af0203c243108d99ffc391f820a4ec970bbe6eabdd56db13bfdc696facd3bc"
+      },
+      "paragraphs": "85-86",
+      "requested_fact_ids": [],
+      "basis": "The general appellate-hearing rule is relevant despite the different case. It is not direct evidence of the notification failure being asked about."
+    },
+    "14.P16": {
+      "submitted": {
+        "question_id": "FT-B2-06",
+        "grade": 0,
+        "reason": "Different Kosovo case (ki04_24); no evidence for KI177/22 notification and hearing choice."
+      },
+      "proposed": {
+        "question_id": "FT-B2-06",
+        "grade": 1,
+        "reason": "Section 162 explains Article 69(1) hearing discretion in light of case characteristics. Useful background to the distinction between requesting a hearing and an automatic hearing right; it does not decide KI177/22's notification failure."
+      },
+      "source": {
+        "question_id": "FT-B2-06",
+        "passage_id": "4a8d57c13559e6dfb0bee811",
+        "doc_id": "case_ki04_24",
+        "start": 115049,
+        "end": 116876,
+        "page": 34,
+        "text_sha256": "49f28f54cb231a0925a8e6cd8335ffc79a38414c75054c561adabe048eead865"
+      },
+      "paragraphs": "162",
+      "requested_fact_ids": [],
+      "basis": "The same applicable hearing rule helps interpret the procedural choice. The different case's outcome remains outside the target facts."
+    },
+    "16.P05": {
+      "submitted": {
+        "question_id": "FT-B4-06",
+        "grade": 0,
+        "reason": "Different Kosovo case (ki272_23); no evidence for KI19/26 Article 32/54 remedial review."
+      },
+      "proposed": {
+        "question_id": "FT-B4-06",
+        "grade": 1,
+        "reason": "Section 39 states the Article 32 guarantee and the statutory avenue from Basic to Appellate Prosecution. Relevant legal background; KI272/23's missed-deadline violation is not the KI19/26 outcome."
+      },
+      "source": {
+        "question_id": "FT-B4-06",
+        "passage_id": "ae39e4b4abb5d6186df96aa4",
+        "doc_id": "case_ki272_23",
+        "start": 23717,
+        "end": 25296,
+        "page": 9,
+        "text_sha256": "2853fb897497d2ca1b1068bf56a6eabf60b95fae3e8ed80c1416b86a103b23f4"
+      },
+      "paragraphs": "39-41",
+      "requested_fact_ids": [],
+      "basis": "This is the same prosecutorial-remedy mechanism, not merely a shared article number. The different-case outcome cannot earn direct-support credit."
+    },
+    "16.P07": {
+      "submitted": {
+        "question_id": "FT-B4-06",
+        "grade": 1,
+        "reason": "Provides investigation steps that help explain the substantive prosecutorial review; no separate remedies finding."
+      },
+      "proposed": {
+        "question_id": "FT-B4-06",
+        "grade": 2,
+        "reason": "Section 59 records that the Appellate Prosecution Office acted on the appeal, remanded for additional investigation and that the Basic Prosecution Office followed those directions (F2). A separate Article 32/54 conclusion is not required for this fact."
+      },
+      "source": {
+        "question_id": "FT-B4-06",
+        "passage_id": "a44271212b67003d64f848c5",
+        "doc_id": "case_ki19_26",
+        "start": 54472,
+        "end": 56795,
+        "page": 17,
+        "text_sha256": "0972ff39eaffe723e59b9f0ab89fa77988c62604ec239b826f8f69bb77c02eb0"
+      },
+      "paragraphs": "59",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "Actual examination of the complaint is one requested fact. It is established by the described appellate action."
+    },
+    "16.P08": {
+      "submitted": {
+        "question_id": "FT-B4-06",
+        "grade": 1,
+        "reason": "Case summary says Basic Prosecution termination was upheld on appeal; lacks constitutional rights analysis."
+      },
+      "proposed": {
+        "question_id": "FT-B4-06",
+        "grade": 2,
+        "reason": "Section 38 records that the investigation was remanded for further inquiries and the later Basic Prosecution termination was upheld by the Appellate Prosecution Office (F2). This directly establishes actual review, without itself deciding Article 32/54."
+      },
+      "source": {
+        "question_id": "FT-B4-06",
+        "passage_id": "d8e7f0415dbe7da3134e7250",
+        "doc_id": "case_ki19_26",
+        "start": 33778,
+        "end": 35951,
+        "page": 12,
+        "text_sha256": "96bb3385e919c61e135c6e27c07b1a67995937b5428f4271eaf27648a95bfb2a"
+      },
+      "paragraphs": "38",
+      "requested_fact_ids": [
+        "F2"
+      ],
+      "basis": "The Court's case summary establishes the completed appellate examination; the full constitutional analysis need not be in this passage."
+    },
+    "16.P11": {
+      "submitted": {
+        "question_id": "FT-B4-06",
+        "grade": 0,
+        "reason": "Different Kosovo case (ki272_23); no evidence for KI19/26 Article 32/54 remedial review."
+      },
+      "proposed": {
+        "question_id": "FT-B4-06",
+        "grade": 1,
+        "reason": "Sections 29-30 state the Article 32 effective-remedy and access principles. Relevant background to KI19/26, but the KI272/23 procedural history does not establish the requested case's available-remedy findings."
+      },
+      "source": {
+        "question_id": "FT-B4-06",
+        "passage_id": "c78ee890ad01638c24ccee5f",
+        "doc_id": "case_ki272_23",
+        "start": 15818,
+        "end": 17382,
+        "page": 7,
+        "text_sha256": "808cf4a088d654042cbebf485efc605116ffa20b21bfbc9cd6cf084ab76bcb7c"
+      },
+      "paragraphs": "29-30",
+      "requested_fact_ids": [],
+      "basis": "General effective-remedy doctrine is useful background even in another Kosovo judgment. The target outcome is not inferred from it."
+    }
+  },
+  "reason_clarifications": {},
+  "labels_proposed": {
+    "01.P01": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Czech provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P02": {
+      "question_id": "FT-B3-14",
+      "grade": 1,
+      "reason": "Slovenian Article 15 supplies general judicial-protection background, not Article 22 equal-protection scope."
+    },
+    "01.P03": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Slovenian Article 22 procedural equal protection."
+    },
+    "01.P04": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Slovenian Article 22 procedural equal protection."
+    },
+    "01.P05": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Italy provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P06": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Kosovo provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P07": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Finland provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P08": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Austria provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P09": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Croatia provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P10": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Slovenian Article 22 procedural equal protection."
+    },
+    "01.P11": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Kosovo provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P12": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Luxembourg provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P13": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Slovenian Article 22 procedural equal protection."
+    },
+    "01.P14": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Slovenian Article 22 procedural equal protection."
+    },
+    "01.P15": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Greece provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P16": {
+      "question_id": "FT-B3-14",
+      "grade": 1,
+      "reason": "Slovenian Article 14 gives general equality rights but not Article 22 proceedings/authority coverage."
+    },
+    "01.P17": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Belgium provision, not evidence of Slovenian Article 22 procedural equal protection."
+    },
+    "01.P18": {
+      "question_id": "FT-B3-14",
+      "grade": 2,
+      "reason": "States Article 22 equal protection and all covered deciding authorities."
+    },
+    "01.P19": {
+      "question_id": "FT-B3-14",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Slovenian Article 22 procedural equal protection."
+    },
+    "02.P01": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_23); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P02": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Austria provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P03": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki159_20); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P04": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Kosovo provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P05": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Luxembourg provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P06": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Italian Article 24 or German Article 19(4)."
+    },
+    "02.P07": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Croatia provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P08": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki159_20); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P09": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address Italian Article 24 or German Article 19(4)."
+    },
+    "02.P10": {
+      "question_id": "FT-B2-16",
+      "grade": 2,
+      "reason": "Germany Article 19(4) specifies public-authority violations, recourse to courts and ordinary-court fallback."
+    },
+    "02.P11": {
+      "question_id": "FT-B2-16",
+      "grade": 2,
+      "reason": "Italy Article 24 states access for rights/interests, inviolable defence and means for indigent litigants."
+    },
+    "02.P12": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Czech provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P13": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki180_25); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P14": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Hungary provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P15": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki185_21); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P16": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki180_25); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P17": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "France provision, not evidence of Italian Article 24 or German Article 19(4)."
+    },
+    "02.P18": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki18_25); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "02.P19": {
+      "question_id": "FT-B2-16",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki266_24); no evidence for Italian Article 24 or German Article 19(4)."
+    },
+    "03.P01": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Croatia provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P02": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P03": {
+      "question_id": "FT-B3-16",
+      "grade": 1,
+      "reason": "Swedish Chapter 2 limits expression in specified circumstances; background rather than the target Article 1 guarantee."
+    },
+    "03.P04": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Kosovo provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P05": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Germany provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P06": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P07": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P08": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P09": {
+      "question_id": "FT-B3-16",
+      "grade": 2,
+      "reason": "French Declaration Article 11 explicitly guarantees communication of ideas and opinions, subject to abuse defined by law."
+    },
+    "03.P10": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Czech provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P11": {
+      "question_id": "FT-B3-16",
+      "grade": 1,
+      "reason": "Swedish Freedom of the Press Act concerns related print-expression rights, not the specified Instrument chapter."
+    },
+    "03.P12": {
+      "question_id": "FT-B3-16",
+      "grade": 2,
+      "reason": "Swedish Instrument Chapter 2 Article 1 enumerates freedom of expression and its forms."
+    },
+    "03.P13": {
+      "question_id": "FT-B3-16",
+      "grade": 1,
+      "reason": "Swedish media-specific Freedom of Expression Fundamental Law provides adjacent context, not Chapter 2 Article 1."
+    },
+    "03.P14": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Luxembourg provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "03.P15": {
+      "question_id": "FT-B3-16",
+      "grade": 1,
+      "reason": "Swedish media publication right is related but governed by a different Fundamental Law provision."
+    },
+    "03.P16": {
+      "question_id": "FT-B3-16",
+      "grade": 0,
+      "reason": "Germany provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+    },
+    "04.P01": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P02": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki105_24); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P03": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki272_23); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P04": {
+      "question_id": "FT-B2-11",
+      "grade": 1,
+      "reason": "Separate Kosovo judgment explains compensation can be limited to a declaration; contextual only."
+    },
+    "04.P05": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI64/23 compensation powers/remedies."
+    },
+    "04.P06": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki49_20); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P07": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki161_25); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P08": {
+      "question_id": "FT-B2-11",
+      "grade": 1,
+      "reason": "Another Kosovo judgment states the same institutional no-compensation principle, but not KI64/23."
+    },
+    "04.P09": {
+      "question_id": "FT-B2-11",
+      "grade": 2,
+      "reason": "KI64/23 identifies compensation from public authorities and recourse to regular courts."
+    },
+    "04.P10": {
+      "question_id": "FT-B2-11",
+      "grade": 2,
+      "reason": "KI64/23 expressly denies the Constitutional Court authority to award compensation."
+    },
+    "04.P11": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki129_22); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P12": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P13": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki185_21); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P14": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki49_20); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P15": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_22); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P16": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki105_24); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P17": {
+      "question_id": "FT-B2-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki105_24); no evidence for KI64/23 compensation powers/remedies."
+    },
+    "04.P18": {
+      "question_id": "FT-B2-11",
+      "grade": 1,
+      "reason": "Another Kosovo detention judgment explains possible public-authority compensation and the Court’s lack of award power."
+    },
+    "05.P01": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI168/22 Article 46 non-examination."
+    },
+    "05.P02": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI168/22 Article 46 non-examination."
+    },
+    "05.P03": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI168/22 Article 46 non-examination."
+    },
+    "05.P04": {
+      "question_id": "FT-B3-11",
+      "grade": 1,
+      "reason": "KI168/22 preserves underlying property merits and holds Article 31 violation, but omits the Article 46 non-examination."
+    },
+    "05.P05": {
+      "question_id": "FT-B3-11",
+      "grade": 1,
+      "reason": "KI168/22 confirms Article 31 applies to interim security proceedings, without stating why Article 46 was not examined."
+    },
+    "05.P06": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI168/22 Article 46 non-examination."
+    },
+    "05.P07": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI168/22 Article 46 non-examination."
+    },
+    "05.P08": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Poland provision, not evidence of KI168/22 Article 46 non-examination."
+    },
+    "05.P09": {
+      "question_id": "FT-B3-11",
+      "grade": 1,
+      "reason": "KI168/22 explains Appellate Panel treatment of the provisional measure, not final treatment of Article 46."
+    },
+    "05.P10": {
+      "question_id": "FT-B3-11",
+      "grade": 1,
+      "reason": "KI168/22 discusses both constitutional articles and preliminary-proceeding limits before the final ruling."
+    },
+    "05.P11": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI168/22 Article 46 non-examination."
+    },
+    "05.P12": {
+      "question_id": "FT-B3-11",
+      "grade": 1,
+      "reason": "KI168/22 explains the interim security dispute without the subsequent Article 46 disposition."
+    },
+    "05.P13": {
+      "question_id": "FT-B3-11",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI168/22 Article 46 non-examination."
+    },
+    "05.P14": {
+      "question_id": "FT-B3-11",
+      "grade": 1,
+      "reason": "KI168/22 assesses deficient Article 31 reasons, but does not state the Article 46 non-examination."
+    },
+    "06.P01": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki168_22); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P02": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki185_21); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P03": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki241_23); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P04": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki196_21); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P05": {
+      "question_id": "FT-B4-11",
+      "grade": 1,
+      "reason": "KI113/25 explains undisclosed Ministry clarification and procedural defect leading to reconsideration, but not disposition."
+    },
+    "06.P06": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P07": {
+      "question_id": "FT-B4-11",
+      "grade": 1,
+      "reason": "Identifies CML 13/2024 and the challenge without giving the judgment’s final disposition."
+    },
+    "06.P08": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI113/25 remand and allowance claim."
+    },
+    "06.P09": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki161_25); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P10": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki136_24); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P11": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki49_20); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P12": {
+      "question_id": "FT-B4-11",
+      "grade": 1,
+      "reason": "KI113/25 describes the underlying allowance dispute and Supreme Court decision before constitutional remand."
+    },
+    "06.P13": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki49_20); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P14": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki159_25); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P15": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki184_23); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P16": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki106_25); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P17": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki115_24); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P18": {
+      "question_id": "FT-B4-11",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki49_20); no evidence for KI113/25 remand and allowance claim."
+    },
+    "06.P19": {
+      "question_id": "FT-B4-11",
+      "grade": 2,
+      "reason": "KI113/25 operative order invalidates CML 13/2024 and remands it for reconsideration."
+    },
+    "06.P20": {
+      "question_id": "FT-B4-11",
+      "grade": 2,
+      "reason": "KI113/25 decision summary expressly invalidates and remands CML 13/2024."
+    },
+    "07.P01": {
+      "question_id": "FT-B4-13",
+      "grade": 1,
+      "reason": "KI237/24 sets out the interim-measure application and constitutional merits context, before disposing of it."
+    },
+    "07.P02": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki11_24); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P03": {
+      "question_id": "FT-B4-13",
+      "grade": 1,
+      "reason": "KI237/24 contains procedural requests/background rather than the Court’s final rejection rationale."
+    },
+    "07.P04": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI237/24 interim and hearing requests."
+    },
+    "07.P05": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki196_21); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P06": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI237/24 interim and hearing requests."
+    },
+    "07.P07": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki185_21); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P08": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI237/24 interim and hearing requests."
+    },
+    "07.P09": {
+      "question_id": "FT-B4-13",
+      "grade": 1,
+      "reason": "Sections 4-5 record the actual KI237/24 interim-measure and Constitutional Court hearing requests. Useful background to the requested dispositions, but neither rejection nor the written-record rationale appears here."
+    },
+    "07.P10": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI237/24 interim and hearing requests."
+    },
+    "07.P11": {
+      "question_id": "FT-B4-13",
+      "grade": 2,
+      "reason": "KI237/24 rejects both interim relief and a Constitutional Court hearing; explains file-based decision was sufficient."
+    },
+    "07.P12": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki11_24); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P13": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P14": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki11_24); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P15": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki11_24); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P16": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI237/24 interim and hearing requests."
+    },
+    "07.P17": {
+      "question_id": "FT-B4-13",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki129_22); no evidence for KI237/24 interim and hearing requests."
+    },
+    "07.P18": {
+      "question_id": "FT-B4-13",
+      "grade": 2,
+      "reason": "Operative decision expressly rejects the interim-measure request and hearing request."
+    },
+    "08.P01": {
+      "question_id": "FT-B1-13",
+      "grade": 1,
+      "reason": "KI19/26 frames the procedural duty to investigate alleged medical negligence, before case findings."
+    },
+    "08.P02": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "KI111/25 finds no de facto custody at death, sufficient medical care, known cause and no duty to investigate on those facts."
+    },
+    "08.P03": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "KI19/26 documents the prosecution investigation and medical evidence used to assess suspected negligence."
+    },
+    "08.P04": {
+      "question_id": "FT-B1-13",
+      "grade": 1,
+      "reason": "Reports allegations that investigation/autopsy were inadequate, not the Court’s conclusions."
+    },
+    "08.P05": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "Section 127 expressly finds detailed and frequent medical examinations provided to Nexhat Blakqori (F2). The passage also records sentence suspension; the final Article 25 conclusion is not needed for this one requested fact."
+    },
+    "08.P06": {
+      "question_id": "FT-B1-13",
+      "grade": 1,
+      "reason": "Describes the criminal report, death chronology and alleged malpractice as background."
+    },
+    "08.P07": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "KI19/26 confirms available challenges and concludes the contested prosecution decision complies with Article 25."
+    },
+    "08.P08": {
+      "question_id": "FT-B1-13",
+      "grade": 1,
+      "reason": "Sets out the general Article 25 right to life; does not address either case’s investigative outcome."
+    },
+    "08.P09": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "Sections 19-20 record the actual appeal challenging expert validity and independence and its examination by the Appellate Prosecution Office (F7). The malpractice allegations are not credited as established facts."
+    },
+    "08.P10": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "KI111/25 details prison medical assessments, diagnosis and suspension preceding the death."
+    },
+    "08.P11": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "KI19/26 recounts investigative action, prosecutorial reconsideration and the opportunity to challenge the result."
+    },
+    "08.P12": {
+      "question_id": "FT-B1-13",
+      "grade": 0,
+      "reason": "Croatia provision, not evidence of the two death-investigation findings."
+    },
+    "08.P13": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "KI19/26 finds autopsy impracticable, identifies alternative medical evidence and confirms opportunities to challenge experts."
+    },
+    "08.P14": {
+      "question_id": "FT-B1-13",
+      "grade": 0,
+      "reason": "Greece provision, not evidence of the two death-investigation findings."
+    },
+    "08.P15": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "Section 54 records an actual Basic Prosecution investigation into suspected medical negligence, terminated on the collected evidence and upheld on appeal (F5). This does not establish the alleged negligence."
+    },
+    "08.P16": {
+      "question_id": "FT-B1-13",
+      "grade": 2,
+      "reason": "Sections 66-67 expressly find no institutional failure to determine responsibility and reject the Article 25 allegation as ungrounded (F10-F11). The earlier general principles do not cancel these case-specific findings."
+    },
+    "09.P01": {
+      "question_id": "FT-B3-08",
+      "grade": 1,
+      "reason": "Applicant identifies retroactive SMS and privacy/fair-trial concerns, not the Court’s findings."
+    },
+    "09.P02": {
+      "question_id": "FT-B3-08",
+      "grade": 1,
+      "reason": "KI18/25 presents the disputed minor testimony and statutory-exemption allegation, not its adjudication."
+    },
+    "09.P03": {
+      "question_id": "FT-B3-08",
+      "grade": 1,
+      "reason": "KI18/25 procedural history of narcotics evidence, without final unlawfulness or remedy finding."
+    },
+    "09.P04": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "KI113/21 directly finds retroactive SMS extraction infringed Article 36 privacy."
+    },
+    "09.P05": {
+      "question_id": "FT-B3-08",
+      "grade": 1,
+      "reason": "KI113/21 explains the criteria for fair-trial review of contested SMS, without giving the final result."
+    },
+    "09.P06": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "KI113/21 establishes the ability to challenge the SMS evidence during proceedings."
+    },
+    "09.P07": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "The procedural account records that the applicant actually contested the retroactive SMS evidence before the Supreme Court and received a response (F2). The Supreme Court's assessment is not treated as the Constitutional Court's overall fair-trial conclusion."
+    },
+    "09.P08": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "Sections 90-91 record challenges to retroactive SMS evidence at trial and on appeal, with responses from the ordinary courts (F2). The Constitutional Court's ultimate Article 31 finding is not supplied by this passage."
+    },
+    "09.P09": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "KI113/21 determines the applicant could contest the SMS evidence and courts considered the objections."
+    },
+    "09.P10": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "Section 128 expressly recalls the privacy violation from the retroactive interceptions as already found by the Court (F1). Section 126's sole-or-decisive discussion concerns witness C, not the SMS messages; it does not establish F3 for SMS."
+    },
+    "09.P11": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "KI113/21 directly distinguishes privacy breach from Article 31 fairness; SMS were not sole or decisive."
+    },
+    "09.P12": {
+      "question_id": "FT-B3-08",
+      "grade": 0,
+      "reason": "Slovenia provision, not evidence of the SMS/minor-testimony fair-trial findings."
+    },
+    "09.P13": {
+      "question_id": "FT-B3-08",
+      "grade": 1,
+      "reason": "Kosovo Article 31 sets the overarching fair-trial norm, without deciding either criminal case."
+    },
+    "09.P14": {
+      "question_id": "FT-B3-08",
+      "grade": 2,
+      "reason": "KI18/25 identifies other incriminating evidence supporting non-annulment/declaratory relief."
+    },
+    "10.P01": {
+      "question_id": "FT-B3-09",
+      "grade": 1,
+      "reason": "KI04/24 explains the unresolved factory merits proceedings, not the specific reporting/deadline order."
+    },
+    "10.P02": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P03": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki184_23); no evidence for the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P04": {
+      "question_id": "FT-B3-09",
+      "grade": 2,
+      "reason": "KI04/24 orders SCSC merits decision by 1 June 2026 plus notification of implementation measures."
+    },
+    "10.P05": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki214_23); no evidence for the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P06": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki185_21); no evidence for the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P07": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki177_22); no evidence for the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P08": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki159_25); no evidence for the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P09": {
+      "question_id": "FT-B3-09",
+      "grade": 1,
+      "reason": "KI04/24 supplies prolonged SCSC litigation chronology without implementation directions."
+    },
+    "10.P10": {
+      "question_id": "FT-B3-09",
+      "grade": 1,
+      "reason": "KI04/24 documents the Court seeking status information from SCSC, not its final order."
+    },
+    "10.P11": {
+      "question_id": "FT-B3-09",
+      "grade": 1,
+      "reason": "Section 38 documents the original 4 August 2008 SCSC claim concerning the ENA factory, useful chronology for the long-running underlying proceedings. It gives no Constitutional Court implementation deadline or reporting order."
+    },
+    "10.P12": {
+      "question_id": "FT-B3-09",
+      "grade": 1,
+      "reason": "Applicant describes the 2008 merits claim still undecided, establishing background for the time-limit direction."
+    },
+    "10.P13": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki159_25); no evidence for the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P14": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate the KI64/23 and KI04/24 implementation directions."
+    },
+    "10.P15": {
+      "question_id": "FT-B3-09",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate the KI64/23 and KI04/24 implementation directions."
+    },
+    "11.P01": {
+      "question_id": "FT-B1-07",
+      "grade": 2,
+      "reason": "KI19/26 finds autopsy impossible, notes substitute expert and witness evidence, and procedural challenge opportunities."
+    },
+    "11.P02": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Establishes bladder-operation and prosecution history, without the autopsy and Article 25 conclusions."
+    },
+    "11.P03": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Sets out the medical-death case and constitutional review framework; does not reach requested findings."
+    },
+    "11.P04": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Shows Basic and Appellate Prosecution decisions were considered, without resolving expert/autopsy challenges."
+    },
+    "11.P05": {
+      "question_id": "FT-B1-07",
+      "grade": 2,
+      "reason": "Section 18 records that the prosecution used collected evidence to reach its decision, including statements from urologist S.K. and anaesthesiologist A.B. This directly documents alternative witness evidence being evaluated (F2), without supplying the Article 25 disposition."
+    },
+    "11.P06": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Applicant contests expert independence and absent autopsy; allegations only."
+    },
+    "11.P07": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Applicant alleges ineffective investigation and absent autopsy, without Court’s assessment."
+    },
+    "11.P08": {
+      "question_id": "FT-B1-07",
+      "grade": 2,
+      "reason": "Section 57 records the Court's account of the expert reports and witness evidence evaluated by prosecutors, including the multidisciplinary report confirming the earlier expert opinion (F2). It does not award a medical-causation finding by the Constitutional Court."
+    },
+    "11.P09": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Summarizes contested evidentiary submissions and appeal; allegations not final findings."
+    },
+    "11.P10": {
+      "question_id": "FT-B1-07",
+      "grade": 2,
+      "reason": "KI19/26 details prosecution witness interviews, independent experts and additional investigative measures."
+    },
+    "11.P11": {
+      "question_id": "FT-B1-07",
+      "grade": 1,
+      "reason": "Explains issues of investigative diligence and suspected malpractice, without final assessment."
+    },
+    "11.P12": {
+      "question_id": "FT-B1-07",
+      "grade": 2,
+      "reason": "Sections 19-20 document the actual appeal challenging expert independence and composition and the Appellate Prosecution Office's response (F3). The challenge being unsuccessful does not erase the opportunity to make it."
+    },
+    "11.P13": {
+      "question_id": "FT-B1-07",
+      "grade": 2,
+      "reason": "Sections 66-67 expressly find no institutional failure and reject the Article 25 allegation as ungrounded (F4). This is a case-specific constitutional conclusion alongside the general prosecutorial principles."
+    },
+    "12.P01": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Court frames the question whether appellate adjudication exceeded jurisdiction; finding comes later."
+    },
+    "12.P02": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Applicant raises the court-established-by-law issue, not Court’s allocation decision."
+    },
+    "12.P03": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Applicant identifies the Supreme Court as competent under Article 13(7), but this is an allegation."
+    },
+    "12.P04": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Discusses Supreme Court competence and legal structure in the applicant’s reasoning, not final finding."
+    },
+    "12.P05": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Chronology of Commercial Court law entering force provides basis for competence conflict."
+    },
+    "12.P06": {
+      "question_id": "FT-B2-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki190_22); no evidence for KI124/24 jurisdiction-conflict resolution."
+    },
+    "12.P07": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Describes Court of Appeals deciding the allocation itself, without constitutional disposition."
+    },
+    "12.P08": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "Case procedural history supplies context for competing courts’ subject-matter competence."
+    },
+    "12.P09": {
+      "question_id": "FT-B2-01",
+      "grade": 1,
+      "reason": "KI124/24 describes the allegation and new jurisdictional statute; stops short of holding."
+    },
+    "12.P10": {
+      "question_id": "FT-B2-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki184_23); no evidence for KI124/24 jurisdiction-conflict resolution."
+    },
+    "12.P11": {
+      "question_id": "FT-B2-01",
+      "grade": 2,
+      "reason": "KI124/24 quotes Article 13(7) and holds Court of Appeals should have referred the conflict to Supreme Court."
+    },
+    "12.P12": {
+      "question_id": "FT-B2-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 jurisdiction-conflict resolution."
+    },
+    "12.P13": {
+      "question_id": "FT-B2-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 jurisdiction-conflict resolution."
+    },
+    "12.P14": {
+      "question_id": "FT-B2-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki115_24); no evidence for KI124/24 jurisdiction-conflict resolution."
+    },
+    "13.P01": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P02": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki171_24); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P03": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI124/24 delay-complaint disposition."
+    },
+    "13.P04": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki177_22); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P05": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P06": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P07": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki202_25); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P08": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Same judgment, but this excerpt does not substantiate KI124/24 delay-complaint disposition."
+    },
+    "13.P09": {
+      "question_id": "FT-B4-01",
+      "grade": 2,
+      "reason": "KI124/24 directly documents procedural steps and parties’ lack of contribution to delay in the relevant period."
+    },
+    "13.P10": {
+      "question_id": "FT-B4-01",
+      "grade": 1,
+      "reason": "Section 39 states the actual length-of-proceedings complaint, its alleged period and the asserted reasonable-time criteria. Useful background, but the applicant's requested violation finding is not the Court's disposition."
+    },
+    "13.P11": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Czech provision, not evidence of KI124/24 delay-complaint disposition."
+    },
+    "13.P12": {
+      "question_id": "FT-B4-01",
+      "grade": 1,
+      "reason": "Section 124 gives the reasonable-time principle that employment disputes merit particular expedition. Relevant doctrinal background to KI124/24, but the tax case's no-violation finding does not establish the target case's duration or disposition."
+    },
+    "13.P13": {
+      "question_id": "FT-B4-01",
+      "grade": 1,
+      "reason": "Separates length-of-proceedings analysis from the jurisdictional Article 31 finding, but gives no duration outcome."
+    },
+    "13.P14": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "13.P15": {
+      "question_id": "FT-B4-01",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 delay-complaint disposition."
+    },
+    "14.P01": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Luxembourg provision, not evidence of KI177/22 notification and hearing choice."
+    },
+    "14.P02": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P03": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki105_24); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P04": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Albania provision, not evidence of KI177/22 notification and hearing choice."
+    },
+    "14.P05": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Poland provision, not evidence of KI177/22 notification and hearing choice."
+    },
+    "14.P06": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P07": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki202_25); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P08": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki202_25); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P09": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Czech provision, not evidence of KI177/22 notification and hearing choice."
+    },
+    "14.P10": {
+      "question_id": "FT-B2-06",
+      "grade": 1,
+      "reason": "Applicant reports missing transfer notice and cites Article 69 hearing-request option; final Court finding absent."
+    },
+    "14.P11": {
+      "question_id": "FT-B2-06",
+      "grade": 1,
+      "reason": "Section 86 explains that the SCSC Appellate Panel has full review jurisdiction and can remedy a missing lower-instance hearing. Useful hearing-rights background, but KI41/22 does not establish the transfer-notification failure or outcome in KI177/22."
+    },
+    "14.P12": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki04_24); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P13": {
+      "question_id": "FT-B2-06",
+      "grade": 1,
+      "reason": "Kosovo Article 31 states the fair-hearing guarantee, without this case’s notification finding."
+    },
+    "14.P14": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_24); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P15": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki202_25); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P16": {
+      "question_id": "FT-B2-06",
+      "grade": 1,
+      "reason": "Section 162 explains Article 69(1) hearing discretion in light of case characteristics. Useful background to the distinction between requesting a hearing and an automatic hearing right; it does not decide KI177/22's notification failure."
+    },
+    "14.P17": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki190_22); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P18": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki108_22); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P19": {
+      "question_id": "FT-B2-06",
+      "grade": 2,
+      "reason": "KI177/22 Court expressly links non-notification of transfer to inability to request hearing and Article 31 breach."
+    },
+    "14.P20": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki168_22); no evidence for KI177/22 notification and hearing choice."
+    },
+    "14.P21": {
+      "question_id": "FT-B2-06",
+      "grade": 0,
+      "reason": "France provision, not evidence of KI177/22 notification and hearing choice."
+    },
+    "15.P01": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki172_23); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P02": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki184_23); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P03": {
+      "question_id": "FT-B2-07",
+      "grade": 2,
+      "reason": "KI161/25 finds Supreme Court decided costs while ignoring substantive-law and 2012–2016 salary revision grounds."
+    },
+    "15.P04": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki106_25); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P05": {
+      "question_id": "FT-B2-07",
+      "grade": 1,
+      "reason": "Applicant alleges failure to consider substantive claims, but this is not the Constitutional Court’s decision."
+    },
+    "15.P06": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_22); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P07": {
+      "question_id": "FT-B2-07",
+      "grade": 1,
+      "reason": "Supreme Court addressed costs and applicant alleges fair-trial defect, without completed constitutional assessment."
+    },
+    "15.P08": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_22); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P09": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki159_25); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P10": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki121_23); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P11": {
+      "question_id": "FT-B2-07",
+      "grade": 1,
+      "reason": "Revision requests additional salary and costs, providing issues raised before Supreme Court."
+    },
+    "15.P12": {
+      "question_id": "FT-B2-07",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki214_23); no evidence for KI161/25 unanswered salary revision."
+    },
+    "15.P13": {
+      "question_id": "FT-B2-07",
+      "grade": 1,
+      "reason": "Documents the Supreme Court’s cost-focused revision decision, but not failure to reason or Article 31 outcome."
+    },
+    "16.P01": {
+      "question_id": "FT-B4-06",
+      "grade": 0,
+      "reason": "Poland provision, not evidence of KI19/26 Article 32/54 remedial review."
+    },
+    "16.P02": {
+      "question_id": "FT-B4-06",
+      "grade": 0,
+      "reason": "Albania provision, not evidence of KI19/26 Article 32/54 remedial review."
+    },
+    "16.P03": {
+      "question_id": "FT-B4-06",
+      "grade": 2,
+      "reason": "KI19/26 confirms access to appeal, actual review by prosecutors and no separate Article 32/54 violation."
+    },
+    "16.P04": {
+      "question_id": "FT-B4-06",
+      "grade": 0,
+      "reason": "Different Kosovo case (ki111_25); no evidence for KI19/26 Article 32/54 remedial review."
+    },
+    "16.P05": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Section 39 states the Article 32 guarantee and the statutory avenue from Basic to Appellate Prosecution. Relevant legal background; KI272/23's missed-deadline violation is not the KI19/26 outcome."
+    },
+    "16.P06": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "General principles of prosecutorial independence and review help contextualize Article 32/54 analysis."
+    },
+    "16.P07": {
+      "question_id": "FT-B4-06",
+      "grade": 2,
+      "reason": "Section 59 records that the Appellate Prosecution Office acted on the appeal, remanded for additional investigation and that the Basic Prosecution Office followed those directions (F2). A separate Article 32/54 conclusion is not required for this fact."
+    },
+    "16.P08": {
+      "question_id": "FT-B4-06",
+      "grade": 2,
+      "reason": "Section 38 records that the investigation was remanded for further inquiries and the later Basic Prosecution termination was upheld by the Appellate Prosecution Office (F2). This directly establishes actual review, without itself deciding Article 32/54."
+    },
+    "16.P09": {
+      "question_id": "FT-B4-06",
+      "grade": 0,
+      "reason": "Luxembourg provision, not evidence of KI19/26 Article 32/54 remedial review."
+    },
+    "16.P10": {
+      "question_id": "FT-B4-06",
+      "grade": 0,
+      "reason": "Germany provision, not evidence of KI19/26 Article 32/54 remedial review."
+    },
+    "16.P11": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Sections 29-30 state the Article 32 effective-remedy and access principles. Relevant background to KI19/26, but the KI272/23 procedural history does not establish the requested case's available-remedy findings."
+    },
+    "16.P12": {
+      "question_id": "FT-B4-06",
+      "grade": 2,
+      "reason": "KI19/26 confirms Appellate Prosecution reviewed the Basic Prosecution decision and rejected the appeal."
+    },
+    "16.P13": {
+      "question_id": "FT-B4-06",
+      "grade": 2,
+      "reason": "Records the actual Appellate Prosecution appeal, its consideration and rejection on the merits."
+    },
+    "16.P14": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Kosovo Article 32 gives legal-remedy framework, without applying it to the prosecution appeal."
+    },
+    "16.P15": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Applicant claims available remedies were ineffective; allegation rather than Court conclusion."
+    },
+    "16.P16": {
+      "question_id": "FT-B4-06",
+      "grade": 0,
+      "reason": "Czech provision, not evidence of KI19/26 Article 32/54 remedial review."
+    },
+    "16.P17": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Applicant challenges adequacy of expert evidence, offering background to appeal but no remedies result."
+    },
+    "16.P18": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Basic Prosecution’s decision and expert findings provide context for the appeal, not the Article 32/54 ruling."
+    },
+    "16.P19": {
+      "question_id": "FT-B4-06",
+      "grade": 1,
+      "reason": "Applicant complains investigation was inadequate and appeal refused, not the Court’s remedies finding."
+    }
+  },
+  "staged_batch_labels_sha256": "5aa21bc880bae7ac8d77b78cceabec1feb7e469922b31c8e46e0f6903eb7e0d4"
+}

@@ -15,11 +15,15 @@ and controls remain separate from this final-test main-run review.
 Batch 01 is [closed](batch_01/closeout.md) with all 254 approved grades imported.
 Batch 02 is also [closed](batch_02/closeout.md): all 261 grades are imported, including
 the 16 approved grade changes and two reason-only clarifications. Final-test relevance is
-**515/1,037 grades complete (49.7%)**; two batches and 522 passages remain. Continue with Batch 03.
+**515/1,037 grades complete (49.7%)**; two batches and 522 passages remain.
+Batch 03 has been [double-checked](batch_03/reconciliation_notes.md): 243 submitted grades
+are retained and 21 changes await approval. Its 264 judgments have not been imported.
 
 1. Read [review_guide.md](review_guide.md).
-2. Open [Batch 03 handoff](batch_03/handoff.md).
-3. Fill a copy of the [Batch 03 worksheet](batch_03/worksheet.md) using its four reading parts.
+2. Review the 21 changes in the [Batch 03 approval sheet](batch_03/reconciliation_notes.md).
+3. Approve or correct those changes in the [proposed worksheet](batch_03/worksheet_proposed.md).
+   There is no need to relabel the full batch. After approved import, continue with
+   the already prepared [Batch 04 handoff](batch_04/handoff.md).
 
 Give each P passage **one grade and a short reason**:
 
@@ -39,7 +43,7 @@ Uncertainty stays pending with a note; pending is never silently converted to 0.
 |---|---:|---:|---|---|---|
 | 01 | 16 | 254 | Closed | [Closeout](batch_01/closeout.md) | [Approved snapshot](batch_01/worksheet_proposed.md) |
 | 02 | 16 | 261 | Closed | [Closeout](batch_02/closeout.md) | [Approved snapshot](batch_02/worksheet_proposed.md) |
-| 03 | 16 | 264 | Ready for review | [Open](batch_03/handoff.md) | [Label](batch_03/worksheet.md) |
+| 03 | 16 | 264 | 21 changes awaiting approval | [Approval sheet](batch_03/reconciliation_notes.md) | [Proposal](batch_03/worksheet_proposed.md) |
 | 04 | 16 | 258 | Ready for review | [Open](batch_04/handoff.md) | [Label](batch_04/worksheet.md) |
 | Total | 64 | 1,037 | 515 complete | | |
 
@@ -91,4 +95,4 @@ bindings and question memberships, preserves other pools, refuses changed prior
 adjudications, and records an import receipt. It does not infer relevance from
 gold overlap, similarity scores, previously reviewed answers or an LLM.
 
-Next prompt: “Double-check my completed pooled-relevance Batch 03 worksheet against the passages and approved references. Flag any proposed label changes for my approval.”
+Next prompt: “I approve the 21 pooled-relevance Batch 03 grade changes. Import the proposed worksheet, close the batch, and show me the Batch 04 review files.”
