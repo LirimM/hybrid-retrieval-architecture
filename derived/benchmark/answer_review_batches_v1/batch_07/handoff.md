@@ -1,5 +1,7 @@
 # Batch 07 answer and citation review
 
+Current status: the submitted review has been reconciled and awaits approval. Open the [change list](closeout_review.md) and [proposed worksheet](worksheet_proposed.md). The original worksheet below remains the preparation template; no full relabelling is requested. Live final-test answer labels remain at 304/320 complete.
+
 Batches 05 and 06 are closed. This last final-test answer batch contains **four existing questions and 16 saved main-run responses**, four per question. Three questions are answerable and one is a corpus-relative negative. Response aliases are shuffled within each question, as in the earlier batches.
 
 ## Files to open
