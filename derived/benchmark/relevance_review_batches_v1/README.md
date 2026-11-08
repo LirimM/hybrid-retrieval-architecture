@@ -17,17 +17,17 @@ Batch 02 is also [closed](batch_02/closeout.md): all 261 grades are imported, in
 the 16 approved grade changes and two reason-only clarifications.
 Batch 03 is [closed](batch_03/closeout.md): all 264 grades are imported, including
 the 21 approved changes; the other 243 submitted grades are retained.
-Final-test relevance is **779/1,037 grades complete (75.1%)**, with 48/64 question
-pools complete. Only Batch 04 remains: 16 questions and 258 passages. It has been
-[double-checked](batch_04/reconciliation_notes.md): 240 grades are retained;
-18 grade changes and two reason clarifications await approval. None are imported.
+Batch 04 is [closed](batch_04/closeout.md): all 258 grades are imported, including
+the 18 approved grade changes and two reason clarifications. Final-test relevance
+is **1,037/1,037 grades complete (100%)**, with all 64 question pools complete.
 
-1. Read [review_guide.md](review_guide.md).
-2. Review the 18 changes and two reason clarifications in the [Batch 04 approval sheet](batch_04/reconciliation_notes.md).
-3. Approve or correct the [proposed worksheet](batch_04/worksheet_proposed.md).
-   There is no need to relabel the full batch. Approved import completes final-test
-   relevance review, enabling the final-test pooled nDCG@10 summary. Other splits,
-   repeats and controls remain separate.
+The [adjudicated final-test summary](../final_test_results_v1/README.md) scores
+the completed answer, context and relevance judgments with the frozen evaluator.
+No additional main final-test labels are required. The [remaining-work inventory](../final_test_results_v1/remaining_work.md)
+keeps pilot/development, repeats and oracle/control work separate.
+
+The original [review guide](review_guide.md), templates, readings, submitted files,
+reconciliations and approved worksheet snapshots remain available for audit.
 
 Give each P passage **one grade and a short reason**:
 
@@ -48,13 +48,11 @@ Uncertainty stays pending with a note; pending is never silently converted to 0.
 | 01 | 16 | 254 | Closed | [Closeout](batch_01/closeout.md) | [Approved snapshot](batch_01/worksheet_proposed.md) |
 | 02 | 16 | 261 | Closed | [Closeout](batch_02/closeout.md) | [Approved snapshot](batch_02/worksheet_proposed.md) |
 | 03 | 16 | 264 | Closed | [Closeout](batch_03/closeout.md) | [Approved snapshot](batch_03/worksheet_proposed.md) |
-| 04 | 16 | 258 | 18 grade changes and two reason clarifications awaiting approval | [Approval sheet](batch_04/reconciliation_notes.md) | [Proposal](batch_04/worksheet_proposed.md) |
-| Total | 64 | 1,037 | 779 complete | | |
+| 04 | 16 | 258 | Closed | [Closeout](batch_04/closeout.md) | [Approved snapshot](batch_04/worksheet_proposed.md) |
+| Total | 64 | 1,037 | 1,037 complete | | |
 
-All four packs are prepared, so they can be reviewed consecutively without another
-preparation step. Return completed worksheets for reconciliation and approval.
-Original templates remain intact. Native labels contain the 779 approved Batch 01–03 grades;
-the other 258 final-test grades remain pending. The batch
+All four packs are closed. Original templates remain intact. Native labels contain
+all 1,037 approved Batch 01–04 grades. The batch
 manifests and [workload.json](workload.json) record technical identities and need
 no manual editing. No reviewer-name or review-date fields are requested.
 
@@ -99,4 +97,4 @@ bindings and question memberships, preserves other pools, refuses changed prior
 adjudications, and records an import receipt. It does not infer relevance from
 gold overlap, similarity scores, previously reviewed answers or an LLM.
 
-Next prompt: “I approve the 18 pooled-relevance Batch 04 grade changes and two reason clarifications. Import the proposed worksheet, close final-test pooled-relevance review, and prepare the final-test metric summary with any remaining evaluation work clearly separated.”
+Next prompt: “Prepare the remaining pilot/development and oracle evaluation handoff, identify whether identical repeats can reuse approved judgments with explicit provenance, and show me only the new manual judgments still needed.”
