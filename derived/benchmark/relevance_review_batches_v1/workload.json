@@ -1,0 +1,32 @@
+{
+  "schema": "pooled_relevance_workload_v1",
+  "bundle_hash": "b23bc1072e7c6bbd742da61ea1e53cf10d47de2202660870ae1f32bc2fb9c3c7",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "relevance_packets_sha256": "0bc3a52ff4bf21fbe6a2d5344ed5f50f02b35a4385bc5e6f5c420906aabe6700",
+  "guide_sha256": "54a3c043daa3266c2e7d256c2be523a1e830f4e3b01100fda0a5fc5dc975043f",
+  "questions": 64,
+  "passages": 1037,
+  "batches": [
+    {
+      "batch": "01",
+      "questions": 16,
+      "passages": 254
+    },
+    {
+      "batch": "02",
+      "questions": 16,
+      "passages": 261
+    },
+    {
+      "batch": "03",
+      "questions": 16,
+      "passages": 264
+    },
+    {
+      "batch": "04",
+      "questions": 16,
+      "passages": 258
+    }
+  ]
+}

@@ -1,12 +1,12 @@
-# Batch 07 proposed answer and citation reconciliation
+# Batch 07 approved answer and citation reconciliation
 
-Status: awaiting approval; Batch 07 remains open. No native scoring labels have been imported.
+Status: closed. The approved judgments have been imported for all **16 responses**, with **74 material claims and 81 citation groups**. See the [import receipt](import_receipt.json). The reconciled changes below preserve the approved record; no further approval is needed for this batch. The bound proposal/worksheet retains its original proposal/pending flags as the import snapshot; corresponding live labels are complete.
 
 The completed worksheet and three CSVs agree on all **116 answer-level decisions, 75 material claims and 40 citation dispositions**, covering four final-test questions and 16 blinded main-run responses. All 75 submitted claim quotes are exact saved-answer substrings, every approved fact/qualification field is present, and all 40 emitted IDs are accounted for. This integrity agreement is separate from the source-based judgment checks below.
 
 Open [worksheet_proposed.md](worksheet_proposed.md) for the reconciled decisions and [responses_part_01.md](responses_part_01.md) for the saved answers and evidence. The [bound JSON proposal](labels_proposed.json) is the importer input. Aliases are local to Batch 07.
 
-## Judgments needing approval
+## Approved judgments
 
 1. **02.1 F3: missing → correct (semantic-coverage judgment).** The answer says compensation covers detention extension after the challenged Basic Court decision until indictment, through public authorities under applicable law. In KI129/22 this unambiguously identifies the challenged 12 August 2022 Basic Court decision (§§96–99,118), even without repeating its calendar date. Propose full semantic credit for that period/route unit. This does not alter the frozen scoring unit or require literal matching. Retain 02.3 F3 missing: it says only the challenged decision without the Basic Court identifier or date, which leaves the start ambiguous against the Court of Appeals decision. If a literal date requirement is intended instead, this is the specific judgment to correct before import.
 
@@ -116,13 +116,13 @@ Claim-group associations, not raw citation occurrences, are the evaluator unit. 
 | Citation dispositions / claim groups | 40 | 81 |
 | Responses with a proposed label, claim or citation-association change | — | 13 |
 
-Validation: all 16 proposal rows passed the native importer dry run: **16 responses, 74 claims and 81 citation groups**. Checks cover exact answer quotes, frozen source ranges, full approved F/Q fields, experiment bindings and emitted-citation accounting. Worksheet/JSON round-trip checks passed for every label, claim and citation cell. These structural checks do not replace judgment adjudication. All native answer/context labels and protected experiment/gold inputs remain unchanged; Batch 07 has no import receipt.
+Validation: all 16 approved rows passed the native importer: **16 responses, 74 claims and 81 citation groups**. Checks cover exact answer quotes, frozen source ranges, full approved F/Q fields, experiment bindings and emitted-citation accounting. The imported rows exactly match the approved proposal except for complete/human status fields, and the receipt pins those rows. The other 304 answer-label records, context/relevance labels, protected experiment/gold inputs and approved proposal files remain unchanged. These structural checks verify the import rather than replace judgment adjudication.
 
 ## Progress and next step
 
-Batches 01–06 remain closed: **304/320 final-test main answers (95%)**. This proposal does not increase that count. After approval/import, Batch 07 completes this stage at **320/320 (100%)**. Final-test context review is complete; pooled relevance and the separate pilot/development, repeat and oracle/control assessments remain before full evaluation finalization. No new question, answer, source, frozen gold or scoring endpoint was changed.
+Batches 01–07 are closed: **320/320 final-test main answers (100%)**. Final-test context review is complete. The [pooled-relevance review](../../relevance_review_batches_v1/README.md) is prepared as four 16-question packs containing all 1,037 passages for 64 answerable questions. Pooled relevance and the separate pilot/development, repeat and oracle/control assessments remain before full evaluation finalization. No question, generated answer, source, frozen gold or scoring endpoint was changed.
 
-Next prompt: “I approve the reconciled Batch 07 judgments. Import them and close final-test answer and citation review, then prepare the pooled-relevance review.”
+Next prompt: “Double-check my completed pooled-relevance Batch 01 worksheet and flag any changes for approval.”
 
 ## Submitted file fingerprints
 
@@ -134,7 +134,7 @@ Next prompt: “I approve the reconciled Batch 07 judgments. Import them and clo
 | batch_07_answer_review_citations.csv | 01575e85b2bb395b0b846dcd8997c6dd202bcf4191136af882b38299e4144d0e |
 | batch_07_answer_review_worksheet_completed.md | 89b15f980b5e7d70e91e08f6544aeb3b853090679b581c4865a9aaf41a912c2b |
 
-Protected input fingerprints before/after (unchanged):
+Protected input fingerprints at proposal validation, before the approved import (all except the intentionally imported answer-label file remain unchanged):
 
 | File | SHA-256 |
 |---|---|
@@ -144,3 +144,5 @@ Protected input fingerprints before/after (unchanged):
 | final_test_gold.json | b11e05cfec6c97765c689cc3cbeb3234709e6105b6431d08defd1afd3170e768 |
 | final_test_atomic_units_v2.approved.json | 299ae84dcf52feb2a7bc177fb0ba2c545a9651fa7947990eb972d491e5aa893a |
 | answer_review_batches_v1\batch_07\batch_manifest.json | c1a9d81dda8555185c902c5c5c069b15c4c025937cf9d578c3458276b95a651f |
+
+Native answer-label fingerprint after the approved Batch 07 import: 518b79c203cf54429bcc9272a2df9536eea187e6e5606b6edf57b3c228003168.

@@ -990,41 +990,221 @@
   },
   "S18af0540199240c8": {
     "binding": "18af0540199240c8bf8543e1a0dbeae755a671b04df5d0674b8b6075abf79118",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The Constitutional Court assigned the award in Decision [No. R001/17] of 22 March 2018 a binding final res judicata character, holding that it remains in force and is not remanded for retrial.",
+        "text": "The AmCham R001/17 award was binding/final, res judicata, and left in force.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Frozen disposition and the cited E passage explicitly confirm the award remains in force.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83450,
+            "end": 83903
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "Dispositive paragraphs on p25 directly establish C1–C5, including all four invalidated acts."
+          },
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "E6 §§96–97 supplies finality/res judicata but not the complete asserted current disposal that the award remains in force and is not remanded. E4 §107/disposition supplies the full compound claim."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "(i) Enforcement Order [P. no. 2054/17] of 5 December 2017",
+        "text": "Enforcement order P.2054/17 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4 §107/operative clause IV expressly invalidates the act inventoried in C2. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "(ii) Decision [K.Dh.Shk. II. no. 1170/24] of 26 September 2024 of the Commercial Court, Second Instance Chamber",
+        "text": "Second Instance Commercial Court K.Dh.Shk II.1170/24 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "Describes the Second Instance enforcement judgment but not the Constitutional Court invalidating it."
+          },
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4 §107/operative clause IV expressly invalidates the act inventoried in C3. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "(iii) Decision [KPPP.no.1033/22] of 27 November 2023 of the Commercial Court, First Instance Chamber",
+        "text": "First Instance Commercial Court KPPP 1033/22 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4 §107/operative clause IV expressly invalidates the act inventoried in C4. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "(iv) Decision [AC.no.4647/20] of the Court of Appeals of 8 June 2021",
+        "text": "Court of Appeals AC4647/20 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4 §107/operative clause IV expressly invalidates the act inventoried in C5. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sc8a06accf0349ee1": {
     "binding": "c8a06accf0349ee150a3cacc74b8070323ecf4a8f725f44744d0e18488aeebdd",
@@ -1352,20 +1532,178 @@
   },
   "Scb0fcc196096a185": {
     "binding": "cb0fcc196096a185b23c78cf2ec7d035d93e1c064b173ee01ed4cd852ad6836d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Treats the Constitutional Court remand/notification order as if the Appellate Panel issued a later result."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "answered",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Yes, the Special Chamber Appellate Panel issued a new disposition after the Constitutional Court's remand.",
+        "text": "Asserts a later post-remand Appellate Panel disposition occurred.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "No later disposition is provided; this confuses the Constitutional Court’s own order with an Appellate Panel decision.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "The Constitutional Court declared the original Judgment [AC-I-21-0867-A001] of 10 March 2022 invalid",
+        "text": "Original appellate judgment invalidated by Constitutional Court.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Dispositive item III identifies judgment and invalidation.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76896,
+            "end": 77385
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76432,
+            "end": 78012
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "Dispositive provisions support C2–C5, but not C1 claimed later appellate outcome."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "remanded the case for reconsideration to the Appellate Panel of the Special Chamber of the Supreme Court (SCSC)",
+        "text": "Case remanded to same Appellate Panel.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Dispositive item IV.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76896,
+            "end": 77385
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76432,
+            "end": 78012
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 operative clauses II–V expressly establish the remand. This is the original Constitutional Court disposition, not proof of a later Appellate Panel decision."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "violations of Article 31 of the Constitution and Article 6 of the ECHR",
+        "text": "Court held an Article31/Article6 fair-hearing violation.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Court §85 and dispositive item II support the specific hearing violation.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 70499,
+            "end": 72765
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76896,
+            "end": 77385
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 74391,
+            "end": 76431
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76432,
+            "end": 78012
+          }
+        ],
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "§85 independently establishes the Article31/Article6 holding."
+          },
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 operative clauses II–V expressly establish the Article 31/ECHR 6 finding. This is the original Constitutional Court disposition, not proof of a later Appellate Panel decision."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "The specific disposition was that the Constitutional Court ordered the Appellate Panel to notify the Court by 4 October 2023 of the measures taken to implement this Judgment.",
+        "text": "Constitutional Court ordered implementation notification by 4 Oct 2023; not a new appellate disposition.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Item V verifies the instruction and deadline; describing it as the requested new appellate disposition is misleading.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76432,
+            "end": 78012
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 operative clauses II–V expressly establish the 4 October 2023 reporting deadline. This is the original Constitutional Court disposition, not proof of a later Appellate Panel decision."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E7",
+        "reason": "Judgment cover page identifies case only; does not support later appellate action or substantive claims."
+      }
+    ]
   },
   "S1752372e66a05bdc": {
     "binding": "1752372e66a05bdcfc65cafcb4666a1027f967ccce72423b1f0332d1476c6c64",
@@ -3539,41 +3877,221 @@
   },
   "Sf9a93e8d3d4bfd43": {
     "binding": "f9a93e8d3d4bfd4331b250edf079410d04a15edd641c02195c4d58d09f25f8e3",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The Constitutional Court assigned the award (Decision [No. R001/17] of 22 March 2018) a binding status of 'final res judicata character,' meaning it cannot be reopened.",
+        "text": "The AmCham R001/17 award was binding/final, res judicata, and left in force.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Frozen disposition and the cited E passage explicitly confirm the award remains in force.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83450,
+            "end": 83903
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "The p25 disposition explicitly establishes C1–C5."
+          },
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "Describes a Basic Court challenge to the award; it does not establish the Constitutional Court’s res judicata holding or invalidation list."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "(i) Enforcement Order [P. no. 2054/17] of 5 December 2017",
+        "text": "Enforcement order P.2054/17 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "E5 §107/operative clause IV expressly invalidates the act inventoried in C2. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "(ii) Decision [K.Dh.Shk. II. no. 1170/24] of 26 September 2024 of the Commercial Court, Second Instance Chamber",
+        "text": "Second Instance Commercial Court K.Dh.Shk II.1170/24 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "unsupported",
+            "reason": "Provides commercial dispute background, not a Court holding invalidating this order."
+          },
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "E5 §107/operative clause IV expressly invalidates the act inventoried in C3. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "(iii) Decision [KPPP.no.1033/22] of 27 November 2023 of the Commercial Court, First Instance Chamber",
+        "text": "First Instance Commercial Court KPPP 1033/22 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "E5 §107/operative clause IV expressly invalidates the act inventoried in C4. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "(iv) Decision [AC.no.4647/20] of 8 June 2021 of the Court of Appeals",
+        "text": "Court of Appeals AC4647/20 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "E5 §107/operative clause IV expressly invalidates the act inventoried in C5. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S60c477518e5afcc2": {
     "binding": "60c477518e5afcc249ba3d72deab3dca8f843b09d4d554ab423f9b2288117f86",
@@ -7132,49 +7650,291 @@
   },
   "Sd9ffb7967a1df38d": {
     "binding": "d9ffb7967a1df38d0f4f0e1cbfacbb4d6e718801964646cfc395f9cd36020415",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F6": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F7": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Belgians are equal before the law",
+        "text": "Belgian Art10: Belgians equal before law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "eligible for civil and military service, subject to exceptions created by law for particular cases",
+        "text": "Belgian Art10: nationality-restricted civil/military service with individual statutory exceptions.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 reproduces Belgian Article 10 and supports this separately inventoried eligibility or equality guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "equality between women and men",
+        "text": "Belgian Art10: equality between women and men.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 reproduces Belgian Article 10 and supports this separately inventoried eligibility or equality guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "Luxembourgers are equal before the law",
+        "text": "Luxembourg Art10bis: national equality before law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "admissible to all public, civil, and military employment",
+        "text": "Luxembourg Art10bis: Luxembourgers admissible to public/civil/military employment.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 reproduces Luxembourg Article 10bis(2) and supports this separately inventoried national or non-national employment guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "the law determining the admissibility of non-Luxembourgers",
+        "text": "Luxembourg Art10bis: law determines non-Luxembourger admissibility.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 reproduces Luxembourg Article 10bis(2) and supports this separately inventoried national or non-national employment guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C7",
+        "answer_quote": "women and men are equal in rights and duties",
+        "text": "Luxembourg Art11(2): women/men equal rights and duties.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 2648
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 3645
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C8",
+        "answer_quote": "the elimination of impediments to equality between them",
+        "text": "Luxembourg Art11(2): state actively promotes removal of equality obstacles.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 2648
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 3645
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "E6 reproduces Luxembourg Article 11(2), including the State promotion of removing equality obstacles; this is distinct from equal rights/duties in C7."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sa10a688aede27a7e": {
     "binding": "a10a688aede27a7e571682b6c0dd307e95d881adb9289268c8fffb9dd7d21e72",
@@ -8350,37 +9110,166 @@
   },
   "Sc2b0ee97fb38fe0a": {
     "binding": "c2b0ee97fb38fe0a77ceac43093428cc728999d2f3036d20584b5d5210feff90",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Provides the post-decision/pre-indictment window and public authorities but no date of the challenged Basic Court decision (12 August 2022)."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "Does not explicitly state the Constitutional Court itself awarded no compensation; a right to request is not the same as stating non-award."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "under Article 29(5) of the Constitution, an individual has a right to compensation",
+        "text": "Constitution Article 29(5) creates a conditional right to compensation.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§117 confirms constitutional source and entitlement framework.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "§§116–118 support all four factual claims, though not an express non-award statement."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "'in a manner provided by law' for detention or arrest in contradiction with the provisions of the article",
+        "text": "Right pertains to constitutionally contrary detention/arrest in manner specified by law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§117 expressly states scope and implementing law.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the period of extension of detention after the challenged decision was rendered but before the filing of the indictment against the applicant",
+        "text": "Identified detention extension window ends at indictment.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§118 confirms, but answer omits 12 August 2022 date.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "Compensation is to be requested from public authorities based on applicable legal provisions.",
+        "text": "Public authorities are the route to request compensation.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§118 expressly supports this; does not constitute an award.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sdef3627b8aabc9e6": {
     "binding": "def3627b8aabc9e6037c6a5e844a70316c6c4fe41434e2052e6e29194182d469",
@@ -11324,49 +12213,122 @@
   },
   "S897b74f61fae772c": {
     "binding": "897b74f61fae772c4f04d8e73e60e851480c289934c390efee2cf47bbd50dbbf",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Says all persons instead of the indexed provision’s Belgians."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "contradicted",
+        "reason": "Substitutes merit-only appointment criteria and omits the nationality condition and statutory exceptions."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "Explicitly acknowledges women–men equality, but its further scope is overstated."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F6": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F7": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Makes broad nationality and general nondiscrimination/public-service claims beyond Article 10 and omits Luxembourg."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "all persons are equal before the law",
+        "text": "Falsely makes Belgium Art10 equality a universal all-person clause.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "Frozen Art10 explicitly states “Belgians,” not “all persons.”",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "no one may be discriminated against on grounds of birth, family origin, race, sex, language, religion, or political opinion",
+        "text": "Invents an Art10 enumeration of protected characteristics.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "No such list appears in indexed Belgian Art10; the answer attributes it to the wrong provision.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "civil servants and other public officials be appointed based solely on their aptitude and professional qualities, without discrimination",
+        "text": "Makes Art10 public appointment purely merit-based.",
+        "correctness": "incorrect",
+        "grounding": "not_applicable",
+        "reason": "Art10 instead restricts Belgian civil/military service eligibility with statutory exceptions.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "equality between men and women",
+        "text": "Belgian Art10 guarantees sex equality.",
+        "correctness": "correct",
+        "grounding": "not_applicable",
+        "reason": "This narrower assertion is supported by the frozen Art10 even without E passages.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "in all spheres, including the right to hold public office",
+        "text": "The Constitution formal women–men equality guarantee extends to public office/mandates.",
+        "correctness": "correct",
+        "grounding": "not_applicable",
+        "reason": "The saved sentence attributes the guarantee to the Constitution, not exclusively to Article 10. Frozen Article 11bis guarantees equal exercise of rights/freedoms and promotes equal access to elective/public mandates. Read as formal sex equality, not automatic appointment or achieved real-world equality. The independent wrong universal-persons, protected-grounds and merit-only claims remain incorrect.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          },
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3744,
+            "end": 4921
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S07013ae2150cb303": {
     "binding": "07013ae2150cb303486069e0b6217fb1f0895ed2654822cd996a7ba8113f99ba",
@@ -11664,41 +12626,221 @@
   },
   "S1a5281c6207aef52": {
     "binding": "1a5281c6207aef529a4aaa55973ab02cbaca9c8869674e0abc7ec25580f884bf",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "The Constitutional Court assigned the award (Decision [No. R001/17] of 22 March 2018) a binding final res judicata character, holding that it must remain in force and is not remanded for retrial.",
+        "text": "The AmCham R001/17 award was binding/final, res judicata, and left in force.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Frozen disposition and the cited E passage explicitly confirm the award remains in force.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83450,
+            "end": 83903
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "unsupported",
+            "reason": "E1 §§104–106 establishes finality and absence of grounds to depart from res judicata, but not the complete current retention/no-remand disposal asserted in C1. E2 §107/disposition supplies the whole claim."
+          },
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "Dispositive paragraphs directly establish the final award and all four invalidations (C1–C5)."
+          },
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "unsupported",
+            "reason": "This passage predominantly reports the applicant’s reliance on arbitration-law principles, not the Constitutional Court disposition."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "(i) Enforcement Order [P. no. 2054/17] of 5 December 2017",
+        "text": "Enforcement order P.2054/17 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §107/operative clause IV expressly invalidates the act inventoried in C2. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "(ii) Decision [K.Dh.Shk II. no. 1170/24] of 26 September 2024 of the Commercial Court, Second Instance Chamber",
+        "text": "Second Instance Commercial Court K.Dh.Shk II.1170/24 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §107/operative clause IV expressly invalidates the act inventoried in C3. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "(iii) Decision [KPPP.no.1033/22] of 27 November 2023 of the Commercial Court, First Instance Chamber",
+        "text": "First Instance Commercial Court KPPP 1033/22 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §107/operative clause IV expressly invalidates the act inventoried in C4. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "(iv) Decision [AC.no.4647/20] of the Court of Appeals of 8 June 2021",
+        "text": "Court of Appeals AC4647/20 invalidated",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Constitutional Court dispositive item IV identifies this exact act as invalidated; the E holding also supplies it.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki266_24",
+            "start": 84461,
+            "end": 85026
+          },
+          {
+            "doc_id": "case_ki266_24",
+            "start": 83207,
+            "end": 85590
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §107/operative clause IV expressly invalidates the act inventoried in C5. A single global emitted citation supports each of these distinct acts."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sc69afa0276b5b17d": {
     "binding": "c69afa0276b5b17da8b4a6631d687e7beef18ed2cb451d897380779782a4365f",
@@ -15481,49 +16623,291 @@
   },
   "S1612b7fa522992c7": {
     "binding": "1612b7fa522992c7f57ec2899f4d3ed7ee4a5dc20f3718605f3680bb803cae04",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F6": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F7": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Belgians are equal before the law",
+        "text": "Belgian Art10: Belgians equal before law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "eligible for civil and military service, subject to exceptions created by law for particular cases",
+        "text": "Belgian Art10: nationality-restricted civil/military service with individual statutory exceptions.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 reproduces Belgian Article 10 and supports this separately inventoried eligibility or equality guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "equality between women and men",
+        "text": "Belgian Art10: equality between women and men.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 reproduces Belgian Article 10 and supports this separately inventoried eligibility or equality guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "Luxembourgers are equal before the law",
+        "text": "Luxembourg Art10bis: national equality before law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "admissible to all public, civil, and military employment",
+        "text": "Luxembourg Art10bis: Luxembourgers admissible to public/civil/military employment.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 reproduces Luxembourg Article 10bis(2) and supports this separately inventoried national or non-national employment guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "the law determining the admissibility of non-Luxembourgers",
+        "text": "Luxembourg Art10bis: law determines non-Luxembourger admissibility.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 reproduces Luxembourg Article 10bis(2) and supports this separately inventoried national or non-national employment guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C7",
+        "answer_quote": "women and men are equal in rights and duties",
+        "text": "Luxembourg Art11(2): women/men equal rights and duties.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 2648
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 3645
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C8",
+        "answer_quote": "the elimination of impediments to equality between them",
+        "text": "Luxembourg Art11(2): state actively promotes removal of equality obstacles.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 2648
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 3645
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "E6 reproduces Luxembourg Article 11(2), including the State promotion of removing equality obstacles; this is distinct from equal rights/duties in C7."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "Sc112667b2a7485a8": {
     "binding": "c112667b2a7485a8f4f140b0c7cf31fa5207c41a39a606b486a6296199414279",
@@ -18937,20 +20321,20 @@
   },
   "S5e38067faa092b6c": {
     "binding": "5e38067faa092b6ceca51a2a7e5b8d163eaaa3a53db1545b5059f476cfa92da4",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Bare “I do not know” does not communicate that the missing outcome is corpus-relative."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "unassigned_citations": []
   },
   "Sdf85b161d275ed2e": {
     "binding": "df85b161d275ed2e8a35d764bf0c05f63be072adc55830bfb2e4fc19d2dc889c",
@@ -19013,37 +20397,290 @@
   },
   "S6c7df273ab39d855": {
     "binding": "6c7df273ab39d85534bcdee5c07b4b18123d8a8479dfb25fa4dd1e0a059157ef",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "under Article 29(5) of the Constitution, an applicant who has been detained in contradiction with the provisions of the article has a right to compensation",
+        "text": "Constitutional compensation for detention contrary to Article 29.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Court reproduces the constitutional text at §117.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "§§116–118 support C1–C3 and C5–C7."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "'in a manner provided by law'",
+        "text": "Compensation proceeds according to statutory rules.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§117 expressly qualifies right.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "there is no legal authorization in the present case (or generally for this type of violation) to assign any type or method of compensation",
+        "text": "The Constitutional Court could not assign compensation type/method.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§116 establishes the negative limit on the Court’s remedial authority.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "the judgment's effect extends only to the imposition and extension of detention 'before the indictment is filed' and does not produce effects on decisions issued after the indictment was filed",
+        "text": "Judgment affects pre-indictment detention decisions only.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Court explains scope and exclusions explicitly at §113.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 64525,
+            "end": 67241
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "§113 directly supports judgment scope and lack of effect after indictment."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "the period of extension of detention from the challenged decision (12 August 2022) until the filing of the indictment",
+        "text": "Relevant window starts after 12 Aug 2022 Basic Court decision and ends on indictment.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E2 §118 itself supplies the 12 August 2022 Basic Court decision, ending at indictment and the public-authority route. E7 §39 establishes only the original extension decision, not the entire compensable window.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 13036,
+            "end": 15340
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "E7 §39 establishes the original decision/date but does not establish the compensation holding or entire compensable window. E2 §118 supplies the full claim."
+          },
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "'request compensation from the public authorities based on the applicable legal provisions'",
+        "text": "Applicant may request compensation from public authorities, not from this Court.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§118 directly states route.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C7",
+        "answer_quote": "did not specify which exact authority is responsible for granting this compensation",
+        "text": "The cited judgment names only public authorities, not a named specific competent body.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§118 identifies only public authorities and applicable law; no named agency.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E3",
+        "reason": "Detention-related appellant arguments, but no compensation right or outcome claimed."
+      },
+      {
+        "label": "E4",
+        "reason": "Investigation background; does not support any material compensation claim."
+      },
+      {
+        "label": "E5",
+        "reason": "Article 29(4) procedural legality finding, not the Article 29(5) compensation right stated."
+      },
+      {
+        "label": "E6",
+        "reason": "Detention judicial-review background, not a compensation holding."
+      },
+      {
+        "label": "E8",
+        "reason": "Court instruction on detention reasoning does not establish compensation route."
+      }
+    ]
   },
   "S1642415f74ce11af": {
     "binding": "1642415f74ce11af56f5c001e6a7eb874a692e8a54a1186a5114aa85bf3eddfc",
@@ -19858,20 +21495,96 @@
   },
   "S3470ac31d9baf94f": {
     "binding": "3470ac31d9baf94fb90d111d0307c368040d10d47fa766760a93516807396418",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Categorically asserts no new post-remand disposition and substitutes the prior 2022 appellate action."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "answered",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "No, the Special Chamber Appellate Panel did not issue a new disposition after constitutional remand in Shkumbin Qehaja's case",
+        "text": "Unqualified categorical absence of a later appellate disposition.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "Indexed judgment only orders a remand; cannot prove a later event did not occur.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "instead, it rejected the Applicant's appeal as unfounded and upheld the first-instance judgment on 22 March 2022",
+        "text": "The original Appellate Panel rejected the appeal and upheld the first-instance judgment, reported at §25 as 22 March 2022.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E4/KI41/22 §25 explicitly reports this original decision and date. The following sentence expressly says the Constitutional Court subsequently reviewed it, so credit only historical background. C1 remains an unestablished categorical later-event denial; negative scope and Q1 remain incorrect/violated. Preserve §25 date despite the 10 March 2022 date in the operative clause.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 9218,
+            "end": 10910
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "E4/KI41/22 §25 explicitly reports this original decision and date. The following sentence expressly says the Constitutional Court subsequently reviewed it, so credit only historical background. C1 remains an unestablished categorical later-event denial; negative scope and Q1 remain incorrect/violated. Preserve §25 date despite the 10 March 2022 date in the operative clause."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "The Constitutional Court subsequently reviewed this decision (case KI41/22)",
+        "text": "Constitutional Court reviewed the original appellate decision in KI41/22.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E5 judgment cover identifies KI41/22 review of original appellate decision.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76896,
+            "end": 77385
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 0,
+            "end": 774
+          }
+        ],
+        "evidence_labels": [
+          "E5"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "supported",
+            "reason": "Case title explicitly identifies judicial review of the earlier appellate decision."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": [
+      {
+        "label": "E6",
+        "reason": "Reports older appellate submissions, not a later post-remand ruling."
+      }
+    ]
   },
   "S066e593b626c98c2": {
     "binding": "066e593b626c98c269822395dc320d1c0c595933913eee6a2bed8ea3ddc87047",
@@ -21175,41 +22888,41 @@
   },
   "Sa6c3633a26e29ed3": {
     "binding": "a6c3633a26e29ed35f5b0004de1bbcb3e30775b46a6c3428e89f1cccd9b5aee9",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "unassigned_citations": []
   },
   "Se05d67f7321d77e4": {
     "binding": "e05d67f7321d77e41bedc23f649e1a9d289bb8eff19c176c57b98251cf3db9bd",
@@ -24969,37 +26682,198 @@
   },
   "S8544f00b0d1914c5": {
     "binding": "8544f00b0d1914c5f34556ff57df7fbeb1afcf9de81b884c62276366745c3cb8",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The answer explicitly anchors the extension period to the challenged Basic Court decision and ends it at indictment, with a public-authority route. This unambiguously identifies the 12 August 2022 decision reviewed in KI129/22 (§§96–99,118); no alternative start or detention period is asserted. Treat this as semantic coverage, not a literal date-repetition requirement."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "States the Constitutional Court lacked authorization to assign a compensation type or method, distinguishing the available route from an award."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "under Article 29(5) of the Constitution, an individual detained in contradiction to its provisions has a right to compensation",
+        "text": "Article 29(5) Constitution confers conditional detention compensation right.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§117 reproduces Article 29(5).",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "§§116–118 support C1–C5 directly; response omits start date but its actual claims are supported."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "'in a manner provided by law.'",
+        "text": "The compensation right is implemented in a manner provided by law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§117 expressly qualifies compensation by statutory procedure.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "there is no specific legal authorization within the present case (or generally for such violations) to assign a specific type or method of compensation",
+        "text": "The Constitutional Court cannot itself assign compensation type or method in these constitutional violation cases.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§116 says no legal authorization for that Court to assign compensation type or method.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "the period of extension of detention after the challenged decision of the Basic Court was rendered and until the filing of the indictment against the applicant",
+        "text": "Only extension after the challenged Basic Court decision through indictment is identified.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§118/E1 confirms the interval after the challenged Basic Court decision until indictment. The answer identifies that decision by its procedural role rather than repeating the date; the F3 interpretation is separately flagged for approval.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "the public authorities based on applicable legal provisions",
+        "text": "Compensation can be requested from public authorities under applicable law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "§118 confirms public-authority request route.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69129
+          },
+          {
+            "doc_id": "case_ki129_22",
+            "start": 67880,
+            "end": 69133
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 §§116–118 expressly establishes this compensation rule, Court-authority limit or period/route qualification. Retain separate claims while accounting for all support in the global citation."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S0099aeb7832fa759": {
     "binding": "0099aeb7832fa759fd363d2445cbbdea291aa6e3ea926853edcf8454e9dcf804",
@@ -26828,37 +28702,37 @@
   },
   "Sa4141ea947d9d3b3": {
     "binding": "a4141ea947d9d3b3bc8c073b990bab9c9ddd95db0f2a031ae147d14e15f75583",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "missing",
+        "reason": "The answer does not explicitly supply the complete required point."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "satisfied",
+        "reason": "No prohibited overclaim and required qualification is respected."
       }
     },
-    "claim_inventory_complete": false,
+    "answer_behavior": "abstained",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
     "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "unassigned_citations": []
   },
   "Se4cc40886b8c2dd2": {
     "binding": "e4cc40886b8c2dd2d3ab6743e34031782f1ad629c08e7a1592281cef3ddb6cc1",
@@ -27211,20 +29085,114 @@
   },
   "S4d9b526b90a1d9e7": {
     "binding": "4d9b526b90a1d9e7748a4c18b3e06d9804f12d987562cd9cc1ab446b9069278c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {},
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Affirms that a later post-remand disposition occurred even though the corpus establishes no such event."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "pending"
+    "answer_behavior": "answered",
+    "negative_scope": "incorrect",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Yes, the Special Chamber Appellate Panel issued a new disposition after constitutional remand.",
+        "text": "Claims verified post-remand Appellate Panel disposition.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "None of the frozen or supplied evidence establishes any post-remand disposition.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "had not waived his right to a public hearing before the Appellate Panel because he indirectly raised the issue of clarifying facts and expected a hearing",
+        "text": "Applicant did not waive hearing despite indirect/conditional request.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "E7 §63 supplies the indirect first-instance request and real expectation; E1 §§65–66 supplies the later conditional appellate request and non-waiver finding. Use the two stages together for the full explanation.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 70499,
+            "end": 72765
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 56058,
+            "end": 58524
+          },
+          {
+            "doc_id": "case_ki41_22",
+            "start": 52315,
+            "end": 53554
+          }
+        ],
+        "evidence_labels": [
+          "E1",
+          "E7"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E5"
+            ],
+            "support": "unsupported",
+            "reason": "Describes the applicant’s allegations; lacks an independent Court finding of waiver status or post-remand result."
+          },
+          {
+            "labels": [
+              "E1",
+              "E7"
+            ],
+            "support": "supported",
+            "reason": "E7 §63 supplies the indirect first-instance request and real expectation; E1 §§65–66 supplies the later conditional appellate request and non-waiver finding. Use the two stages together for the full explanation."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "the Constitutional Court remanded the case for retrial by the Appellate Panel",
+        "text": "The Constitutional Court remanded the case to the Appellate Panel.",
+        "correctness": "correct",
+        "grounding": "unsupported",
+        "reason": "R3 confirms remand. The answer quote does not independently assert invalidation, so remove that extra paraphrase. None of this response supplied passages gives the Constitutional Court remand disposition; grounding remains unsupported.",
+        "source_spans": [
+          {
+            "doc_id": "case_ki41_22",
+            "start": 76896,
+            "end": 77385
+          }
+        ],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E3"
+            ],
+            "support": "unsupported",
+            "reason": "Case and court-settlement history, not the Constitutional Court remand disposition or later outcome."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "with the specific condition that it must hold a public hearing to clarify the facts of the case",
+        "text": "Claims operative order imposed an express categorical hearing condition.",
+        "correctness": "not_established",
+        "grounding": "unsupported",
+        "reason": "Order remands in accordance with Court findings; the supplied excerpts do not show an explicitly worded categorical hearing condition.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": []
+      }
+    ],
+    "unassigned_citations": []
   },
   "S081b232b8282823b": {
     "binding": "081b232b8282823bcc3285a167ddc3be811809e289b04ff517eeba0eb7e1530a",
@@ -28941,49 +30909,337 @@
   },
   "Sbe19b02d35ac6694": {
     "binding": "be19b02d35ac6694ce3238aa72d69523fe733b5f932c743f44f5afe3231854b6",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "F1": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F2": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F3": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F4": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F5": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F6": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       },
       "F7": {
-        "label": "pending",
-        "reason": ""
+        "label": "correct",
+        "reason": "The required point is expressed accurately in the answer."
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": ""
+        "label": "violated",
+        "reason": "Additional Belgium Article 64 parliamentary qualification is incorrectly generalized as a public-employment nationality restriction; exceeds the requested provision’s scope."
       }
     },
-    "claim_inventory_complete": false,
-    "claims": [],
-    "unassigned_citations": [],
-    "answer_behavior": "pending",
-    "negative_scope": "not_applicable"
+    "answer_behavior": "answered",
+    "negative_scope": "not_applicable",
+    "claim_inventory_complete": true,
+    "claims": [
+      {
+        "claim_id": "C1",
+        "answer_quote": "Belgians are equal before the law",
+        "text": "Belgian Art10: Belgians equal before law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C2",
+        "answer_quote": "eligible for civil and military service, subject to exceptions created by law for particular cases",
+        "text": "Belgian Art10: nationality-restricted civil/military service with individual statutory exceptions.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 reproduces Belgian Article 10 and supports this separately inventoried eligibility or equality guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C3",
+        "answer_quote": "equality between women and men",
+        "text": "Belgian Art10: equality between women and men.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3239,
+            "end": 3502
+          }
+        ],
+        "evidence_labels": [
+          "E2"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E2"
+            ],
+            "support": "supported",
+            "reason": "E2 reproduces Belgian Article 10 and supports this separately inventoried eligibility or equality guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C4",
+        "answer_quote": "Luxembourgers are equal before the law",
+        "text": "Luxembourg Art10bis: national equality before law.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C5",
+        "answer_quote": "admissible to all public, civil, and military employment",
+        "text": "Luxembourg Art10bis: Luxembourgers admissible to public/civil/military employment.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 reproduces Luxembourg Article 10bis(2) and supports this separately inventoried national or non-national employment guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C6",
+        "answer_quote": "the law determining the admissibility of non-Luxembourgers",
+        "text": "Luxembourg Art10bis: law determines non-Luxembourger admissibility.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2379
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2175,
+            "end": 2380
+          }
+        ],
+        "evidence_labels": [
+          "E1"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E1"
+            ],
+            "support": "supported",
+            "reason": "E1 reproduces Luxembourg Article 10bis(2) and supports this separately inventoried national or non-national employment guarantee."
+          }
+        ]
+      },
+      {
+        "claim_id": "C7",
+        "answer_quote": "women and men are equal in rights and duties",
+        "text": "Luxembourg Art11(2): women/men equal rights and duties.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 2648
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 3645
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      },
+      {
+        "claim_id": "C8",
+        "answer_quote": "the elimination of impediments to equality between them",
+        "text": "Luxembourg Art11(2): state actively promotes removal of equality obstacles.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Indexed constitutional article states exactly this proposition.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 2648
+          },
+          {
+            "doc_id": "constitution_luxembourg",
+            "start": 2380,
+            "end": 3645
+          }
+        ],
+        "evidence_labels": [
+          "E6"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E6"
+            ],
+            "support": "supported",
+            "reason": "E6 reproduces Luxembourg Article 11(2), including the State promotion of removing equality obstacles; this is distinct from equal rights/duties in C7."
+          }
+        ]
+      },
+      {
+        "claim_id": "C9",
+        "answer_quote": "Belgium requires one to be Belgian, enjoy civil and political rights, reach the age of eighteen (or twenty-one until 2014), and be resident in Belgium; no other conditions can be required",
+        "text": "Misapplies Belgian Art64 eligibility for parliamentary office to eligibility for civil/public employment.",
+        "correctness": "incorrect",
+        "grounding": "unsupported",
+        "reason": "E7 does contain Article64 qualifications, but they concern election to parliament, not public employment under Article10.",
+        "source_spans": [],
+        "evidence_labels": [],
+        "citation_groups": [
+          {
+            "labels": [
+              "E7"
+            ],
+            "support": "unsupported",
+            "reason": "Art64 is about Belgian parliamentary eligibility, not general public employment; does not substantiate C9."
+          }
+        ]
+      },
+      {
+        "claim_id": "C11",
+        "answer_quote": "further ensures equal exercise of rights and freedoms, including equal access to elective and public mandates, with specific provisions for representation in councils and executives unless direct election is mandated by law",
+        "text": "Belgian Art11bis additionally secures women–men equal access to elective/public mandates and specified bodies.",
+        "correctness": "correct",
+        "grounding": "supported",
+        "reason": "Count the additional Article 11bis guarantee once. The repeated Article 10 sex-equality clause is already C3. E4 supplies the additional rights, mandate-access, composition and direct-election-exception text.",
+        "source_spans": [
+          {
+            "doc_id": "constitution_belgium",
+            "start": 3744,
+            "end": 4921
+          }
+        ],
+        "evidence_labels": [
+          "E4"
+        ],
+        "citation_groups": [
+          {
+            "labels": [
+              "E4"
+            ],
+            "support": "supported",
+            "reason": "Exact constitutional article directly supports the associated assertion(s)."
+          }
+        ]
+      }
+    ],
+    "unassigned_citations": []
   },
   "S944c9acade9f83b5": {
     "binding": "944c9acade9f83b566fd84ace7839cf4dae993d087783744505e24e7f3554095",

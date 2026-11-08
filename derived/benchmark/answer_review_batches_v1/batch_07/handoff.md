@@ -1,6 +1,6 @@
 # Batch 07 answer and citation review
 
-Current status: the submitted review has been reconciled and awaits approval. Open the [change list](closeout_review.md) and [proposed worksheet](worksheet_proposed.md). The original worksheet below remains the preparation template; no full relabelling is requested. Live final-test answer labels remain at 304/320 complete.
+Current status: closed. The [approved reconciliation](closeout_review.md) and [import receipt](import_receipt.json) record the completed import. All 320 final-test main answer/citation reviews are complete. Continue with the [pooled-relevance review](../../relevance_review_batches_v1/README.md); the worksheet instructions below are retained as the original preparation handoff.
 
 Batches 05 and 06 are closed. This last final-test answer batch contains **four existing questions and 16 saved main-run responses**, four per question. Three questions are answerable and one is a corpus-relative negative. Response aliases are shuffled within each question, as in the earlier batches.
 
@@ -40,6 +40,6 @@ If uncertain, leave the label `pending` with a specific note for reconciliation.
 
 ## Progress and return prompt
 
-**304/320 final-test answers are adjudicated (95%).** Approval/import after this batch would complete final-test main answer/citation adjudication at 320/320. Final-test context review is complete. Pooled relevance and the separate pilot/development, repeat and oracle/control assessments remain part of evaluation finalization.
+**320/320 final-test answers are adjudicated (100%).** Final-test context review is complete. Pooled relevance and the separate pilot/development, repeat and oracle/control assessments remain part of evaluation finalization.
 
-Return prompt: “Double-check my completed Batch 07 answer and citation worksheet and flag any changes for approval.”
+Next prompt: “Double-check my completed pooled-relevance Batch 01 worksheet and flag any changes for approval.”
