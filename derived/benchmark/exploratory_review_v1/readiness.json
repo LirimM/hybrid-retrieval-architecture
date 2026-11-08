@@ -1,0 +1,45 @@
+{
+  "schema": "exploratory_review_readiness_v1",
+  "status": "awaiting_adjudication",
+  "splits": {
+    "pilot": {
+      "status": "awaiting_adjudication",
+      "questions": 20,
+      "answers": {
+        "pending": 80
+      },
+      "contexts": {
+        "pending": 48,
+        "not_applicable": 32
+      },
+      "relevance_complete": 0,
+      "relevance_total": 299,
+      "import_receipts": {
+        "contexts": false,
+        "answers": false,
+        "relevance": false
+      }
+    },
+    "development": {
+      "status": "awaiting_adjudication",
+      "questions": 20,
+      "answers": {
+        "pending": 80
+      },
+      "contexts": {
+        "pending": 48,
+        "not_applicable": 32
+      },
+      "relevance_complete": 0,
+      "relevance_total": 269,
+      "import_receipts": {
+        "contexts": false,
+        "answers": false,
+        "relevance": false
+      }
+    }
+  },
+  "final_test": "80 questions already adjudicated; original labels remain unchanged",
+  "supplementary_120_semantic_results_available": false,
+  "pending_is_not_zero": true
+}

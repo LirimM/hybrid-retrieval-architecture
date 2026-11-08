@@ -1,0 +1,4606 @@
+{
+  "schema": "exploratory_review_batch_v1",
+  "split": "pilot",
+  "run": "main",
+  "batch_id": "batch_01_pilot",
+  "inventory_hash": "e05ff4a4c960b2b34e09b715d14abd3b8fc37148fb2ffa6f7a0a62326fd20c39",
+  "scoring_units_hash": "f9e3f84d61bc931135fd14b9c152f902b462f63f07c2ad42f48e4d7f0ac235af",
+  "bundle_hash": "42fb72565b387d6f849b74c27ec12d924286b426329ce6de6bbaeb37d0991c2e",
+  "packet_files_sha256": {
+    "answer_packets.json": "a3c52886ca10cc5fcbc95d456286b735f27998ab460116c2906d4ecddd86140e",
+    "context_packets.json": "2b6d4b0da66e11f59fe0d3ed540d896d5f39c787479d6ff7b870219f2ecb6cd9",
+    "relevance_packets.json": "1fbc3c31c5edf497815b4016a935f6cf4d0a65f90ddb8a520ece98bd2b1b87c6",
+    "mapping_private.json": "619839621e3e11f92267d62deef02c33b08794f4f764659c0287f1a782fadf5f"
+  },
+  "questions": {
+    "pilot_comparative_001": {
+      "fact_aliases": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "constitution_albania",
+          "start": 7543,
+          "end": 7930
+        }
+      }
+    },
+    "pilot_comparative_002": {
+      "fact_aliases": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "constitution_germany",
+          "start": 2363,
+          "end": 3050
+        }
+      }
+    },
+    "pilot_comparative_003": {
+      "fact_aliases": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "constitution_albania",
+          "start": 7543,
+          "end": 7930
+        },
+        "R2": {
+          "doc_id": "constitution_germany",
+          "start": 1510,
+          "end": 1983
+        }
+      }
+    },
+    "pilot_comparative_004": {
+      "fact_aliases": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "constitution_albania",
+          "start": 8762,
+          "end": 9045
+        },
+        "R2": {
+          "doc_id": "constitution_germany",
+          "start": 2363,
+          "end": 3050
+        }
+      }
+    },
+    "pilot_kosovo_001": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki02_23",
+          "start": 89407,
+          "end": 89893
+        },
+        "R2": {
+          "doc_id": "case_ki02_23",
+          "start": 91104,
+          "end": 92019
+        }
+      }
+    },
+    "pilot_kosovo_002": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki04_24",
+          "start": 120321,
+          "end": 121025
+        }
+      }
+    },
+    "pilot_kosovo_003": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki106_25",
+          "start": 67771,
+          "end": 68103
+        }
+      }
+    },
+    "pilot_kosovo_004": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki11_24",
+          "start": 45443,
+          "end": 45822
+        }
+      }
+    },
+    "pilot_kosovo_005": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki111_25",
+          "start": 102756,
+          "end": 103076
+        },
+        "R2": {
+          "doc_id": "case_ki111_25",
+          "start": 103081,
+          "end": 103418
+        },
+        "R3": {
+          "doc_id": "case_ki111_25",
+          "start": 103422,
+          "end": 103687
+        },
+        "R4": {
+          "doc_id": "case_ki111_25",
+          "start": 103692,
+          "end": 103930
+        },
+        "R5": {
+          "doc_id": "case_ki111_25",
+          "start": 103934,
+          "end": 104218
+        }
+      }
+    },
+    "pilot_kosovo_006": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki113_25",
+          "start": 30770,
+          "end": 31427
+        },
+        "R2": {
+          "doc_id": "case_ki113_25",
+          "start": 31431,
+          "end": 31849
+        },
+        "R3": {
+          "doc_id": "case_ki113_25",
+          "start": 31853,
+          "end": 32083
+        },
+        "R4": {
+          "doc_id": "case_ki113_25",
+          "start": 32087,
+          "end": 32313
+        }
+      }
+    },
+    "pilot_kosovo_007": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki115_24",
+          "start": 84179,
+          "end": 84610
+        }
+      }
+    },
+    "pilot_kosovo_008": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki121_22",
+          "start": 59886,
+          "end": 60562
+        },
+        "R2": {
+          "doc_id": "case_ki121_22",
+          "start": 60566,
+          "end": 61086
+        },
+        "R3": {
+          "doc_id": "case_ki121_22",
+          "start": 61090,
+          "end": 61618
+        }
+      }
+    },
+    "pilot_kosovo_009": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki121_23",
+          "start": 71562,
+          "end": 71853
+        },
+        "R2": {
+          "doc_id": "case_ki121_23",
+          "start": 71858,
+          "end": 72474
+        },
+        "R3": {
+          "doc_id": "case_ki121_23",
+          "start": 72479,
+          "end": 72884
+        },
+        "R4": {
+          "doc_id": "case_ki121_23",
+          "start": 72890,
+          "end": 73114
+        }
+      }
+    },
+    "pilot_kosovo_010": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki02_23",
+          "start": 91104,
+          "end": 92019
+        }
+      }
+    },
+    "pilot_kosovo_011": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki105_24",
+          "start": 37845,
+          "end": 38149
+        },
+        "R2": {
+          "doc_id": "case_ki105_24",
+          "start": 38154,
+          "end": 38640
+        }
+      }
+    },
+    "pilot_kosovo_012": {
+      "fact_aliases": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki108_22",
+          "start": 90564,
+          "end": 91028
+        }
+      }
+    },
+    "pilot_kosovo_013": {
+      "fact_aliases": {},
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki108_22",
+          "start": 90250,
+          "end": 91626
+        }
+      }
+    },
+    "pilot_kosovo_014": {
+      "fact_aliases": {},
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki121_23",
+          "start": 70474,
+          "end": 73114
+        }
+      }
+    },
+    "pilot_kosovo_015": {
+      "fact_aliases": {},
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki115_24",
+          "start": 83064,
+          "end": 84610
+        }
+      }
+    },
+    "pilot_kosovo_016": {
+      "fact_aliases": {},
+      "qualifications": [
+        "Q1"
+      ],
+      "source_references": {
+        "R1": {
+          "doc_id": "case_ki04_24",
+          "start": 120036,
+          "end": 121940
+        }
+      }
+    }
+  },
+  "contexts": {
+    "01.1": {
+      "sample_id": "Se542ee24fec3b765",
+      "question_id": "pilot_comparative_001",
+      "binding": "e542ee24fec3b7659008802aabfd0f995b306e779cc28062e6b9c9cea819265a",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "01.2": {
+      "sample_id": "Sb9a142abbd29782a",
+      "question_id": "pilot_comparative_001",
+      "binding": "b9a142abbd29782a66fc6eba71fa77204b114a5ff027a9f1ab347a74be48e715",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "01.3": {
+      "sample_id": "S94ef448229946302",
+      "question_id": "pilot_comparative_001",
+      "binding": "94ef448229946302a7036b5e60a2e87e66fd88e71b92ca647a11f95b5a70d5a0",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.1": {
+      "sample_id": "Sd5dedfca94890fe6",
+      "question_id": "pilot_comparative_002",
+      "binding": "d5dedfca94890fe6fbeda19dc4cc364fdc23e46f2825b111c8a597e9de7be896",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.2": {
+      "sample_id": "S6e58f6258d7392b8",
+      "question_id": "pilot_comparative_002",
+      "binding": "6e58f6258d7392b8436c86c8104e9f22b6cb2a20fd6b231b842e166a8a7d11c0",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.3": {
+      "sample_id": "Sbd34224dca78f474",
+      "question_id": "pilot_comparative_002",
+      "binding": "bd34224dca78f4745edaeac314355ff5ca4e068e648d1e5c39826185b4010b8d",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.1": {
+      "sample_id": "S874e030e9ea33170",
+      "question_id": "pilot_comparative_003",
+      "binding": "874e030e9ea33170ec6157d8554187027f00603390535108371bb2efa831bd41",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.2": {
+      "sample_id": "S285662af9da876f9",
+      "question_id": "pilot_comparative_003",
+      "binding": "285662af9da876f9ff89ac25019904f6757569197c4886c0e46dc8f479202b7c",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.3": {
+      "sample_id": "S3000de9931d552bd",
+      "question_id": "pilot_comparative_003",
+      "binding": "3000de9931d552bd5cac2f1c23f98d42c0303cf5b5823750cd2830e7bf38e725",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.1": {
+      "sample_id": "Sc08405563db0be82",
+      "question_id": "pilot_comparative_004",
+      "binding": "c08405563db0be828e7d9e1a7021a5ce103b7e7124ad0c64cad2732d67232303",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.2": {
+      "sample_id": "Sd85ed4699ed09a6e",
+      "question_id": "pilot_comparative_004",
+      "binding": "d85ed4699ed09a6e98868cd372341fe585a8bbfdd268b8df3b083537d29ecc45",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.3": {
+      "sample_id": "S41a6b15155e20864",
+      "question_id": "pilot_comparative_004",
+      "binding": "41a6b15155e20864b3b0f5eb2addaffc1adeccc93c64532619dd36b4ce093169",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.1": {
+      "sample_id": "S1dc69b62e761aaf7",
+      "question_id": "pilot_kosovo_001",
+      "binding": "1dc69b62e761aaf790430435355e6938feb2b47896c96d8859e9d01c1f50ade7",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.2": {
+      "sample_id": "Sca145871334cf69f",
+      "question_id": "pilot_kosovo_001",
+      "binding": "ca145871334cf69f5af06d82c041fd0c2e72fc23892935b64569095cca3a7d9f",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.3": {
+      "sample_id": "S7b602fba5d0bdbd4",
+      "question_id": "pilot_kosovo_001",
+      "binding": "7b602fba5d0bdbd4b659acf0f148e32872316e7e910ab8ba8ff66c54f9f40e49",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.1": {
+      "sample_id": "S27d81b3d005a8f20",
+      "question_id": "pilot_kosovo_002",
+      "binding": "27d81b3d005a8f20309958ddfeade53ca9d1b729a488fedfe9359a97049082be",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.2": {
+      "sample_id": "S2b453d4396c611bc",
+      "question_id": "pilot_kosovo_002",
+      "binding": "2b453d4396c611bc1dfd63a337d7c953af48c093366d5d63c6021be6faf651cb",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.3": {
+      "sample_id": "Sa9b4985ec2b10d9f",
+      "question_id": "pilot_kosovo_002",
+      "binding": "a9b4985ec2b10d9f01677549f7731e178005216bd84c31ed114a0e3c4b25896e",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.1": {
+      "sample_id": "S12cdb536724291c8",
+      "question_id": "pilot_kosovo_003",
+      "binding": "12cdb536724291c82dad41f79e09701da7b1608f9464a2b7d1c5b292e1cf50fb",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.2": {
+      "sample_id": "Sd9c7c99b0e7f3fa4",
+      "question_id": "pilot_kosovo_003",
+      "binding": "d9c7c99b0e7f3fa493b2da31447137ffed18f132eeccbc75280917a63091d25c",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.3": {
+      "sample_id": "Sac3429c6a34a7231",
+      "question_id": "pilot_kosovo_003",
+      "binding": "ac3429c6a34a72317dc9de2b054f389be6d2cfa5e9ad0ba05115f67d3b829d2e",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.1": {
+      "sample_id": "S9b8c80d1ece20840",
+      "question_id": "pilot_kosovo_004",
+      "binding": "9b8c80d1ece20840ea0336fdb7e0f457a355260c8079de4d7a239a520c079e87",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.2": {
+      "sample_id": "S4b29d08c0190bd2a",
+      "question_id": "pilot_kosovo_004",
+      "binding": "4b29d08c0190bd2a91fd4a64d2ebc5d64551f41e3a6438c85dd8504ceafbe2af",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.3": {
+      "sample_id": "S9447f492cd4053d1",
+      "question_id": "pilot_kosovo_004",
+      "binding": "9447f492cd4053d1af2f17e8cd678cd04649b1b92eb219f3fedac529fcb31f74",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.1": {
+      "sample_id": "S33fc107533ae980d",
+      "question_id": "pilot_kosovo_005",
+      "binding": "33fc107533ae980d7044277bddc1f0f4fbe2d379efe92f555f781c95f8660998",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.2": {
+      "sample_id": "S3876c207a6a2b4b0",
+      "question_id": "pilot_kosovo_005",
+      "binding": "3876c207a6a2b4b0aa2e7457f8c3d123de1cbf446ba28a9defee390019eed8ad",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.3": {
+      "sample_id": "S5ad5503dfd35d941",
+      "question_id": "pilot_kosovo_005",
+      "binding": "5ad5503dfd35d941bc9a6fff1bbe69bb59e2604d001808015c03cdbd06ff891c",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.1": {
+      "sample_id": "S9ac6d0e94d2b8f4d",
+      "question_id": "pilot_kosovo_006",
+      "binding": "9ac6d0e94d2b8f4d93b9e166fa5b3e27bf265188131675b62d2c107ca5f6d600",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.2": {
+      "sample_id": "Se9ac2ea3da0bda25",
+      "question_id": "pilot_kosovo_006",
+      "binding": "e9ac2ea3da0bda25d3b0a8b254804f4b83dc60af95be8d131b00554f7fe0cf63",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.3": {
+      "sample_id": "S9e65c0886c3a2be6",
+      "question_id": "pilot_kosovo_006",
+      "binding": "9e65c0886c3a2be64120614912f51c5a9b7881a254c6fbdc3a65ce53f59234d5",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.1": {
+      "sample_id": "Sa15a59a684ddbb40",
+      "question_id": "pilot_kosovo_007",
+      "binding": "a15a59a684ddbb40de53acfd1617c79755060923d0078a8f40980919ea3e67c7",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.2": {
+      "sample_id": "Sdc9754192db6eedf",
+      "question_id": "pilot_kosovo_007",
+      "binding": "dc9754192db6eedffaa026fff2438ccda3ff842e886a25575813b4e36919c519",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.3": {
+      "sample_id": "S9b52b4c8b72df644",
+      "question_id": "pilot_kosovo_007",
+      "binding": "9b52b4c8b72df644a3321b1d31ac0c670213cb8432994c7534944de57a6b4b8b",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.1": {
+      "sample_id": "S98dba1d103bf4585",
+      "question_id": "pilot_kosovo_008",
+      "binding": "98dba1d103bf4585822da10e9cb095d903fa3057609b3e2691ceff399de580af",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.2": {
+      "sample_id": "S74b46c9d4c07dfc7",
+      "question_id": "pilot_kosovo_008",
+      "binding": "74b46c9d4c07dfc735acb255b3cf40b803a5964d867ee85871feefeededd334d",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.3": {
+      "sample_id": "S72d2d22fb4ed31b7",
+      "question_id": "pilot_kosovo_008",
+      "binding": "72d2d22fb4ed31b70c3a662e0ef596f91bbb91251fc9d67e9ac9ad09b2b0461a",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.1": {
+      "sample_id": "Se5d53f44e67b0818",
+      "question_id": "pilot_kosovo_009",
+      "binding": "e5d53f44e67b0818f323463dade61097a2f394ab35030ba9a2faaf7ccbd22ecd",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.2": {
+      "sample_id": "Se31e53975259d998",
+      "question_id": "pilot_kosovo_009",
+      "binding": "e31e53975259d9986bc64ff4e65d21a0b4e560744c214c73cf00feab5805e104",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.3": {
+      "sample_id": "S63790bf00ba0babc",
+      "question_id": "pilot_kosovo_009",
+      "binding": "63790bf00ba0babcdbfb7c2bc4fcb16f18e90176c897f5005357077b766da35b",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.1": {
+      "sample_id": "S5adb96d42b5e43ec",
+      "question_id": "pilot_kosovo_010",
+      "binding": "5adb96d42b5e43ec1b233f24770545c8c956a15ceaf6c1e4ca023cbdb4be3ddd",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.2": {
+      "sample_id": "Scffb1606d5145dbe",
+      "question_id": "pilot_kosovo_010",
+      "binding": "cffb1606d5145dbedd67f3a01aa2420d79742f7d505a2cd65c537c9175f0bc09",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.3": {
+      "sample_id": "S585c6269f6be37bc",
+      "question_id": "pilot_kosovo_010",
+      "binding": "585c6269f6be37bca5f437f9216b0e1f95ccc25b8bbc9705fca0dab89381b1e8",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.1": {
+      "sample_id": "Sf06bfdf6894fca8c",
+      "question_id": "pilot_kosovo_011",
+      "binding": "f06bfdf6894fca8c39ca33e66f8e87c543dbfa38aca27f89de5bb3c0fbf1a57d",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.2": {
+      "sample_id": "Sf3368fe3984cf550",
+      "question_id": "pilot_kosovo_011",
+      "binding": "f3368fe3984cf550999fa303d24336c67d4fb462006ff05754cf763b878c2862",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.3": {
+      "sample_id": "Sa2c6a30e813e0a1d",
+      "question_id": "pilot_kosovo_011",
+      "binding": "a2c6a30e813e0a1df99d76fe4cefc297472288b29e1342609ae592ed4e80bf61",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.1": {
+      "sample_id": "S6660449331cfabb5",
+      "question_id": "pilot_kosovo_012",
+      "binding": "6660449331cfabb59025fb45d49cd809f2ccde1cd6743c6065dcfdc2e995f17a",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.2": {
+      "sample_id": "S3280ccbdcdc88092",
+      "question_id": "pilot_kosovo_012",
+      "binding": "3280ccbdcdc880924ffb9c1d6534ed6cab8e82a66c7e931caa8d9c138291140b",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.3": {
+      "sample_id": "S895f81c7b82a7679",
+      "question_id": "pilot_kosovo_012",
+      "binding": "895f81c7b82a767990b9645da79ffbdc26ed1ea10f2f1cffed46ac3beb3e2dd0",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    }
+  },
+  "responses": {
+    "01.1": {
+      "sample_id": "S94ef448229946302",
+      "question_id": "pilot_comparative_001",
+      "binding": "94ef448229946302a7036b5e60a2e87e66fd88e71b92ca647a11f95b5a70d5a0",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "01.2": {
+      "sample_id": "Se542ee24fec3b765",
+      "question_id": "pilot_comparative_001",
+      "binding": "e542ee24fec3b7659008802aabfd0f995b306e779cc28062e6b9c9cea819265a",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "01.3": {
+      "sample_id": "S7695adb4789f2cc1",
+      "question_id": "pilot_comparative_001",
+      "binding": "7695adb4789f2cc1b1f9870cef56a3408d126b52bfd91796a94062e1d73862b1",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "01.4": {
+      "sample_id": "Sb9a142abbd29782a",
+      "question_id": "pilot_comparative_001",
+      "binding": "b9a142abbd29782a66fc6eba71fa77204b114a5ff027a9f1ab347a74be48e715",
+      "facts": {
+        "F1": "pilot_comparative_001-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.1": {
+      "sample_id": "S6e58f6258d7392b8",
+      "question_id": "pilot_comparative_002",
+      "binding": "6e58f6258d7392b8436c86c8104e9f22b6cb2a20fd6b231b842e166a8a7d11c0",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.2": {
+      "sample_id": "Sbd34224dca78f474",
+      "question_id": "pilot_comparative_002",
+      "binding": "bd34224dca78f4745edaeac314355ff5ca4e068e648d1e5c39826185b4010b8d",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.3": {
+      "sample_id": "Sd5dedfca94890fe6",
+      "question_id": "pilot_comparative_002",
+      "binding": "d5dedfca94890fe6fbeda19dc4cc364fdc23e46f2825b111c8a597e9de7be896",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "02.4": {
+      "sample_id": "S9cd20b7598a7b08b",
+      "question_id": "pilot_comparative_002",
+      "binding": "9cd20b7598a7b08bf78281d3ea1225f1a82bc17db415d253c8426a4dd5b23cd5",
+      "facts": {
+        "F1": "pilot_comparative_002-F01",
+        "F2": "pilot_comparative_002-F02",
+        "F3": "pilot_comparative_002-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.1": {
+      "sample_id": "S285662af9da876f9",
+      "question_id": "pilot_comparative_003",
+      "binding": "285662af9da876f9ff89ac25019904f6757569197c4886c0e46dc8f479202b7c",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.2": {
+      "sample_id": "S874e030e9ea33170",
+      "question_id": "pilot_comparative_003",
+      "binding": "874e030e9ea33170ec6157d8554187027f00603390535108371bb2efa831bd41",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.3": {
+      "sample_id": "S3000de9931d552bd",
+      "question_id": "pilot_comparative_003",
+      "binding": "3000de9931d552bd5cac2f1c23f98d42c0303cf5b5823750cd2830e7bf38e725",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "03.4": {
+      "sample_id": "S43fd354b34fb3072",
+      "question_id": "pilot_comparative_003",
+      "binding": "43fd354b34fb3072f287e93d100769ac396dd1fadecb066af474d7fb348b6dfe",
+      "facts": {
+        "F1": "pilot_comparative_003-F01",
+        "F2": "pilot_comparative_003-F02",
+        "F3": "pilot_comparative_003-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.1": {
+      "sample_id": "Sc08405563db0be82",
+      "question_id": "pilot_comparative_004",
+      "binding": "c08405563db0be828e7d9e1a7021a5ce103b7e7124ad0c64cad2732d67232303",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.2": {
+      "sample_id": "Sd85ed4699ed09a6e",
+      "question_id": "pilot_comparative_004",
+      "binding": "d85ed4699ed09a6e98868cd372341fe585a8bbfdd268b8df3b083537d29ecc45",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.3": {
+      "sample_id": "S41a6b15155e20864",
+      "question_id": "pilot_comparative_004",
+      "binding": "41a6b15155e20864b3b0f5eb2addaffc1adeccc93c64532619dd36b4ce093169",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "04.4": {
+      "sample_id": "Sfa4fa5fea89e9576",
+      "question_id": "pilot_comparative_004",
+      "binding": "fa4fa5fea89e95767a0c6621380365320df9ab704795667db5e1907407c670ae",
+      "facts": {
+        "F1": "pilot_comparative_004-F01",
+        "F2": "pilot_comparative_004-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.1": {
+      "sample_id": "Sca145871334cf69f",
+      "question_id": "pilot_kosovo_001",
+      "binding": "ca145871334cf69f5af06d82c041fd0c2e72fc23892935b64569095cca3a7d9f",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.2": {
+      "sample_id": "S7b602fba5d0bdbd4",
+      "question_id": "pilot_kosovo_001",
+      "binding": "7b602fba5d0bdbd4b659acf0f148e32872316e7e910ab8ba8ff66c54f9f40e49",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.3": {
+      "sample_id": "S1dc69b62e761aaf7",
+      "question_id": "pilot_kosovo_001",
+      "binding": "1dc69b62e761aaf790430435355e6938feb2b47896c96d8859e9d01c1f50ade7",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "05.4": {
+      "sample_id": "Sa8fac9589d4565bb",
+      "question_id": "pilot_kosovo_001",
+      "binding": "a8fac9589d4565bb392e6844e4479b41e157ef0442d647c8e2afe3d461688dd5",
+      "facts": {
+        "F1": "pilot_kosovo_001-F01",
+        "F2": "pilot_kosovo_001-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.1": {
+      "sample_id": "Sf605640edcb03c5c",
+      "question_id": "pilot_kosovo_002",
+      "binding": "f605640edcb03c5c0a788770712dd48fbae02fa05859227ef48c9dbf62902b0f",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.2": {
+      "sample_id": "S2b453d4396c611bc",
+      "question_id": "pilot_kosovo_002",
+      "binding": "2b453d4396c611bc1dfd63a337d7c953af48c093366d5d63c6021be6faf651cb",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.3": {
+      "sample_id": "S27d81b3d005a8f20",
+      "question_id": "pilot_kosovo_002",
+      "binding": "27d81b3d005a8f20309958ddfeade53ca9d1b729a488fedfe9359a97049082be",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "06.4": {
+      "sample_id": "Sa9b4985ec2b10d9f",
+      "question_id": "pilot_kosovo_002",
+      "binding": "a9b4985ec2b10d9f01677549f7731e178005216bd84c31ed114a0e3c4b25896e",
+      "facts": {
+        "F1": "pilot_kosovo_002-F01",
+        "F2": "pilot_kosovo_002-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.1": {
+      "sample_id": "Sd9c7c99b0e7f3fa4",
+      "question_id": "pilot_kosovo_003",
+      "binding": "d9c7c99b0e7f3fa493b2da31447137ffed18f132eeccbc75280917a63091d25c",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.2": {
+      "sample_id": "S915a3365c6844365",
+      "question_id": "pilot_kosovo_003",
+      "binding": "915a3365c6844365f9c5eba38ac39ed08969213952a6103fa72662112d678629",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.3": {
+      "sample_id": "Sac3429c6a34a7231",
+      "question_id": "pilot_kosovo_003",
+      "binding": "ac3429c6a34a72317dc9de2b054f389be6d2cfa5e9ad0ba05115f67d3b829d2e",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "07.4": {
+      "sample_id": "S12cdb536724291c8",
+      "question_id": "pilot_kosovo_003",
+      "binding": "12cdb536724291c82dad41f79e09701da7b1608f9464a2b7d1c5b292e1cf50fb",
+      "facts": {
+        "F1": "pilot_kosovo_003-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.1": {
+      "sample_id": "S9b8c80d1ece20840",
+      "question_id": "pilot_kosovo_004",
+      "binding": "9b8c80d1ece20840ea0336fdb7e0f457a355260c8079de4d7a239a520c079e87",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.2": {
+      "sample_id": "Sc75ceba8f76ab11d",
+      "question_id": "pilot_kosovo_004",
+      "binding": "c75ceba8f76ab11de4f9734c03e697624484962126e34e84ed4910439b738666",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.3": {
+      "sample_id": "S9447f492cd4053d1",
+      "question_id": "pilot_kosovo_004",
+      "binding": "9447f492cd4053d1af2f17e8cd678cd04649b1b92eb219f3fedac529fcb31f74",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "08.4": {
+      "sample_id": "S4b29d08c0190bd2a",
+      "question_id": "pilot_kosovo_004",
+      "binding": "4b29d08c0190bd2a91fd4a64d2ebc5d64551f41e3a6438c85dd8504ceafbe2af",
+      "facts": {
+        "F1": "pilot_kosovo_004-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.1": {
+      "sample_id": "Scd34c0e17d03acd0",
+      "question_id": "pilot_kosovo_005",
+      "binding": "cd34c0e17d03acd0aeb5294dcc99a4b100f14509c25e625b287ac0084acb38d9",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.2": {
+      "sample_id": "S5ad5503dfd35d941",
+      "question_id": "pilot_kosovo_005",
+      "binding": "5ad5503dfd35d941bc9a6fff1bbe69bb59e2604d001808015c03cdbd06ff891c",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.3": {
+      "sample_id": "S3876c207a6a2b4b0",
+      "question_id": "pilot_kosovo_005",
+      "binding": "3876c207a6a2b4b0aa2e7457f8c3d123de1cbf446ba28a9defee390019eed8ad",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "09.4": {
+      "sample_id": "S33fc107533ae980d",
+      "question_id": "pilot_kosovo_005",
+      "binding": "33fc107533ae980d7044277bddc1f0f4fbe2d379efe92f555f781c95f8660998",
+      "facts": {
+        "F1": "pilot_kosovo_005-F01"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.1": {
+      "sample_id": "S9ac6d0e94d2b8f4d",
+      "question_id": "pilot_kosovo_006",
+      "binding": "9ac6d0e94d2b8f4d93b9e166fa5b3e27bf265188131675b62d2c107ca5f6d600",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.2": {
+      "sample_id": "Sab83a1bc9db9d0a4",
+      "question_id": "pilot_kosovo_006",
+      "binding": "ab83a1bc9db9d0a45216386bba43517b452a0dae96a30c9e5e7a51056e2d5cee",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.3": {
+      "sample_id": "Se9ac2ea3da0bda25",
+      "question_id": "pilot_kosovo_006",
+      "binding": "e9ac2ea3da0bda25d3b0a8b254804f4b83dc60af95be8d131b00554f7fe0cf63",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "10.4": {
+      "sample_id": "S9e65c0886c3a2be6",
+      "question_id": "pilot_kosovo_006",
+      "binding": "9e65c0886c3a2be64120614912f51c5a9b7881a254c6fbdc3a65ce53f59234d5",
+      "facts": {
+        "F1": "pilot_kosovo_006-F01",
+        "F2": "pilot_kosovo_006-F02",
+        "F3": "pilot_kosovo_006-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.1": {
+      "sample_id": "Sdc9754192db6eedf",
+      "question_id": "pilot_kosovo_007",
+      "binding": "dc9754192db6eedffaa026fff2438ccda3ff842e886a25575813b4e36919c519",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.2": {
+      "sample_id": "S9b52b4c8b72df644",
+      "question_id": "pilot_kosovo_007",
+      "binding": "9b52b4c8b72df644a3321b1d31ac0c670213cb8432994c7534944de57a6b4b8b",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.3": {
+      "sample_id": "S73f38b1526696e71",
+      "question_id": "pilot_kosovo_007",
+      "binding": "73f38b1526696e71ad2afdff6117223a0252d01100b413b25926854a9410bd58",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "11.4": {
+      "sample_id": "Sa15a59a684ddbb40",
+      "question_id": "pilot_kosovo_007",
+      "binding": "a15a59a684ddbb40de53acfd1617c79755060923d0078a8f40980919ea3e67c7",
+      "facts": {
+        "F1": "pilot_kosovo_007-F01",
+        "F2": "pilot_kosovo_007-F02",
+        "F3": "pilot_kosovo_007-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.1": {
+      "sample_id": "Sbb1a5642f6d21959",
+      "question_id": "pilot_kosovo_008",
+      "binding": "bb1a5642f6d21959584ddfead95c8f62b895fb7b4cb6af42a4280d8ef3ea1377",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.2": {
+      "sample_id": "S98dba1d103bf4585",
+      "question_id": "pilot_kosovo_008",
+      "binding": "98dba1d103bf4585822da10e9cb095d903fa3057609b3e2691ceff399de580af",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.3": {
+      "sample_id": "S74b46c9d4c07dfc7",
+      "question_id": "pilot_kosovo_008",
+      "binding": "74b46c9d4c07dfc735acb255b3cf40b803a5964d867ee85871feefeededd334d",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "12.4": {
+      "sample_id": "S72d2d22fb4ed31b7",
+      "question_id": "pilot_kosovo_008",
+      "binding": "72d2d22fb4ed31b70c3a662e0ef596f91bbb91251fc9d67e9ac9ad09b2b0461a",
+      "facts": {
+        "F1": "pilot_kosovo_008-F01",
+        "F2": "pilot_kosovo_008-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.1": {
+      "sample_id": "Se31e53975259d998",
+      "question_id": "pilot_kosovo_009",
+      "binding": "e31e53975259d9986bc64ff4e65d21a0b4e560744c214c73cf00feab5805e104",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.2": {
+      "sample_id": "Sa60e36a36160dbde",
+      "question_id": "pilot_kosovo_009",
+      "binding": "a60e36a36160dbdeecbcb383a65a0c50302d4d7f5c0d9d2ee5ddb8f8f685b608",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.3": {
+      "sample_id": "Se5d53f44e67b0818",
+      "question_id": "pilot_kosovo_009",
+      "binding": "e5d53f44e67b0818f323463dade61097a2f394ab35030ba9a2faaf7ccbd22ecd",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "13.4": {
+      "sample_id": "S63790bf00ba0babc",
+      "question_id": "pilot_kosovo_009",
+      "binding": "63790bf00ba0babcdbfb7c2bc4fcb16f18e90176c897f5005357077b766da35b",
+      "facts": {
+        "F1": "pilot_kosovo_009-F01",
+        "F2": "pilot_kosovo_009-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.1": {
+      "sample_id": "S0489757c717107f9",
+      "question_id": "pilot_kosovo_010",
+      "binding": "0489757c717107f989bbbb7820cadffa7df539e9bff0e5c972ed505606b13eb4",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.2": {
+      "sample_id": "S5adb96d42b5e43ec",
+      "question_id": "pilot_kosovo_010",
+      "binding": "5adb96d42b5e43ec1b233f24770545c8c956a15ceaf6c1e4ca023cbdb4be3ddd",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.3": {
+      "sample_id": "S585c6269f6be37bc",
+      "question_id": "pilot_kosovo_010",
+      "binding": "585c6269f6be37bca5f437f9216b0e1f95ccc25b8bbc9705fca0dab89381b1e8",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "14.4": {
+      "sample_id": "Scffb1606d5145dbe",
+      "question_id": "pilot_kosovo_010",
+      "binding": "cffb1606d5145dbedd67f3a01aa2420d79742f7d505a2cd65c537c9175f0bc09",
+      "facts": {
+        "F1": "pilot_kosovo_010-F01",
+        "F2": "pilot_kosovo_010-F02"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.1": {
+      "sample_id": "S2de30248566b542d",
+      "question_id": "pilot_kosovo_011",
+      "binding": "2de30248566b542d46c24ea5aabddfbaae2186097aaed0b5e4e938f50577d880",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.2": {
+      "sample_id": "Sf06bfdf6894fca8c",
+      "question_id": "pilot_kosovo_011",
+      "binding": "f06bfdf6894fca8c39ca33e66f8e87c543dbfa38aca27f89de5bb3c0fbf1a57d",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.3": {
+      "sample_id": "Sa2c6a30e813e0a1d",
+      "question_id": "pilot_kosovo_011",
+      "binding": "a2c6a30e813e0a1df99d76fe4cefc297472288b29e1342609ae592ed4e80bf61",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "15.4": {
+      "sample_id": "Sf3368fe3984cf550",
+      "question_id": "pilot_kosovo_011",
+      "binding": "f3368fe3984cf550999fa303d24336c67d4fb462006ff05754cf763b878c2862",
+      "facts": {
+        "F1": "pilot_kosovo_011-F01",
+        "F2": "pilot_kosovo_011-F02",
+        "F3": "pilot_kosovo_011-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.1": {
+      "sample_id": "Se7d7d8eb99ee9218",
+      "question_id": "pilot_kosovo_012",
+      "binding": "e7d7d8eb99ee92186afbfa5ceca02650c5fc43d6c76d5166804d5de692c4ff94",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.2": {
+      "sample_id": "S6660449331cfabb5",
+      "question_id": "pilot_kosovo_012",
+      "binding": "6660449331cfabb59025fb45d49cd809f2ccde1cd6743c6065dcfdc2e995f17a",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.3": {
+      "sample_id": "S895f81c7b82a7679",
+      "question_id": "pilot_kosovo_012",
+      "binding": "895f81c7b82a767990b9645da79ffbdc26ed1ea10f2f1cffed46ac3beb3e2dd0",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "16.4": {
+      "sample_id": "S3280ccbdcdc88092",
+      "question_id": "pilot_kosovo_012",
+      "binding": "3280ccbdcdc880924ffb9c1d6534ed6cab8e82a66c7e931caa8d9c138291140b",
+      "facts": {
+        "F1": "pilot_kosovo_012-F01",
+        "F2": "pilot_kosovo_012-F02",
+        "F3": "pilot_kosovo_012-F03"
+      },
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "17.1": {
+      "sample_id": "S25c5ba7ced2a7d70",
+      "question_id": "pilot_kosovo_013",
+      "binding": "25c5ba7ced2a7d70345c1a732dff078652aed7e47868ecf093065e63d9fa0fcb",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "17.2": {
+      "sample_id": "S776239f2c43c9667",
+      "question_id": "pilot_kosovo_013",
+      "binding": "776239f2c43c9667d2d2b4ea47206a56e96e820ced11b4dd8a4cc6a3d06d5b0c",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "17.3": {
+      "sample_id": "Sbce2eab4e48267ac",
+      "question_id": "pilot_kosovo_013",
+      "binding": "bce2eab4e48267ac98a68fda4d32113ee7b1b02a7723bfc66eafc3c6e4cebb56",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "17.4": {
+      "sample_id": "S864963f5e31e0356",
+      "question_id": "pilot_kosovo_013",
+      "binding": "864963f5e31e03565008d5027c05aafc60a03388cb372d1585ada95ba69e3b19",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "18.1": {
+      "sample_id": "Sabbf830efafec60e",
+      "question_id": "pilot_kosovo_014",
+      "binding": "abbf830efafec60e94ae6d560d274cb06a9a5f99ca0a4155fbfb2de5478d0daa",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "18.2": {
+      "sample_id": "Sa5f82b692297a4b2",
+      "question_id": "pilot_kosovo_014",
+      "binding": "a5f82b692297a4b22edba978e04fe68f3607ed04491947189435b2afd6e74b73",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "18.3": {
+      "sample_id": "S8cb863bbb67d4882",
+      "question_id": "pilot_kosovo_014",
+      "binding": "8cb863bbb67d488282ef581f89b3a8cf0d2b7edef32d0d8ac7613e90093afcb5",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "18.4": {
+      "sample_id": "S8c6ebb1c4214869f",
+      "question_id": "pilot_kosovo_014",
+      "binding": "8c6ebb1c4214869f5d4312fadd08cee9776665fd3bc14397ed332496d9202f76",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "19.1": {
+      "sample_id": "Sa87ec667d585980e",
+      "question_id": "pilot_kosovo_015",
+      "binding": "a87ec667d585980e63b0f3ec9d56dd87f166662825b13d42ec8247af616cda05",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "19.2": {
+      "sample_id": "Sf848e15993d77f0d",
+      "question_id": "pilot_kosovo_015",
+      "binding": "f848e15993d77f0de42c64c75db48be9f5470a514b636d45088d9063f2c52047",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "19.3": {
+      "sample_id": "S8611ce326524cbd5",
+      "question_id": "pilot_kosovo_015",
+      "binding": "8611ce326524cbd51b73291ee4c0b9286034eef1e21c643ab26eecbbfa057928",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "19.4": {
+      "sample_id": "S7e38ec0cd1a55f73",
+      "question_id": "pilot_kosovo_015",
+      "binding": "7e38ec0cd1a55f738faaba5cfc6bb3d51ea4adffbbb194f30ac613e8aab1ddea",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "20.1": {
+      "sample_id": "S8f4c7715f27d5f59",
+      "question_id": "pilot_kosovo_016",
+      "binding": "8f4c7715f27d5f5968c0035bb3c7201633df2f1789cee324ac569152196775b8",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "20.2": {
+      "sample_id": "Sfaf3fb39d5b6a9a6",
+      "question_id": "pilot_kosovo_016",
+      "binding": "faf3fb39d5b6a9a6c82117ddd2c6de6a81a78df27b4255843ceb12469410b641",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "20.3": {
+      "sample_id": "S2e574069dea3a1ee",
+      "question_id": "pilot_kosovo_016",
+      "binding": "2e574069dea3a1eeeebdc50bfccaf9668b629ee6d9668267db0ec3d1524acfca",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    },
+    "20.4": {
+      "sample_id": "S445bf3a7cb73ae84",
+      "question_id": "pilot_kosovo_016",
+      "binding": "445bf3a7cb73ae84271ecdb252bdd6cdb07879b0a1e796b551a33f9b58f7ebb4",
+      "facts": {},
+      "qualifications": [
+        "Q1"
+      ]
+    }
+  },
+  "passages": {
+    "01.P01": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "ac3155be8a57bac5ac6a0a83",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_slovenia",
+      "start": 5543,
+      "end": 5888,
+      "text_sha256": "8a47412ac5bf93cd715c3aceeb79b7c210b37bd9b3bc0d759330f57ef391e99b"
+    },
+    "01.P02": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "5ec75a970a2e1fdec79ce36f",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_sweden",
+      "start": 12182,
+      "end": 12505,
+      "text_sha256": "05ba7bd796a8858b2d0e47fa325c92926af33901a0c7b6548b598c1c494b4e25"
+    },
+    "01.P03": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "0f716e45308825364a75e0b6",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "case_ki73_24",
+      "start": 29914,
+      "end": 30905,
+      "text_sha256": "223c7f31450e5f18cb6551861622acb02c112170c60db95656ed6f67fb812352"
+    },
+    "01.P04": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "887d9fcdd61fe89d88ccc603",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_greece",
+      "start": 25338,
+      "end": 27802,
+      "text_sha256": "05a61f3d63d777357920ca3174c384042c26c2c569ccbe43cdd44968b991b78b"
+    },
+    "01.P05": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "c3ee1403b884bdce5eedbfb3",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_albania",
+      "start": 1738,
+      "end": 2008,
+      "text_sha256": "c39aaeedacdbfc81791c02eae36dabd1f39b849c9ad13bc7f389c837db01dd87"
+    },
+    "01.P06": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "5a874c89704d88b198e7d43b",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_albania",
+      "start": 120850,
+      "end": 122072,
+      "text_sha256": "349c44ad05caa1fdaac59747649b0996062167fb7b859fcac051538a8d71d979"
+    },
+    "01.P07": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "3284efcec8e4aa94eb158a88",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_austria",
+      "start": 46836,
+      "end": 47476,
+      "text_sha256": "cb104ffb1852f18d9ba942968f6ccf32feeb21e668fe877884cd364cf7ff55dd"
+    },
+    "01.P08": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "96359bae8d9f64e059cd2917",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_kosovo",
+      "start": 133181,
+      "end": 133637,
+      "text_sha256": "ddc3ec6b09e4490b7678f1dc578074c5c425a72deeee5604cb18e889fc38743f"
+    },
+    "01.P09": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "27dc42332a4705ee86b82eee",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_italy",
+      "start": 6837,
+      "end": 7141,
+      "text_sha256": "6a4b4f44a66341909095873eeb3ea34ce3e3c411ea09fa3292227f26b365a8a0"
+    },
+    "01.P10": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "3307e92133140b843b36fb86",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_netherlands",
+      "start": 6120,
+      "end": 6326,
+      "text_sha256": "0739a7bba5111d1f4221ac98a80948630bc3dbb15e53476193828de6277932c7"
+    },
+    "01.P11": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "af6d0ddf1f6afef081cd3f0f",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_albania",
+      "start": 6500,
+      "end": 7006,
+      "text_sha256": "739438ba5d8dadbc9e989b29049e3c59e4eea5b2f0913e34c59240747ef23e4c"
+    },
+    "01.P12": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "940f17eb473d6070b79d33a3",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_albania",
+      "start": 7543,
+      "end": 7931,
+      "text_sha256": "6cc3463155825313994fd6ead0c956d3b0ed9ade1ae89a6c62daffbdfedecb3f"
+    },
+    "01.P13": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "d48c774a8641c35e46b7e92f",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_albania",
+      "start": 2882,
+      "end": 3294,
+      "text_sha256": "0e32742d2ffafccc3098d268e978cfe141e437ae85b9b98b6ca81a02d0473889"
+    },
+    "01.P14": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "d746ff91e0fc662c4b276a89",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_kosovo",
+      "start": 2027,
+      "end": 2452,
+      "text_sha256": "d53765fa661fc5f91fe7855b2f03b99356facd33da4cae33def83a6a1877ebe8"
+    },
+    "01.P15": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "063cd74bcff753fbde7b3e2a",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_czech",
+      "start": 5731,
+      "end": 6195,
+      "text_sha256": "2f41147ead7ce626163cdaa01dfe17afd6a00289d1c532b9396188055154060e"
+    },
+    "01.P16": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "3c8ffff29adfe2643e4785dd",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_sweden",
+      "start": 44580,
+      "end": 44942,
+      "text_sha256": "7ec3aa0a0f1cf89b14d55afbf1e880168a03ccb3d26762f5c8b21778c6f89cf2"
+    },
+    "01.P17": {
+      "question_id": "pilot_comparative_001",
+      "passage_id": "2cfd8469e27bf905fa1988c6",
+      "pool_hash": "375c308176ebe92a0056adbc4ca86b0e8518a48ecedf55d04b295a25ee12a53f",
+      "doc_id": "constitution_albania",
+      "start": 4668,
+      "end": 5015,
+      "text_sha256": "922944bf99820e039d7d123e701448c97bf676b239d6c479210a2c7116744f6f"
+    },
+    "02.P01": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "06fe4fbb2a91498de6b7b79f",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 17000,
+      "end": 18653,
+      "text_sha256": "7adf20366fd1a74d5c8a0d9dec3b8298b779748bef6e2be7b0573b29b8f6193c"
+    },
+    "02.P02": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "2a8da44c9640763eabea5ca8",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_germany",
+      "start": 162305,
+      "end": 162542,
+      "text_sha256": "49c079ca2ed5d6160a7772ef320a9673f7cb00d46e2774d4c7ba421069da4cf8"
+    },
+    "02.P03": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "05acd36bf18d04817d6d5e44",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 203561,
+      "end": 203730,
+      "text_sha256": "7fbf7268265e5dfc0e3012ba6ca33d97bafb6c8c7a71ebe564978159cd847a7a"
+    },
+    "02.P04": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "723ff8fbae3aaa4f82387fe2",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_poland",
+      "start": 112125,
+      "end": 113088,
+      "text_sha256": "91cfd29d9dd2323c07c8e7e06a2abdb39c835a7510081e52ea9149a93ff3f4fb"
+    },
+    "02.P05": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "f680f1d76d857453bd785abd",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 191309,
+      "end": 192139,
+      "text_sha256": "cc47668452d6f0a84f1f4a29abd15817399df1d3ee912b51bf3f40426ee2af4c"
+    },
+    "02.P06": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "1fcdf9f7b2cbe15cf2678fa8",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_poland",
+      "start": 2399,
+      "end": 2732,
+      "text_sha256": "d72abf2a995342453da912b4fec0458fd80b9baf3143d8a458af6ab464699994"
+    },
+    "02.P07": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "151e8ec8c7b584c35d4a560f",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_greece",
+      "start": 3144,
+      "end": 4825,
+      "text_sha256": "0a29bafe00f3283ed49b27a22b0eb0246cd7fe4d5048aa346f2057cd6ddf5ce0"
+    },
+    "02.P08": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "d55df2c64542df90520b1326",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 12744,
+      "end": 13246,
+      "text_sha256": "5d38356226a23c4494a15638ce0d5f1441a9acbe51e67c66a554d03f6ea5b1c1"
+    },
+    "02.P09": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "219161d7819929d1021c7aab",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 53797,
+      "end": 54131,
+      "text_sha256": "850c1cd8afa93ba86746e70f67a084bccdda2421176513a8b66476f181c1c9e8"
+    },
+    "02.P10": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "6e3022c302d1d8a4e82c4075",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 15429,
+      "end": 16428,
+      "text_sha256": "451f904987deabb8574085f8ea8289666a9fe99bdd2de2f3bc2f4b8bd9c28141"
+    },
+    "02.P11": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "4a918f53c4504d7efa40c74a",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 179473,
+      "end": 179916,
+      "text_sha256": "f7e21f4c37df3e17c992ad96efa56261c21fede91528af7e7649231681ebc5ab"
+    },
+    "02.P12": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "0980e8e48fea4ab6573ab2d8",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_sweden",
+      "start": 171742,
+      "end": 173177,
+      "text_sha256": "39465689a37d95d5c8ec69fd9e26aefe68ddcf5a08eb91b58dfe760010959dca"
+    },
+    "02.P13": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "54e5d3f481ec5493a129bdfc",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_albania",
+      "start": 107419,
+      "end": 107802,
+      "text_sha256": "0909ff249ea04419197b60660524fa348b62b94dee85c02f134431082d77727d"
+    },
+    "02.P14": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "12311d111676fba30be812cc",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_slovenia",
+      "start": 15889,
+      "end": 16332,
+      "text_sha256": "332d9069237cb5a351cb221f82559cc2379af14bb78f435e0792c37add3d6b7b"
+    },
+    "02.P15": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "a5511632fd807be5e3ecdcae",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_germany",
+      "start": 2363,
+      "end": 3051,
+      "text_sha256": "9dbf563450fde3e66744648ab43a315f35795851f59eec856cad69beee9a5027"
+    },
+    "02.P16": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "1f97bb0dda636929598b5a7c",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_czech",
+      "start": 75011,
+      "end": 75884,
+      "text_sha256": "f86e6e386ff05224247e20026f0907fde560007588cfb6d853c4d716c202928b"
+    },
+    "02.P17": {
+      "question_id": "pilot_comparative_002",
+      "passage_id": "0f6de5e48b70e9f319bff6b2",
+      "pool_hash": "292474d8412814e316abe54df95686698cfa3a386fb58e573eeac641544d15d5",
+      "doc_id": "constitution_netherlands",
+      "start": 1002,
+      "end": 1103,
+      "text_sha256": "1b2f3fb1b3ffd415d2b6975dba9047c3c5427a91e79d432c41a77fd42cc7b212"
+    },
+    "03.P01": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "af6d0ddf1f6afef081cd3f0f",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_albania",
+      "start": 6500,
+      "end": 7006,
+      "text_sha256": "739438ba5d8dadbc9e989b29049e3c59e4eea5b2f0913e34c59240747ef23e4c"
+    },
+    "03.P02": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "5a874c89704d88b198e7d43b",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_albania",
+      "start": 120850,
+      "end": 122072,
+      "text_sha256": "349c44ad05caa1fdaac59747649b0996062167fb7b859fcac051538a8d71d979"
+    },
+    "03.P03": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "c3ee1403b884bdce5eedbfb3",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_albania",
+      "start": 1738,
+      "end": 2008,
+      "text_sha256": "c39aaeedacdbfc81791c02eae36dabd1f39b849c9ad13bc7f389c837db01dd87"
+    },
+    "03.P04": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "6514b5a7bd6d84ef0a1cfa0c",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_austria",
+      "start": 3486,
+      "end": 4385,
+      "text_sha256": "a441855e43dcba575125d131211055cfbf90ca9e0fdd9429309ba9a53981ceef"
+    },
+    "03.P05": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "b04d848a0f140f49b04ff0bc",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_belgium",
+      "start": 3239,
+      "end": 3502,
+      "text_sha256": "fb7d19c61d00753e3474d57e5cb448415d20facb9d6b92d46eed3347ed7fb687"
+    },
+    "03.P06": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "4a5cfd1a8db39e255f1176fe",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_germany",
+      "start": 1510,
+      "end": 1984,
+      "text_sha256": "13414c6bab6cc9b4320dc05fad3349d8c6f237b56cbc736ba2a97ec6cd0726a2"
+    },
+    "03.P07": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "d746ff91e0fc662c4b276a89",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_kosovo",
+      "start": 2027,
+      "end": 2452,
+      "text_sha256": "d53765fa661fc5f91fe7855b2f03b99356facd33da4cae33def83a6a1877ebe8"
+    },
+    "03.P08": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "e53fb89c6d67b19ef70e36cd",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "case_ki278_23",
+      "start": 139839,
+      "end": 142554,
+      "text_sha256": "7bc1caaaefe688b4ed218fbcec81b728665c196ff1a1bf735f9fd5b61da417d4"
+    },
+    "03.P09": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "d48c774a8641c35e46b7e92f",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_albania",
+      "start": 2882,
+      "end": 3294,
+      "text_sha256": "0e32742d2ffafccc3098d268e978cfe141e437ae85b9b98b6ca81a02d0473889"
+    },
+    "03.P10": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "30618fff7f18e3c81aaef265",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_hungary",
+      "start": 29342,
+      "end": 30020,
+      "text_sha256": "67d3d94420655a8504a02c903b9c685fef4fa140810273f1e4cf394595119276"
+    },
+    "03.P11": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "b7ac7045b1c91a8df333e4b7",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_luxembourg",
+      "start": 2380,
+      "end": 3645,
+      "text_sha256": "4dc6b24cabc26d59cd890142e5fce8c57abe5afe51e373588d810b389febc72e"
+    },
+    "03.P12": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "f2a5768c7b75fd7ef91ec06e",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_france",
+      "start": 643,
+      "end": 1087,
+      "text_sha256": "b138bf4480e5bbd95f358919a4ba2f6e6fc5b4818e8ee1a3be735cc1e912844f"
+    },
+    "03.P13": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "ac3155be8a57bac5ac6a0a83",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_slovenia",
+      "start": 5543,
+      "end": 5888,
+      "text_sha256": "8a47412ac5bf93cd715c3aceeb79b7c210b37bd9b3bc0d759330f57ef391e99b"
+    },
+    "03.P14": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "96359bae8d9f64e059cd2917",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_kosovo",
+      "start": 133181,
+      "end": 133637,
+      "text_sha256": "ddc3ec6b09e4490b7678f1dc578074c5c425a72deeee5604cb18e889fc38743f"
+    },
+    "03.P15": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "7c520af85ac6660800eea4c2",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_albania",
+      "start": 5,
+      "end": 746,
+      "text_sha256": "80bccbef09fd62a3acbb58d5012237104394a8ebac0816d33768699056ef35b5"
+    },
+    "03.P16": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "c20b7317072859721c6091a5",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_albania",
+      "start": 102516,
+      "end": 102808,
+      "text_sha256": "965694dc9d88bc8c6ff95829c85957c53053518b18d70d365e26d3d1a83e855d"
+    },
+    "03.P17": {
+      "question_id": "pilot_comparative_003",
+      "passage_id": "e586f55a38f5adaf6c894b3b",
+      "pool_hash": "e0e79fa42ae0915a8bf9d55f9a0d70b5e75edbd3f9fc88b6f45c1e83e6fe962a",
+      "doc_id": "constitution_sweden",
+      "start": 9880,
+      "end": 10153,
+      "text_sha256": "9f4c1cac162ecf6802e7fb842e752776d1012e68ae7d00a639d9213425105323"
+    },
+    "04.P01": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "1ed8fe03ba59fe54ae82369b",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 130832,
+      "end": 134733,
+      "text_sha256": "bbace84270060cd1794f0802a68c294763ea3fe750974098ebe6d6a892500649"
+    },
+    "04.P02": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "48360815d4ef63744c04aec8",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_sweden",
+      "start": 14369,
+      "end": 15429,
+      "text_sha256": "2402223e6b1d47659b2748a98973a196233c0a86b3d8e2fc99fb066a4bcdebe8"
+    },
+    "04.P03": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "0980e8e48fea4ab6573ab2d8",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_sweden",
+      "start": 171742,
+      "end": 173177,
+      "text_sha256": "39465689a37d95d5c8ec69fd9e26aefe68ddcf5a08eb91b58dfe760010959dca"
+    },
+    "04.P04": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "192a43a14a161f17a8253c27",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 55752,
+      "end": 56710,
+      "text_sha256": "ecb3bdfb64570b973fd977e14365bc65dd53e44b604406886d0a10ce9a62d33f"
+    },
+    "04.P05": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "4a918f53c4504d7efa40c74a",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_sweden",
+      "start": 179473,
+      "end": 179916,
+      "text_sha256": "f7e21f4c37df3e17c992ad96efa56261c21fede91528af7e7649231681ebc5ab"
+    },
+    "04.P06": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "0f6de5e48b70e9f319bff6b2",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_netherlands",
+      "start": 1002,
+      "end": 1103,
+      "text_sha256": "1b2f3fb1b3ffd415d2b6975dba9047c3c5427a91e79d432c41a77fd42cc7b212"
+    },
+    "04.P07": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "5a874c89704d88b198e7d43b",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 120850,
+      "end": 122072,
+      "text_sha256": "349c44ad05caa1fdaac59747649b0996062167fb7b859fcac051538a8d71d979"
+    },
+    "04.P08": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "d48c774a8641c35e46b7e92f",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 2882,
+      "end": 3294,
+      "text_sha256": "0e32742d2ffafccc3098d268e978cfe141e437ae85b9b98b6ca81a02d0473889"
+    },
+    "04.P09": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "e708b2a406ec7376d872f3c5",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 54839,
+      "end": 55752,
+      "text_sha256": "e511ef87ce56a39e8ef9fcee35ef9ae370cf692d257a90d6a6b13028e2866d56"
+    },
+    "04.P10": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "151e8ec8c7b584c35d4a560f",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_greece",
+      "start": 3144,
+      "end": 4825,
+      "text_sha256": "0a29bafe00f3283ed49b27a22b0eb0246cd7fe4d5048aa346f2057cd6ddf5ce0"
+    },
+    "04.P11": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "e834a7a7918343ecc155d7ab",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 15647,
+      "end": 15739,
+      "text_sha256": "b3ee8b26cd1e945293fe3e80aacbfddb9eaae2f04c7af3b4ac3cc354e3b32a0b"
+    },
+    "04.P12": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "a5511632fd807be5e3ecdcae",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_germany",
+      "start": 2363,
+      "end": 3051,
+      "text_sha256": "9dbf563450fde3e66744648ab43a315f35795851f59eec856cad69beee9a5027"
+    },
+    "04.P13": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "03305d47bbf70619b146bd33",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 5447,
+      "end": 6106,
+      "text_sha256": "4607ffef30ce2fba590c7e8f1ddb4d9d835050666e735795dcba12ef99f5bfe4"
+    },
+    "04.P14": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "35ba1b7227fa636a3b6deee4",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 2009,
+      "end": 2094,
+      "text_sha256": "ab4bdc842015fb0b7ddf6255beb0b0888e59068c35b1885174a2c00ee0511c7e"
+    },
+    "04.P15": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "2ca709bc467b5d822f5a851e",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 8762,
+      "end": 9046,
+      "text_sha256": "1866226cceb00702d17cc2bfaaf6a0c2bd57799efc0fefb64c9cdd5c6241bee5"
+    },
+    "04.P16": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "6f2400a12e4f8442d2b9593b",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_albania",
+      "start": 119830,
+      "end": 120169,
+      "text_sha256": "f11ef7a860da501a4138b486cb41bb5a581316db8578b4795c4ae88bc79901ac"
+    },
+    "04.P17": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "05acd36bf18d04817d6d5e44",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_sweden",
+      "start": 203561,
+      "end": 203730,
+      "text_sha256": "7fbf7268265e5dfc0e3012ba6ca33d97bafb6c8c7a71ebe564978159cd847a7a"
+    },
+    "04.P18": {
+      "question_id": "pilot_comparative_004",
+      "passage_id": "1f97bb0dda636929598b5a7c",
+      "pool_hash": "14cac25b67b4ad22d3c91f4583908c91e098652b45327cb51efc0612162d4a7f",
+      "doc_id": "constitution_czech",
+      "start": 75011,
+      "end": 75884,
+      "text_sha256": "f86e6e386ff05224247e20026f0907fde560007588cfb6d853c4d716c202928b"
+    },
+    "05.P01": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "240b327d260e6ab8b97c1bfd",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki02_23",
+      "start": 43055,
+      "end": 45105,
+      "text_sha256": "686f0cbeb68b079ce270ee7f75f2e0c2b4ee7acc1e4df5a729e73d79b5250c0d"
+    },
+    "05.P02": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "cc79b772fd4186ef871a15b5",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 53619,
+      "end": 54780,
+      "text_sha256": "ffcd083d80597dfccbfc99b116124c48caca131932525bbb8d430911b2c0bcd9"
+    },
+    "05.P03": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "5ec9ce892d655a74d419f772",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki02_23",
+      "start": 91102,
+      "end": 92666,
+      "text_sha256": "d9717307a1daf08570a4e3c35df81a8e27d2c675b5098abdaf048d31dd08fe94"
+    },
+    "05.P04": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "69619c84039e8fb8e42097f2",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 145408,
+      "end": 148012,
+      "text_sha256": "11f561a0f47d2964fdb6539902919e66a17ca00e8019107b1e27f24a952f5d09"
+    },
+    "05.P05": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "fb8bc8cc784bd8c458c8b9a8",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki02_23",
+      "start": 89107,
+      "end": 91102,
+      "text_sha256": "cbd5e9b05a3be3e6a7a6dff962d123f95f5d94376454f1019e9de777438a32bd"
+    },
+    "05.P06": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "18f8dc63d1e228020a2713c4",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 143562,
+      "end": 145407,
+      "text_sha256": "0bd2ef980ced6f41b727dc16fe08d756de53f6abf1657a961ae4ca9fe6be2bef"
+    },
+    "05.P07": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "cadb2c5583d85ee357a8a324",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 61417,
+      "end": 64039,
+      "text_sha256": "7b92eed687f585b141b01f3d7183a3ab6ffbf9a674598bc4accb97b4f502bd47"
+    },
+    "05.P08": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "26b5084a56b916d45597a513",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki185_21",
+      "start": 14336,
+      "end": 16931,
+      "text_sha256": "96ac31782688384a85ace6d04f14a2455f6a31a9e54fdfd9b0043333749b6507"
+    },
+    "05.P09": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "9e24c30aa068dd52f74fbe2c",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 142554,
+      "end": 143561,
+      "text_sha256": "1cecf2b3da6606f32897194970c021e82afdc2dcc4a6319f38c3f763ee063b8a"
+    },
+    "05.P10": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "4c01e98569258a46ac7a7d6c",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 29056,
+      "end": 31677,
+      "text_sha256": "c1a63428862e8ef198b4683ed9622e39937d0f32f18665ac03af2ba4eacea205"
+    },
+    "05.P11": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "0f2d591b854b51ba38cfa105",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki241_23",
+      "start": 10651,
+      "end": 13226,
+      "text_sha256": "00c8606d7e593a8e587cbba0d8fb34eb4b83f72c1329b23b4912ee31d6a4360b"
+    },
+    "05.P12": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "68b5c8d91cbd5d3bbbfe4e79",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki278_23",
+      "start": 107186,
+      "end": 108818,
+      "text_sha256": "e13d9a9a7d2205cefd7558fc881fae4490b21ec6ad71c597bd99991f7c876f54"
+    },
+    "05.P13": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "b0cbe7b77392079b622b4ac9",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki02_23",
+      "start": 45106,
+      "end": 47939,
+      "text_sha256": "82b0ca43b301b5cf618dd22bafeb38303425caf5d47fd24a8b9ca71bcb5c021c"
+    },
+    "05.P14": {
+      "question_id": "pilot_kosovo_001",
+      "passage_id": "552e0d1f25b92761c13d1f69",
+      "pool_hash": "b205f50539ca8d12fb9babfd32e643a956da29cddcf8ecc2f4cfb878c10800db",
+      "doc_id": "case_ki171_24",
+      "start": 33676,
+      "end": 35853,
+      "text_sha256": "162ada6d7fec9346ab61c1714052b27895a512d048271d65e02b2eb17b0990a6"
+    },
+    "06.P01": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "43182925d2ca3349d4f0dd89",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_slovenia",
+      "start": 12926,
+      "end": 13213,
+      "text_sha256": "a56a8783cb6708cd62b79c84feaa39362615e20c51fadf92a08ce0b09d0a0fcc"
+    },
+    "06.P02": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "4fd26b78b7dc6fc8e64e9dc3",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki113_25",
+      "start": 32085,
+      "end": 32330,
+      "text_sha256": "4e124af3442a07d5c18b7680e75b7b4fef77751d962cb464362fc483342381a1"
+    },
+    "06.P03": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "06.P04": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "accc717ea21e586944825a0c",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_croatia",
+      "start": 19670,
+      "end": 20915,
+      "text_sha256": "e435cbf687f02a87740d843fbd2bfa67b5b3ebe3d24515f8118a0a8a29187b3c"
+    },
+    "06.P05": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "b4d398a75c5dec47a32fc1c3",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki172_23",
+      "start": 91253,
+      "end": 91861,
+      "text_sha256": "60419d3248e0d32d9cb3b2b9f0eb30f9f21881d16b89034ac79b7df379602d20"
+    },
+    "06.P06": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "e53fb89c6d67b19ef70e36cd",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki278_23",
+      "start": 139839,
+      "end": 142554,
+      "text_sha256": "7bc1caaaefe688b4ed218fbcec81b728665c196ff1a1bf735f9fd5b61da417d4"
+    },
+    "06.P07": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "3d416dbcb497125553dc36f7",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki04_24",
+      "start": 120036,
+      "end": 121941,
+      "text_sha256": "bb4e97b2895b441b1eb59ae3c936a03f783e91d299af8b87858b8790f4abb4f7"
+    },
+    "06.P08": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "56d409e94fe363f60780cd14",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_spain",
+      "start": 16942,
+      "end": 17188,
+      "text_sha256": "44a445a8be97c4e224afdcea215f5fbd48a9bd710fdc42455ad27009f4bb2d2c"
+    },
+    "06.P09": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "953401d7841dc0abc9d3531c",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_kosovo",
+      "start": 15891,
+      "end": 17226,
+      "text_sha256": "a356440cb9ca444e34785e3127060d77efebb99daa85bae00cbafcc4df43380e"
+    },
+    "06.P10": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "69ea45c32e66af0e27898c7c",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki266_24",
+      "start": 66935,
+      "end": 67448,
+      "text_sha256": "0ed708e836f5c8bf9ca75df409a4d381bb67c9108bc68da3ff9da69ab28d2db3"
+    },
+    "06.P11": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "5d61b4d729ff1e310a5448d8",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_albania",
+      "start": 12893,
+      "end": 13666,
+      "text_sha256": "ab1441365c69bac515f36b328ed127b043da83d4795469e4be2dd3de32c954d4"
+    },
+    "06.P12": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "88192c9e0cca2edd1ecb1fde",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki02_23",
+      "start": 65778,
+      "end": 68376,
+      "text_sha256": "1403b2f23b3b77220d54a070c4b335631f02800067bc89c7864b9a5d10e55b0d"
+    },
+    "06.P13": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "3d948e5c01c4f806a82868dd",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki49_20",
+      "start": 37762,
+      "end": 40381,
+      "text_sha256": "46980c37b6df13f10f838475c4a5274f564a00c92ab4c1d9551fdab9063d5ab6"
+    },
+    "06.P14": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "dfd2b88bcd03ac2a2f7a8207",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki161_25",
+      "start": 29675,
+      "end": 31691,
+      "text_sha256": "76a0d4f84d5b3bb39e5d4c888cf56b54a5a337c8d0a7069daed9fd0b5537fb4f"
+    },
+    "06.P15": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "dc5190fe3f783503d0325284",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki113_25",
+      "start": 10382,
+      "end": 12772,
+      "text_sha256": "198d7a1235b0d98a92d73d08b5f139d7bfd55d2ce1d33b41586483173200cea9"
+    },
+    "06.P16": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "9b508c066d723857e947aec6",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki159_25",
+      "start": 64276,
+      "end": 64856,
+      "text_sha256": "520d9c4a5ed38c52f61fc4bad3bc898207cfb2c9feb97f1f3c433b3ccac1e3b5"
+    },
+    "06.P17": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "06.P18": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "206c4cadc70fb578e3983cad",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_italy",
+      "start": 11748,
+      "end": 12061,
+      "text_sha256": "0ab2966543347d9021f0dd26255f9dc99f44b97d75b207b2ab7778be5f6ec421"
+    },
+    "06.P19": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "bd27cb1b43e798c4ab13bbd1",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki156_20",
+      "start": 144282,
+      "end": 145576,
+      "text_sha256": "dc423cc3980d1a243ca28fee28716dfa533fb34602efd507a9a1872ee992b61c"
+    },
+    "06.P20": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "491144b495cf4e47776cae74",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "constitution_germany",
+      "start": 33327,
+      "end": 33415,
+      "text_sha256": "26aec8db22fa7586bd58359c21ce819f310f9adb198bbbe7ae264a4f28c26c14"
+    },
+    "06.P21": {
+      "question_id": "pilot_kosovo_002",
+      "passage_id": "78665608f4bb5d49a6c4db44",
+      "pool_hash": "ef812073f231b1c40555b66c55b53e0f606c5fbb55017d2acc9be18bfcd1ff53",
+      "doc_id": "case_ki18_25",
+      "start": 71911,
+      "end": 73790,
+      "text_sha256": "3273b9dafe172a0ed4a5a213f0e60e687c479d6bba3395513300fdb0b3101dc1"
+    },
+    "07.P01": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "74587005c00cffca2fa8c978",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki121_22",
+      "start": 61088,
+      "end": 61647,
+      "text_sha256": "945a180940d5deb733d6f69e973c498d44d5a89815494416b6b5214bb3be22dd"
+    },
+    "07.P02": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "165bdceaeb907a9bdeaa9d8a",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "constitution_czech",
+      "start": 81840,
+      "end": 82051,
+      "text_sha256": "8850a389d630985568761646e89c7d8cc33b05e4030bfd6c0c4ada1ea414d4da"
+    },
+    "07.P03": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "914371d011717d906f8f0f2b",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki161_25",
+      "start": 41144,
+      "end": 42881,
+      "text_sha256": "aa6b67c1c20256086b6cf62f69cb48814d5262dc4519b5f63ff5be79d090ce5f"
+    },
+    "07.P04": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "2214aa6e9ab590c8b64fad70",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki171_24",
+      "start": 46317,
+      "end": 48314,
+      "text_sha256": "e58d5373dc895134b3f264994e50498602d8c50cb9fb619c808eb2811115f92e"
+    },
+    "07.P05": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "52d8e8923b00ecd936a23d3e",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki184_23",
+      "start": 62682,
+      "end": 64507,
+      "text_sha256": "da65d766d9a7eba059c0425b5b40a9285c95bda283962bfbf34d733765ec9952"
+    },
+    "07.P06": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "80bcb4e79d1885a93549846f",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki171_24",
+      "start": 52578,
+      "end": 54676,
+      "text_sha256": "75012ea82b8037ee50ce801710e27a9595df1b2e8b139ea2d99716297d8863d8"
+    },
+    "07.P07": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "491144b495cf4e47776cae74",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "constitution_germany",
+      "start": 33327,
+      "end": 33415,
+      "text_sha256": "26aec8db22fa7586bd58359c21ce819f310f9adb198bbbe7ae264a4f28c26c14"
+    },
+    "07.P08": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "29240d3218bad42f6fb8a3cb",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki121_22",
+      "start": 15109,
+      "end": 16955,
+      "text_sha256": "93f03c9dcc92b24486962a261e4e61ad5c0d41cf8410b40db8b8acf588a007e7"
+    },
+    "07.P09": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "a06cbccdf21189b717b25c8d",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki220_23",
+      "start": 47196,
+      "end": 48902,
+      "text_sha256": "167e396322ae3bc239358c64fcadf188316d3540cc0f7108036a1c0c5f53ccb1"
+    },
+    "07.P10": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "9c29c2c391215521351634b3",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki156_20",
+      "start": 173610,
+      "end": 174609,
+      "text_sha256": "1df399991f37abe192376201fb590a3919eddc4710029b32569b6b8feb8b48bb"
+    },
+    "07.P11": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "b78eabb726bdd9f2095c1573",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki111_25",
+      "start": 104225,
+      "end": 105351,
+      "text_sha256": "e2a3c77dd08bc90f44aa6c28078c009672b41168fe29205bedad9215efd4e4cd"
+    },
+    "07.P12": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "1cf79d4d4e572382f2868114",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki124_24",
+      "start": 55091,
+      "end": 56890,
+      "text_sha256": "2566399c84665c7e5681cf93782e4b4d7ecbdb6744326f8956857d2ab743c3ca"
+    },
+    "07.P13": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "5dc0ef8d16a25fa44e10eed5",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki106_25",
+      "start": 67417,
+      "end": 68675,
+      "text_sha256": "5ca0c223e6bb6d2bf7ea0d0477ddcf381875d3a0e85af59dfc9c418f977d4308"
+    },
+    "07.P14": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "3192622bfe2df298a74a5c57",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki171_24",
+      "start": 56307,
+      "end": 58256,
+      "text_sha256": "0f017bd4054c638e82665ee7a52d4013fade7c91480cabc0b7531bf48c08308e"
+    },
+    "07.P15": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "07.P16": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "f4de15c88724e329fa2fd04e",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki159_25",
+      "start": 98343,
+      "end": 100151,
+      "text_sha256": "e13110a68a3e8e5da354f1870ea45b10e8126077039db05c2a96508ea80e4d6f"
+    },
+    "07.P17": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "db1c2e2dd75f98e32cf6b6e0",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki159_25",
+      "start": 102670,
+      "end": 104025,
+      "text_sha256": "97e216346bfbc20ea89a5d8667c0addc6f047385032e5a91366bee46abfb6ee8"
+    },
+    "07.P18": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "2c317c725259e53e4eb99abd",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki113_25",
+      "start": 32331,
+      "end": 34000,
+      "text_sha256": "858a49a55b7416bcc44550aa095bf3a38f7814a33a0844136636489771e411f8"
+    },
+    "07.P19": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "c85833a5c01025cf54028dfd",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki113_21",
+      "start": 128225,
+      "end": 129056,
+      "text_sha256": "0aedf0e9c5a99c8cca97289b53132da5171d4e267650c0def0202c62b96d8bff"
+    },
+    "07.P20": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "480831923433032993965837",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "constitution_france",
+      "start": 19576,
+      "end": 19757,
+      "text_sha256": "d5d47cdf56f6c0fb5981095934492082e695e104f51deff46daa9a5fabe99330"
+    },
+    "07.P21": {
+      "question_id": "pilot_kosovo_003",
+      "passage_id": "27bb5ac3641976f232908c7e",
+      "pool_hash": "80e14ff303775fbda59c50414ebc5499a055c131431c8eba9e891309f8c31056",
+      "doc_id": "case_ki159_25",
+      "start": 104032,
+      "end": 106013,
+      "text_sha256": "e4fcecd9bc9c17afd6782ab9e870b04588f310473af6d37270863e33e49a9dc4"
+    },
+    "08.P01": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "8eacd9f5fa201e4c536912c1",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki11_24",
+      "start": 45155,
+      "end": 46450,
+      "text_sha256": "0ef29a699e5bd4c1d5d2cd4bad7469a8bbcf60421e385d476d784001936d9fc5"
+    },
+    "08.P02": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "68a4d64b43295d2f2d34a66e",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki278_23",
+      "start": 947,
+      "end": 3217,
+      "text_sha256": "220d2b5b1691ed938e233ef5ea623f8fd3fbb0f6dabd931d03f7f07cc40fcf5d"
+    },
+    "08.P03": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "daabbe80cfe9d4235bf032b1",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki159_20",
+      "start": 862,
+      "end": 3336,
+      "text_sha256": "f36d81d579e09f50304598c8cea6696cdb7c407c54c4a7552b095924f5905e2c"
+    },
+    "08.P04": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "ae17ebfc72d11f4a638835fd",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki196_21",
+      "start": 869,
+      "end": 3392,
+      "text_sha256": "9a1de2c9a773a4ab695b41b5826c77a7ed1c955ebab61dc186464958ceb343da"
+    },
+    "08.P05": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "995082d409e18162d6fca0ae",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki136_24",
+      "start": 819,
+      "end": 3138,
+      "text_sha256": "0d5f0540900fe29ff565f2ab0c46af4dd2563a8e52bf606a605b169746829646"
+    },
+    "08.P06": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "29240d3218bad42f6fb8a3cb",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki121_22",
+      "start": 15109,
+      "end": 16955,
+      "text_sha256": "93f03c9dcc92b24486962a261e4e61ad5c0d41cf8410b40db8b8acf588a007e7"
+    },
+    "08.P07": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "155e556b9b58baeb8a094b1f",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "constitution_greece",
+      "start": 40698,
+      "end": 41238,
+      "text_sha256": "6a2bbe7a0e01843659a4b98d7eb02e81784fa204ff5fceef2af25f504e830988"
+    },
+    "08.P08": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "3a79637e8d4a64c5caf0d21b",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki156_20",
+      "start": 845,
+      "end": 3249,
+      "text_sha256": "09a19742f999684535cc396c22af12571fee0af04c28dd5b75cddcd048bb6613"
+    },
+    "08.P09": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "20e39b8cb80040a268805578",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "constitution_france",
+      "start": 19427,
+      "end": 19576,
+      "text_sha256": "f6beb53866d75540f86a7dece6dab1d0585d5c155ae4b3dda8233bb63b36515d"
+    },
+    "08.P10": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "99f5cd9f09b3ed0a0a8ca10c",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki124_24",
+      "start": 811,
+      "end": 2937,
+      "text_sha256": "0c258ac001766d2b945019bc949f07dd44b6b3e807d4c5e6d7dbbd1f35b86c70"
+    },
+    "08.P11": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "79ea69d4570c031cea65be38",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki185_21",
+      "start": 25376,
+      "end": 26910,
+      "text_sha256": "99db6da2cd328e25a6c9dc361ad588e7117239d212f0209b71fc6f9a0ff4f465"
+    },
+    "08.P12": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "c8c8fe6b44b7a74670ef94a6",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki184_23",
+      "start": 1026,
+      "end": 3160,
+      "text_sha256": "050c732b1d87924b29a36e8feff81ab66607735a64976f2abd48da68693add6c"
+    },
+    "08.P13": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "8bb775c715c7edde0ea5ac96",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki322_25",
+      "start": 57544,
+      "end": 59496,
+      "text_sha256": "65823e847c15f50c68190bde75e926a8d6c6c86fa300a51dd4678664b759fea6"
+    },
+    "08.P14": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "49e62f693b53863a127fe7e7",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "case_ki121_24",
+      "start": 802,
+      "end": 2683,
+      "text_sha256": "e88bb4333a288fe94028dc3bc644cef93729f07b1ae46cbd3386af7b2ca66d13"
+    },
+    "08.P15": {
+      "question_id": "pilot_kosovo_004",
+      "passage_id": "92f2db055f3538afb695064c",
+      "pool_hash": "90e328792adb0d323905a000ead13bbbf406df2244d2d1b1b5af65283e5ba67f",
+      "doc_id": "constitution_germany",
+      "start": 33127,
+      "end": 33327,
+      "text_sha256": "86745024b91d696091fcbc774d1255f4fb0b5c335d2474cc51487c53ba89a300"
+    },
+    "09.P01": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "84a7d83455eb28f4d02bc860",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki19_26",
+      "start": 66395,
+      "end": 68787,
+      "text_sha256": "0211ed5a5d3183720f071d7e93822f3302637ea2f8018aa7bbf484fe10bd9d5f"
+    },
+    "09.P02": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "57a2b4af8628884b7c9a0707",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_czech",
+      "start": 78738,
+      "end": 79456,
+      "text_sha256": "bd57293f1180346f589d77b2d5c7cb003ff4ab30e11a8ea815eeac8a4337d5b8"
+    },
+    "09.P03": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "b0a22b6ffa14c001c01a9edb",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_hungary",
+      "start": 77711,
+      "end": 79446,
+      "text_sha256": "91bdff712dd084d558a1a1e74f71227aab0d26f82d7665ba78cd3294abf62346"
+    },
+    "09.P04": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "061a020fac80c18ef46c3788",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki18_25",
+      "start": 23105,
+      "end": 25181,
+      "text_sha256": "38eb637c16d74200f69c632b11f7048b615cf58dfaf0116cfaa7fb89c0a9c5b5"
+    },
+    "09.P05": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "09.P06": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "b3fbaa9c3a363a19d5dbfbfe",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki19_26",
+      "start": 14118,
+      "end": 16027,
+      "text_sha256": "4f1049f1b1ef64cd421e4980096c788f6de7f04dfbdeab845f37a351bb733071"
+    },
+    "09.P07": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "70fcee2a568b9240ec34545b",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki111_25",
+      "start": 96268,
+      "end": 97931,
+      "text_sha256": "dfd4b02648303081e9f7b21549634727bb8157b86e4c7117472f45a2bb766cbe"
+    },
+    "09.P08": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "2caedf24117c5ee7966b468f",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki19_26",
+      "start": 9063,
+      "end": 11580,
+      "text_sha256": "f0cd5b8240b7e0beb2194311f7a0b9b42c90dda5e69188a38a3b54ddb56750e6"
+    },
+    "09.P09": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "38f3eac3e7fd0011782cb9ac",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_greece",
+      "start": 35537,
+      "end": 36491,
+      "text_sha256": "de95da1a00484cdd242c7cfd68b707eb0446e891039b176dbb7e37444e3b2968"
+    },
+    "09.P10": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "16817177c9af806c0ec12229",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki18_25",
+      "start": 68437,
+      "end": 70959,
+      "text_sha256": "0cd358a6d19cd4a71c095719a72e88ea774bd75344be595be60c70bc787746b5"
+    },
+    "09.P11": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "b2d76286b9a3bc8dc42f1f5f",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_denmark",
+      "start": 8037,
+      "end": 8314,
+      "text_sha256": "3be3610ad9d937a5de86cfdd937c9a946bf68e091f740c64eeb660470377a321"
+    },
+    "09.P12": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "600f41c30ffd053d8e0bc482",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki19_26",
+      "start": 11581,
+      "end": 14118,
+      "text_sha256": "60dba6450276b91253f8d5e265fb26f897d6bc7f72b1d2d7d9118dea757fd697"
+    },
+    "09.P13": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "c1735daf65d019df71937587",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki111_25",
+      "start": 102754,
+      "end": 104224,
+      "text_sha256": "006fe148d0149c03de748c928315f26adc4c7a6472a9e87bc5fa10e272f18a6c"
+    },
+    "09.P14": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "1621a6383f8ad99efe2668ef",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki19_26",
+      "start": 64622,
+      "end": 66388,
+      "text_sha256": "2b691057e764dceafcc7439c977c727139e54ee1d4a68e7d7ecf2909d888f038"
+    },
+    "09.P15": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "69ea45c32e66af0e27898c7c",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki266_24",
+      "start": 66935,
+      "end": 67448,
+      "text_sha256": "0ed708e836f5c8bf9ca75df409a4d381bb67c9108bc68da3ff9da69ab28d2db3"
+    },
+    "09.P16": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "42d65ed04a8ffd06a27a7664",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "case_ki49_20",
+      "start": 24725,
+      "end": 26296,
+      "text_sha256": "5d0a2a5da88d8abde8d392aac67e157ce7a77bb5c6f3b105e3a867ecf5929aac"
+    },
+    "09.P17": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "76d50f51e6a39ce47e497f79",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_albania",
+      "start": 9779,
+      "end": 9879,
+      "text_sha256": "95e57e25b63bbf62f7826347203ca9670135db26196ae9ad1b3b14ce279994b7"
+    },
+    "09.P18": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "2823db0fe63226013b398031",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_france",
+      "start": 16024,
+      "end": 16967,
+      "text_sha256": "1797ffa7eb1fa9c1e7dc5de72cda69bd57448bb86ba4b18c2b0f04686632f176"
+    },
+    "09.P19": {
+      "question_id": "pilot_kosovo_005",
+      "passage_id": "65626f2e23ba3f24d8aab1b6",
+      "pool_hash": "606d80705ad5f23ccd5812dd84a9d031e45deb3708ea0361f8a6cf5ba08a5f0e",
+      "doc_id": "constitution_croatia",
+      "start": 16845,
+      "end": 17369,
+      "text_sha256": "67f9252da00fdcff932cd9380a1b316fc2df148bd0501042a49b70d7c2e12c54"
+    },
+    "10.P01": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "6178fab2f5d3946ed1a0c0e8",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki121_24",
+      "start": 15293,
+      "end": 17836,
+      "text_sha256": "f5e7eccc270f8bf4f5da3e9eca5a044db1d70df4850cfc6d328eaac06dc5a3fc"
+    },
+    "10.P02": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "6657820fa35d9899b4fcdf09",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 6872,
+      "end": 9272,
+      "text_sha256": "812fc3e800ecbe67807d23886f3f2f7f48e2d02e8a6e36d79af404b6a1a07bb3"
+    },
+    "10.P03": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "3eb7dff725756b504f74038f",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki18_24",
+      "start": 15080,
+      "end": 17352,
+      "text_sha256": "c1c7c56d3e8d0eb2a1e04891f125655e6941fd14fbdea733a97d102bbb6ab227"
+    },
+    "10.P04": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "94a730cdcef9872711c314c3",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki168_22",
+      "start": 936,
+      "end": 3506,
+      "text_sha256": "c6bfd89667d751ddf2c372c0d8518f825dc4a0cc12b167203249c0a28f9fdafc"
+    },
+    "10.P05": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "4fd26b78b7dc6fc8e64e9dc3",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 32085,
+      "end": 32330,
+      "text_sha256": "4e124af3442a07d5c18b7680e75b7b4fef77751d962cb464362fc483342381a1"
+    },
+    "10.P06": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "e8369802076592a191464724",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki161_25",
+      "start": 17633,
+      "end": 19848,
+      "text_sha256": "0eb971dd350c599f0135e911bbc7c87d2b1a4a00e8cc98c69a0c1613f2f9df84"
+    },
+    "10.P07": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "cce274272866d0a4ff6ef13e",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki172_23",
+      "start": 4118,
+      "end": 6080,
+      "text_sha256": "9bcf85af03f29c9561852b162c77598e6d712e22e9663988dedfe1b739e4c6b0"
+    },
+    "10.P08": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "83dda138bfb3559cf755c2b0",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki41_22",
+      "start": 10911,
+      "end": 13773,
+      "text_sha256": "fe52992817da7f9f3b898c276440e8093adc328135d9b7d5bbe64fab0edccba0"
+    },
+    "10.P09": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "dc5190fe3f783503d0325284",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 10382,
+      "end": 12772,
+      "text_sha256": "198d7a1235b0d98a92d73d08b5f139d7bfd55d2ce1d33b41586483173200cea9"
+    },
+    "10.P10": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "29240d3218bad42f6fb8a3cb",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki121_22",
+      "start": 15109,
+      "end": 16955,
+      "text_sha256": "93f03c9dcc92b24486962a261e4e61ad5c0d41cf8410b40db8b8acf588a007e7"
+    },
+    "10.P11": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "2327b8560675ef9209bf7791",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 13737,
+      "end": 15981,
+      "text_sha256": "93824e881953c656f0cb7d6c1b0f08259b4dd5806b264b43b4114a60e163dfa9"
+    },
+    "10.P12": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "b7ec82ee69891ad74deb0719",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 3734,
+      "end": 6125,
+      "text_sha256": "3183919edb9807ed7b818d41d86f60c41876e4b93529cca9ed11df40d1b8ca1a"
+    },
+    "10.P13": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "d0a9c835eb183c9103e2a735",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki121_22",
+      "start": 18935,
+      "end": 20496,
+      "text_sha256": "f4439d6725b688d9345d8179f3fb21999cbd52d3e0907f6e6f7191101f455f6a"
+    },
+    "10.P14": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "b61ba5f2d6fd05bab59aeb70",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 18361,
+      "end": 21173,
+      "text_sha256": "63ccb8ff0bd2e3f57e1491e1b1e62b859346a1a97e19e382977bfcb79cba4448"
+    },
+    "10.P15": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "867b71e40ab9a35569bd51b6",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki184_23",
+      "start": 11027,
+      "end": 13370,
+      "text_sha256": "a9deca4388aaeb95632bebee8cbcea803d4c318e72884894304bc7bba1a0c4eb"
+    },
+    "10.P16": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "3d9bc1d8a010840115981145",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki121_22",
+      "start": 16955,
+      "end": 18934,
+      "text_sha256": "f6119f60ee759e49990487b4bb54c80e60091656dcc7e0457758957fe6fa01d7"
+    },
+    "10.P17": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "af59bab9941b5fdc5709bc45",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki113_25",
+      "start": 29264,
+      "end": 32085,
+      "text_sha256": "850eecab89e924fc60bf01f5202e427896632a34f7929f0766da27be1b08686e"
+    },
+    "10.P18": {
+      "question_id": "pilot_kosovo_006",
+      "passage_id": "74587005c00cffca2fa8c978",
+      "pool_hash": "189261ad6e068ed108fdff03e120ae30ecf6fa1f1317e078a9efa4e9ec56f2da",
+      "doc_id": "case_ki121_22",
+      "start": 61088,
+      "end": 61647,
+      "text_sha256": "945a180940d5deb733d6f69e973c498d44d5a89815494416b6b5214bb3be22dd"
+    },
+    "11.P01": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "de55d6e1b0cef29c4159e9b1",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki04_24",
+      "start": 40319,
+      "end": 41758,
+      "text_sha256": "2bd930ac3c9b910bc29449947c0f92b76ae6d669f5607a92a78b70fb32f1a1e4"
+    },
+    "11.P02": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "fe52c80947fd3cc90677e75c",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki168_22",
+      "start": 57556,
+      "end": 58879,
+      "text_sha256": "da22494ee93e675cae30900c36cf6811fa2657a37783b25ad700252251daaba8"
+    },
+    "11.P03": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "ec70bc5d010e65f78eec7020",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki266_24",
+      "start": 53358,
+      "end": 54663,
+      "text_sha256": "9c1905d0c19b9634a505c58c34f21e3b8bd1db4a01e8e44337845e0dbd1b1ec9"
+    },
+    "11.P04": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "5d61b4d729ff1e310a5448d8",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "constitution_albania",
+      "start": 12893,
+      "end": 13666,
+      "text_sha256": "ab1441365c69bac515f36b328ed127b043da83d4795469e4be2dd3de32c954d4"
+    },
+    "11.P05": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "78665608f4bb5d49a6c4db44",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki18_25",
+      "start": 71911,
+      "end": 73790,
+      "text_sha256": "3273b9dafe172a0ed4a5a213f0e60e687c479d6bba3395513300fdb0b3101dc1"
+    },
+    "11.P06": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "9836d285ad3b4e4400590e1c",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki184_23",
+      "start": 59967,
+      "end": 62278,
+      "text_sha256": "b68ff1319ba9a81e713ba40e7100f382ba2cb3206217269484b386a0a0280024"
+    },
+    "11.P07": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "9b508c066d723857e947aec6",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki159_25",
+      "start": 64276,
+      "end": 64856,
+      "text_sha256": "520d9c4a5ed38c52f61fc4bad3bc898207cfb2c9feb97f1f3c433b3ccac1e3b5"
+    },
+    "11.P08": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "accc717ea21e586944825a0c",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "constitution_croatia",
+      "start": 19670,
+      "end": 20915,
+      "text_sha256": "e435cbf687f02a87740d843fbd2bfa67b5b3ebe3d24515f8118a0a8a29187b3c"
+    },
+    "11.P09": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "efd15c91e16b6a6733833b2d",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki266_24",
+      "start": 83207,
+      "end": 85590,
+      "text_sha256": "bb8af41b3d4c54f98a686d5132f89fafb52dd31c698074382127b513861c0868"
+    },
+    "11.P10": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "b4d398a75c5dec47a32fc1c3",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki172_23",
+      "start": 91253,
+      "end": 91861,
+      "text_sha256": "60419d3248e0d32d9cb3b2b9f0eb30f9f21881d16b89034ac79b7df379602d20"
+    },
+    "11.P11": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "e53fb89c6d67b19ef70e36cd",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki278_23",
+      "start": 139839,
+      "end": 142554,
+      "text_sha256": "7bc1caaaefe688b4ed218fbcec81b728665c196ff1a1bf735f9fd5b61da417d4"
+    },
+    "11.P12": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "43182925d2ca3349d4f0dd89",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "constitution_slovenia",
+      "start": 12926,
+      "end": 13213,
+      "text_sha256": "a56a8783cb6708cd62b79c84feaa39362615e20c51fadf92a08ce0b09d0a0fcc"
+    },
+    "11.P13": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "543de3ab77bd70d5d81ff403",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "constitution_czech",
+      "start": 10714,
+      "end": 10877,
+      "text_sha256": "acb1816a53a47d1997afccf13d303c2e44f62a7d4e08eae67c95e352584c4b2b"
+    },
+    "11.P14": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "953401d7841dc0abc9d3531c",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "constitution_kosovo",
+      "start": 15891,
+      "end": 17226,
+      "text_sha256": "a356440cb9ca444e34785e3127060d77efebb99daa85bae00cbafcc4df43380e"
+    },
+    "11.P15": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "d75cfe4018c9e8cb5fd0da47",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki241_23",
+      "start": 20441,
+      "end": 22112,
+      "text_sha256": "1e7fdc1fbe2336997a4bc3d0acda4884fad728378be2aecc9a1096fcb7b64a3b"
+    },
+    "11.P16": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "559906be2704bfd33fac9fad",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki266_24",
+      "start": 28457,
+      "end": 29858,
+      "text_sha256": "7be37cc531a666a21a4604ecf947e5c63d78c681ee595afe33f21a947dba3052"
+    },
+    "11.P17": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "11.P18": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "69ea45c32e66af0e27898c7c",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki266_24",
+      "start": 66935,
+      "end": 67448,
+      "text_sha256": "0ed708e836f5c8bf9ca75df409a4d381bb67c9108bc68da3ff9da69ab28d2db3"
+    },
+    "11.P19": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "52d8e8923b00ecd936a23d3e",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki184_23",
+      "start": 62682,
+      "end": 64507,
+      "text_sha256": "da65d766d9a7eba059c0425b5b40a9285c95bda283962bfbf34d733765ec9952"
+    },
+    "11.P20": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "47d097db4b42899bf18102a6",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki168_22",
+      "start": 40290,
+      "end": 42623,
+      "text_sha256": "51f9b173b2ce51f22cca7250e63b73c15f8215676bec5ad94c9a1e993f44e191"
+    },
+    "11.P21": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "11.P22": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "6c41619dd38b6d294765f440",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki161_25",
+      "start": 16186,
+      "end": 17629,
+      "text_sha256": "809114fd1221f34f9eb1f54bc17aa5eef45adae23483c8fd538f45a5936f6813"
+    },
+    "11.P23": {
+      "question_id": "pilot_kosovo_007",
+      "passage_id": "de36bb5acc84a05fafda01b3",
+      "pool_hash": "30560155c349fe9ebdf6c6c3daeb2f46a930a477e781942aabccbaba27a04cbf",
+      "doc_id": "case_ki184_23",
+      "start": 26902,
+      "end": 29002,
+      "text_sha256": "f95bcbd7c7eb0bef87af1a3d870611a25c77401b82b2bd73ee21186d4cd486e2"
+    },
+    "12.P01": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "47d9a652d8e5350ef949d124",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki121_24",
+      "start": 12317,
+      "end": 15031,
+      "text_sha256": "69ad3b9dc340eda82b26741f7f49967afeece1b9ec67dadda73b58fc7ed1eb70"
+    },
+    "12.P02": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "575dc27fbac9fefa1cbbbe8b",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki185_21",
+      "start": 23249,
+      "end": 25366,
+      "text_sha256": "3d0041a37add7247dd9af9fbde773ea44335d150c68d96dc6237db2adf86e83f"
+    },
+    "12.P03": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "0a53f535c07a03068e66018b",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki49_20",
+      "start": 45373,
+      "end": 47527,
+      "text_sha256": "eb9455342ba287f0803b4ba421f80642cb2376ae70d54909286c29b1c91e4094"
+    },
+    "12.P04": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "dc5190fe3f783503d0325284",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki113_25",
+      "start": 10382,
+      "end": 12772,
+      "text_sha256": "198d7a1235b0d98a92d73d08b5f139d7bfd55d2ce1d33b41586483173200cea9"
+    },
+    "12.P05": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "de36bb5acc84a05fafda01b3",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki184_23",
+      "start": 26902,
+      "end": 29002,
+      "text_sha256": "f95bcbd7c7eb0bef87af1a3d870611a25c77401b82b2bd73ee21186d4cd486e2"
+    },
+    "12.P06": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "72eea770911e43ecf1eacfcb",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki121_23",
+      "start": 21703,
+      "end": 22230,
+      "text_sha256": "01ed9518c5703d0c781fd4ad9e421f51c42dd4504cb8b407a6b8f0ba52b87e58"
+    },
+    "12.P07": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "de9892476e3256663404e61b",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki184_23",
+      "start": 62297,
+      "end": 62681,
+      "text_sha256": "c694699f97fe38eea610dc1ae6e153180e38cd54d7ec90246269ae2a66cb9244"
+    },
+    "12.P08": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "f1f79aee2d9e27275056550f",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki12_26",
+      "start": 36244,
+      "end": 38866,
+      "text_sha256": "4bd2a95ccf3e6575ecd0fab074301c5042dcce04079b5c5922047c4f663c1ea3"
+    },
+    "12.P09": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "3d703b1fbe5abbea1963066b",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki172_23",
+      "start": 89116,
+      "end": 91253,
+      "text_sha256": "2344667a3a84c3320780f827cc115f93c2f34f5036f45eae957ac5676665a401"
+    },
+    "12.P10": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "6c280e04c4b06feb293ebc42",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki49_20",
+      "start": 14882,
+      "end": 16992,
+      "text_sha256": "f069a912814508829d969727e028c74d115cc27ca2297a6a6038a1a4bc8e669c"
+    },
+    "12.P11": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "b4d398a75c5dec47a32fc1c3",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki172_23",
+      "start": 91253,
+      "end": 91861,
+      "text_sha256": "60419d3248e0d32d9cb3b2b9f0eb30f9f21881d16b89034ac79b7df379602d20"
+    },
+    "12.P12": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "55f0edba18531dc3f7d6a2dc",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki49_20",
+      "start": 16992,
+      "end": 18604,
+      "text_sha256": "02e517fcd8723744a041eb6595781f693897781c8ed243fb3057d9a9a4baddb3"
+    },
+    "12.P13": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "b8d0a83a1a127450a3d2eafc",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki121_22",
+      "start": 58790,
+      "end": 61088,
+      "text_sha256": "a54976d8871e31401978a9f52b768931da3882a3f041f5783c17d72e53338ab9"
+    },
+    "12.P14": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "429fc982520c455922dcec61",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki49_20",
+      "start": 36637,
+      "end": 37755,
+      "text_sha256": "9099459d7c6bf7dafcb0a8debc01878a7455c0db3d52869c5346dcbba87c5946"
+    },
+    "12.P15": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "4df5feb2a840dccc9bd89fe8",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki121_24",
+      "start": 30256,
+      "end": 32617,
+      "text_sha256": "7553b1f27e78047de8109045667ca3027414a11e35ec97a3c96f964c94916516"
+    },
+    "12.P16": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "867b71e40ab9a35569bd51b6",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki184_23",
+      "start": 11027,
+      "end": 13370,
+      "text_sha256": "a9deca4388aaeb95632bebee8cbcea803d4c318e72884894304bc7bba1a0c4eb"
+    },
+    "12.P17": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "12.P18": {
+      "question_id": "pilot_kosovo_008",
+      "passage_id": "20d8d59384df5be2447a60af",
+      "pool_hash": "1519b708ca37b6d18ba557502b00052a50d68f3946b7bc71e356f6df4db9de2d",
+      "doc_id": "case_ki121_22",
+      "start": 48846,
+      "end": 50250,
+      "text_sha256": "2f7bf9ac250e2e266800484d25a0c33fe8ecc97f6b85bcfa236b9e198bcb861e"
+    },
+    "13.P01": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "13.P02": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "69ea45c32e66af0e27898c7c",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki266_24",
+      "start": 66935,
+      "end": 67448,
+      "text_sha256": "0ed708e836f5c8bf9ca75df409a4d381bb67c9108bc68da3ff9da69ab28d2db3"
+    },
+    "13.P03": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "480831923433032993965837",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_france",
+      "start": 19576,
+      "end": 19757,
+      "text_sha256": "d5d47cdf56f6c0fb5981095934492082e695e104f51deff46daa9a5fabe99330"
+    },
+    "13.P04": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "f594a97551a1c69f2649f9a9",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki171_24",
+      "start": 50380,
+      "end": 52577,
+      "text_sha256": "e9057126e049016648a62320ab38ca1bb1e692b32e9700758c4c74701bda0589"
+    },
+    "13.P05": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "b4d398a75c5dec47a32fc1c3",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki172_23",
+      "start": 91253,
+      "end": 91861,
+      "text_sha256": "60419d3248e0d32d9cb3b2b9f0eb30f9f21881d16b89034ac79b7df379602d20"
+    },
+    "13.P06": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "7adeff4714a197793b23e719",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki121_23",
+      "start": 70472,
+      "end": 73153,
+      "text_sha256": "913514b4fbad5248ef67c7d68bde2c0713634483569dafd3349259c36d67081e"
+    },
+    "13.P07": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "a553209d4d0e703481ff1a32",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki185_21",
+      "start": 177654,
+      "end": 179323,
+      "text_sha256": "99880f520e6e6484fbf5264c0bff155f6193669b51dd4665e98585a38c81202d"
+    },
+    "13.P08": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "47d9a652d8e5350ef949d124",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki121_24",
+      "start": 12317,
+      "end": 15031,
+      "text_sha256": "69ad3b9dc340eda82b26741f7f49967afeece1b9ec67dadda73b58fc7ed1eb70"
+    },
+    "13.P09": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "543de3ab77bd70d5d81ff403",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_czech",
+      "start": 10714,
+      "end": 10877,
+      "text_sha256": "acb1816a53a47d1997afccf13d303c2e44f62a7d4e08eae67c95e352584c4b2b"
+    },
+    "13.P10": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "953401d7841dc0abc9d3531c",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_kosovo",
+      "start": 15891,
+      "end": 17226,
+      "text_sha256": "a356440cb9ca444e34785e3127060d77efebb99daa85bae00cbafcc4df43380e"
+    },
+    "13.P11": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "27bb5ac3641976f232908c7e",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki159_25",
+      "start": 104032,
+      "end": 106013,
+      "text_sha256": "e4fcecd9bc9c17afd6782ab9e870b04588f310473af6d37270863e33e49a9dc4"
+    },
+    "13.P12": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "165bdceaeb907a9bdeaa9d8a",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_czech",
+      "start": 81840,
+      "end": 82051,
+      "text_sha256": "8850a389d630985568761646e89c7d8cc33b05e4030bfd6c0c4ada1ea414d4da"
+    },
+    "13.P13": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "b8366fa6497ec1e3987f0eee",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_bulgaria",
+      "start": 50053,
+      "end": 50335,
+      "text_sha256": "6d3f1d5a78481f7ef1e2553ef17a0d0e4648c7523a15657f9d0302d1ab2d939c"
+    },
+    "13.P14": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "de36bb5acc84a05fafda01b3",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki184_23",
+      "start": 26902,
+      "end": 29002,
+      "text_sha256": "f95bcbd7c7eb0bef87af1a3d870611a25c77401b82b2bd73ee21186d4cd486e2"
+    },
+    "13.P15": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "491144b495cf4e47776cae74",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "constitution_germany",
+      "start": 33327,
+      "end": 33415,
+      "text_sha256": "26aec8db22fa7586bd58359c21ce819f310f9adb198bbbe7ae264a4f28c26c14"
+    },
+    "13.P16": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "043346fdccf1c87395e419e3",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki159_25",
+      "start": 37829,
+      "end": 39126,
+      "text_sha256": "0f4dcb4a7c6e6a812274b0b86787e7769fd6772b60d51afd61e67c55f2cbb34e"
+    },
+    "13.P17": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "e0a55c1b3d1233541effccdb",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki121_23",
+      "start": 62023,
+      "end": 63046,
+      "text_sha256": "c6aa47ce660ceeadb4acd636969c27e1a6e66d218947aa1f209d7bb52e2f4b88"
+    },
+    "13.P18": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "d75cfe4018c9e8cb5fd0da47",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki241_23",
+      "start": 20441,
+      "end": 22112,
+      "text_sha256": "1e7fdc1fbe2336997a4bc3d0acda4884fad728378be2aecc9a1096fcb7b64a3b"
+    },
+    "13.P19": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "13.P20": {
+      "question_id": "pilot_kosovo_009",
+      "passage_id": "f4de15c88724e329fa2fd04e",
+      "pool_hash": "6ca8cf77c895abdbeedcd47a4ec88c52bb47bf1cb84cfc4ddf969f8b3bb96bc9",
+      "doc_id": "case_ki159_25",
+      "start": 98343,
+      "end": 100151,
+      "text_sha256": "e13110a68a3e8e5da354f1870ea45b10e8126077039db05c2a96508ea80e4d6f"
+    },
+    "14.P01": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "14.P02": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "559906be2704bfd33fac9fad",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki266_24",
+      "start": 28457,
+      "end": 29858,
+      "text_sha256": "7be37cc531a666a21a4604ecf947e5c63d78c681ee595afe33f21a947dba3052"
+    },
+    "14.P03": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "f655f08841dfbcb5f42f95a9",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki18_25",
+      "start": 19088,
+      "end": 21732,
+      "text_sha256": "a3212b155343b73d4235600872210b8fdda714ab2c18c76584f29602534c594e"
+    },
+    "14.P04": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "3905ed7485c0954e52436fd9",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki124_24",
+      "start": 15189,
+      "end": 16334,
+      "text_sha256": "ed072e515cc0d67624f8dcd40f73e4473c65ffcaa6d61ef9a5b3648a65ff62a3"
+    },
+    "14.P05": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "4fd26b78b7dc6fc8e64e9dc3",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki113_25",
+      "start": 32085,
+      "end": 32330,
+      "text_sha256": "4e124af3442a07d5c18b7680e75b7b4fef77751d962cb464362fc483342381a1"
+    },
+    "14.P06": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "953401d7841dc0abc9d3531c",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "constitution_kosovo",
+      "start": 15891,
+      "end": 17226,
+      "text_sha256": "a356440cb9ca444e34785e3127060d77efebb99daa85bae00cbafcc4df43380e"
+    },
+    "14.P07": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "5d61b4d729ff1e310a5448d8",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "constitution_albania",
+      "start": 12893,
+      "end": 13666,
+      "text_sha256": "ab1441365c69bac515f36b328ed127b043da83d4795469e4be2dd3de32c954d4"
+    },
+    "14.P08": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "43182925d2ca3349d4f0dd89",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "constitution_slovenia",
+      "start": 12926,
+      "end": 13213,
+      "text_sha256": "a56a8783cb6708cd62b79c84feaa39362615e20c51fadf92a08ce0b09d0a0fcc"
+    },
+    "14.P09": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "7f879be2608b416e01bf120a",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki115_24",
+      "start": 84617,
+      "end": 85456,
+      "text_sha256": "6cf483cb54ec0d4ba30fa8056f6ae8a0f4e5314452e8b9122b67c871648f40ad"
+    },
+    "14.P10": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "b2c0f70c57dc6a40e246fe05",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki49_20",
+      "start": 56363,
+      "end": 56892,
+      "text_sha256": "9899525c5678b08531201b2b30268435303a466406fd343ac91b4e71de89ceb9"
+    },
+    "14.P11": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "63705396301960dc54bcd552",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki278_23",
+      "start": 56944,
+      "end": 57593,
+      "text_sha256": "56a7a0be64129663495d838642c4a8de13c1bd590f08491d91c95cb82644015b"
+    },
+    "14.P12": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "72eea770911e43ecf1eacfcb",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki121_23",
+      "start": 21703,
+      "end": 22230,
+      "text_sha256": "01ed9518c5703d0c781fd4ad9e421f51c42dd4504cb8b407a6b8f0ba52b87e58"
+    },
+    "14.P13": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "5ec9ce892d655a74d419f772",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki02_23",
+      "start": 91102,
+      "end": 92666,
+      "text_sha256": "d9717307a1daf08570a4e3c35df81a8e27d2c675b5098abdaf048d31dd08fe94"
+    },
+    "14.P14": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "939157f760f39e5f28679612",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki190_22",
+      "start": 25802,
+      "end": 27711,
+      "text_sha256": "fa5bd1d5cbdcee5fb8c416f74be2b77849d6e989988ce34dc044aee41f396309"
+    },
+    "14.P15": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "ec70bc5d010e65f78eec7020",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki266_24",
+      "start": 53358,
+      "end": 54663,
+      "text_sha256": "9c1905d0c19b9634a505c58c34f21e3b8bd1db4a01e8e44337845e0dbd1b1ec9"
+    },
+    "14.P16": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "603861c60ca9a88acdf0d723",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki04_24",
+      "start": 119020,
+      "end": 120035,
+      "text_sha256": "6fc2784f86542830dba073d5fe530f45310885d491dc7f12f9559bcbc9c8be69"
+    },
+    "14.P17": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "accc717ea21e586944825a0c",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "constitution_croatia",
+      "start": 19670,
+      "end": 20915,
+      "text_sha256": "e435cbf687f02a87740d843fbd2bfa67b5b3ebe3d24515f8118a0a8a29187b3c"
+    },
+    "14.P18": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "de9892476e3256663404e61b",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki184_23",
+      "start": 62297,
+      "end": 62681,
+      "text_sha256": "c694699f97fe38eea610dc1ae6e153180e38cd54d7ec90246269ae2a66cb9244"
+    },
+    "14.P19": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "14.P20": {
+      "question_id": "pilot_kosovo_010",
+      "passage_id": "3d416dbcb497125553dc36f7",
+      "pool_hash": "3d212be2e2e4fac5bf4890dbd2c6e58f5b02c3884756aa46322b67afaf6b2646",
+      "doc_id": "case_ki04_24",
+      "start": 120036,
+      "end": 121941,
+      "text_sha256": "bb4e97b2895b441b1eb59ae3c936a03f783e91d299af8b87858b8790f4abb4f7"
+    },
+    "15.P01": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "7f879be2608b416e01bf120a",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki115_24",
+      "start": 84617,
+      "end": 85456,
+      "text_sha256": "6cf483cb54ec0d4ba30fa8056f6ae8a0f4e5314452e8b9122b67c871648f40ad"
+    },
+    "15.P02": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "b2c0f70c57dc6a40e246fe05",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki49_20",
+      "start": 56363,
+      "end": 56892,
+      "text_sha256": "9899525c5678b08531201b2b30268435303a466406fd343ac91b4e71de89ceb9"
+    },
+    "15.P03": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "dc5190fe3f783503d0325284",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki113_25",
+      "start": 10382,
+      "end": 12772,
+      "text_sha256": "198d7a1235b0d98a92d73d08b5f139d7bfd55d2ce1d33b41586483173200cea9"
+    },
+    "15.P04": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "165bdceaeb907a9bdeaa9d8a",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_czech",
+      "start": 81840,
+      "end": 82051,
+      "text_sha256": "8850a389d630985568761646e89c7d8cc33b05e4030bfd6c0c4ada1ea414d4da"
+    },
+    "15.P05": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "42d65ed04a8ffd06a27a7664",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki49_20",
+      "start": 24725,
+      "end": 26296,
+      "text_sha256": "5d0a2a5da88d8abde8d392aac67e157ce7a77bb5c6f3b105e3a867ecf5929aac"
+    },
+    "15.P06": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "5db2411ac14bb0d96ac0c9aa",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki121_24",
+      "start": 11324,
+      "end": 12317,
+      "text_sha256": "5aaf0bf3c80fff1530e9e63c2f821bfe3c9fc5bb681f9f3cbc0be760d43abd10"
+    },
+    "15.P07": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "f8ef1738d92b8061b7588430",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_bulgaria",
+      "start": 12369,
+      "end": 13142,
+      "text_sha256": "b0c0f4684940fb7227338299e185e947768afcb00b2e8ac3f14390eaed344fb5"
+    },
+    "15.P08": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "953401d7841dc0abc9d3531c",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_kosovo",
+      "start": 15891,
+      "end": 17226,
+      "text_sha256": "a356440cb9ca444e34785e3127060d77efebb99daa85bae00cbafcc4df43380e"
+    },
+    "15.P09": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "6fcf1047f50ada040b906c6d",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki121_24",
+      "start": 21418,
+      "end": 23802,
+      "text_sha256": "896dc151d97d0bb0a2b610cbc68412a65ddd8a79e45fbdbfd1e771ef7db73952"
+    },
+    "15.P10": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "4df5feb2a840dccc9bd89fe8",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki121_24",
+      "start": 30256,
+      "end": 32617,
+      "text_sha256": "7553b1f27e78047de8109045667ca3027414a11e35ec97a3c96f964c94916516"
+    },
+    "15.P11": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "b56f2a7d0bfeb67c1a8c1380",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_belgium",
+      "start": 11569,
+      "end": 11833,
+      "text_sha256": "f5d33de84f5dc3c8dda12e74a846f0de0555e69ca04b892c231df1af20b7da6a"
+    },
+    "15.P12": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "206c4cadc70fb578e3983cad",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_italy",
+      "start": 11748,
+      "end": 12061,
+      "text_sha256": "0ab2966543347d9021f0dd26255f9dc99f44b97d75b207b2ab7778be5f6ec421"
+    },
+    "15.P13": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "43fa45e29c2aee90c576dde0",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki105_24",
+      "start": 36144,
+      "end": 38672,
+      "text_sha256": "7fce7751cb94acb1661e331cf4294af16b4b870bba22e98ff12c208e2c792dc5"
+    },
+    "15.P14": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "5d61b4d729ff1e310a5448d8",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_albania",
+      "start": 12893,
+      "end": 13666,
+      "text_sha256": "ab1441365c69bac515f36b328ed127b043da83d4795469e4be2dd3de32c954d4"
+    },
+    "15.P15": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "69ea45c32e66af0e27898c7c",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki266_24",
+      "start": 66935,
+      "end": 67448,
+      "text_sha256": "0ed708e836f5c8bf9ca75df409a4d381bb67c9108bc68da3ff9da69ab28d2db3"
+    },
+    "15.P16": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "15.P17": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "accc717ea21e586944825a0c",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_croatia",
+      "start": 19670,
+      "end": 20915,
+      "text_sha256": "e435cbf687f02a87740d843fbd2bfa67b5b3ebe3d24515f8118a0a8a29187b3c"
+    },
+    "15.P18": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "ec70bc5d010e65f78eec7020",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "case_ki266_24",
+      "start": 53358,
+      "end": 54663,
+      "text_sha256": "9c1905d0c19b9634a505c58c34f21e3b8bd1db4a01e8e44337845e0dbd1b1ec9"
+    },
+    "15.P19": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "15.P20": {
+      "question_id": "pilot_kosovo_011",
+      "passage_id": "43182925d2ca3349d4f0dd89",
+      "pool_hash": "876125dc0e618bc0072536164707ca391b8e288a11fe3836bb7e741d09336c91",
+      "doc_id": "constitution_slovenia",
+      "start": 12926,
+      "end": 13213,
+      "text_sha256": "a56a8783cb6708cd62b79c84feaa39362615e20c51fadf92a08ce0b09d0a0fcc"
+    },
+    "16.P01": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "b7a85d63fcda0a59ead6e1f7",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki105_24",
+      "start": 34325,
+      "end": 36139,
+      "text_sha256": "b0af7e4f9fef0fb765c47ea304e3e6a5c5176d1e5772ab34f05b04694d44dfc5"
+    },
+    "16.P02": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "3905ed7485c0954e52436fd9",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki124_24",
+      "start": 15189,
+      "end": 16334,
+      "text_sha256": "ed072e515cc0d67624f8dcd40f73e4473c65ffcaa6d61ef9a5b3648a65ff62a3"
+    },
+    "16.P03": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "88ff4a71d0d9faee096a3237",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki196_21",
+      "start": 15639,
+      "end": 16742,
+      "text_sha256": "447943dafd98610216e7a09ce3b90572d66a12777dcf070d52e28cda54262686"
+    },
+    "16.P04": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "061a020fac80c18ef46c3788",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki18_25",
+      "start": 23105,
+      "end": 25181,
+      "text_sha256": "38eb637c16d74200f69c632b11f7048b615cf58dfaf0116cfaa7fb89c0a9c5b5"
+    },
+    "16.P05": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "fe52c80947fd3cc90677e75c",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki168_22",
+      "start": 57556,
+      "end": 58879,
+      "text_sha256": "da22494ee93e675cae30900c36cf6811fa2657a37783b25ad700252251daaba8"
+    },
+    "16.P06": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "5d61b4d729ff1e310a5448d8",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_albania",
+      "start": 12893,
+      "end": 13666,
+      "text_sha256": "ab1441365c69bac515f36b328ed127b043da83d4795469e4be2dd3de32c954d4"
+    },
+    "16.P07": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "9a0773f569f50da660486313",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki108_22",
+      "start": 90250,
+      "end": 91629,
+      "text_sha256": "eb98dd9047d89c510ad1bb697e68e51994dede43ae44330881dd5fc785c84e82"
+    },
+    "16.P08": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "47d097db4b42899bf18102a6",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki168_22",
+      "start": 40290,
+      "end": 42623,
+      "text_sha256": "51f9b173b2ce51f22cca7250e63b73c15f8215676bec5ad94c9a1e993f44e191"
+    },
+    "16.P09": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "78665608f4bb5d49a6c4db44",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki18_25",
+      "start": 71911,
+      "end": 73790,
+      "text_sha256": "3273b9dafe172a0ed4a5a213f0e60e687c479d6bba3395513300fdb0b3101dc1"
+    },
+    "16.P10": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "4df5feb2a840dccc9bd89fe8",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki121_24",
+      "start": 30256,
+      "end": 32617,
+      "text_sha256": "7553b1f27e78047de8109045667ca3027414a11e35ec97a3c96f964c94916516"
+    },
+    "16.P11": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "543de3ab77bd70d5d81ff403",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_czech",
+      "start": 10714,
+      "end": 10877,
+      "text_sha256": "acb1816a53a47d1997afccf13d303c2e44f62a7d4e08eae67c95e352584c4b2b"
+    },
+    "16.P12": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "accc717ea21e586944825a0c",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_croatia",
+      "start": 19670,
+      "end": 20915,
+      "text_sha256": "e435cbf687f02a87740d843fbd2bfa67b5b3ebe3d24515f8118a0a8a29187b3c"
+    },
+    "16.P13": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "953401d7841dc0abc9d3531c",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_kosovo",
+      "start": 15891,
+      "end": 17226,
+      "text_sha256": "a356440cb9ca444e34785e3127060d77efebb99daa85bae00cbafcc4df43380e"
+    },
+    "16.P14": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "b4d398a75c5dec47a32fc1c3",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki172_23",
+      "start": 91253,
+      "end": 91861,
+      "text_sha256": "60419d3248e0d32d9cb3b2b9f0eb30f9f21881d16b89034ac79b7df379602d20"
+    },
+    "16.P15": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "165bdceaeb907a9bdeaa9d8a",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_czech",
+      "start": 81840,
+      "end": 82051,
+      "text_sha256": "8850a389d630985568761646e89c7d8cc33b05e4030bfd6c0c4ada1ea414d4da"
+    },
+    "16.P16": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "b56f2a7d0bfeb67c1a8c1380",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_belgium",
+      "start": 11569,
+      "end": 11833,
+      "text_sha256": "f5d33de84f5dc3c8dda12e74a846f0de0555e69ca04b892c231df1af20b7da6a"
+    },
+    "16.P17": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "43182925d2ca3349d4f0dd89",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_slovenia",
+      "start": 12926,
+      "end": 13213,
+      "text_sha256": "a56a8783cb6708cd62b79c84feaa39362615e20c51fadf92a08ce0b09d0a0fcc"
+    },
+    "16.P18": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "135c86a291c1f3a4d902c1a3",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_poland",
+      "start": 9765,
+      "end": 10345,
+      "text_sha256": "115f9ce54bf6960f86f26a41e1962b7378434971789b2a85c5fb72a3b225cec8"
+    },
+    "16.P19": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "480831923433032993965837",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "constitution_france",
+      "start": 19576,
+      "end": 19757,
+      "text_sha256": "d5d47cdf56f6c0fb5981095934492082e695e104f51deff46daa9a5fabe99330"
+    },
+    "16.P20": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "7adeff4714a197793b23e719",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki121_23",
+      "start": 70472,
+      "end": 73153,
+      "text_sha256": "913514b4fbad5248ef67c7d68bde2c0713634483569dafd3349259c36d67081e"
+    },
+    "16.P21": {
+      "question_id": "pilot_kosovo_012",
+      "passage_id": "69ea45c32e66af0e27898c7c",
+      "pool_hash": "c091528ca22c0d00e4f1aeb25f7d99193a6a349b5deba08bdbffcbb5556f2802",
+      "doc_id": "case_ki266_24",
+      "start": 66935,
+      "end": 67448,
+      "text_sha256": "0ed708e836f5c8bf9ca75df409a4d381bb67c9108bc68da3ff9da69ab28d2db3"
+    }
+  }
+}

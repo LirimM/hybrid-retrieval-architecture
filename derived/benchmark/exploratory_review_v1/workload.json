@@ -1,0 +1,33 @@
+{
+  "schema": "exploratory_review_workload_v1",
+  "batches": [
+    {
+      "split": "pilot",
+      "batch": "batch_01_pilot",
+      "questions": 20,
+      "answerable": 16,
+      "negatives": 4,
+      "contexts": 48,
+      "responses": 80,
+      "relevance_passages": 299,
+      "context_label_rows": 150
+    },
+    {
+      "split": "development",
+      "batch": "batch_02_development",
+      "questions": 20,
+      "answerable": 16,
+      "negatives": 4,
+      "contexts": 48,
+      "responses": 80,
+      "relevance_passages": 269,
+      "context_label_rows": 189
+    }
+  ],
+  "questions": 40,
+  "answerable": 32,
+  "negatives": 8,
+  "contexts": 96,
+  "responses": 160,
+  "passage_grades": 568
+}
