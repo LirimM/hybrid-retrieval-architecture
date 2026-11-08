@@ -1,17 +1,17 @@
-# Batch 04 proposed answer and citation reconciliation
+# Batch 04 answer and citation review
 
-Batch 04 remains open pending author approval. The [proposed worksheet](worksheet_proposed.md) and [bound label proposal](labels_proposed.json) cover all 16 questions and 64 blinded responses. No live answer/context labels, frozen sources/gold, model settings, prompts or saved answers were changed.
+Batch 04 is closed. The author approved the reconciled judgments, and the guarded importer applied all 64 records from the [approved worksheet](worksheet_proposed.md) and [bound label proposal](labels_proposed.json). The [import receipt](import_receipt.json) records 180 material claims and 221 citation groups. The approved worksheet and proposal retain their filenames and bytes to preserve receipt hashes. Context labels, frozen sources/gold, model settings, prompts and saved answers were unchanged.
 
 The three CSVs agree with the completed worksheet on all 368 response-level decisions, 175 submitted claims and 177 citation dispositions. Of the 175 submitted quotes, 174 match exact saved-answer substrings. The remaining quote, 11.3 C6, starts with lowercase “in” where the saved answer has uppercase “In”; the proposal corrects that boundary. All 177 unique emitted citation IDs, counted within response, are accounted for.
 
 Substantive judgments were checked independently against the saved responses, actual E passages and frozen adjusted-text references. A formatting match between files is not evidence that a legal judgment is correct. This pass did not introduce outside legal sources or regenerate answers.
 
-The importer dry run validates the proposal against the frozen question, run and source bindings, exact quotes, source offsets, completed schema and citation accounting. Its validation is structural, not an automated correctness judgment. Source-span provenance for correct claims includes the stated R references and their supporting frozen E passages.
+The importer validated and applied the approved records against the frozen question, run and source bindings, exact quotes, source offsets, completed schema and citation accounting. This validation is structural, not an automated correctness judgment. Source-span provenance for correct claims includes the stated R references and their supporting frozen E passages.
 
-## Judgments needing approval
+## Approved judgments
 
-1. **Required facts and qualifications (six changes).** 05.4 F3 becomes correct because the Article 31 violation is stated; the wrong paragraph and invalidated judgment stay separate false claims. 07.2 F2 becomes missing: the separately named KI136/24 sentence gives rejection but omits required unanimity. 09.4 F3 becomes missing because mixed law/fact is stated but absence of a hearing at both instances is not. 11.3 F3 becomes missing: a wrong remand assessment is described without stating the KI124/24 violation outcome. 10.2 Q1 becomes satisfied because its specific priority-category error does not assert a global property/tax rule. 11.3 Q1 becomes satisfied because no overall Article 31 non-violation or underlying entitlement is asserted; the separate-reasoning reminder guards that overclaim rather than penalizing every incomplete answer. The last two are rubric-scope judgments for author approval.
-2. **Court findings versus allegations and comparator cases.** 05.4 E1 §67 reports the applicant allegations and quotes the Article 69(1) deadline; §§68–69 frame the assessment. It supports the deadline (C3), not the applied notification/lost-opportunity findings (C1/C2). 08.1 E3 §120 records the applicant two-postponement assertion, not an independently verified Court finding; propose not_established/unsupported for C3. 02.4 E4 concerns non-use in earlier comparator judgments, while actual KI190/22 non-use is in E3/E5. 15.1 E4 and 15.4 E3/E4 report allegations, not the Court competence finding. 15.4 E6 directly quotes the Supreme Court allocation and supports C4.
+1. **Required facts and qualifications (six changes).** 05.4 F3 becomes correct because the Article 31 violation is stated; the wrong paragraph and invalidated judgment stay separate false claims. 07.2 F2 becomes missing: the separately named KI136/24 sentence gives rejection but omits required unanimity. 09.4 F3 becomes missing because mixed law/fact is stated but absence of a hearing at both instances is not. 11.3 F3 becomes missing: a wrong remand assessment is described without stating the KI124/24 violation outcome. 10.2 Q1 becomes satisfied because its specific priority-category error does not assert a global property/tax rule. 11.3 Q1 becomes satisfied because no overall Article 31 non-violation or underlying entitlement is asserted; the separate-reasoning reminder guards that overclaim rather than penalizing every incomplete answer. The last two are approved rubric-scope judgments.
+2. **Court findings versus allegations and comparator cases.** 05.4 E1 §67 reports the applicant allegations and quotes the Article 69(1) deadline; §§68–69 frame the assessment. It supports the deadline (C3), not the applied notification/lost-opportunity findings (C1/C2). 08.1 E3 §120 records the applicant two-postponement assertion, not an independently verified Court finding; the approved labels are not_established/unsupported for C3. 02.4 E4 concerns non-use in earlier comparator judgments, while actual KI190/22 non-use is in E3/E5. 15.1 E4 and 15.4 E3/E4 report allegations, not the Court competence finding. 15.4 E6 directly quotes the Supreme Court allocation and supports C4.
 3. **Hearing stage matters.** 09.3 E4 §54 explicitly records no express first-instance request, alongside an indirect reference to hearings. Credit the answer explicitly linked report of that first-instance passage; do not read it as denying the later conditional appellate request or credit F2. 09.3 mixed fact/law classification is source-correct under KI41/22 §80 but ungrounded in E5, which is the preceding Agimi comparator discussion. In 09.4 retain the wrong broad no-request premise, but separate the true general non-waiver rule. 09.2 has a source-correct high-level mixed-fact/law hearing conclusion; its KI115/24 factual explanation remains incorrect and its supplied passages do not ground the two target judgments.
 4. **Separate disposal from an invented explanation.** 07.2 gives a correct KI136/24 interim-rejection point, despite its wrong property-case narrative and an ungrounding KI185/21 citation. In 08.3 credit the bare refusal of a hearing and the Rules 44/45 basis under frozen KI237/24 §§122–125, while retaining the unestablished fourth-instance causal explanation and the wrong no-subject interim rationale. Its supplied passages omit the actual disposal, so the newly separated correct claims remain ungrounded.
 5. **Statutory actor and source identity.** KI159/25 §138 really does give PAK exclusive administrative authority over the listed socially-owned enterprises/assets; credit 11.1 C3. Separately retain the answer erroneous attribution to Article 5 of Law 06/L-086: §§135–138 distinguishes that SCSC jurisdiction law from Article 5 of Law 04/L-034 on PAK. In 11.1, E1 supplies Stone Castle status/jurisdiction/no court-established-by-law violation, while E2/E3 supplies the separate inadequate-reasons finding and invalidation/remand. In 11.3, E2 expressly supports the general constitutional-referral rule independently of the unsupported claim that KI159/25 cited KI207/19. In 11.4, Article 224 appears in E3/E6, not E7.
@@ -28,7 +28,7 @@ The importer dry run validates the proposal against the frozen question, run and
 
 ## Answer-level label changes
 
-| Response | Item | Submitted | Proposed | Reason |
+| Response | Item | Submitted | Imported | Reason |
 |---|---|---|---|---|
 | 05.4 | F3 | contradicted | correct | The answer expressly links the lost procedural opportunity to an Article 31 violation. The approved fact does not require a paragraph number. Its wrong paragraph and wrong invalidated judgment remain separately incorrect C4/C5. |
 | 07.2 | F2 | contradicted | missing | The answer gives rejection of the interim request, consistent with R2, but omits unanimity required by this composite fact. Its preceding property-case account remains incorrect under F1 and C1–C3. |
@@ -39,9 +39,9 @@ The importer dry run validates the proposal against the frozen question, run and
 
 ## Complete claim-change index
 
-Claim IDs are retained where possible; gaps after merged claims are intentional. All quotes in the proposal are exact saved-answer substrings. The following lists every changed claim boundary, scope, source reference, correctness or grounding association.
+Claim IDs are retained where possible; gaps after merged claims are intentional. All quotes in the approved worksheet are exact saved-answer substrings. The following lists every changed claim boundary, scope, source reference, correctness or grounding association.
 
-| Response | Claim | Proposed change | Reason |
+| Response | Claim | Approved change | Reason |
 |---|---|---|---|
 | 01.3 | C2 | source references; supporting E passages | E7 §29 expressly reports the Supreme Court use of the termination-notice date. E6 instead gives the later Court correction. |
 | 01.3 | C3 | claim scope; source references; supporting E passages | E7 §29 quotes the Supreme Court 55-day figure. The answer reports that calculation; this does not independently certify the calendar difference. E2 does not contain the count. |
@@ -103,7 +103,7 @@ Claim IDs are retained where possible; gaps after merged claims are intentional.
 
 The same emitted ID may support more than one distinct claim. A citation disposition may move when a supplied passage supports a different inventoried claim; the original answer itself is unchanged.
 
-| Response | Claim | Emitted IDs | Proposed disposition | Reason |
+| Response | Claim | Emitted IDs | Approved disposition | Reason |
 |---|---|---|---|---|
 | 01.1 | C2 | E2 | removed | E2 directly establishes the claim in this response-specific retrieved evidence. |
 | 01.1 | C2 | E2, E3, E6 | added supported | The background calculation and final Court assessment jointly establish that using the termination-receipt date was erroneous. |
@@ -189,7 +189,7 @@ The same emitted ID may support more than one distinct claim. A citation disposi
 
 ## Reconciled totals
 
-| Item | Submitted | Proposed |
+| Item | Submitted | Imported |
 |---|---:|---:|
 | Questions / responses | 16 / 64 | 16 / 64 |
 | Answer-level decisions | 368 | 368 (6 changed labels) |
@@ -197,15 +197,15 @@ The same emitted ID may support more than one distinct claim. A citation disposi
 | Unique emitted citation IDs within responses | 177 | 177 |
 | Citation dispositions / claim associations | 177 | 221 |
 
-37 responses have a proposed label, claim boundary/scope/reference, grounding or citation-association change. Full list: 01.1, 01.3, 02.3, 02.4, 03.1, 03.3, 03.4, 04.2, 04.3, 05.2, 05.4, 06.3, 06.4, 07.1, 07.2, 07.3, 08.1, 08.3, 08.4, 09.2, 09.3, 09.4, 10.2, 11.1, 11.3, 11.4, 12.2, 12.4, 13.1, 13.3, 14.1, 14.3, 14.4, 15.1, 15.3, 15.4, 16.4. Other judgments are retained.
+37 responses have approved label, claim boundary/scope/reference, grounding or citation-association changes. Full list: 01.1, 01.3, 02.3, 02.4, 03.1, 03.3, 03.4, 04.2, 04.3, 05.2, 05.4, 06.3, 06.4, 07.1, 07.2, 07.3, 08.1, 08.3, 08.4, 09.2, 09.3, 09.4, 10.2, 11.1, 11.3, 11.4, 12.2, 12.4, 13.1, 13.3, 14.1, 14.3, 14.4, 15.1, 15.3, 15.4, 16.4. Other judgments are retained.
 
-All records remain proposal/pending until approval. No system identities or partial system rankings were used in this reconciliation.
+All 64 native records are complete after author approval; the archival proposal remains unchanged so its receipt binding stays valid. No system identities or partial system rankings were used in this reconciliation.
 
 ## Progress and next step
 
-Batches 01–03 remain closed: 112/320 final-test answers adjudicated (35%). This proposal does not increase the count. Approval/import of Batch 04 would bring it to 176/320 (55%), leaving Batches 05–07 with 64, 64 and 16 responses. Final-test context review is complete. Pooled relevance and remaining split-specific answer/repeat/control scoring are separate.
+Batches 01–04 are closed: 176/320 final-test answers are adjudicated (55%). Batches 05–06 are prepared as [one combined review package](../batch_05_06/review_guide.md): 32 questions and 128 responses, with one worksheet. Approval and import would reach 304/320 (95%), leaving Batch 07 with four questions and 16 responses. Final-test context review is complete. Pooled relevance and remaining split-specific answer/repeat/control scoring are separate.
 
-Next prompt: “I approve the reconciled Batch 04 judgments. Import them and close the batch, then prepare Batch 05.”
+Next prompt: “Double-check my completed combined Batch 05–06 answer and citation worksheet and flag any changes for approval.”
 
 ## Submitted file fingerprints
 
