@@ -1,0 +1,31 @@
+{
+  "schema": "remaining_diagnostic_handoff_v1",
+  "status": "repeat_reuse_complete_oracle_judgments_pending",
+  "authorized_request": "Verify provenance-bound label reuse for identical repeats, then identify only the new oracle judgments still needed. Preserve the completed main results.",
+  "main_120_outputs_preserved": true,
+  "raw_responses_preserved": true,
+  "new_generations": 0,
+  "repeat_validation_sha256": "097de846837271f81ed24f7ea01164c0ca8d60dcb3e176a192caf8d143216517",
+  "oracle_preparation_sha256": "11fac73ca94bc9493b2a0d35e443e20e7b49b5ec0a1cb962db9448c5763069fe",
+  "repeat_answer_judgments_reused": 240,
+  "repeat_context_judgments_reused": 162,
+  "repeat_relevance_grade_slots_reused": 852,
+  "all_non_timing_repeat_scores_equal_main": true,
+  "additional_independent_questions": 0,
+  "oracle_complete": 1,
+  "oracle_new_prose_reviews": 91,
+  "oracle_grounding_citation_completions": 4,
+  "oracle_new_context_reviews": 95,
+  "oracle_context_matches_independently_checked": 1,
+  "new_oracle_relevance_judgments": 0,
+  "new_oracle_negative_judgments": 0,
+  "software_checks_passed": 16,
+  "local_links_verified": 718,
+  "protected_input_files_verified": 447,
+  "implementation_files_sha256": {
+    "diagnostic_review.py": "bb8f7f8bed00c6ab1757a1c3db6b463ddf8655ea7717b9bbdb1fd9e824f5baf1",
+    "reuse_repeat_labels.py": "7fb9496686bb044fd1047398315d2177d16e67a39d234a217d57403e08db3cfb",
+    "prepare_oracle_review.py": "c719df8a414a6fda7b66eee67e958d8f124a5d637ca6bb945e7fb7bdf051871b",
+    "test_diagnostic_reuse.py": "16966b9739218733f431ce1167177cbd21f14d5e2aea2b6e25f7d2da2fe80150"
+  }
+}

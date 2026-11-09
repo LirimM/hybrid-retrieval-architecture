@@ -1,0 +1,1390 @@
+{
+  "FT-B1-02": {
+    "pool_hash": "46857b533956f2ed9d1ce9cf1cf9d71ec388c9e5eeaa1900a7557f1bb826876e",
+    "origin": "human",
+    "grades": {
+      "0abb404800d5fc07ba823ad7": {
+        "grade": 2,
+        "reason": "Court requires hearing on employment start/duration with applicant and Liquidation Authority; finds Article 31 breach."
+      },
+      "0deddd98d4ff7b62b2e46eeb": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "1c870bc604d1aa1e3944ec4e": {
+        "grade": 0,
+        "reason": "KI190/22 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "1f96eb6767f754d9492863f8": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "285f325a33f2c2f14d2b7087": {
+        "grade": 0,
+        "reason": "KI190/22 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "2c433f12cca44adddff6e2c7": {
+        "grade": 2,
+        "reason": "Operative summary finds Article 31 breach, invalidates appellate judgment and remands for reconsideration."
+      },
+      "55b14998ec81a4b3b018d441": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "5dbe36690b5eeeae2c75291b": {
+        "grade": 1,
+        "reason": "Same KI202/25 litigation and the two claimed sums; gives dispute history, not hearing finding."
+      },
+      "8b403e1616ed511984031b0b": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "9caa5769bd6622c2edd2818c": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "a2974d580505947381d5910d": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "ac68505b46254c378b84fba1": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "b1dab9783f40f8c702fb73f9": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "c356d9f35b9ef0b0019f2bc4": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "ed96b341dd561348640ebdff": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      },
+      "ee30d38d70d966fd840cf274": {
+        "grade": 1,
+        "reason": "Other Special Chamber hearing case supplies analogous legal background, not Fazli Ademi findings."
+      },
+      "f64d3fafe35b9ffc44b8bc38": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different unpaid-salary dispute, not the Fazli Ademi hearing."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "e6b1e86cb7bc80714f9b305f24e55b1acbff75f1c269ea0eda369fbd8baabfb0",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B1-03": {
+    "pool_hash": "7adead27bd6f9a95ddae0ebc1d6bc2a178db25cde0476b4befad70d9d551f666",
+    "origin": "human",
+    "grades": {
+      "219ac80aac488e2c3fcd0cfa": {
+        "grade": 0,
+        "reason": "Other document (case_ki121_23); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "429fc982520c455922dcec61": {
+        "grade": 0,
+        "reason": "Other document (case_ki49_20); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "4df5feb2a840dccc9bd89fe8": {
+        "grade": 0,
+        "reason": "Other document (case_ki121_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "5db2411ac14bb0d96ac0c9aa": {
+        "grade": 0,
+        "reason": "Other document (case_ki121_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "6fcf1047f50ada040b906c6d": {
+        "grade": 0,
+        "reason": "Other document (case_ki121_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "7adeff4714a197793b23e719": {
+        "grade": 0,
+        "reason": "Other document (case_ki121_23); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "7ea747e1311ae8541bb7994e": {
+        "grade": 2,
+        "reason": "Dispositive clauses hold Article 31 violated and invalidate and remand the Supreme Court revision decision."
+      },
+      "950b05c06ce3bcb67543b543": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "992f1908b8a0dbe27f9000d5": {
+        "grade": 0,
+        "reason": "Other document (case_ki278_23); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "a29d91508cb2105d1050a2d2": {
+        "grade": 2,
+        "reason": "Court finds the Supreme Court decision disproportionately impaired Article 31 access to court."
+      },
+      "a553209d4d0e703481ff1a32": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "af59bab9941b5fdc5709bc45": {
+        "grade": 0,
+        "reason": "Other document (case_ki113_25); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "b7a9c392dc72350d19639a81": {
+        "grade": 0,
+        "reason": "Other document (case_ki129_22); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      },
+      "d520f74ec4f8587dae6d13fd": {
+        "grade": 2,
+        "reason": "Court expressly rejects identity nondisclosure because no special justification was supplied."
+      },
+      "df9943a0e5dc107a5f549709": {
+        "grade": 1,
+        "reason": "Identifies the challenged Supreme Court decision and case setting, not its disposition."
+      },
+      "e82eb967a7225ca4a7cc72dc": {
+        "grade": 0,
+        "reason": "Other document (case_ki237_24); does not establish KI241/23 anonymity request or Supreme Court access-to-court disposition."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "ecf13363f5575681c914f3c9f0c4dcafad3a80b100f2a2166c01bd0dd5bc488c",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B1-08": {
+    "pool_hash": "cfa938029ce20abbe1c1a12828f17f6eff1ce071402bdc6ef15492179be16f6d",
+    "origin": "human",
+    "grades": {
+      "23c1a31054ef298af82dcd37": {
+        "grade": 0,
+        "reason": "KI115/24 addresses a different case or legal question, not KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "37ddb3b8ce01c3f34de25081": {
+        "grade": 1,
+        "reason": "Explains judicial activity and delay criteria in another decision, useful only as general comparison background."
+      },
+      "3892a86ff836bc8512498689": {
+        "grade": 0,
+        "reason": "KI121/24 addresses a different case or legal question, not KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "49a6777dc9f7b6f436f85e49": {
+        "grade": 2,
+        "reason": "Explicitly finds KI73/24 courts active and no reasonable-time violation; contrasts delays by court conduct."
+      },
+      "4df5feb2a840dccc9bd89fe8": {
+        "grade": 0,
+        "reason": "KI121/24 addresses a different case or legal question, not KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "57e6278ba15b9bdfa6dddf5d": {
+        "grade": 1,
+        "reason": "States general state obligation to deliver a timely judgment in KI73/24, not its outcome."
+      },
+      "5b6764ace3f792440938dab0": {
+        "grade": 1,
+        "reason": "Provides case-specific reasonable-time criteria through comparison case law, but no outcome for either target."
+      },
+      "5db2411ac14bb0d96ac0c9aa": {
+        "grade": 0,
+        "reason": "KI121/24 addresses a different case or legal question, not KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "6fcf1047f50ada040b906c6d": {
+        "grade": 0,
+        "reason": "KI121/24 addresses a different case or legal question, not KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "724f376648832f5b6c13bdd6": {
+        "grade": 0,
+        "reason": "KI190/22 excerpt does not establish an approved fact about KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "7de69c4a67847c555956ce88": {
+        "grade": 0,
+        "reason": "KI237/24 excerpt does not establish an approved fact about KI64/23 versus KI73/24 reasonable-time outcomes."
+      },
+      "8a1f720dd3d7aeaffe449ed9": {
+        "grade": 1,
+        "reason": "Provides reasonable-time procedure and diligence standards; no requested final outcome."
+      },
+      "ba23ecc687a67556fff436fb": {
+        "grade": 1,
+        "reason": "Lists complexity, conduct and case-importance criteria used in KI73/24, not its final finding."
+      },
+      "c5c6dd69b1ba12fd7fb6a76a": {
+        "grade": 2,
+        "reason": "Section 14 records the Court's unqualified KI73/24 Article 31 no-violation decision (F4, outcome only). It does not supply the reasoning about court activity or prove anything about KI64/23."
+      },
+      "f455e4000bf2bb58db0791d0": {
+        "grade": 1,
+        "reason": "Section 68 states how reasonable time is calculated and assessed and the state's duty to organize timely adjudication. Relevant general background, without either target case's actual duration or outcome."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "f4e627645cf0c796060d9ef626674ae1820af45d48c0c46462423db944b4b903",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B1-11": {
+    "pool_hash": "a04c0dceaef59e78196532354a1a83e7a1c7cfd523613f385f4532e58d90d56e",
+    "origin": "human",
+    "grades": {
+      "0e8275c3778ad448c56fb1bb": {
+        "grade": 0,
+        "reason": "Different source (case_ki106_25) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "20d8d59384df5be2447a60af": {
+        "grade": 0,
+        "reason": "Different source (case_ki121_22) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "29e6dc9717cf4187380a5bc2": {
+        "grade": 0,
+        "reason": "Different source (case_ki168_22) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "2caedf24117c5ee7966b468f": {
+        "grade": 0,
+        "reason": "Different source (case_ki19_26) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "3892a86ff836bc8512498689": {
+        "grade": 0,
+        "reason": "Different source (case_ki121_24) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "47d9a652d8e5350ef949d124": {
+        "grade": 0,
+        "reason": "Different source (case_ki121_24) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "5747fcd49aa2f9374214587e": {
+        "grade": 1,
+        "reason": "Records the prosecution office’s 25 October receipt-based lateness decision and eight-day limit; does not settle the postal filing date."
+      },
+      "5db2411ac14bb0d96ac0c9aa": {
+        "grade": 0,
+        "reason": "Different source (case_ki121_24) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "87aef7864a60744ca2a36561": {
+        "grade": 0,
+        "reason": "Different source (case_ki121_24) does not establish KI272/23 postal filing, eight-day deadline and Article 32 violation."
+      },
+      "8de305ac0bec6c4e09772d68": {
+        "grade": 2,
+        "reason": "Court records postal proof of filing on 23 October, applies Article 444(3) mailing-date rule and finds it within eight days (F1–F2)."
+      },
+      "a3d93d9e79b0eeb611db8aae": {
+        "grade": 1,
+        "reason": "Records admissibility and identifies Article 32 as an alleged legal-remedy issue in section 25. Useful case framing, without the decisive postal proof or final violation; it does not quote the Article 32 guarantee."
+      },
+      "ae39e4b4abb5d6186df96aa4": {
+        "grade": 2,
+        "reason": "Court expressly finds the incorrect deadline calculation denied an effective remedy and violated Article 32 (F3)."
+      },
+      "c2fa79c799aec8870842aafd": {
+        "grade": 1,
+        "reason": "Explains the prosecutorial appeal and Article 32 right at issue, but not the decisive postal evidence or final violation."
+      },
+      "e93d4ce1ffeefd311b3b3135": {
+        "grade": 2,
+        "reason": "Quotes the applicable Article 444(3) postal dispatch rule and the alleged 23 October mailing (F2); mailing evidence is evaluated elsewhere."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "6ba92d860cf59ed8b406fcabf1ad898aa501330e77c52329d684470df4d2862e",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B1-16": {
+    "pool_hash": "08bff36ab979efc1f55efef33e9e0f7e02277bb865fe176b90326ee64089ba67",
+    "origin": "human",
+    "grades": {
+      "291038b1dac3cb0ca12ff712": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "2f4b0caabf273709636ecfac": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "30618fff7f18e3c81aaef265": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "3ee50c470476730fa07a81f6": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "5533aafd16c28c424d5f5c2f": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "5a6c4aa78e9142f9d4b23649": {
+        "grade": 0,
+        "reason": "Other document (constitution_sweden); does not establish Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "69b5a47b0309ff98e76b435a": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "6b2fd5171dfa1db6c49eef05": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "7a81e0a14d0d6ce399d7e609": {
+        "grade": 0,
+        "reason": "Other document (constitution_spain); does not establish Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "81933006321191b43c8502a6": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "8ef3feb49452d2640672b837": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "9749321d9333f762b340f3b4": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "bb708b5835011b03bd726110": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "c1c677d0b429120a3890df7b": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "c54d3884a8c12794b4fd3739": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      },
+      "d73dec019935f4a469fc96f3": {
+        "grade": 2,
+        "reason": "Quotes Article XXIV(1): authorities must act impartially, fairly and promptly and give statutory reasons."
+      },
+      "da072ab92a68d23366c8705f": {
+        "grade": 0,
+        "reason": "This constitution_hungary excerpt addresses other provisions or background, not Hungarian Article XXIV(1) administrative fairness and reasons."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "2afdf1ed5228e636f5e674250ea2c36c096146fcc370346387f6a2cd206e780e",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B2-01": {
+    "pool_hash": "6f5e00e75bcb260e36086c1f0e737c4897c75d6e280e7dfa9a4ef83e42f839cc",
+    "origin": "human",
+    "grades": {
+      "2c72a01d574d7334aa33554e": {
+        "grade": 1,
+        "reason": "Describes Court of Appeals deciding the allocation itself, without constitutional disposition."
+      },
+      "355d6a7d9526e53dbed316fb": {
+        "grade": 1,
+        "reason": "Applicant raises the court-established-by-law issue, not Court’s allocation decision."
+      },
+      "4864bde20518f8cfbfdbb793": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki190_22); no evidence for KI124/24 jurisdiction-conflict resolution."
+      },
+      "4b2632adf8e6fd1e4d4ec56a": {
+        "grade": 1,
+        "reason": "Applicant identifies the Supreme Court as competent under Article 13(7), but this is an allegation."
+      },
+      "55b14998ec81a4b3b018d441": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki115_24); no evidence for KI124/24 jurisdiction-conflict resolution."
+      },
+      "749772532dd1f0bbc542b02c": {
+        "grade": 2,
+        "reason": "KI124/24 quotes Article 13(7) and holds Court of Appeals should have referred the conflict to Supreme Court."
+      },
+      "8bd7a3e743b05dfa7e8bed72": {
+        "grade": 1,
+        "reason": "Discusses Supreme Court competence and legal structure in the applicant’s reasoning, not final finding."
+      },
+      "ae104363d2c1ddcf4ae4e5ee": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 jurisdiction-conflict resolution."
+      },
+      "aef407485e95a2930ae21be6": {
+        "grade": 1,
+        "reason": "Chronology of Commercial Court law entering force provides basis for competence conflict."
+      },
+      "bd05766667fa52561693f308": {
+        "grade": 1,
+        "reason": "KI124/24 describes the allegation and new jurisdictional statute; stops short of holding."
+      },
+      "dded18e2034e15091423d483": {
+        "grade": 1,
+        "reason": "Case procedural history supplies context for competing courts’ subject-matter competence."
+      },
+      "eedf463a72b0f08986e8e3c9": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki184_23); no evidence for KI124/24 jurisdiction-conflict resolution."
+      },
+      "f7445bb46af794ab24c09be5": {
+        "grade": 1,
+        "reason": "Court frames the question whether appellate adjudication exceeded jurisdiction; finding comes later."
+      },
+      "ffc53df407285597a900f212": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 jurisdiction-conflict resolution."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "6cb4a6b806d834d455a3ec69377756b6433b937adb72925950ac1f38440418ac",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B2-07": {
+    "pool_hash": "7e651f3a3e99c6d3445fed61c11c83792e9338c4762e20dbc1ea4c2df2d29577",
+    "origin": "human",
+    "grades": {
+      "14d2e50c8cee68fe32ae276d": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki172_23); no evidence for KI161/25 unanswered salary revision."
+      },
+      "36d0975cd9e39922052a489d": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_22); no evidence for KI161/25 unanswered salary revision."
+      },
+      "56b2e3d4a134510745e04ac6": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki214_23); no evidence for KI161/25 unanswered salary revision."
+      },
+      "5bff428630c9b65970ea5a7d": {
+        "grade": 2,
+        "reason": "KI161/25 finds Supreme Court decided costs while ignoring substantive-law and 2012–2016 salary revision grounds."
+      },
+      "5c726b4591b60fd1340a91ae": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki106_25); no evidence for KI161/25 unanswered salary revision."
+      },
+      "686e4521f07b1ebd858c8c78": {
+        "grade": 1,
+        "reason": "Revision requests additional salary and costs, providing issues raised before Supreme Court."
+      },
+      "6c41619dd38b6d294765f440": {
+        "grade": 1,
+        "reason": "Supreme Court addressed costs and applicant alleges fair-trial defect, without completed constitutional assessment."
+      },
+      "75ee967aa1ab423a0ec078f7": {
+        "grade": 1,
+        "reason": "Documents the Supreme Court’s cost-focused revision decision, but not failure to reason or Article 31 outcome."
+      },
+      "7e46ab6508522ab3623705ec": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_22); no evidence for KI161/25 unanswered salary revision."
+      },
+      "d3553b55a80972bd3ef159bc": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_23); no evidence for KI161/25 unanswered salary revision."
+      },
+      "d53b105e43e97d2ac3e5d103": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki159_25); no evidence for KI161/25 unanswered salary revision."
+      },
+      "d8dfa40944c3ae01936e57b0": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki184_23); no evidence for KI161/25 unanswered salary revision."
+      },
+      "e8369802076592a191464724": {
+        "grade": 1,
+        "reason": "Applicant alleges failure to consider substantive claims, but this is not the Constitutional Court’s decision."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "e615055ce709af0f4497428b121db58b4a43934bd6671d548150998999d916e8",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B2-08": {
+    "pool_hash": "fac13dccc8559c4c79340ff282d7dcf30c8bc3bd4aa0bb1f2f3390368000e7f9",
+    "origin": "human",
+    "grades": {
+      "2c72a01d574d7334aa33554e": {
+        "grade": 0,
+        "reason": "KI124/24 addresses a different case or legal question, not KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "37c1e5a00aa04a68375cd292": {
+        "grade": 2,
+        "reason": "Quotes Article 187(2) service duty and finds no proof the municipal response was served."
+      },
+      "43fa45e29c2aee90c576dde0": {
+        "grade": 2,
+        "reason": "Section 56 expressly finds failure to notify the applicant of the Municipality of Shtime's appeal response and an adversarial-proceedings breach (F1). The earlier Article 46 discussion and later declaratory remedy do not cancel this direct support."
+      },
+      "5207c0b28b1217e170e257db": {
+        "grade": 2,
+        "reason": "States the Supreme Court sought Ministry of Health clarification in legality-protection proceedings and used it."
+      },
+      "57799478397a8ee49e23136c": {
+        "grade": 0,
+        "reason": "KI266/24 excerpt does not establish an approved fact about KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "6fd9245cdf9f84e939d11271": {
+        "grade": 1,
+        "reason": "Records the applicant’s allegation of non-service under Article 187(2), not the Court’s finding."
+      },
+      "7732d5f6923d01183e2aec21": {
+        "grade": 0,
+        "reason": "KI02/23 addresses a different case or legal question, not KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "9029ad705e6b27419c529042": {
+        "grade": 0,
+        "reason": "KI172/23 addresses a different case or legal question, not KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "a24828d160ce4ecad1a645d5": {
+        "grade": 0,
+        "reason": "KI266/24 excerpt does not establish an approved fact about KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "a2974d580505947381d5910d": {
+        "grade": 0,
+        "reason": "KI115/24 addresses a different case or legal question, not KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "aae6189654ee4a91afea3037": {
+        "grade": 0,
+        "reason": "KI266/24 excerpt does not establish an approved fact about KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "bf65885733038b7eb144ca3a": {
+        "grade": 0,
+        "reason": "KI04/24 addresses a different case or legal question, not KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "ca1c6f1ba055d1c60f480689": {
+        "grade": 0,
+        "reason": "KI64/23 excerpt does not establish an approved fact about KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "d6f0e5f5214f989028796c0d": {
+        "grade": 2,
+        "reason": "Court finds unserved Shtime response disadvantaged applicant and breached adversarial proceedings."
+      },
+      "e28af29c09953aa887e7a4ae": {
+        "grade": 2,
+        "reason": "Records Municipality of Shtime’s appeal-response filing, directly establishing its origin."
+      },
+      "e57041960c2efe0a08f5b1fe": {
+        "grade": 0,
+        "reason": "KI64/23 excerpt does not establish an approved fact about KI105/24 versus KI113/25 undisclosed submissions."
+      },
+      "eedf463a72b0f08986e8e3c9": {
+        "grade": 0,
+        "reason": "KI184/23 addresses a different case or legal question, not KI105/24 versus KI113/25 undisclosed submissions."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "412af3db231ea2ae9cc2512f7ff6337abc84f159a8c558a7ffaf2d8366645b25",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B2-11": {
+    "pool_hash": "a3e9518736ac464ef684e79c3d6e227b1a47018f1db87b1694b19a67f7e1fa1e",
+    "origin": "human",
+    "grades": {
+      "0a53f535c07a03068e66018b": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki49_20); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "19109e3352e5331ad8b7cca0": {
+        "grade": 1,
+        "reason": "Separate Kosovo judgment explains compensation can be limited to a declaration; contextual only."
+      },
+      "2bf9ae038e2ccd25bb3e2313": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki161_25); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "355025f415c5cf11d7ff0139": {
+        "grade": 0,
+        "reason": "Same judgment, but this excerpt does not substantiate KI64/23 compensation powers/remedies."
+      },
+      "429fc982520c455922dcec61": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki49_20); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "432ac31f0f5010f0c0368a53": {
+        "grade": 2,
+        "reason": "KI64/23 expressly denies the Constitutional Court authority to award compensation."
+      },
+      "43fa45e29c2aee90c576dde0": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki105_24); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "4df5feb2a840dccc9bd89fe8": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_24); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "6fcf1047f50ada040b906c6d": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_24); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "71a3efbb0d61d294368c3a1f": {
+        "grade": 1,
+        "reason": "Another Kosovo detention judgment explains possible public-authority compensation and the Court’s lack of award power."
+      },
+      "950b05c06ce3bcb67543b543": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki185_21); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "a8300c138d623c48435319d7": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_22); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "ae39e4b4abb5d6186df96aa4": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki272_23); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "b7a85d63fcda0a59ead6e1f7": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki105_24); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "bcbe1bcda95ef1095d2a59d6": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki105_24); no evidence for KI64/23 compensation powers/remedies."
+      },
+      "e5005249594d8483d9b45606": {
+        "grade": 2,
+        "reason": "KI64/23 identifies compensation from public authorities and recourse to regular courts."
+      },
+      "ed2bc8175e18d1efb8eaae5c": {
+        "grade": 1,
+        "reason": "Another Kosovo judgment states the same institutional no-compensation principle, but not KI64/23."
+      },
+      "fbe6bfaadb9709206c7b6d87": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki129_22); no evidence for KI64/23 compensation powers/remedies."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "8b2b02294d1c9c72ce43de8366ce75dcdae39c53ec1f7ff10c743761fb3ccf77",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B3-01": {
+    "pool_hash": "52921de461db044e71c46a88a6da8c66ea9872d6e1ec9cee0c0d480ef7ef0485",
+    "origin": "human",
+    "grades": {
+      "0a53f535c07a03068e66018b": {
+        "grade": 0,
+        "reason": "Other document (case_ki49_20); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+      },
+      "3e61cc5a0213c648f1cb61f0": {
+        "grade": 2,
+        "reason": "KI18/24 explicitly recounts KI190/22 finding of profound, lasting SCSC salary-case divergence."
+      },
+      "432ac31f0f5010f0c0368a53": {
+        "grade": 0,
+        "reason": "Other document (case_ki64_23); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+      },
+      "43cad097caf6ee85c3cf6033": {
+        "grade": 2,
+        "reason": "KI190/22 expressly identifies the available SCSC Joint Panel mechanism and that it was not used."
+      },
+      "5b5155e65f1497f8b430ffd0": {
+        "grade": 1,
+        "reason": "Explains SCSC Joint Panel structure and use in a related KI18/24 case, not KI190/22 itself."
+      },
+      "62c3d6056f6cf2b74797fa8a": {
+        "grade": 2,
+        "reason": "KI190/22 finds long-standing Appellate Panel divergences and an unused harmonization mechanism."
+      },
+      "724f376648832f5b6c13bdd6": {
+        "grade": 2,
+        "reason": "KI190/22 identifies contradictory SCSC salary-compensation judgments under Article 608."
+      },
+      "89446a6b99763fdb1722f192": {
+        "grade": 1,
+        "reason": "KI18/24 applies same divergence/mechanism test to a different applicant; relevant analogy only."
+      },
+      "8e0d4420d2dc27cd054660ea": {
+        "grade": 0,
+        "reason": "Other document (case_ki161_25); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+      },
+      "9792b95b60a0778b64405e4d": {
+        "grade": 1,
+        "reason": "Case heading identifies KI190/22 and SCSC Appellate Panel but no divergence finding."
+      },
+      "a553209d4d0e703481ff1a32": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+      },
+      "c444b7990b0d7ccf4147ebaf": {
+        "grade": 1,
+        "reason": "Describes judicial-divergence doctrine and the need for harmonization mechanisms; no KI190/22 outcome."
+      },
+      "dad1e8459486a0d3a7b7c842": {
+        "grade": 0,
+        "reason": "Other document (case_ki115_24); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+      },
+      "f594a97551a1c69f2649f9a9": {
+        "grade": 0,
+        "reason": "Other document (case_ki171_24); does not establish KI190/22 SCSC divergence and unused Joint Panel."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "404cde85eb44bbc84a4f69af8513e0aa5723ef224237c1df32a35ca943227b5b",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B3-06": {
+    "pool_hash": "c275836d4b484b14cd14effd0371d99ae94266f04319d24bf4aab32a5fab8527",
+    "origin": "human",
+    "grades": {
+      "0a812a46aa2f941e1e8fab20": {
+        "grade": 1,
+        "reason": "Identifies the Supreme Court trademark ruling and registered-mark background, not Article 54 disposition."
+      },
+      "12494642cd1f138293e8d9e3": {
+        "grade": 1,
+        "reason": "Court moves trademark allegations into Article 46 assessment, relevant to the treatment of Article 54."
+      },
+      "18841bdc97e85f8e1f0c8d14": {
+        "grade": 0,
+        "reason": "Other document (constitution_bulgaria); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "19f2ea2fe9c7e71ce6e76b47": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "1b04c8834905d55f79d2564c": {
+        "grade": 0,
+        "reason": "Other document (constitution_france); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "1cace64cc653647e7140b46f": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "29b65b0d8496bb9e7a6c01d3": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "4ef2b62660a6656dd730fee7": {
+        "grade": 1,
+        "reason": "Applicant’s trademark-rights allegations frame the property dispute, not the Article 54 finding."
+      },
+      "6cc86ba051152da2de4a789b": {
+        "grade": 2,
+        "reason": "Court expressly treats Article 54 within the Article 46 analysis and finds no Article 54 infringement."
+      },
+      "761335591486c46313f28408": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "8c16a21978422535ab6eef2b": {
+        "grade": 0,
+        "reason": "This case_ki159_20 excerpt addresses other provisions or background, not KI159/20 Article 54 disposition in trademark case."
+      },
+      "aaf4a2a042e650e440860e1a": {
+        "grade": 1,
+        "reason": "Sets out Article 54 and Article 46 claims and trademark context, without deciding them."
+      },
+      "b287935bbd456c6bbe5e6fe5": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "c5fb7cc9112c82f3a79c54f8": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "d8b9d9a923722ec54e1d144d": {
+        "grade": 0,
+        "reason": "Other document (case_ki185_21); does not establish KI159/20 Article 54 disposition in trademark case."
+      },
+      "f6ba3fb548090d5d88efa528": {
+        "grade": 1,
+        "reason": "Concludes Article 46 not violated, the predicate for subsequent Article 54 treatment; no separate Article 54 holding."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "762b9232b7f98c3698f88aaeb2b553c1e85e6d1fdfb08025b60729f976059140",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B3-08": {
+    "pool_hash": "09448fa1451eda5bb947619fbda6cced4251e6395c255c1b9bc5579205bbc82f",
+    "origin": "human",
+    "grades": {
+      "05550a89b321ffeaec64a1a7": {
+        "grade": 2,
+        "reason": "KI113/21 establishes the ability to challenge the SMS evidence during proceedings."
+      },
+      "16817177c9af806c0ec12229": {
+        "grade": 2,
+        "reason": "KI18/25 identifies other incriminating evidence supporting non-annulment/declaratory relief."
+      },
+      "2a519635ecfa39944fbc8a64": {
+        "grade": 2,
+        "reason": "KI113/21 determines the applicant could contest the SMS evidence and courts considered the objections."
+      },
+      "43182925d2ca3349d4f0dd89": {
+        "grade": 0,
+        "reason": "Slovenia provision, not evidence of the SMS/minor-testimony fair-trial findings."
+      },
+      "51dbc07abeef9b551c46bf54": {
+        "grade": 1,
+        "reason": "KI18/25 procedural history of narcotics evidence, without final unlawfulness or remedy finding."
+      },
+      "6787fb379fd3b424faffbe32": {
+        "grade": 2,
+        "reason": "KI113/21 directly distinguishes privacy breach from Article 31 fairness; SMS were not sole or decisive."
+      },
+      "6c4d097bfe95be361847e51b": {
+        "grade": 2,
+        "reason": "The procedural account records that the applicant actually contested the retroactive SMS evidence before the Supreme Court and received a response (F2). The Supreme Court's assessment is not treated as the Constitutional Court's overall fair-trial conclusion."
+      },
+      "7a00e136a9ab0a9f812b3214": {
+        "grade": 2,
+        "reason": "Section 128 expressly recalls the privacy violation from the retroactive interceptions as already found by the Court (F1). Section 126's sole-or-decisive discussion concerns witness C, not the SMS messages; it does not establish F3 for SMS."
+      },
+      "7bdbb0f87f24ba8690f74682": {
+        "grade": 2,
+        "reason": "KI113/21 directly finds retroactive SMS extraction infringed Article 36 privacy."
+      },
+      "934f93524d9a1993da61e2da": {
+        "grade": 2,
+        "reason": "Sections 90-91 record challenges to retroactive SMS evidence at trial and on appeal, with responses from the ordinary courts (F2). The Constitutional Court's ultimate Article 31 finding is not supplied by this passage."
+      },
+      "953401d7841dc0abc9d3531c": {
+        "grade": 1,
+        "reason": "Kosovo Article 31 sets the overarching fair-trial norm, without deciding either criminal case."
+      },
+      "9dbd9b6663f44a0dfcf44263": {
+        "grade": 1,
+        "reason": "Applicant identifies retroactive SMS and privacy/fair-trial concerns, not the Court’s findings."
+      },
+      "b861ddd64c8197375de4668a": {
+        "grade": 1,
+        "reason": "KI18/25 presents the disputed minor testimony and statutory-exemption allegation, not its adjudication."
+      },
+      "edb55443419843e4540c0b87": {
+        "grade": 1,
+        "reason": "KI113/21 explains the criteria for fair-trial review of contested SMS, without giving the final result."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "403e9c43ef833c5f03c1ab279aa7df93873426cfd14ea88bd847e7787e7e4d17",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B3-13": {
+    "pool_hash": "8b57a90001825a498daa0955c5d3b31d556f03db1246f56619c5515690404a87",
+    "origin": "human",
+    "grades": {
+      "056b5b9422f41cf39c0f06d3": {
+        "grade": 0,
+        "reason": "Other document (constitution_italy); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "061a020fac80c18ef46c3788": {
+        "grade": 1,
+        "reason": "Records applicant’s derivative Articles 29/33 allegations, not a Court conclusion."
+      },
+      "0f2d591b854b51ba38cfa105": {
+        "grade": 0,
+        "reason": "Other document (case_ki241_23); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "135c86a291c1f3a4d902c1a3": {
+        "grade": 0,
+        "reason": "Other document (constitution_poland); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "150b66c6ff978fd900d98f40": {
+        "grade": 0,
+        "reason": "Other document (constitution_albania); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "165bdceaeb907a9bdeaa9d8a": {
+        "grade": 0,
+        "reason": "Other document (constitution_czech); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "16817177c9af806c0ec12229": {
+        "grade": 1,
+        "reason": "Describes declaratory Article 31 result, helpful context but does not dispose of Articles 29/33."
+      },
+      "206c4cadc70fb578e3983cad": {
+        "grade": 0,
+        "reason": "Other document (constitution_italy); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "20741e628f24a65bac6dab31": {
+        "grade": 0,
+        "reason": "Other document (case_ki159_25); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "27bb5ac3641976f232908c7e": {
+        "grade": 0,
+        "reason": "Other document (case_ki159_25); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "3867e35f0a652bd219fbc039": {
+        "grade": 0,
+        "reason": "Other document (constitution_albania); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "4b1bf44b08051dfb385d9854": {
+        "grade": 0,
+        "reason": "Other document (case_ki106_25); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "78665608f4bb5d49a6c4db44": {
+        "grade": 2,
+        "reason": "Court expressly finds Articles 29 and 33 were not separately substantiated as violations."
+      },
+      "aa2ea85b042560bbd5e2fd6e": {
+        "grade": 1,
+        "reason": "Introduces Court assessment of Articles 29 and 33 as additional claims; no substantive finding yet."
+      },
+      "b6adb708aaa5f884163eaaef": {
+        "grade": 0,
+        "reason": "Other document (case_ki129_22); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "b7a85d63fcda0a59ead6e1f7": {
+        "grade": 0,
+        "reason": "Other document (case_ki105_24); does not establish KI18/25 disposition of Articles 29 and 33."
+      },
+      "b861ddd64c8197375de4668a": {
+        "grade": 0,
+        "reason": "This case_ki18_25 excerpt addresses other provisions or background, not KI18/25 disposition of Articles 29 and 33."
+      },
+      "e53fb89c6d67b19ef70e36cd": {
+        "grade": 0,
+        "reason": "Other document (case_ki278_23); does not establish KI18/25 disposition of Articles 29 and 33."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "27dc6d2873d61f9ec70dcc943d622b1a1fd9430726a70d7438a53b91f200c41a",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B3-16": {
+    "pool_hash": "b00d9d3754427216f19583ef4c6402c04402adc3a1a28cc1c93e79531fe247bb",
+    "origin": "human",
+    "grades": {
+      "01c9a03e5d1e430113106f52": {
+        "grade": 0,
+        "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "0bb4ecb779f0ed12dd514dc8": {
+        "grade": 0,
+        "reason": "Luxembourg provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "145c5e0c716d5338053365f5": {
+        "grade": 2,
+        "reason": "Swedish Instrument Chapter 2 Article 1 enumerates freedom of expression and its forms."
+      },
+      "1f97bb0dda636929598b5a7c": {
+        "grade": 0,
+        "reason": "Czech provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "24a1ce923ce2e4a4d5597a0c": {
+        "grade": 0,
+        "reason": "Germany provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "2c4cb5eb65088838443662c2": {
+        "grade": 0,
+        "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "55b76bfc223a454fb832ef5b": {
+        "grade": 0,
+        "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "66dff8c706870681925b5317": {
+        "grade": 0,
+        "reason": "Other provision in target constitution; does not address French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "6e3022c302d1d8a4e82c4075": {
+        "grade": 1,
+        "reason": "Swedish Chapter 2 limits expression in specified circumstances; background rather than the target Article 1 guarantee."
+      },
+      "7f94da6391408a5c5a67a449": {
+        "grade": 1,
+        "reason": "Swedish Freedom of the Press Act concerns related print-expression rights, not the specified Instrument chapter."
+      },
+      "9c0c9af8e6ce9b4989ee1f24": {
+        "grade": 1,
+        "reason": "Swedish media-specific Freedom of Expression Fundamental Law provides adjacent context, not Chapter 2 Article 1."
+      },
+      "a5511632fd807be5e3ecdcae": {
+        "grade": 0,
+        "reason": "Germany provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "bb593263575bc56fb0cf764c": {
+        "grade": 0,
+        "reason": "Kosovo provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "c5887ff5bba57aa73d8194fe": {
+        "grade": 0,
+        "reason": "Croatia provision, not evidence of French Declaration Article 11 or Swedish Instrument Chapter 2 Article 1."
+      },
+      "c9606714d61f2a645a9de7e3": {
+        "grade": 1,
+        "reason": "Swedish media publication right is related but governed by a different Fundamental Law provision."
+      },
+      "e4c5306df3fd4c9edd820b99": {
+        "grade": 2,
+        "reason": "French Declaration Article 11 explicitly guarantees communication of ideas and opinions, subject to abuse defined by law."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "29622f52b6c80ded91f2bef72737f82568e33263113cd4fba306dfa61c91ab4e",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B4-01": {
+    "pool_hash": "d777de40f230e10f351283b35d4905989f709b1ad9a0bf26c587ea418af87d80",
+    "origin": "human",
+    "grades": {
+      "03628436405cc7be67ff4db6": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "0abb404800d5fc07ba823ad7": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki202_25); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "205edb1d2e4387b4cb80b640": {
+        "grade": 1,
+        "reason": "Section 39 states the actual length-of-proceedings complaint, its alleged period and the asserted reasonable-time criteria. Useful background, but the applicant's requested violation finding is not the Court's disposition."
+      },
+      "2c72a01d574d7334aa33554e": {
+        "grade": 0,
+        "reason": "Same judgment, but this excerpt does not substantiate KI124/24 delay-complaint disposition."
+      },
+      "47d9a652d8e5350ef949d124": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_24); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "49a6777dc9f7b6f436f85e49": {
+        "grade": 1,
+        "reason": "Section 124 gives the reasonable-time principle that employment disputes merit particular expedition. Relevant doctrinal background to KI124/24, but the tax case's no-violation finding does not establish the target case's duration or disposition."
+      },
+      "4b35dcd06123e89686c5e7ff": {
+        "grade": 2,
+        "reason": "KI124/24 directly documents procedural steps and parties’ lack of contribution to delay in the relevant period."
+      },
+      "5dc0ef8d16a25fa44e10eed5": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki106_25); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "64a52dfe62b51a0665380ff8": {
+        "grade": 0,
+        "reason": "Czech provision, not evidence of KI124/24 delay-complaint disposition."
+      },
+      "87aef7864a60744ca2a36561": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_24); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "899858b4a7cbbcbdde673cbb": {
+        "grade": 1,
+        "reason": "Separates length-of-proceedings analysis from the jurisdictional Article 31 finding, but gives no duration outcome."
+      },
+      "8c0ea233ebcf7592d667fb1f": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki121_24); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "d9233b47f8c685a3c35223b2": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki177_22); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "f594a97551a1c69f2649f9a9": {
+        "grade": 0,
+        "reason": "Different Kosovo case (ki171_24); no evidence for KI124/24 delay-complaint disposition."
+      },
+      "f7445bb46af794ab24c09be5": {
+        "grade": 0,
+        "reason": "Same judgment, but this excerpt does not substantiate KI124/24 delay-complaint disposition."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "48eb5bd25dbac9a0a5fcc9d4e99eeabd3060a39c655d3756e8a7d492feab38d0",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B4-04": {
+    "pool_hash": "4e45f77109ca67554f8ecafbee9cc3a6346b4c0c87fde94d3ff9d3a07a668fad",
+    "origin": "human",
+    "grades": {
+      "1618e3a1845e1d50eaa1321c": {
+        "grade": 1,
+        "reason": "Section 93 explains restricted reopening and legitimate expectations in executing res judicata decisions. Useful background, but it does not determine the status of Ministry decision A-188/18 or the four later acts."
+      },
+      "1a7cdb6be2de54c0930911cb": {
+        "grade": 1,
+        "reason": "Records submissions and parties’ positions about enforcement and property, but not the Court’s final holdings."
+      },
+      "29ff0f9f7aff70f2b6092773": {
+        "grade": 0,
+        "reason": "Different source (case_ki156_20) does not establish KI02/23 Ministry A-188/18 res judicata and four invalidated acts."
+      },
+      "5c726b4591b60fd1340a91ae": {
+        "grade": 0,
+        "reason": "Different source (case_ki106_25) does not establish KI02/23 Ministry A-188/18 res judicata and four invalidated acts."
+      },
+      "69388a8ca1211dcc461bbbdc": {
+        "grade": 0,
+        "reason": "Different source (case_ki266_24) does not establish KI02/23 Ministry A-188/18 res judicata and four invalidated acts."
+      },
+      "69ea45c32e66af0e27898c7c": {
+        "grade": 0,
+        "reason": "Different source (case_ki266_24) does not establish KI02/23 Ministry A-188/18 res judicata and four invalidated acts."
+      },
+      "7baa16d8daa1057de9bdcde2": {
+        "grade": 1,
+        "reason": "Section 182 explains finality, the prohibition of a disguised fresh appeal, and limited reopening. Useful res judicata background; the later financial-expertise history belongs to another case."
+      },
+      "8c86cd4eaefd0f7432cbbc48": {
+        "grade": 2,
+        "reason": "Court’s official decision summary directly identifies the final Ministry decision and the four acts offending Articles 31 and 46 (F1–F4)."
+      },
+      "905d065ca8947b2668d6eef5": {
+        "grade": 2,
+        "reason": "Operative KI02/23 judgment declares Ministry decision A-188/18 upheld by Ac.4881/19 res judicata, and four later acts contrary to both Articles 31 and 46 (F1–F4)."
+      },
+      "954fac338510c70f44be32c0": {
+        "grade": 1,
+        "reason": "Section 92 explains when a decision becomes res judicata and the substantial/compelling exception to reopening. Useful legal background to KI02/23 finality, without identifying its Ministry decision or later invalid acts."
+      },
+      "b84f3217e70ea50cfa96a937": {
+        "grade": 2,
+        "reason": "KI02/23 identifies the Ministry decision A-188/18 as the final enforceable title and its confirmation in Ac.4881/19 (F1–F2)."
+      },
+      "ba4754d7a9339d5ce7967db2": {
+        "grade": 2,
+        "reason": "KI02/23 finds the appellate endorsement final/binding and identifies the Ministry A-188/18 decision to be implemented (F1–F2)."
+      },
+      "d4e10b748aae93b927c052c6": {
+        "grade": 0,
+        "reason": "Different source (case_ki156_20) does not establish KI02/23 Ministry A-188/18 res judicata and four invalidated acts."
+      },
+      "fc19a2da073fa894494f73ba": {
+        "grade": 0,
+        "reason": "Different source (case_ki266_24) does not establish KI02/23 Ministry A-188/18 res judicata and four invalidated acts."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "18e58324f5659d0b6591e8d6867bc08ae10e64e77cfeca63ade92cf740ea9133",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B4-08": {
+    "pool_hash": "cbbe276c0fc7a890274310de5e97e56fb53cc6be97c63ac26fa4ef720f2e8963",
+    "origin": "human",
+    "grades": {
+      "0862631fdb51ed8c99135ca2": {
+        "grade": 0,
+        "reason": "KI41/22 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      },
+      "0aff2bf5bb7d60ce34e24b72": {
+        "grade": 0,
+        "reason": "KI177/22 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      },
+      "157a54494119aa18ece91f48": {
+        "grade": 0,
+        "reason": "KI04/24 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      },
+      "2150522d375cdd4ece0f05fe": {
+        "grade": 0,
+        "reason": "KI41/22 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      },
+      "31325d24722b37ec7c0829db": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different wage-claim reasoning issue, not the specified divergence mechanisms."
+      },
+      "4b74faa5d3731265a0adf577": {
+        "grade": 1,
+        "reason": "Documents another tobacco-enterprise wage claim in SCSC consistency comparison."
+      },
+      "51c12954c9987e6dd41633dd": {
+        "grade": 1,
+        "reason": "Offers individual tobacco-enterprise salary cases as context for divergent SCSC outcomes."
+      },
+      "58b1159e51bec9f3e4de0620": {
+        "grade": 1,
+        "reason": "Introduces KI18/24 review of divergent SCSC colleague judgments but does not find non-use of mechanism."
+      },
+      "89446a6b99763fdb1722f192": {
+        "grade": 2,
+        "reason": "Court finds long-standing SCSC divergence and failure to use internal harmonization mechanism."
+      },
+      "8b403e1616ed511984031b0b": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different wage-claim reasoning issue, not the specified divergence mechanisms."
+      },
+      "9caa5769bd6622c2edd2818c": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different wage-claim reasoning issue, not the specified divergence mechanisms."
+      },
+      "ac68505b46254c378b84fba1": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different wage-claim reasoning issue, not the specified divergence mechanisms."
+      },
+      "b1dab9783f40f8c702fb73f9": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different wage-claim reasoning issue, not the specified divergence mechanisms."
+      },
+      "b7aaed7f3eaf187d3bccddee": {
+        "grade": 1,
+        "reason": "Describes the property-ownership litigation underlying KI49/20, not the KI145/18 reasoning failure."
+      },
+      "c2be4693f62a8f1483e107b3": {
+        "grade": 0,
+        "reason": "KI168/22 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      },
+      "c356d9f35b9ef0b0019f2bc4": {
+        "grade": 0,
+        "reason": "KI115/24 concerns a different wage-claim reasoning issue, not the specified divergence mechanisms."
+      },
+      "d8dfa40944c3ae01936e57b0": {
+        "grade": 0,
+        "reason": "KI184/23 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      },
+      "e1611ab2164785d2704a7cde": {
+        "grade": 0,
+        "reason": "KI177/22 addresses a different case or legal question, not KI49/20 versus KI18/24 divergent case law."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "3b63dce0c0d9199680e5ee3fc7ffe3f1276c13c7966f03cc2a97689550f79d26",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  },
+  "FT-B4-10": {
+    "pool_hash": "3a3ee18bf0dda0a77e1525eb2599d5598b185e866bf43790c2666e768b571473",
+    "origin": "human",
+    "grades": {
+      "028e7e0b6ed76fe13396f880": {
+        "grade": 0,
+        "reason": "Different source (case_ki185_21) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "19f2ea2fe9c7e71ce6e76b47": {
+        "grade": 0,
+        "reason": "Different source (case_ki185_21) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "1baea68c4a2134c97479daef": {
+        "grade": 0,
+        "reason": "Different source (case_ki113_21) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "2a1c0e2cc4be98e8fd41569b": {
+        "grade": 0,
+        "reason": "Different source (case_ki168_22) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "47d097db4b42899bf18102a6": {
+        "grade": 0,
+        "reason": "Different source (case_ki168_22) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "4a93c9e55d6e4661ba4ab0e8": {
+        "grade": 0,
+        "reason": "Different source (case_ki04_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "4f4a560de21cd1d7fbac6bd0": {
+        "grade": 0,
+        "reason": "Different source (case_ki04_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "5a26ac4f0f47864600381023": {
+        "grade": 0,
+        "reason": "Different source (case_ki237_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "6f088af986ffcb6ef30a8bcb": {
+        "grade": 0,
+        "reason": "Different source (case_ki04_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "761335591486c46313f28408": {
+        "grade": 0,
+        "reason": "Different source (case_ki185_21) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "7b38e0c1083cdb646923f1f1": {
+        "grade": 0,
+        "reason": "Different source (case_ki04_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "7f4817af99ab4a73323ae11c": {
+        "grade": 0,
+        "reason": "Different source (case_ki237_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "89cc578426c11e74d3abb893": {
+        "grade": 0,
+        "reason": "Different source (case_ki185_21) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "8eacd9f5fa201e4c536912c1": {
+        "grade": 0,
+        "reason": "Different source (case_ki11_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "8edc64ec81e8e3e22b84d31c": {
+        "grade": 2,
+        "reason": "KI136/24 directly orders regular courts to respect the chosen Serbian official language in ongoing proceedings and decisions (F1)."
+      },
+      "a1dfd1b2d3040953429a5ef9": {
+        "grade": 0,
+        "reason": "Different source (case_ki11_24) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "b6adb708aaa5f884163eaaef": {
+        "grade": 0,
+        "reason": "Different source (case_ki129_22) does not establish KI136/24 official-language measures and interim request outcome."
+      },
+      "d5e08ecd7001949e9b335b40": {
+        "grade": 0,
+        "reason": "Different source (case_ki196_21) does not establish KI136/24 official-language measures and interim request outcome."
+      }
+    },
+    "reuse_provenance": {
+      "method": "identical_hashed_pool_v1",
+      "source_file": "derived/benchmark/final_experiment_v1/reviews/main/final_test/relevance_labels.json",
+      "source_pool_sha256": "fd39bd2cdbb54422ca11d266c00adab8c3c453415a0d76e1f987deb1b3e4e32c",
+      "source_run": "main",
+      "target_run": "repeat_2",
+      "new_human_judgment": false
+    }
+  }
+}

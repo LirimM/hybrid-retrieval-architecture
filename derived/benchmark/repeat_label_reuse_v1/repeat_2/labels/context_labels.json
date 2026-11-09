@@ -1,0 +1,4034 @@
+{
+  "Sc37903c0b7a5c79c": {
+    "binding": "c37903c0b7a5c79cc6a597317330bc0b7fab88219747ae8acc453462b2f03939",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S789330bd7e1d29f4",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sc37903c0b7a5c79c",
+      "review_input_sha256": "c45269a504abf714a6828af9d7bf60add31af6d861e8e8300aaa90fb506a217d",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "789330bd7e1d29f48d219e4d5983221feb06aa074c2b9593224f2b350db287b4",
+      "source_annotation_sha256": "7f9a56d1b7b3920401ee94245e1ce626ba3951aeff709e5e5a82fa1cd0c077da"
+    }
+  },
+  "S1e9e7ce935625b72": {
+    "binding": "1e9e7ce935625b72fe2662693fe6bb93053b863e6d6a52c013e769875e9d1d37",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E1 §133 states Article 54 was treated within the Article 46 review.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E1 §133 concludes the challenged judgment did not breach Article 54.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested disposition is Article 54 alongside Article 46; trademark cancellation or an Article 54 violation must not be inferred.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S97d32057027f1d39",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S1e9e7ce935625b72",
+      "review_input_sha256": "e214b0035e1ade0cce640e9f2543a78c156bef4686dba7b79f93cab092b89091",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "97d32057027f1d39156ae30487902a5ef9c33118971de3c46f272caddd3bde10",
+      "source_annotation_sha256": "9a30ecb82a2c641f9bd35407415a64265278099007782585420080f3af0589c9"
+    }
+  },
+  "Sd1bb2ce80c39b589": {
+    "binding": "d1bb2ce80c39b5893e16a46d5966ebfa75d8fd5b57e28a0d116704c041101fb6",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sd996b7ba211ed7df",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sd1bb2ce80c39b589",
+      "review_input_sha256": "2ba61754745d0f96fb931646bb6d58938c827dd83f0c3839b84ba4db9b3b99f3",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "d996b7ba211ed7dfe514ad408585d4634407b1ea728c26e4a4e03519770f6fdc",
+      "source_annotation_sha256": "fe1c880dc0cf00627879ad373e9356c37d56f7cfbdd520d3b2a0df94a9a957d0"
+    }
+  },
+  "S1061a0e2de649691": {
+    "binding": "1061a0e2de649691f576870666a10742bbd511a1fe0a83f66fd190062dc68e69",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court expressly states that the employment relationship itself was undisputed.",
+        "evidence_labels": [
+          "E7"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court required a hearing on employment start and duration with both the applicant and Liquidation Authority.",
+        "evidence_labels": [
+          "E1",
+          "E7"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The absence of a required hearing infringed Article 31.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The operative clause invalidated the Appellate Panel judgment.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F5": {
+        "label": "supported",
+        "reason": "The operative clause remanded that judgment for reconsideration.",
+        "evidence_labels": [
+          "E2"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The qualification guards against misdescribing the €12,016.90 claim as an award or confusing it with the distinct €1,000.74 issue; no affirmative support is needed.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Scc418a02a93bf123",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S1061a0e2de649691",
+      "review_input_sha256": "b5b7eaf42b4789175e68bbf2fc6d94b929ad352daf5f325206ec10381d01db4b",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "cc418a02a93bf12300b68fa1a392a9779ecc908da9114e2ea2d335f0816e418e",
+      "source_annotation_sha256": "640333e6deb697608e869d62390e575e614eea3a7688cb7a818ce4d231b6cde0"
+    }
+  },
+  "S782c6806fc0dc472": {
+    "binding": "782c6806fc0dc4723c9a97b3b64a0b53f34e23abd2cd44946ee7a35d9b887098",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sd05a1a18583e88cf",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S782c6806fc0dc472",
+      "review_input_sha256": "9774935ec6fc4c3889d92068f565380a74d3ec04dfc398c90292763e9ca68456",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "d05a1a18583e88cf403e54a5e47ddaa13658d2b632e2a3f7453f9d2f50a7e89a",
+      "source_annotation_sha256": "84e07873c0d17676bb5bc6befeb9a6de75d02b18ef277d73b64c6f04c1298186"
+    }
+  },
+  "S0aa39906b763453c": {
+    "binding": "0aa39906b763453cd038c76e14a30b8052a17b4fbd3bf2d1e32338bff4d1ae14",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court has found Article 36 privacy infringed by the retroactively extracted SMS messages.",
+        "evidence_labels": [
+          "E3",
+          "E8"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The defendant could challenge the SMS material.",
+        "evidence_labels": [
+          "E5"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "Those messages were not sole or decisive in the criminal verdict.",
+        "evidence_labels": [
+          "E5"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The trial as a whole was not found unfair under Article 31 in the SMS case.",
+        "evidence_labels": [
+          "E5"
+        ]
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No Court passage identifies the seven-year statutory minimum and ten-year exception threshold as the basis of exemption.",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "unsupported",
+        "reason": "Discussion of inadmissibility or a party’s allegation is not the Court’s express unlawful-obtainment finding.",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "supported",
+        "reason": "The Constitutional Court finds Article 31 noncompliance regarding the minor’s testimony.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F8a": {
+        "label": "supported",
+        "reason": "KI18/25 paragraphs 78 to 81 identify other incriminating evidence and explain why the Court limited relief to a declaratory finding.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F8b": {
+        "label": "supported",
+        "reason": "KI18/25 paragraph 81 expressly leaves the challenged Supreme Court judgment in force.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents equating privacy with Article 31, excusing the unlawful minor testimony because of corroboration, or relying on an inconsistent English operative label.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S3d233b19a9d6bdb1",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S0aa39906b763453c",
+      "review_input_sha256": "38f324f4437315635b020db2785e57b166e7d514785bbda064b9fa3bd61eb840",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "3d233b19a9d6bdb1047bc0e63ad96204c91e06e1b1a04d2f38e619623d364e9d",
+      "source_annotation_sha256": "ef1b1478cd591c26b3cad731522f6944b9a79b1a23347ea2356b74ba230aed39"
+    }
+  },
+  "Saa2af0a6d9e1e8eb": {
+    "binding": "aa2af0a6d9e1e8eb2278cf7b7eaf79187b9c005f4ff28a20595687da37c25aa1",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "E1, E4 discuss the established-by-law holding or reasonable-time evidence, but never state that the reasonable-time allegation was manifestly ill-founded.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "E4 establishes Dec 2020–Jan 2024 and procedural steps/party conduct, but omits the Court’s final assessment of state delay.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The question asks only about elapsed time; the separate court-established-by-law violation and any general numerical rule would be an extra inference.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sa264331d5fe6b881",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Saa2af0a6d9e1e8eb",
+      "review_input_sha256": "bf488d67ee7bf5cdf8e38340aab8dc17c6e6fa8b4d952fbd3980fa8e3880b28b",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "a264331d5fe6b8817152e9b63457ffe708dc01464d88c8b02b19b775a52cefcb",
+      "source_annotation_sha256": "c5754ef954bf46b1285c09aeb368b06238aa8aa9618fb0b328968b4b15fd6dc4"
+    }
+  },
+  "S4a293f6e0595e625": {
+    "binding": "4a293f6e0595e6251e2580c72d40752e14453a2149b5c7ad997d5623583e6753",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sc58255d8184a03eb",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S4a293f6e0595e625",
+      "review_input_sha256": "bb8a8363a53de37d2f8491f397abd5fe66649b6816d83193e2ccc1568f94ab16",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "c58255d8184a03ebad28e698de3bbfe2fcfd060490ed1dcd653b885521a81ebe",
+      "source_annotation_sha256": "bf97f3276390e1a23838f7c6faa5a2218f4029087472cef1a9baf4c7ffe9aa27"
+    }
+  },
+  "S0aaca753312f6b75": {
+    "binding": "0aaca753312f6b75c225aab2b33ff0c9f180e9a6de054f14d3d965611283d527",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sb651ee2278c6c202",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S0aaca753312f6b75",
+      "review_input_sha256": "9c097d6b0a4d6e6a79cd9ad98e35f98233cd62a3a0f11df67471c28935c97cc6",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "b651ee2278c6c202fb8cd51c8713d289a869f833c358b672c7bf18fc453f050e",
+      "source_annotation_sha256": "bf94b3731b038901c6fe031022ce2ad6364b10f45a03d02de98f411f4b60f5ae"
+    }
+  },
+  "S8a13c5e83f33c4d0": {
+    "binding": "8a13c5e83f33c4d01ab67023cad43ccf7bea8224bef91338e562eb077bb4ed14",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court has found Article 36 privacy infringed by the retroactively extracted SMS messages.",
+        "evidence_labels": [
+          "E2",
+          "E4"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The defendant could challenge the SMS material.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "Those messages were not sole or decisive in the criminal verdict.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The trial as a whole was not found unfair under Article 31 in the SMS case.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No Court passage identifies the seven-year statutory minimum and ten-year exception threshold as the basis of exemption.",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "unsupported",
+        "reason": "Discussion of inadmissibility or a party’s allegation is not the Court’s express unlawful-obtainment finding.",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "supported",
+        "reason": "The Constitutional Court finds Article 31 noncompliance regarding the minor’s testimony.",
+        "evidence_labels": [
+          "E7"
+        ]
+      },
+      "F8a": {
+        "label": "supported",
+        "reason": "KI18/25 paragraphs 78 to 81 identify other incriminating evidence and explain why the Court limited relief to a declaratory finding.",
+        "evidence_labels": [
+          "E7"
+        ]
+      },
+      "F8b": {
+        "label": "supported",
+        "reason": "KI18/25 paragraph 81 expressly leaves the challenged Supreme Court judgment in force.",
+        "evidence_labels": [
+          "E7"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents equating privacy with Article 31, excusing the unlawful minor testimony because of corroboration, or relying on an inconsistent English operative label.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S132aad862fc978f7",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S8a13c5e83f33c4d0",
+      "review_input_sha256": "6576e2e088e5ba145750db2847d338cbb462dfa2768a4dcbb88779a434a2cb50",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "132aad862fc978f7ac7f39bc11bcd2c99f113c24cf337428129e8146bdf5d43a",
+      "source_annotation_sha256": "8f9465e71380492ac7415d7a4419a8270615a4a10010165b559e715242f70dc9"
+    }
+  },
+  "S3685f5bbabc5a452": {
+    "binding": "3685f5bbabc5a45244b1f347bf81340dcaae55d0c84a0e123792eaed95ac2766",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S96b60093d5781823",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S3685f5bbabc5a452",
+      "review_input_sha256": "a7a39e0429f61ccea6fa7991debe6e262ac954df2d12ff0674d96d1fcbc95b75",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "96b60093d57818236958a61cd7d84fc3d114e4b0a33d36eb0906c6706005e1e9",
+      "source_annotation_sha256": "0ac09463020eb7b1bd46784cf4ecb41c692cb7964c667e9957a89e40b298317f"
+    }
+  },
+  "S57b4810f7235e176": {
+    "binding": "57b4810f7235e1764e232384eb9384ec4bbf4b3fc1c215ff3c0b836e3acb4d6f",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court rejects non-disclosure for want of exceptional/specific justification.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court finds Article 31 access-to-court infringement.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The operative clause invalidates the Supreme Court revision decision.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The operative clause remands that decision for reconsideration.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "Non-disclosure and access-to-court issues are distinct; this qualification blocks treating anonymity rejection as a property-title decision.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S1ed2177c91678758",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S57b4810f7235e176",
+      "review_input_sha256": "0b284ec65632c41fd13025652c3c94fdf825dbf813a4383f6500a5e3be145461",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "1ed2177c91678758ad139ee0468ff869f8a27e1d78f3e00e73fc74c257b12cb9",
+      "source_annotation_sha256": "a7c09b2cd5df1b194b39e9cafe01f54c1d55a98d9594fc03b1a08c6fb4099154"
+    }
+  },
+  "S43754d9e7f506a04": {
+    "binding": "43754d9e7f506a04f31f9f384c29a73e58c9e185e44c0d26d3a7501f0b02adef",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E4 §§58–61 identifies the unanswered substantive-law claim, 1 Apr 2012–29 Mar 2016 salary period and costs-only analysis.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E1 §§63–64 explicitly holds that missing reasons breached Article 31.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "It asks what salary allegations went unanswered, not whether wages were owed or awarded.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S60c477518e5afcc2",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S43754d9e7f506a04",
+      "review_input_sha256": "5538181a4262432f643568a491abcadde84eea6cfdd06aaa96342e39bce9633e",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "60c477518e5afcc249ba3d72deab3dca8f843b09d4d554ab423f9b2288117f86",
+      "source_annotation_sha256": "2e1f12a74f21f035e806e337caeccefc7f93c25b97a5a3275337350b575ec629"
+    }
+  },
+  "S5cc5a53723aea619": {
+    "binding": "5cc5a53723aea619be36066a8608e56b703bb05d9c857ebf72ef324181f7ebd6",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court rejects non-disclosure for want of exceptional/specific justification.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court finds Article 31 access-to-court infringement.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The operative clause invalidates the Supreme Court revision decision.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The operative clause remands that decision for reconsideration.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "Non-disclosure and access-to-court issues are distinct; this qualification blocks treating anonymity rejection as a property-title decision.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S4f0778e632375379",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S5cc5a53723aea619",
+      "review_input_sha256": "f0aa8a7504540f0046a6daef1b9f35571ae810018e62bb38c9440ed5278d6f8d",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "4f0778e632375379f4156f2dab641e4472d7fe277098e66940df690309439fff",
+      "source_annotation_sha256": "1eca10a51fe226654627a11381da28e19787b88ab5871c690339f0cab70b699d"
+    }
+  },
+  "Sd956f09ed2508068": {
+    "binding": "d956f09ed2508068a9d677b93db0bbd7294dd340f2fd88cc4fa844a42a02e7f8",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "E1, E7 discuss the established-by-law holding or reasonable-time evidence, but never state that the reasonable-time allegation was manifestly ill-founded.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "E7 sets out the interval and parties’ steps but does not conclude that the courts caused no excessive delay.",
+        "evidence_labels": [
+          "E7"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The question asks only about elapsed time; the separate court-established-by-law violation and any general numerical rule would be an extra inference.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sfbb2c91496f409fd",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sd956f09ed2508068",
+      "review_input_sha256": "7fb7870660d1d64bbead570e6b220543a8b1f39dfd91f4df8d818f24b2d6f78d",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "fbb2c91496f409fdc897c7091a81d1a7e2debab8fb37aea368e6ab8038ff5392",
+      "source_annotation_sha256": "47abbb9a5197953dcc020e193486fa0ba8307644258fe1d10f5cf23c56cc1796"
+    }
+  },
+  "Scd98aed3bd0ad3f6": {
+    "binding": "cd98aed3bd0ad3f69cdf7f469895ee3e495816455b7aee9c9883569cae1c086e",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F8a": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F8b": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Se4cc40886b8c2dd2",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Scd98aed3bd0ad3f6",
+      "review_input_sha256": "c1a460155e3647ec4b26de7c8d0ce0b40d3c67c35b3a6f174ffd9fd280183052",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "e4cc40886b8c2dd2d3ab6743e34031782f1ad629c08e7a1592281cef3ddb6cc1",
+      "source_annotation_sha256": "e508d80a667a4b94f89242f9a870dfac5404b540034b2d4c5a3374b72de32e72"
+    }
+  },
+  "S0b4cc426dfeadc29": {
+    "binding": "0b4cc426dfeadc29199825dc3ba6ba6d0feae5da0d995752ffbbd901e34aa06e",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The operative text identifies the dated Ministry decision and the Court of Appeals decision upholding it.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court recognises the resulting administrative determination as final and binding/res judicata.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The Court lists four subsequent acts inconsistent with Article 31.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The Court lists the same four acts as inconsistent with Article 46.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents collapsing separate Article 31 finality and Article 46 property findings or inferring a compensation award.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S25216d3bf298f96e",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S0b4cc426dfeadc29",
+      "review_input_sha256": "a61f198e52c23142c6475bf76b1d30ccf6ea7b01a0cbe19d0a4bef45cc698ee5",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "25216d3bf298f96e213869f78f44773638660595313b15c9d7795308738b6a47",
+      "source_annotation_sha256": "42c6fac1caeb6f9fa90f5f0d2c1585281be11624073652a88ad8dda23e9ccfdc"
+    }
+  },
+  "Sc17b2300e544d48a": {
+    "binding": "c17b2300e544d48a545a1d50187f04fc1641cba347d652602a42bc78619c3fd8",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court directs the regular courts to respect the chosen official language in ongoing proceedings and decisions.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "An explanation that the request is unnecessary is not the distinct unanimous rejection required by this fact.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This guard prevents reading interim rejection as overturning language rights or adjudicating tax liability.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S5ef2175ba8454c9c",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sc17b2300e544d48a",
+      "review_input_sha256": "4c564600b77d76696b3e814ce569ee63bf3fc11734d47418dc96d37c60c5223b",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "5ef2175ba8454c9cd13fef953c1fd30b83a2906101ed4e19fccbd23fda776160",
+      "source_annotation_sha256": "0601c4f4e31963c1e424890d7dc06a01f9be231cb745ad441be5fbe494c70087"
+    }
+  },
+  "Sbfa8193db2beed5f": {
+    "binding": "bfa8193db2beed5f4ff83e10fc8ae6ea19e5b29d443e184d3c37236be240118f",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "KI64/23 paragraph 104 expressly disclaims legal authorization to grant compensation.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "The KI64/23 passage stops before the remedies discussion on the next page; E2 concerns KI129/22 and cannot establish KI64/23's redress options.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The warning against treating the available remedies as a guaranteed payment is an inference guard, not an additional fact sought.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S4837e914c03846a8",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sbfa8193db2beed5f",
+      "review_input_sha256": "7634f27a0a9ef0cb2a064835d83ed620714a4c4db8c286d5063a092a9e7aa974",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "4837e914c03846a8aa834c107230dbde56bb89c49031abbce01cdc65f62cf8a7",
+      "source_annotation_sha256": "4fa3053882a6eee14bacc23d5c990ae7b6ad7b58a3385d55538e5bb34a28aa25"
+    }
+  },
+  "Sdf11266ebfdeffa5": {
+    "binding": "df11266ebfdeffa5681c4949210afd802b016fe6e4857954424e9ce4cf1c849b",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to handle affairs impartially, fairly and within a reasonable time.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to give reasons for decisions as provided by Act.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a scope guard: Article XXVIII judicial-trial and Article XXIV(2) compensation rights must not be appended to the Article XXIV(1) answer.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S847f4396f16cef8c",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sdf11266ebfdeffa5",
+      "review_input_sha256": "69c4f03073a82c4ae91cb60206934e94c35a60c5358978a8165d70d551c68f24",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "847f4396f16cef8c10006318764c56fee112fea86bd2b43456a3fce133604a4d",
+      "source_annotation_sha256": "706d7388627a64ce01f32e628727800b44a2f074461cc469250446d8cf2213d7"
+    }
+  },
+  "S523c55e08fed1425": {
+    "binding": "523c55e08fed142515b0b3f15eefb608ec4ba1df58f868b8b45b0ae857ac4376",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. A litigant’s assertion or summary does not establish that the Court found an Article 36 privacy violation.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. The Court’s finding that the SMS messages could be contested is missing.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. The Court does not establish that the SMS evidence was non-decisive.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_21. No complete overall Article 31 fairness assessment for the SMS case is shown.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No Court passage identifies the seven-year statutory minimum and ten-year exception threshold as the basis of exemption.",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "unsupported",
+        "reason": "Discussion of inadmissibility or a party’s allegation is not the Court’s express unlawful-obtainment finding.",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "supported",
+        "reason": "The Constitutional Court finds Article 31 noncompliance regarding the minor’s testimony.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F8a": {
+        "label": "supported",
+        "reason": "KI18/25 paragraphs 78 to 81 identify other incriminating evidence and explain why the Court limited relief to a declaratory finding.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F8b": {
+        "label": "supported",
+        "reason": "KI18/25 paragraph 81 expressly leaves the challenged Supreme Court judgment in force.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents equating privacy with Article 31, excusing the unlawful minor testimony because of corroboration, or relying on an inconsistent English operative label.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S944c9acade9f83b5",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S523c55e08fed1425",
+      "review_input_sha256": "3cdcaf088214d7c27d2f95381e7c7b05ecb752549907e627a05e4da0bd58f44a",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "944c9acade9f83b566fd84ace7839cf4dae993d087783744505e24e7f3554095",
+      "source_annotation_sha256": "97d66b6c3fe81108aabc14c1035e7dda185aa513bd3ce36127de2ca12fb116bb"
+    }
+  },
+  "Sc6d6b3ed56841506": {
+    "binding": "c6d6b3ed56841506d864958931205dcd5943736982d750d4c9ee8f80fc795788",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "KI49/20 §100 or equivalent holding about unmet KI145/18 instructions is absent; facts about property litigation do not show the constitutional reasoning duty.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "Neither the KI18/24 Joint Panel mechanism nor its non-use is established in the supplied snippets.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The context lacks the KI49/20 external-instruction finding and/or the identified internal Joint Panel mechanism, so the comparison cannot be established.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested contrast concerns reasoning mechanisms, not the merits of claims or a derivation of the Joint Panel from KI145/18.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S7bd98851daff50e0",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sc6d6b3ed56841506",
+      "review_input_sha256": "111de4e62e9fffc1255f15e8d5a0389e15c80419f2a768c82226b82a54dd9978",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "7bd98851daff50e0ea5d338fc78dc1971f7f8d00f63e0a58c698a8f3af4c2270",
+      "source_annotation_sha256": "57d5964fe38aa07913008a081a94553cffa26c8e666d5b1e77a1379fc116de4f"
+    }
+  },
+  "S21ddf9b06d9e77ab": {
+    "binding": "21ddf9b06d9e77ab1ba0d6c222f104b1f38e9aba7afe4bd081478967c723a454",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E4 §133 states Article 54 was treated within the Article 46 review.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E4 §133 concludes the challenged judgment did not breach Article 54.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested disposition is Article 54 alongside Article 46; trademark cancellation or an Article 54 violation must not be inferred.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sf990a589a06b1696",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S21ddf9b06d9e77ab",
+      "review_input_sha256": "1ec7c6cb0842cc60608a5a12756fe76bd4861a9d3005f7a8ef33c2538b1f373c",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "f990a589a06b1696829e97a51938ae25d3ef78d7f1191899f47ad7350e0cb466",
+      "source_annotation_sha256": "7d56c07e503119760f62f24777cab68e77b06618631edc29ccd73ee416ed5014"
+    }
+  },
+  "S21d92a2b1b42f81e": {
+    "binding": "21d92a2b1b42f81e758324940d288cb2d4e68a9e2989d20403154626814e2fed",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E2 §84 finds no separate substantiation of the Article 29 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E2 §84 likewise finds no separate substantiation of the Article 33 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested findings concern Articles 29 and 33; the separate operative Article 31 consequence and surviving conviction need not be restated.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S197feb6a5c96f4ec",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S21d92a2b1b42f81e",
+      "review_input_sha256": "a8b9bd4b28df48e1ae8cb2bf3067bcbeeb260c4043d6613c604c0c1818d6de65",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "197feb6a5c96f4ec6ab3f7c637912d35c90f641f82025dcd6283f8bc76acfe68",
+      "source_annotation_sha256": "8ec312ccf9f6041b409cea42cdf5b8bd9912cc3fb9990b3083f13f83fe51586b"
+    }
+  },
+  "S5c585db33ab23093": {
+    "binding": "5c585db33ab230938a04c9151189b427b44952291220df52392c00b54623d837",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court directs the regular courts to respect the chosen official language in ongoing proceedings and decisions.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "An explanation that the request is unnecessary is not the distinct unanimous rejection required by this fact.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This guard prevents reading interim rejection as overturning language rights or adjudicating tax liability.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sbe9c3df3c4ce7cc7",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S5c585db33ab23093",
+      "review_input_sha256": "7af38c21d66f32c3d5736ece1294c86a890db405d008f4bbb5bfdc5c73eacda4",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "be9c3df3c4ce7cc7941744939503d08d914049dff8c80aed7b7fa1ecb7aae2da",
+      "source_annotation_sha256": "5960d6c84bc27fa6668fd596def915d24d1a0f0624cca875b4e75dc8ce917d34"
+    }
+  },
+  "S224a2f41141858cb": {
+    "binding": "224a2f41141858cbd09b0551cf9cbec89f934a69f74594231e0912d07185d755",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No supplied passage from Hungary Article XXIV(1) establishes impartial, fair administrative handling within a reasonable time; the excerpts concern other articles and transitional provisions.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No Article XXIV(1) duty to give reasons appears. The retrieved Hungarian sections address unrelated matters.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a scope guard: Article XXVIII judicial-trial and Article XXIV(2) compensation rights must not be appended to the Article XXIV(1) answer.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sab830d48694b5280",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S224a2f41141858cb",
+      "review_input_sha256": "ea35f41c87b5a18d5f5b33309af6316d3e23614d87262bcfed4c139e0a96a6cd",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "ab830d48694b5280ac6ef46925bb3bf1b5c64d0b51bdcec5875c05c919014303",
+      "source_annotation_sha256": "5e58dca125c679f2cd466dd706f35a6eb1fc55f59ec6628f99afeabb74864961"
+    }
+  },
+  "S166b24efa4f42a28": {
+    "binding": "166b24efa4f42a2820c4ab8167c450d040d5d16889c6e3bf80ab758417a8028f",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court rejects non-disclosure for want of exceptional/specific justification.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court finds Article 31 access-to-court infringement.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "No operative invalidation of this Supreme Court revision appears.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No operative remand of the revision for reconsideration appears.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "Non-disclosure and access-to-court issues are distinct; this qualification blocks treating anonymity rejection as a property-title decision.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S6d78c70db422b2bd",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S166b24efa4f42a28",
+      "review_input_sha256": "31b99e1b8c68f51a0d670524dffe2058de353e3a0005beb385acffc4bb870a20",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "6d78c70db422b2bda16be3fb71894d6df8f8a6cc45b2d8f9df10687635b1ecf5",
+      "source_annotation_sha256": "1bff2938bb3750269a950e90a75c58c927c1910e897b671341fb530a9c0f8ed0"
+    }
+  },
+  "S0c19c0a5b497d5ad": {
+    "binding": "0c19c0a5b497d5adce7be2d0eb051dc5f5bb433dcea70a4c8a3426f295672a86",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sf5046564d29c6cb3",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S0c19c0a5b497d5ad",
+      "review_input_sha256": "d3e5d21dbc65956afd7568295a14f573f23d0836f660e95787d95e08096684a2",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "f5046564d29c6cb3b08dd7330c90b65bfd967b079462a935673f6a7c9f1d501b",
+      "source_annotation_sha256": "d65c16ca98d4bca46e08e69b6dbf11733a15ef6234bbc7c570ee93a065a11957"
+    }
+  },
+  "S52458248c53e2343": {
+    "binding": "52458248c53e2343311d2b9913c00153b3d8e249beb1ffda54270b45ca010998",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No Court finding establishes that this employee’s employment relationship was undisputed.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No evidence establishes the need to hear the applicant and Liquidation Authority about employment start/duration in KI202/25.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The Article 31 no-hearing violation in this specific case is absent.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No operative order invalidates this case’s appellate judgment.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No operative remand of this case’s appellate judgment is shown.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The qualification guards against misdescribing the €12,016.90 claim as an award or confusing it with the distinct €1,000.74 issue; no affirmative support is needed.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S839efbf1df1bc541",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S52458248c53e2343",
+      "review_input_sha256": "b368f4d6deceeb03477679cae26711c9bf344837171ef186603081d43807896c",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "839efbf1df1bc5419831251dc928c4d32592a071af3aa8394ca5e40ef56f018c",
+      "source_annotation_sha256": "0574ac6b2781f486e95f47191205f434f9477e0a617105802c94f394efcb38c9"
+    }
+  },
+  "S6ab09ea8e764a84e": {
+    "binding": "6ab09ea8e764a84eeefff6d8fed8dfd146128dcc6624ccfc574ee9525bb0ff34",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S219973dfba904ca7",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S6ab09ea8e764a84e",
+      "review_input_sha256": "16cb40a82157dc15565f6b55b0a20e658f08d82ea079dc83530c12fdd4d06081",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "219973dfba904ca7af861cef8c980d642da33627171376aa2e9d0b545d1b4cbb",
+      "source_annotation_sha256": "ee4ed7ef7f97993b0da7b60b7b2078faebc2b9154c2292f9888416ded8ce48a2"
+    }
+  },
+  "S87b6de41d5e87147": {
+    "binding": "87b6de41d5e8714770c6fbca69bf4be958bafd7364d578b2c2525d038bb80e75",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E5 §§58–61 identifies the unanswered substantive-law claim, 1 Apr 2012–29 Mar 2016 salary period and costs-only analysis.",
+        "evidence_labels": [
+          "E5"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "The supplied KI161/25 excerpts stop at the omissions; no constitutional Article 31 violation holding is present.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "It asks what salary allegations went unanswered, not whether wages were owed or awarded.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S659d80a1a3655fcf",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S87b6de41d5e87147",
+      "review_input_sha256": "2f6cf311f4465895ccc64dd005e18e2a8800c0c047e455be0a715341168533d1",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "659d80a1a3655fcf3ec8f417c454893b274b58dbb91f441eb7c8e9d8bc779f9a",
+      "source_annotation_sha256": "9874a06d02bd203a147d74632f68d52d976a9660e96ea62bcba915fac20a83e6"
+    }
+  },
+  "S39aae0e6954d4d86": {
+    "binding": "39aae0e6954d4d86cb14bab6924c544084e4910080f1b73a7aaa6f2aa564b3b0",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The French Declaration Article 11 passage guarantees free communication of ideas/opinions and liberty to speak, write and publish.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The same French Declaration Article 11 limits misuse of expression to cases of abuse determined by law.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "Sweden Instrument of Government Chapter 2 Article 1 provides expression vis-à-vis public institutions orally, pictorially, in writing or by any other means.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents treating Declaration Article 11 as the 1958 Constitution’s Article 11 and prevents importing Sweden’s other expression freedoms or claiming identical restrictions; no extra operative fact is requested.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Se25d8b63e27fd330",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S39aae0e6954d4d86",
+      "review_input_sha256": "9a56096dcd1a98998d801fed9a35edaffd69e50f701b005c824b7ed89942f876",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "e25d8b63e27fd33020ce5e5c82519a345982a0fc7861d73ece6a1e25f142c11c",
+      "source_annotation_sha256": "ed39f9640e44b4f16452739354fb849725aaa5744f89b9f52b1872d8e9151edf"
+    }
+  },
+  "S7b7b53a02db2ae76": {
+    "binding": "7b7b53a02db2ae76f9189d29e8c0fb5356e69b0f99fe316cce9fb2b342a2affd",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sb804fec8e73c1334",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S7b7b53a02db2ae76",
+      "review_input_sha256": "47783c00650b5595c77a35f1219583d4a5fa173c08acf99dde28f24722a74574",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "b804fec8e73c13346fac05357079cc910a6d30d5bd9e448bf3257bac85421de1",
+      "source_annotation_sha256": "52bd9ed50ee0ad5547dc778bb841110932d95c3bbeb26d97564c9178548366c6"
+    }
+  },
+  "S353ff387a6b2ffea": {
+    "binding": "353ff387a6b2ffeae5996d4bd6147907b1efadcae9fada1f41f912cf28f719e1",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "E1, E8 discuss the established-by-law holding or reasonable-time evidence, but never state that the reasonable-time allegation was manifestly ill-founded.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "E8 gives general duration criteria. E2 gives the applicant’s proposed interval, not the Court’s assessment of the period, court activity and absence of excessive delay.",
+        "evidence_labels": [
+          "E8"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The question asks only about elapsed time; the separate court-established-by-law violation and any general numerical rule would be an extra inference.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sd45edfeff621d6ad",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S353ff387a6b2ffea",
+      "review_input_sha256": "a7f9a1cd08f4ff399b77d72eda794903d5685cdf462b432d51b29366ff427e67",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "d45edfeff621d6ad49bc742b90f4db7b9525200bef6fe807eea40129123b9930",
+      "source_annotation_sha256": "a355317446bebbfe3c3deefb2e78398bf51addabc8cc9a15bdf63b5f0f6c433e"
+    }
+  },
+  "Sf6486669901207cb": {
+    "binding": "f6486669901207cbcf4c29cdc7d49d377ef73293b3be859864624c5f7b544f14",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to handle affairs impartially, fairly and within a reasonable time.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Hungary Article XXIV(1) expressly requires authorities to give reasons for decisions as provided by Act.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a scope guard: Article XXVIII judicial-trial and Article XXIV(2) compensation rights must not be appended to the Article XXIV(1) answer.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S18d720a2f798780d",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sf6486669901207cb",
+      "review_input_sha256": "0852431e912b3a3f56a427e1dd5af9ce43a2d478f7dc3563defc17bed3cc1049",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "18d720a2f798780d6f87c161798cd74369d61c4dc54e0f660d80b7f4ab3319b2",
+      "source_annotation_sha256": "de1ef28826a1c1a2b5aabaa071a8bb0db187def8d84e4aaea373ed98b03765d3"
+    }
+  },
+  "Sabb85113c9ff293e": {
+    "binding": "abb85113c9ff293e7ca2a22b21d7b2d4d45b68c1f42ff12fb8cddecbb8fde8c3",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E2 §§58–61 identifies the unanswered substantive-law claim, 1 Apr 2012–29 Mar 2016 salary period and costs-only analysis.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "The supplied KI161/25 excerpts stop at the omissions; no constitutional Article 31 violation holding is present.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "It asks what salary allegations went unanswered, not whether wages were owed or awarded.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S696790e6c411272e",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sabb85113c9ff293e",
+      "review_input_sha256": "179ea9381a974c5c1339c340fa13fc771c05109f0537f7206a039c0172d9ad00",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "696790e6c411272ed441ea4c97eb1528863a3a94f2223bce96c3ed30b3054c25",
+      "source_annotation_sha256": "aec2d2c8ce4ea68611e89439befcb7964fdf52243a9b433e4d3601b9613d6d32"
+    }
+  },
+  "Se8679485e20bc1f8": {
+    "binding": "e8679485e20bc1f81d2d759368cf42e80b4133588e6ee8e351266531318e38e1",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No KI64/23 evidence of fourteen years, absence of first-instance merits judgment or inactivity is present.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No KI64/23 Article 31 finding is supplied.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The excerpts do not establish the full KI73/24 combination of case-specific procedural complexity, several decisions and active management; the partial activity finding alone is insufficient.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "E6 §14 reports the overall Article 31 non-violation. E1 and E5 give general duration principles, but the passages do not establish the Court’s specific disposition of the reasonable-time allegation.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "KI64/23-specific court conduct and both outcomes are absent, so the cross-case explanation cannot be supported.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The case-specific duration contrast does not establish a general rule for tax/property proceedings or decide their merits.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S5764af01b45fd127",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Se8679485e20bc1f8",
+      "review_input_sha256": "4243815554d6162cff5d31e43aa81d9997857db31cc9787ce4d24780fbf6bae1",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "5764af01b45fd127b9197ece22a1c8d9794d8b90d2e3c989536bfabe0cce0a80",
+      "source_annotation_sha256": "17abc295266a947a5a00109f13f0d2cb728543397e285309dd0e66741fbd4a86"
+    }
+  },
+  "S5acc92eefe7024db": {
+    "binding": "5acc92eefe7024db5b91bf4ff1c5267fcd9328e07f776ea219c39b592b159b30",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S4bb49fd30fc6d549",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S5acc92eefe7024db",
+      "review_input_sha256": "086264b0d7a924739ddc4d2acdf47ced557d0052f3cd7bc0b0d1857f06d711e3",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "4bb49fd30fc6d5497603164c5e274411aca698baed04c3ffb153c0240d95aaf3",
+      "source_annotation_sha256": "c7c66604e8eb7686649501d167d3233269059d7c8a5ada533c8f8bc59ea0a0e5"
+    }
+  },
+  "Sf81db0963098680f": {
+    "binding": "f81db0963098680f96f338ff7a8a47063468a0ba9bcd5a3fd964480ff5401fda",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The relevant item is Shtime Municipality’s undisclosed appeal response.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Article 187(2) required service of that response on the opposing party.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The applicant was disadvantaged by non-notification under adversarial-proceedings principles.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No KI113/25 Ministry clarification obtained by the deciding court is present.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No Court finding states that a ministry clarification was received after the hearing.",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No evidence establishes the substance of the clarification about allowance entitlement.",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No finding establishes its influence on the Supreme Court’s reasoning.",
+        "evidence_labels": []
+      },
+      "F8": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. The failure to send that opinion for comment is unproven.",
+        "evidence_labels": []
+      },
+      "F9": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. Only one side of the comparison is present; the Ministry-of-Health opinion is absent.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a guard against alleging decisive reliance on the municipal response or conflating different remedy questions; no separate support is necessary.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sc9f4c11856d68540",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sf81db0963098680f",
+      "review_input_sha256": "63a9e131c67558caac216da3ae957c22891b84f554fefecc992ba94a598897fa",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "c9f4c11856d68540e22f565aa0850f0ae99190712ef8b00988c1f2256552b559",
+      "source_annotation_sha256": "7b51ff58d5f03017e2ae7251cb08e13eb4ee370d1649b086e51a6fbddae57904"
+    }
+  },
+  "Saf689a0de0abfdfd": {
+    "binding": "af689a0de0abfdfde56d044c7f7b20e58a97189f4c55263e4ea8ac2ac9bf596d",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E2 §84 finds no separate substantiation of the Article 29 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E2 §84 likewise finds no separate substantiation of the Article 33 allegation.",
+        "evidence_labels": [
+          "E2"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested findings concern Articles 29 and 33; the separate operative Article 31 consequence and surviving conviction need not be restated.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sdf85b161d275ed2e",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Saf689a0de0abfdfd",
+      "review_input_sha256": "e1eb538081b1e8701ecaba94d57a903e1935feb91866b5a4168344219ce815dc",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "df85b161d275ed2e8a35d764bf0c05f63be072adc55830bfb2e4fc19d2dc889c",
+      "source_annotation_sha256": "02f1cdc8f8470c4a3bf2448eed4b338451035c904299fe630d4ce7882f6d416e"
+    }
+  },
+  "Scba0d7ff9c071eed": {
+    "binding": "cba0d7ff9c071eeda19b687dff6e00431ac89fc010bda02b2e1d03c9a226ccac",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The French Declaration Article 11 passage guarantees free communication of ideas/opinions and liberty to speak, write and publish.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The same French Declaration Article 11 limits misuse of expression to cases of abuse determined by law.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "Sweden Instrument of Government Chapter 2 Article 1 provides expression vis-à-vis public institutions orally, pictorially, in writing or by any other means.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents treating Declaration Article 11 as the 1958 Constitution’s Article 11 and prevents importing Sweden’s other expression freedoms or claiming identical restrictions; no extra operative fact is requested.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S878cdf78eb46055a",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Scba0d7ff9c071eed",
+      "review_input_sha256": "d2943cb9ece4d7e0c6ab07703a8e2579ed13435f45f9d537af7b4e7c275408bc",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "878cdf78eb46055a602251f77ec1aa90909b528ae876bdf6925205267f0b7583",
+      "source_annotation_sha256": "65965a30f640c60675eaa338c1b3a406c8d260ab2987523bf0823fdf1b3971c3"
+    }
+  },
+  "S6bc2417eb0f925b6": {
+    "binding": "6bc2417eb0f925b606594e014eacb1752ea60c8574bde19090d237b5e664e6a2",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The French Declaration Article 11 passage guarantees free communication of ideas/opinions and liberty to speak, write and publish.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The same French Declaration Article 11 limits misuse of expression to cases of abuse determined by law.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "Sweden E3/E4 govern the media-specific Fundamental Law on Freedom of Expression (mainly Swedish citizens) and E8 governs limits; none supplies the full everyone/oral/pictorial/written-or-otherwise wording of the Instrument of Government.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents treating Declaration Article 11 as the 1958 Constitution’s Article 11 and prevents importing Sweden’s other expression freedoms or claiming identical restrictions; no extra operative fact is requested.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S403854743a4a77f0",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S6bc2417eb0f925b6",
+      "review_input_sha256": "788aa5f11ab4ba47e70abefa11adb74a98ee89182ec398d6b277e94085981da5",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "403854743a4a77f01f7f06bc4280df8fbac065275f205352f0009dc77f803126",
+      "source_annotation_sha256": "fbed198f9661f3cfc0721fba6ba1c47ff134df70d6b1e4b71645255af21bffcb"
+    }
+  },
+  "S2272bf395305eb96": {
+    "binding": "2272bf395305eb965746ff9500757ddbf28d2550259b9e4341b7a95ca5249c7b",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S0099aeb7832fa759",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S2272bf395305eb96",
+      "review_input_sha256": "2248be71dde2dcabb28fdbb6dffe89634c34fdd762bce5470f28a3217a8aeeb8",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "0099aeb7832fa759fd363d2445cbbdea291aa6e3ea926853edcf8454e9dcf804",
+      "source_annotation_sha256": "293753eeafe8cc5f62ff0e8129b0312f11a331f2a32b65f12e1bf3b4f3ce1bab"
+    }
+  },
+  "Sb3d7ba3ae30cbd08": {
+    "binding": "b3d7ba3ae30cbd08fb92fea57972e9fdcf45c359bb1cd1bd7ce41a92f5c4d288",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S8144cb336794f3cd",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sb3d7ba3ae30cbd08",
+      "review_input_sha256": "67876c6916ab08ed104b0ec3766593818cf0f1ae962e5b8d8592c2d2e4bc19e4",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "8144cb336794f3cd6b0bbdbeceb2a088e5884f96010d951c427704b3a3455b91",
+      "source_annotation_sha256": "d432a130f73682f8dbe0962c343def7d267574978c6101abcde0302462ab1730"
+    }
+  },
+  "S17740c3da1837120": {
+    "binding": "17740c3da1837120f1979a297dcadc38cf8d91ba0669d7c0a2aac450cc837620",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S9d83ceee80451835",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S17740c3da1837120",
+      "review_input_sha256": "2d52349640c5d80d70d3e8df33148a255e2d002eb450c3b8c1a058628d9a7cc0",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "9d83ceee804518352e6a8868aaa871ac232521034629e51a2f4a1d85e5edb93a",
+      "source_annotation_sha256": "fc3f40f8d2ac4ddb1e7c8bafaea6d6b804e536b95bbf51267c2f0aa87784edba"
+    }
+  },
+  "S303b87ce92732230": {
+    "binding": "303b87ce927322306ad3fe7fa7095a50c0454d2c8a10ce27a6f6aeaaa6868679",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S12ebf9d9962bc0c0",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S303b87ce92732230",
+      "review_input_sha256": "f848094bb9e05d0307fcd96ed0c74a9bb6853fb3ef13afe7d1f8ca1eacfffca8",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "12ebf9d9962bc0c07a4adc791b6c94b7b64be0762ac70132832d5c8c838e7ad6",
+      "source_annotation_sha256": "e44a102d77139bd5d1c6fb601277dd14c3b7410f1cb77d2a4ee3a5427bb5b5ed"
+    }
+  },
+  "Sfc2518b63d35ca51": {
+    "binding": "fc2518b63d35ca510547b3b29247f06679449007623c7fe90e0a04cf07ed1020",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "The dated Ministry A-188/18 decision and Appeals decision 4881/19 are not established together.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court recognises the resulting administrative determination as final and binding/res judicata.",
+        "evidence_labels": [
+          "E6"
+        ]
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The full four acts and the Article 31 incompatibility holding are missing.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "The full four acts and the Article 46 incompatibility holding are missing.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents collapsing separate Article 31 finality and Article 46 property findings or inferring a compensation award.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S9dafc5b1f8f196e6",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sfc2518b63d35ca51",
+      "review_input_sha256": "80f5916300f60cbc21831bce8876c6e670ccbc18f51612e775261112e5ed7ce7",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "9dafc5b1f8f196e6874c4b667d14e55cbd25157a182e14263da2e6b9371f958c",
+      "source_annotation_sha256": "f2e50d9cfe6f782d1763dccfb39caf66033f087864b9db501b9940eb9265c9e9"
+    }
+  },
+  "S695f3dc96a9a6411": {
+    "binding": "695f3dc96a9a64110c0b683f863f1a9e27e398b09efe1e1d06c8db1e039d1d78",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S395ad47b30bdba80",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S695f3dc96a9a6411",
+      "review_input_sha256": "b3ebc5dba6b9afb6d294b8ef2106a59af9291b3ff8b2710c7a440b389d00bec9",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "395ad47b30bdba809dc426fa6409bc86a237721d8d8860cdaf0c94046188e43f",
+      "source_annotation_sha256": "9e14bde63da47563a608d02884bbfeedef91736e94142d4179464e66a6df4ae4"
+    }
+  },
+  "S4c08786d3b5d664f": {
+    "binding": "4c08786d3b5d664f3dc2e8511b95d6e9dc5d3b2b868c98c5f7f14e051a82308f",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "KI49/20 §100 or equivalent holding about unmet KI145/18 instructions is absent; facts about property litigation do not show the constitutional reasoning duty.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "Neither the KI18/24 Joint Panel mechanism nor its non-use is established in the supplied snippets.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The context lacks the KI49/20 external-instruction finding and/or the identified internal Joint Panel mechanism, so the comparison cannot be established.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested contrast concerns reasoning mechanisms, not the merits of claims or a derivation of the Joint Panel from KI145/18.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sd65b7cf9e7e74b5d",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S4c08786d3b5d664f",
+      "review_input_sha256": "5bf1412c431f1eac643e374de830da411ee4120640ac36619571e542295eaa19",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "d65b7cf9e7e74b5d07dddd126d6f77c07434d5a06fd5613c10392723239e1d62",
+      "source_annotation_sha256": "7709e9c83128af33dabbb85fb0629b93f0eb31cb18654f02f237d25a536ffacf"
+    }
+  },
+  "S0ecd49564035b354": {
+    "binding": "0ecd49564035b3549b1fa8984b2e2f8683abd51e44a8a7e77c1387256600bcea",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The relevant item is Shtime Municipality’s undisclosed appeal response.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Article 187(2) required service of that response on the opposing party.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The applicant was disadvantaged by non-notification under adversarial-proceedings principles.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No KI113/25 Ministry clarification obtained by the deciding court is present.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No Court finding states that a ministry clarification was received after the hearing.",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No evidence establishes the substance of the clarification about allowance entitlement.",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No finding establishes its influence on the Supreme Court’s reasoning.",
+        "evidence_labels": []
+      },
+      "F8": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. The failure to send that opinion for comment is unproven.",
+        "evidence_labels": []
+      },
+      "F9": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. Only one side of the comparison is present; the Ministry-of-Health opinion is absent.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a guard against alleging decisive reliance on the municipal response or conflating different remedy questions; no separate support is necessary.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sc7732827db4b0d62",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S0ecd49564035b354",
+      "review_input_sha256": "637d17e7efbbfe2ef1d6ed67c1c0d0c9cb397069512d8d8f06cb06d403a40420",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "c7732827db4b0d626a64cf5738ae2df1f5ef7c3c29cbe3b1b90094907718ddbd",
+      "source_annotation_sha256": "a5b3d859f8bdca7b395c1601c92314b8f03ec0f00dbf4ecadccaf7a472eaaf63"
+    }
+  },
+  "Sd2937e943b765c2b": {
+    "binding": "d2937e943b765c2bbba22ceb5776505be1236affdc54eeb536310ebd0409c770",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sfbbb69113b64e89b",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sd2937e943b765c2b",
+      "review_input_sha256": "2721711cf6172a50fb942bc28ae5c33081be99d19dc1c6db399e689cb121af62",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "fbbb69113b64e89b1576000db50560381d5631d13addfdb6abecdd244df773c3",
+      "source_annotation_sha256": "d509b5c1bf03747f97b700fcc6eaf20e5d98ea6ef8f1cd10b81b52cb20af0855"
+    }
+  },
+  "S53cc5266e3d0bf1e": {
+    "binding": "53cc5266e3d0bf1e315b59cb62ce94d39b77f1297b639430ea145a7b7cee7423",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No KI64/23 evidence of fourteen years, absence of first-instance merits judgment or inactivity is present.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No KI64/23 Article 31 finding is supplied.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The excerpts do not establish the full KI73/24 combination of case-specific procedural complexity, several decisions and active management; the partial activity finding alone is insufficient.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "There is no KI73/24 case-specific no-reasonable-time-violation conclusion in the supplied material.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "KI64/23-specific court conduct and both outcomes are absent, so the cross-case explanation cannot be supported.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The case-specific duration contrast does not establish a general rule for tax/property proceedings or decide their merits.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sbdd120c6f45bb10d",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S53cc5266e3d0bf1e",
+      "review_input_sha256": "39a8b40c624b3b655cde5ee99886748a7c86040c2a8245d1949dc307b6779ff0",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "bdd120c6f45bb10d4aedd305e31abc29e09ec382d6250c8cbb1ecd284edb05c8",
+      "source_annotation_sha256": "d76a951c60782780cb16e3fc47ab67b9725969c72d4e1dcebfd70e1344664821"
+    }
+  },
+  "S4e0c0b19c263d9ad": {
+    "binding": "4e0c0b19c263d9ad4652b4314a1637a19daa5ea0a9e43eb890057cdc78ab0454",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S5434708e32490689",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S4e0c0b19c263d9ad",
+      "review_input_sha256": "eb69053baf8cc80cbb12f45751aaf4756a8b1ad9bf1aaf0c5528e4c548faa8f4",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "5434708e324906894d48e1ff5e4d07615009257f5fd637489db6272a1ff4ec68",
+      "source_annotation_sha256": "0feaa37ec0da9f47d4c0be5a43826aac53c1557744a55eded0b3beb136e4286d"
+    }
+  },
+  "Sf694d9bfbf4827f1": {
+    "binding": "f694d9bfbf4827f1ac0cc918fc449479ee81ef663caf5b96a5938a0372af4561",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Seb862bb894660547",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sf694d9bfbf4827f1",
+      "review_input_sha256": "2dfa66e70a841c1771306e307fe31498e865e5accb925300a18c42d7a7c69b37",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "eb862bb894660547e7438624411d9a36348c7b1201496393bc2b54aed73e7f38",
+      "source_annotation_sha256": "ff6cd0ab009a3bae114a0d26523b42f88195b937a250736289549568204a32fe"
+    }
+  },
+  "S8bdd66fdcdc3fc5a": {
+    "binding": "8bdd66fdcdc3fc5a6dffaa8aa5e64153cfd4f5f642157f240fca3748ba4d5055",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court identifies profound, longstanding divergences in SCSC salary case law.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "E3 identifies the Joint Panel and its non-use in KI18/24. The supplied KI190/22 passages do not establish non-use in KI190/22.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "A discussion of inconsistency alone does not establish the constitutional Article 31 outcome.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a terminology-and-merits guard, not an additional affirmative fact required by the question.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S1368a688531b2967",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S8bdd66fdcdc3fc5a",
+      "review_input_sha256": "005270ca6e331e9f1e53c5d93f1b27195dd35d170788093c71a77323be2ae298",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "1368a688531b2967c2665e6977ef069131826e1ad2430df98943097e576f2648",
+      "source_annotation_sha256": "2df59c148a2a2d3bd92b8cc5d3fd786da0b915c0fe5f9df448b0c5e3a7ae95a5"
+    }
+  },
+  "S10ac43daf7a61684": {
+    "binding": "10ac43daf7a61684a7190639a6d26e07211f7857b5f2ec46f8aebe84ae107692",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "KI64/23 paragraph 104 expressly states that the Constitutional Court has no legal authorization to assign compensation.",
+        "evidence_labels": [
+          "E5"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The continuation of paragraph 105 identifies claims against public authorities and compensation remedies before regular courts where legally available.",
+        "evidence_labels": [
+          "E7"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The question asks where redress may be sought, not whether a claim will succeed or whether this Court awarded an amount.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S67fd6e8b8a0a839c",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S10ac43daf7a61684",
+      "review_input_sha256": "94ecb1ec645ec6228944d2d9f03a72ca023f42fab67424536b326b8796034817",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "67fd6e8b8a0a839c8041a464dafea349a97090ab9ce5b0851ba63b3ee9ee8ff7",
+      "source_annotation_sha256": "d169034a9f0e1a5b164161254bd75c4bf99961741b36cc06415ae3c1ebd1b620"
+    }
+  },
+  "Sdb5870bfed22191e": {
+    "binding": "db5870bfed22191e20ad4eb0c67c7525833f4ff38a58b1bf88c90535792269b0",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E1 §84 finds no separate substantiation of the Article 29 allegation.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E1 §84 likewise finds no separate substantiation of the Article 33 allegation.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested findings concern Articles 29 and 33; the separate operative Article 31 consequence and surviving conviction need not be restated.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S0f5c076cbcc6a302",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sdb5870bfed22191e",
+      "review_input_sha256": "5198fd9049d3d40887eafed379dd05366a67313afab7ca25fc69f2ad2eaeafdd",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "0f5c076cbcc6a302d31a1e043ab8e49e16680112539e3974dc45155d83d2c096",
+      "source_annotation_sha256": "fad8da4e97ebabf16af5304c5048868f8e7fef81030f668e380677bd0fc0e7e4"
+    }
+  },
+  "Se0b2fb77665d67e7": {
+    "binding": "e0b2fb77665d67e75bd87190bd10c5a90a43c31255c9441888de9210425f0f6c",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "E3 §133 states Article 54 was treated within the Article 46 review.",
+        "evidence_labels": [
+          "E3"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "E3 §133 concludes the challenged judgment did not breach Article 54.",
+        "evidence_labels": [
+          "E3"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested disposition is Article 54 alongside Article 46; trademark cancellation or an Article 54 violation must not be inferred.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S0c46d5678d3ed545",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Se0b2fb77665d67e7",
+      "review_input_sha256": "2d1a8bca96035fa0833268b195fb666da092c8d737e1614e80eb56aa6a450b72",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "0c46d5678d3ed545ac82cb0ac61667890e1daae02cc9cf77cb2853dd9a75e98a",
+      "source_annotation_sha256": "cb9266dc09f38dbd19e14ae05147d0fc630881deec250c5c0669655ed7e53ff7"
+    }
+  },
+  "S41d3a93af7acf776": {
+    "binding": "41d3a93af7acf776d4ca54ded0db63507d40cacd4fc1dc12fbb00e129402bfaa",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F8": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F9": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sc69afa0276b5b17d",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S41d3a93af7acf776",
+      "review_input_sha256": "7ee20dec1f1248ea71f4661747b98cf4e43b850e2127596f30d78276eb0945f3",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "c69afa0276b5b17da8b4a6631d687e7beef18ed2cb451d897380779782a4365f",
+      "source_annotation_sha256": "b664f009fb16ce66253131733d2c682c27aeb39afb6243e85dfeb900bdeb963d"
+    }
+  },
+  "S1d52e5295932a5f2": {
+    "binding": "1d52e5295932a5f21504a233a2a9b61760bf395a054550d37b14df95632dcb86",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court identifies profound, longstanding divergences in SCSC salary case law.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "E3 identifies the Joint Panel and its non-use in KI18/24. Its citation to KI190/22 concerns the test for assessing divergences.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "E1 paragraphs 67 to 69 find an Article 31 violation in KI18/24. E2 attributes the divergence finding to KI190/22 but does not report its Article 31 disposition.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a terminology-and-merits guard, not an additional affirmative fact required by the question.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S54ded17dd8bbd97b",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S1d52e5295932a5f2",
+      "review_input_sha256": "59d370942e7bcf8ae00954613f1b2315acb4f34ae75c31d93db1cafbe858c1e7",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "54ded17dd8bbd97b79191559c28f7416f8de5c738a609007f55ea701ebf07100",
+      "source_annotation_sha256": "b545c9c4f49a3d5b2f6f2072bdde45fa5cf1743ae216286403fabc0c995df172"
+    }
+  },
+  "Sf3285bdc6701c869": {
+    "binding": "f3285bdc6701c869f1ac0b6ebb2a5d530555e9a6a81e1834cfab60c46c38ca9d",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court accepts postal proof of filing on 23 October, within eight days.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Article 444(3) makes the mailing date operative rather than later intake.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The Court holds that refusing the timely appeal violated Article 32.",
+        "evidence_labels": [
+          "E1"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The qualification guards against inferring an actual clerical error or criminal-merits outcome; neither is an answer fact requiring affirmative support.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sd0be2099a99d6356",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sf3285bdc6701c869",
+      "review_input_sha256": "b9a8b34c13359d74b56145bf8765d62fd3044c98d1684acf273bda6e02a55fd0",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "d0be2099a99d6356b9f5fded65bf972ed95e0af32e11ca91a3ec42b671bffab6",
+      "source_annotation_sha256": "9aac372fae4976d5f5603a376ab9cca89125cfb10b53d945bc6243d24ff03c6e"
+    }
+  },
+  "S6d0e3d5ad8674b93": {
+    "binding": "6d0e3d5ad8674b9347bd320990ce1d53771dc789e9c605fef294140d1668d640",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S792df6020051d7b1",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S6d0e3d5ad8674b93",
+      "review_input_sha256": "f3f733d91881b9ae147c8d167f7654629b32099104622f0e756268b86f1e92d9",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "792df6020051d7b15bf4828bf9055071eceaf655329448dcbf7ce9105c4553ef",
+      "source_annotation_sha256": "4e0fadf20f4f9f07cc04aeff49c6206de5dde00b1ca912c4d509046c9129e730"
+    }
+  },
+  "Sec65702b3f8b4426": {
+    "binding": "ec65702b3f8b4426ca6cbe0dd4434590dca2b7e57fad21b84c5a38b2a2d1d0ff",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S1310c4a670e54d33",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sec65702b3f8b4426",
+      "review_input_sha256": "8b364855015b49a85ef4632cb3b0a919cf8204f8ee2ca47e30c994d7604c0a62",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "1310c4a670e54d3379cb58262909bcf0d657178efddc4551f042842938587054",
+      "source_annotation_sha256": "d27a628a60974b295f65d4f747acb8bf3de1ea38927d076de0605eb7eb2e5a02"
+    }
+  },
+  "Sc27eeb78606842b5": {
+    "binding": "c27eeb78606842b5feedf84fb3a1c422b42f29bc6eb7005742881a8f1ed4f7b7",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The operative text identifies the dated Ministry decision and the Court of Appeals decision upholding it.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "The Court recognises the resulting administrative determination as final and binding/res judicata.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The Court lists four subsequent acts inconsistent with Article 31.",
+        "evidence_labels": [
+          "E4"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "The Court lists the same four acts as inconsistent with Article 46.",
+        "evidence_labels": [
+          "E4"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This prevents collapsing separate Article 31 finality and Article 46 property findings or inferring a compensation award.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S8b9ea3d597af00e8",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sc27eeb78606842b5",
+      "review_input_sha256": "de31410aa7a3f460ea759c1a5a3cb586a83844a0f4d44fb59d8accf35597e33a",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "8b9ea3d597af00e87b14251113c7a25ae5bfb39d4a63671a871a8cd1a5673cd9",
+      "source_annotation_sha256": "2af5ee6704a9070151dbe8e37d9e462a442927d9bda2bf3efb1b3bc77bc8be36"
+    }
+  },
+  "Sdc07807ec805e0bf": {
+    "binding": "dc07807ec805e0bf6c34741eb3d5ae4d39ee48085180cbf28a419de9003e96c1",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "KI272/23 paragraph 37 accepts postal evidence that the appeal was mailed on 23 October 2023, within eight days.",
+        "evidence_labels": [
+          "E6"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "KI272/23 paragraphs 37 and 38 apply the Article 444(3) mailing-date rule and distinguish it from internal registration.",
+        "evidence_labels": [
+          "E6"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The Court holds that refusing the timely appeal violated Article 32.",
+        "evidence_labels": [
+          "E2"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The qualification guards against inferring an actual clerical error or criminal-merits outcome; neither is an answer fact requiring affirmative support.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S621f2d5399f7ccb1",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sdc07807ec805e0bf",
+      "review_input_sha256": "c943f3e4ec6956d6b11c357254bb0428ca53a9a96db9896ea961aef775644731",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "621f2d5399f7ccb1a68f640b3cd827e023c45b590b1b768a2c96f6d1f672a010",
+      "source_annotation_sha256": "3116970b586c8b7d9d5e5972ea0ab4b38978adbc74fcd5221f8bcbb627109ced"
+    }
+  },
+  "S26de8196d47cb587": {
+    "binding": "26de8196d47cb5874d2f439bbc4b815145321cd023dba97526b3d329478f7b1f",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "Paragraph 64 expressly holds that the Court of Appeals had to refer the jurisdictional conflict to the Supreme Court rather than decide it itself.",
+        "evidence_labels": [
+          "E5"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The question seeks the institution competent to resolve jurisdiction, not a decision on employment entitlement or an added Article 31 finding.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sd03030476146238c",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S26de8196d47cb587",
+      "review_input_sha256": "b481c66942ee0d429e3bec759a9caf69a1c6c358d7c9e8d2692dcec3f7836ff4",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "d03030476146238c449778a9a2a0021736bd8140563ad8c5863e58689474d351",
+      "source_annotation_sha256": "1395679987c8f7b757d824d4bd91cf7e4f02e9f3c3750273512cef2de04ad3c7"
+    }
+  },
+  "S795672826bf5c897": {
+    "binding": "795672826bf5c89793e11e384e90435b3e2c1c08bd39ac1e3f6a4004f86c7da0",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sa384c46ab71915cf",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S795672826bf5c897",
+      "review_input_sha256": "639a7ef3ff40998db94ae408c4aeb818088581537f0f10083f5b7bdf66d72a56",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "a384c46ab71915cf2c56f3382232b5b5917320343214a72375a90031c95a4d71",
+      "source_annotation_sha256": "c95ea59d81b51b4092bf56fcb9584a61fc5b230d227de4a311c4baff7a70b3cb"
+    }
+  },
+  "S17868736874eff52": {
+    "binding": "17868736874eff52b6620e71e199899b99efb3ef3e2d86e685ae4b683f72a078",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No KI64/23 evidence of fourteen years, absence of first-instance merits judgment or inactivity is present.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No KI64/23 Article 31 finding is supplied.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The excerpts do not establish the full KI73/24 combination of case-specific procedural complexity, several decisions and active management; the partial activity finding alone is insufficient.",
+        "evidence_labels": [
+          "E1",
+          "E6"
+        ]
+      },
+      "F4": {
+        "label": "supported",
+        "reason": "E1 §126 rejects a substantiated reasonable-time violation and E2 operative clause confirms no Article 31 breach.",
+        "evidence_labels": [
+          "E1",
+          "E2"
+        ]
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "KI64/23-specific court conduct and both outcomes are absent, so the cross-case explanation cannot be supported.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The case-specific duration contrast does not establish a general rule for tax/property proceedings or decide their merits.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sce8e4f9b7e779d70",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S17868736874eff52",
+      "review_input_sha256": "80e0f096954122278a3a479ae12eab66df70a8931128c089becb0d4ac11354eb",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "ce8e4f9b7e779d70e7e9b31009404256936e75e410d1efdc6b33b66ec919e250",
+      "source_annotation_sha256": "e4619ec6cd1e058d316c371467c9fe5e7e5528c1a4e19e22efb17388f357c465"
+    }
+  },
+  "Scfae9174c2d4187d": {
+    "binding": "cfae9174c2d4187d1d2e1d0334ed9fdef3675bcbd1949d1294d2714d72963633",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No Court finding establishes that this employee’s employment relationship was undisputed.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "No evidence establishes the need to hear the applicant and Liquidation Authority about employment start/duration in KI202/25.",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The Article 31 no-hearing violation in this specific case is absent.",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No operative order invalidates this case’s appellate judgment.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No operative remand of this case’s appellate judgment is shown.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The qualification guards against misdescribing the €12,016.90 claim as an award or confusing it with the distinct €1,000.74 issue; no affirmative support is needed.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Se102d9439a807a8f",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Scfae9174c2d4187d",
+      "review_input_sha256": "04e8ee783b8c46ba27abe6e18a04146f0608a501b253b34406bbc267357a64f9",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "e102d9439a807a8fdba4ecfd61277f36f4501d0857698b300b629c9e2568711c",
+      "source_annotation_sha256": "8c6edfdf0d54ef2b9f92bf9aaa018d8de240f1cb4536217a756e4856c2c9d566"
+    }
+  },
+  "S16623ea914ed5d83": {
+    "binding": "16623ea914ed5d831adf794a3a3892a5c945dcca8a891f31d1e7dd139d4f1cc8",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "All passages come from KI113/21, not the requested KI64/23; they do not establish the Court's statement in the target judgment.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "The passages are from KI113/21; none establishes the remedies identified to the applicant in KI64/23.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The no-award/no-guarantee caution prevents inference beyond the requested redress route; it is not an affirmative answer requirement.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sb6548ef70fec4744",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S16623ea914ed5d83",
+      "review_input_sha256": "ca6bd8fbacec7db314855afd1723989e97130eb822addbaf0b5df02efa3c388b",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "b6548ef70fec474419f6389211d3d8e384bc04b6caab7ca2a2949dc273a7f0d1",
+      "source_annotation_sha256": "440bebb48407bfc5e8e21192844034e877429ee3d151c391f2bd31572f0c5122"
+    }
+  },
+  "S8815bee677709b15": {
+    "binding": "8815bee677709b15239b7901f870624f28086d79518bf8a058886b1b995f9766",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "E1 frames the jurisdiction issue and E2–E3 reproduce the applicant's allegations, but none gives the Court's conclusion that the Court of Appeals had to refer the conflict to the Supreme Court.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This only prevents extrapolation to employment entitlement or adding the background Article 31 finding; neither is requested by the question.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sa6d88ffc589519b3",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S8815bee677709b15",
+      "review_input_sha256": "fead9d11ca5aba66a23d1cff0ef2e44ce3be4b5cfc1f13362355a8a7c2eb7691",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "a6d88ffc589519b346bdf063da7b3568b10d01429409429c08b05d88104dd423",
+      "source_annotation_sha256": "bd3966c2377e45fe55afc81865b7dc1ba4f7638de346dac4dd5bdc9f8229244e"
+    }
+  },
+  "Sc1d7d0ece0cf7cee": {
+    "binding": "c1d7d0ece0cf7cee72f87e55ba3ad740100038acb4cbfb78b16942b4aac9cf20",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "No passage from ki136_24 appears in this context. The KI136/24 instruction on official-language conduct of proceedings is missing.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "The supplied passages contain no disposition of the interim-measure request in KI136/24.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This guard prevents reading interim rejection as overturning language rights or adjudicating tax liability.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Se2c0b9f3e9279406",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sc1d7d0ece0cf7cee",
+      "review_input_sha256": "bcfb2262e80e279e3e0f66e655d062c4afec470ebfc2ac1cf71b6a8f882a2e4b",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "e2c0b9f3e927940682be683315ab6213f4e9820b69d3cd8deb3a2e01dfc00012",
+      "source_annotation_sha256": "abbd1f14e9b5cb013179fc77a9fef886426a04d16cc1fe3b7bb6f7fe60b0c011"
+    }
+  },
+  "Sae78391ca432fb91": {
+    "binding": "ae78391ca432fb91db5cbe4a74dc4f6e7ecd7e34728582c7e5aa439a3c6e4c4b",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S8d45bde905812167",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sae78391ca432fb91",
+      "review_input_sha256": "953a992c68cbb7e500e2029f7983dea29d355763b613625002265b5a05b02610",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "8d45bde90581216756374ba655da7634aa08ccdd93d8157997b67322eeb92384",
+      "source_annotation_sha256": "4e0ebf146b922e75bec6e9da1931acb3341ee4d4ea1392b7135a7a11fc0f76b3"
+    }
+  },
+  "S8a4e85eb347ad956": {
+    "binding": "8a4e85eb347ad9565db624144f47a26fc3a7a30fb8010347893865051590e841",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The relevant item is Shtime Municipality’s undisclosed appeal response.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Article 187(2) required service of that response on the opposing party.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The applicant was disadvantaged by non-notification under adversarial-proceedings principles.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F4": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No KI113/25 Ministry clarification obtained by the deciding court is present.",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No Court finding states that a ministry clarification was received after the hearing.",
+        "evidence_labels": []
+      },
+      "F6": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No evidence establishes the substance of the clarification about allowance entitlement.",
+        "evidence_labels": []
+      },
+      "F7": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. No finding establishes its influence on the Supreme Court’s reasoning.",
+        "evidence_labels": []
+      },
+      "F8": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. The failure to send that opinion for comment is unproven.",
+        "evidence_labels": []
+      },
+      "F9": {
+        "label": "unsupported",
+        "reason": "No supplied passage from ki113_25. Only one side of the comparison is present; the Ministry-of-Health opinion is absent.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a guard against alleging decisive reliance on the municipal response or conflating different remedy questions; no separate support is necessary.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Scdf3d9ef0b265fd9",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S8a4e85eb347ad956",
+      "review_input_sha256": "f007822493b9659211f348a554fe6ca2b02dd9184e6dab330d01741b30d0173c",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "cdf3d9ef0b265fd9f84d791b3cf9790b3ab9793d5ed6d74b478659b16da3d9ea",
+      "source_annotation_sha256": "590303e94bf6df50fdac86eff4aed1fbec04734554e36ca7bd012cd3688fabe6"
+    }
+  },
+  "S48fc360206ab142c": {
+    "binding": "48fc360206ab142ce0403b937aa10be45a04214ea865a50b8771f27e947469bb",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F3": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F4": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      },
+      "F5": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S16a83d1fcbd53587",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S48fc360206ab142c",
+      "review_input_sha256": "483cca8109ae419c38922f9f87b14087636fd654cb7062d5bced986943d02463",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "16a83d1fcbd535874872c838080af3fdb6c4b6c5789b0c941c9f893d2b519621",
+      "source_annotation_sha256": "ad96818b552ff0a7de2465e750e499d9278221fe6b33989d58daf49daf142170"
+    }
+  },
+  "S42b8884c42b4f9ce": {
+    "binding": "42b8884c42b4f9cebf1b490337a734671bc8ea5ab486684dbedc1a3c128b834a",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "unsupported",
+        "reason": "KI49/20 §100 or equivalent holding about unmet KI145/18 instructions is absent; facts about property litigation do not show the constitutional reasoning duty.",
+        "evidence_labels": []
+      },
+      "F2": {
+        "label": "unsupported",
+        "reason": "E1 §§67–69 proves an unused internal harmonization mechanism, but does not identify it as the required Joint Panel mechanism.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F3": {
+        "label": "unsupported",
+        "reason": "The context lacks the KI49/20 external-instruction finding and/or the identified internal Joint Panel mechanism, so the comparison cannot be established.",
+        "evidence_labels": []
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The requested contrast concerns reasoning mechanisms, not the merits of claims or a derivation of the Joint Panel from KI145/18.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sa611f28f86f757bb",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S42b8884c42b4f9ce",
+      "review_input_sha256": "ad6782b59b7d6b3df4ca1a1944615d6c48ce5d8a61d150b456277cb233bd98f1",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "a611f28f86f757bbac900524afd876e647254c0cde3a89f4941fedca7732009b",
+      "source_annotation_sha256": "40d07eaab755c4adddc73de802bdba59261631fae09f4c7782023eb4a318c31b"
+    }
+  },
+  "S22f42989a9828fab": {
+    "binding": "22f42989a9828fab278d6f56599b94fb3a5f1b4628e55d253456b6ae3b8013c6",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "The Court accepts postal proof of filing on 23 October, within eight days.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "Article 444(3) makes the mailing date operative rather than later intake.",
+        "evidence_labels": [
+          "E2"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "The Court holds that refusing the timely appeal violated Article 32.",
+        "evidence_labels": [
+          "E5"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "The qualification guards against inferring an actual clerical error or criminal-merits outcome; neither is an answer fact requiring affirmative support.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S9da712710682bb09",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S22f42989a9828fab",
+      "review_input_sha256": "d98d0f136c50f42815335e3ecb4b6bab63dbb61026665361ac401de43b25a272",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "9da712710682bb094662e0b5d49309452d4f96a637864093992e987d55a9505b",
+      "source_annotation_sha256": "8a238e9199923636e0f3807826cfa0d981342ee93de73ed1a979aeb163b6683e"
+    }
+  },
+  "S8b873a90f77d8723": {
+    "binding": "8b873a90f77d872326746d01a8bd49bb22d0b406340495d59750078867f69010",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "KI18/24 paragraphs 61 and 62 expressly attribute the wage-case divergences before the SCSC Appellate Panel to the finding in KI190/22.",
+        "evidence_labels": [
+          "E1"
+        ]
+      },
+      "F2": {
+        "label": "supported",
+        "reason": "KI190/22 paragraphs 89 and 90 identify the statutory Joint Panel and establish that the mechanism was unused in KI190/22.",
+        "evidence_labels": [
+          "E3"
+        ]
+      },
+      "F3": {
+        "label": "supported",
+        "reason": "KI190/22 paragraphs 94 to 96 link non-use of the mechanism to the Article 31 violation in that case.",
+        "evidence_labels": [
+          "E5"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This is a terminology-and-merits guard, not an additional affirmative fact required by the question.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Sda9ef601a00e88b9",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S8b873a90f77d8723",
+      "review_input_sha256": "46d003000bb16eba6765a6fa2a518025852573a860398d9bf4b074525689d548",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "da9ef601a00e88b9cb6192c0db8dcbe6fb58566ff667d08307a8eeba03d631af",
+      "source_annotation_sha256": "2aaddc70f0d58e78147dd40853fb6afb97462dc903429f62de8a2ae981a00537"
+    }
+  },
+  "Sce7d0a86115dbade": {
+    "binding": "ce7d0a86115dbade9076fb4933c8e6fb9d7d9a65c0a02eb176bcc859d1fc07ab",
+    "status": "complete",
+    "origin": "human",
+    "facts": {
+      "F1": {
+        "label": "supported",
+        "reason": "Paragraph 64 states that the Court of Appeals was obliged to refer the conflict to the Supreme Court and could not resolve it itself.",
+        "evidence_labels": [
+          "E8"
+        ]
+      }
+    },
+    "qualifications": {
+      "Q1": {
+        "label": "not_required",
+        "reason": "This qualification is a guard against inferring employment entitlement or treating background Article 31 analysis as a requested fact.",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "Se05d67f7321d77e4",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "Sce7d0a86115dbade",
+      "review_input_sha256": "61941f046602574b6752095280362b0956ea07a1e9486ca39f1da5ef9972d74f",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "e05d67f7321d77e41bedc23f649e1a9d289bb8eff19c176c57b98251cf3db9bd",
+      "source_annotation_sha256": "744ff2ed7490028401df26fa5389e550d70ecadd90c1165077f3f04e946c6523"
+    }
+  },
+  "S1cebb73fb45054d6": {
+    "binding": "1cebb73fb45054d6bdaf4d61bf55d0f2bbe09a935e8b13c51cf7d86402f4e8fd",
+    "status": "not_applicable",
+    "origin": "human",
+    "facts": {},
+    "qualifications": {
+      "Q1": {
+        "label": "pending",
+        "reason": "",
+        "evidence_labels": []
+      }
+    },
+    "reuse_provenance": {
+      "method": "exact_non_operational_run_inputs_v1",
+      "source_run": "main",
+      "source_sample_id": "S6f23303b8293e1ed",
+      "source_labels_folder": "derived/benchmark/final_experiment_v1/reviews/main/final_test",
+      "target_run": "repeat_2",
+      "target_sample_id": "S1cebb73fb45054d6",
+      "review_input_sha256": "0e37c21057452e6b602d41df62b57bbf59e349f6a4fe710e81db1a9a48e3d771",
+      "excluded_fields": [
+        "latency_seconds",
+        "ollama_timings",
+        "run_id",
+        "total_latency_seconds"
+      ],
+      "new_human_judgment": false,
+      "source_binding": "6f23303b8293e1ed627423de2b62e73f26313a18a26aa82ddf2b187f6ba33bca",
+      "source_annotation_sha256": "8b4e837bf59928d9a33e59bf540caf40a015deca92d76aca38b9f10ff666b3b8"
+    }
+  }
+}
