@@ -1,5 +1,7 @@
 # Local hybrid retrieval
 
+Current evaluation closeout: all 120 main questions, prescribed repeats and 96 gold-context answers are adjudicated and scored. Use the [integrated thesis presentation v3](benchmark/thesis_results_v3/README.md) and [final reproducibility handoff](benchmark/reproducibility_handoff_v1/README.md) for current results and offline verification commands. Earlier pending-status passages below and in historical reports describe their preparation stage. No new model run, service startup or manual evaluation batch is needed for the completed evaluation.
+
 `resources/` is the unchanged source archive. Reviewed notes, adjusted source copies, code, model files, and generated indexes live under `derived/`. The eight-document development pilot is frozen in `pilot_freeze.json`. The final 66-document corpus, its vector index, reviewed Kosovo graph, and all 120 reference/evidence gold records are frozen separately. See [fresh evaluation workflow](#fresh-evaluation-workflow) for the current scoring and experiment stage.
 
 The extraction rules, pinned PDF libraries, original-font defect, in-memory ligature repair, provenance checks, and remaining review limits are documented in [extraction_method.md](extraction_method.md).

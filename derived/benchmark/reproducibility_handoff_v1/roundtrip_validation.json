@@ -1,0 +1,32 @@
+{
+  "schema": "final_analysis_roundtrip_v1",
+  "status": "passed",
+  "archive_sha256": "5ae5b93d86908995d26b0072308e068f037ed06fe5534d0647e744dd382f454e",
+  "manifest_sha256": "9e7586ad03f438bb21c5133ac6a77d93360bbbdfdcc7e10019c668f73a82f40a",
+  "fresh_directory": true,
+  "site_packages_disabled": true,
+  "model_services_started": false,
+  "new_generations": 0,
+  "verification": {
+    "verification": {
+      "status": "verified",
+      "files": 1263,
+      "bytes": 196108743,
+      "manifest_sha256": "9e7586ad03f438bb21c5133ac6a77d93360bbbdfdcc7e10019c668f73a82f40a",
+      "services_required": false
+    },
+    "rescore": {
+      "status": "exact_match",
+      "main_scores_recomputed": 480,
+      "repeat_scores_recomputed": 240,
+      "oracle_scores_recomputed": 96,
+      "primary_and_secondary_intervals_match": true,
+      "control_requests_hash_verified": 600,
+      "performance_records_hash_verified": 160,
+      "performance_remeasured": false,
+      "new_generations": 0,
+      "labels_changed": 0,
+      "published_results_written": false
+    }
+  }
+}

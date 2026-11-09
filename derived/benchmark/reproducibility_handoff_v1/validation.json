@@ -1,0 +1,21 @@
+{
+  "schema": "final_analysis_handoff_seal_v1",
+  "status": "sealed",
+  "manifest_sha256": "9e7586ad03f438bb21c5133ac6a77d93360bbbdfdcc7e10019c668f73a82f40a",
+  "population_counts": {
+    "questions": 120,
+    "answerable": 96,
+    "negative": 24,
+    "main_answers": 480,
+    "repeat_answers": 240,
+    "oracle_answers": 96,
+    "performance_responses": 160,
+    "control_requests": 600,
+    "generations": 976
+  },
+  "new_generations": 0,
+  "labels_changed": 0,
+  "published_results_changed": false,
+  "independent_annotation_pass": false,
+  "remaining_manual_evaluation_batches": 0
+}
