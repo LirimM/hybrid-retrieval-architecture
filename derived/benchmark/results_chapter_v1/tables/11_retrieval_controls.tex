@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Complete annotated evidence in final-test retrieval controls}
+\label{tab:11-retrieval-controls}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Population & Configuration & Complete / n & AllEvidence@3000 \\
+\midrule
+final\_kosovo & bm25\_only & 9/52 & 17.3\% \\
+final\_kosovo & flat\_metadata & 16/52 & 30.8\% \\
+final\_kosovo & gold\_context & 52/52 & 100.0\% \\
+final\_kosovo & no\_citations & 16/52 & 30.8\% \\
+final\_kosovo & structure\_citations & 16/52 & 30.8\% \\
+final\_kosovo & D main & 16/52 & 30.8\% \\
+final\_test & bm25\_only & 11/64 & 17.2\% \\
+final\_test & flat\_metadata & 21/64 & 32.8\% \\
+final\_test & gold\_context & 64/64 & 100.0\% \\
+final\_test & no\_citations & 22/64 & 34.4\% \\
+final\_test & structure\_citations & 22/64 & 34.4\% \\
+final\_test & D main & 22/64 & 34.4\% \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize These are retrieval coverage results, not control-answer correctness. Gold-context coverage is guaranteed by construction and is not measured oracle answer accuracy. No-citation final contexts equal D on 120/120 questions; citation edges were inactive in this run. Flat metadata is close to D. These controls do not isolate graph topology as the unique cause of improvement.\end{minipage}
+\end{table}
