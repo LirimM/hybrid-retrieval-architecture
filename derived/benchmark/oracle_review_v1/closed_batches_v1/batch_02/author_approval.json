@@ -1,0 +1,16 @@
+{
+  "schema": "oracle_batch_author_approval_v1",
+  "batch": "batch_02",
+  "basis": "explicit_user_instruction",
+  "instruction": "I approve the Oracle Batch 02 proposed changes, including the 26.1 context judgment. Close 02 and move to batch 03",
+  "method": "source_based_proposals_accepted_by_author",
+  "independent_annotation_pass": false,
+  "focused_26_1_context_judgment_accepted": true,
+  "approved_files_sha256": {
+    "validation.json": "67c8fc62709b49819f4e04635376a6a93f108680fdf2a1d2e6f42e3d33eaab75",
+    "reconciliation.json": "be42625cdd989f34b635998a2546b9d4b9ae19167984fd35f47280bf7192b188",
+    "approval_changes.md": "2ad23888a5e1049697915fd28e917ab0fd2f32f829f4f43daec071540bef673b",
+    "01_context_worksheet_proposed.md": "51bcfb1d4c4417e74d863b7b18e6f619e854d179ff831345da5f65a9cf9019e6",
+    "02_answer_worksheet_proposed.md": "b1a38731688ad93f1fd45993a307d70701debba08d2a62ec2e3b2989b4dbf5af"
+  }
+}

@@ -9,6 +9,7 @@ import unittest
 from diagnostic_review import main_inputs
 from evaluation_core import ROOT, sha
 from exploratory_review import check_protected, load
+from oracle_review_history import artifact_at_hash, check_review_snapshot
 from prepare_oracle_review import OUT as ORACLE, parse_worksheet
 from reconcile_oracle_batch02 import OUT, INTAKE, normalize_context, references, validate
 
@@ -117,12 +118,13 @@ class OracleBatch02Tests(unittest.TestCase):
                 self.assertEqual(re.findall(r"E\d+", value[1]), re.findall(r"E\d+", repaired[1]))
 
     def test_batch01_and_all_closed_results_are_unchanged_and_no_import_occurred(self):
-        check_protected(self.audit["protected_files_sha256"])
+        check_review_snapshot(self.audit["protected_files_sha256"])
         for name, digest in self.audit["input_files_sha256"].items():
             self.assertEqual(sha((OUT / "inputs" / name).read_bytes()), digest)
         for name, digest in self.audit["output_files_sha256"].items():
             self.assertEqual(sha((OUT / name).read_bytes()), digest)
-        state = load(ORACLE / "working_labels_v1/state.json")
+        name = "derived/benchmark/oracle_review_v1/working_labels_v1/state.json"
+        state = load(artifact_at_hash(name, self.audit["protected_files_sha256"][name]))
         self.assertEqual(set(state["closed_batches"]), {"batch_01"})
         self.assertEqual(Counter(v["status"] for v in state["answer_labels"].values()), {"complete": 33, "pending": 63})
         self.assertEqual((self.audit["official_imports"], self.audit["new_generations"], self.audit["published_semantic_scores"]), (0, 0, 0))

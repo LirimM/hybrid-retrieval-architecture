@@ -1,17 +1,9 @@
 # Current oracle review status
 
-The original preparation files remain an immutable handoff snapshot. This status supersedes their initial pending counts.
+Batches 01 and 02 are closed after explicit author approval. **65/96 oracle answer/context pairs are complete (67.7%); 31 remain in Batch 03.** This includes the previously fully reused case and preserves all four source-only donor verdicts.
 
-| Work | Complete | Remaining |
-|---|---:|---:|
-| Main A-D answers | 480 | 0 |
-| Prescribed repeat answers | 240 | 0 |
-| Oracle answers and corresponding contexts | 33/96 | 63 |
+[Batch 02 closure](closed_batches_v1/batch_02/closure.md) records 32 admitted final-test diagnostic pairs, 92 material claims and 97 citation groups/dispositions, including the accepted 26.1 context limitation. The historical proposal/preparation files retain their original pending headers; closure records establish admitted status.
 
-**Batch 01 closed:** all 32 pilot/development answer/context pairs imported after explicit author approval; four source-only donor verdicts preserved. One additional final-test oracle answer/context pair was already fully reused. Thus 33/96 pairs are complete; the remaining 63 are final-test oracle diagnostics, not unreviewed main answers.
+The original main-120 and repeat results, raw answers and frozen corpus/gold are unchanged. Prior state/status snapshots are retained with hashes. No oracle aggregate is published before Batch 03 adjudication.
 
-The single [adjudicated state](working_labels_v1/state.json) records exact generation bindings, original reuse proofs and accepted-proposal provenance. [Batch 01 closure](closed_batches_v1/batch_01/closure.md) records the accepted worksheets and checks. No oracle aggregate is published while 63 judgments remain pending. The original main-120, final-test, repeat and raw-response artifacts are unchanged.
-
-Batch 02 completed files have been [received](received_batch_02_v1/README.md); reconcile them next without asking for another full review. Batch 03 contains the final 31 cases.
-
-Next-step prompt: Reconcile my supplied Oracle Batch 02 worksheets against the approved rubric and evidence, and present only proposed changes for approval.
+Batch 03 is [reconciled and ready for author approval](reconciliation_batch_03_v1/approval_changes.md). Its 31 proposed answer/context pairs remain unimported. After approval, close oracle review and compute the separate gold-context diagnostic without changing the main results.

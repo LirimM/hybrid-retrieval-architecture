@@ -1,23 +1,25 @@
 {
   "schema": "oracle_review_current_status_v1",
   "closed_batches": [
-    "batch_01"
+    "batch_01",
+    "batch_02"
   ],
   "saved_answers": 96,
   "answers": {
-    "complete": 33,
-    "pending": 63
+    "complete": 65,
+    "pending": 31
   },
   "contexts": {
-    "complete": 33,
-    "pending": 63
+    "complete": 65,
+    "pending": 31
   },
   "remaining_batch_sizes": {
-    "batch_02": 32,
     "batch_03": 31
   },
   "oracle_aggregate_published": false,
-  "batch_02_intake": "received_pending_reconciliation",
+  "batch_03_intake": "received_pending_reconciliation",
   "main_and_repeats": "complete_unchanged",
-  "state_sha256": "4d1f270188963b3a9756f7f968f5a3455c024b31a96a4903dfbf9f2ce63ed01f"
+  "state_sha256": "f075718abb680658267b9c8a74a9ca724f6c543ea10315b03c62ea66e0dc58c7",
+  "batch_03_review": "reconciled_pending_author_approval",
+  "batch_03_proposals": "reconciliation_batch_03_v1/approval_changes.md"
 }

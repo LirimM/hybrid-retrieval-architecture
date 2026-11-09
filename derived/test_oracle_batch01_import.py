@@ -10,8 +10,9 @@ from unittest.mock import patch
 
 import import_oracle_batch01 as importer
 from diagnostic_review import main_inputs
-from evaluation_core import canonical, sha
+from evaluation_core import ROOT, sha
 from exploratory_review import check_protected, load
+from oracle_review_history import artifact_at_hash
 from prepare_oracle_review import OUT as ORACLE, core_verdict
 from reconcile_oracle_batch01 import LOCKED, OUT as PROPOSALS
 
@@ -19,11 +20,12 @@ from reconcile_oracle_batch01 import LOCKED, OUT as PROPOSALS
 class OracleImportTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.state = load(importer.STATE)
+        cls.audit = load(importer.CLOSED / "validation.json")
+        cls.state_path = artifact_at_hash(importer.STATE.relative_to(ROOT).as_posix(), cls.audit["state_sha256"])
+        cls.state = load(cls.state_path)
         cls.native = importer.native_labels()
         cls.manifest = load(ORACLE / "_private/batch_01_manifest.json")
         cls.review = load(PROPOSALS / "reconciliation.json")
-        cls.audit = load(importer.CLOSED / "validation.json")
 
     def test_both_phases_closed_only_for_approved_batch_and_full_reuse(self):
         self.assertEqual(set(self.state["closed_batches"]), {"batch_01"})
@@ -68,8 +70,11 @@ class OracleImportTests(unittest.TestCase):
         self.assertTrue(all(c["grounding"] == "supported" and c["correctness"] == "correct" for c in answer["claims"]))
 
     def test_repeat_staging_is_idempotent(self):
+        # Exercise the historical Batch 01 checkpoint after later authorized
+        # imports; current state is allowed to advance, never the checkpoint.
         before = importer.STATE.read_bytes()
-        staged, receipt, _ = importer.stage()
+        with patch.object(importer, "STATE", self.state_path):
+            staged, receipt, _ = importer.stage()
         self.assertEqual(staged, self.state)
         self.assertEqual(receipt, self.state["closed_batches"]["batch_01"])
         self.assertEqual(importer.STATE.read_bytes(), before)
@@ -97,7 +102,7 @@ class OracleImportTests(unittest.TestCase):
         check_protected(self.audit["protected_files_sha256"])
         for name, digest in self.audit["closure_files_sha256"].items():
             self.assertEqual(sha((importer.CLOSED / name).read_bytes()), digest)
-        self.assertEqual(sha(importer.STATE.read_bytes()), self.audit["state_sha256"])
+        self.assertEqual(sha(self.state_path.read_bytes()), self.audit["state_sha256"])
         self.assertEqual(self.audit["new_generations"], 0)
         self.assertFalse(self.audit["oracle_aggregate_published"])
         self.assertFalse((ORACLE / "metrics.json").exists())
