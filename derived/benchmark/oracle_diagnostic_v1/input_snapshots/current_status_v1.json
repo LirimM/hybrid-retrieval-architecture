@@ -1,0 +1,20 @@
+{
+  "schema": "oracle_review_current_status_v1",
+  "closed_batches": [
+    "batch_01",
+    "batch_02",
+    "batch_03"
+  ],
+  "saved_answers": 96,
+  "answers": {
+    "complete": 96
+  },
+  "contexts": {
+    "complete": 96
+  },
+  "remaining_batch_sizes": {},
+  "oracle_aggregate_published": false,
+  "main_and_repeats": "complete_unchanged",
+  "state_sha256": "056670a42d470969f8a6cc9044be2631b7b6fb1e0100e0891312288faa50915e",
+  "next": "compute_separate_gold_context_diagnostic"
+}

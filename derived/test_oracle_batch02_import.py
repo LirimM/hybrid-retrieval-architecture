@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import Counter
 import unittest
+from unittest.mock import patch
 
 import import_oracle_batch02 as importer
 from evaluation_core import ROOT, canonical, sha
@@ -58,7 +59,8 @@ class OracleBatch02ImportTests(unittest.TestCase):
 
     def test_import_stage_is_idempotent_and_does_not_write(self):
         before = importer.STATE.read_bytes()
-        staged, receipt, _ = importer.stage()
+        with patch.object(importer, "STATE", self.state_path):
+            staged, receipt, _ = importer.stage()
         self.assertEqual(staged, self.state)
         self.assertEqual(receipt, self.state["closed_batches"]["batch_02"])
         self.assertEqual(importer.STATE.read_bytes(), before)

@@ -1,0 +1,1454 @@
+[
+  {
+    "question_id": "pilot_comparative_001",
+    "split": "pilot",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_comparative_002",
+    "split": "pilot",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_comparative_003",
+    "split": "pilot",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C2"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_comparative_004",
+    "split": "pilot",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_001",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "pilot_kosovo_001-F02"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_002",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_003",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_004",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_005",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_006",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_007",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_008",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_009",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_010",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_011",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "pilot_kosovo_012",
+    "split": "pilot",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "pilot_kosovo_012-F01"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {
+      "pilot_kosovo_012-F01": {
+        "label": "unsupported",
+        "reason": "No supplied oracle E excerpt directly establishes F1; the operative clause does not name the underlying hearing defect.",
+        "evidence_labels": []
+      }
+    },
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_comparative_001",
+    "split": "development",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_comparative_002",
+    "split": "development",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_comparative_003",
+    "split": "development",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_comparative_004",
+    "split": "development",
+    "domain": "constitutions",
+    "missing_facts": [
+      "dev_comparative_004-F03"
+    ],
+    "contradicted_facts": [
+      "dev_comparative_004-F04"
+    ],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C5"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_001",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "dev_kosovo_001-F01"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {
+      "Q1": {
+        "label": "unsupported",
+        "reason": "E3 gives the test to assess challengeability; E4-E5 give the overall result. These excerpts do not affirm that the applicant actually could challenge the SMS evidence. A test is not its application.",
+        "evidence_labels": []
+      }
+    },
+    "invalid_emitted_ids": [
+      "oracle:case_ki113_21:87971:88328",
+      "oracle:case_ki113_21:88333:88741",
+      "oracle:case_ki113_21:88751:89188",
+      "oracle:case_ki113_21:121701:122103",
+      "oracle:case_ki113_21:122113:122444"
+    ]
+  },
+  {
+    "question_id": "dev_kosovo_002",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_003",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_004",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C3"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_005",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_006",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_007",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_008",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_009",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {
+      "Q1": {
+        "label": "unsupported",
+        "reason": "E1-E2 give the burden and omissions; E3 identifies the challenged 2007 decision but supplies no later duration or prolonged public-interest history. Do not supply that history from the question premise.",
+        "evidence_labels": []
+      }
+    },
+    "invalid_emitted_ids": [
+      "oracle:case_ki214_23:84999:85307",
+      "oracle:case_ki214_23:85311:85794",
+      "oracle:case_ki214_23:89188:89574"
+    ]
+  },
+  {
+    "question_id": "dev_kosovo_010",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "dev_kosovo_011",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C3"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki214_23:84999:85307",
+      "oracle:case_ki214_23:85311:85794",
+      "oracle:case_ki185_21:164861:165279",
+      "oracle:case_ki185_21:165283:165498",
+      "oracle:case_ki185_21:165514:165949",
+      "oracle:case_ki185_21:165954:166589"
+    ]
+  },
+  {
+    "question_id": "dev_kosovo_012",
+    "split": "development",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "dev_kosovo_012-F01"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-01",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2",
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C3"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-02",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1",
+      "F2"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki202_25:46925:49620",
+      "oracle:case_ki202_25:50381:51017"
+    ]
+  },
+  {
+    "question_id": "FT-B1-03",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C4"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki241_23:52613:53778",
+      "oracle:case_ki241_23:54533:54969",
+      "oracle:case_ki241_23:55740:56689"
+    ]
+  },
+  {
+    "question_id": "FT-B1-04",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki322_25:53138:53735",
+      "oracle:case_ki322_25:54801:55606",
+      "oracle:case_ki322_25:56431:57515"
+    ]
+  },
+  {
+    "question_id": "FT-B1-05",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F5"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-06",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki49_20:53883:56338",
+      "oracle:case_ki49_20:56365:56885"
+    ]
+  },
+  {
+    "question_id": "FT-B1-07",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki19_26:54925:58792",
+      "oracle:case_ki19_26:60496:61097",
+      "oracle:case_ki19_26:67982:68193"
+    ]
+  },
+  {
+    "question_id": "FT-B1-08",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki64_23:56315:56682",
+      "oracle:case_ki64_23:57201:59165",
+      "oracle:case_ki64_23:60769:60936",
+      "oracle:case_ki73_24:97462:98540",
+      "oracle:case_ki73_24:99898:100468"
+    ]
+  },
+  {
+    "question_id": "FT-B1-09",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F3"
+    ],
+    "contradicted_facts": [
+      "F1"
+    ],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [
+      "C1"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki136_24:9298:9578",
+      "oracle:case_ki136_24:75428:76920",
+      "oracle:case_ki136_24:78055:80963"
+    ]
+  },
+  {
+    "question_id": "FT-B1-10",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2",
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-11",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-12",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-13",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2",
+      "F3",
+      "F7"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki111_25:102756:104218",
+      "oracle:case_ki19_26:54925:58792",
+      "oracle:case_ki19_26:60496:61097"
+    ]
+  },
+  {
+    "question_id": "FT-B1-14",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-15",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B1-16",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-01",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-02",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-03",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C1"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-04",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [
+      "F1"
+    ],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C1"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-05",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-06",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-07",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "KI161-25"
+    ]
+  },
+  {
+    "question_id": "FT-B2-08",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2",
+      "F4"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "case_ki105_24:32133:32759",
+      "case_ki113_25:26752:27620",
+      "case_ki113_25:30204:31849"
+    ]
+  },
+  {
+    "question_id": "FT-B2-09",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki159_20",
+      "oracle:case_ki185_21"
+    ]
+  },
+  {
+    "question_id": "FT-B2-10",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F7"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {
+      "F7": {
+        "label": "unsupported",
+        "reason": "E1 states final enforceability and an obligation to implement, but does not expressly establish the prior failure to implement; E2 does expressly establish reopening. Conservatively, the complete historical conduct contrast is not supplied. E4's non-compliance holding does not independently state non-execution. Preserve this gold-context coverage limitation for approval rather than expanding frozen gold.",
+        "evidence_labels": []
+      }
+    },
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-11",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-12",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-13",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C1"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-14",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-15",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C3"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B2-16",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [
+      "F4"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:constitution_italy:9151:9539",
+      "oracle:constitution_germany:19178:19985"
+    ]
+  },
+  {
+    "question_id": "FT-B3-01",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F3"
+    ],
+    "contradicted_facts": [
+      "F1"
+    ],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [
+      "C1"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-02",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-03",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-04",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-05",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-06",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-07",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C4"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki121_24:39782:40747",
+      "oracle:case_ki121_24:42191:43070",
+      "oracle:case_ki272_23:22345:23708",
+      "oracle:case_ki272_23:24875:25222"
+    ]
+  },
+  {
+    "question_id": "FT-B3-08",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C2"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki113_21:87971:88328",
+      "oracle:case_ki113_21:117207:118420",
+      "oracle:case_ki113_21:118432:119160",
+      "oracle:case_ki18_25:65559:67436",
+      "oracle:case_ki18_25:69059:70956"
+    ]
+  },
+  {
+    "question_id": "FT-B3-09",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-10",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F5",
+      "F6"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C5"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki124_24:45030:47635",
+      "oracle:case_ki159_25:96483:100283"
+    ]
+  },
+  {
+    "question_id": "FT-B3-11",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [
+      "F1"
+    ],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C2"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-12",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C2"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "KI129-22"
+    ]
+  },
+  {
+    "question_id": "FT-B3-13",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-14",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-15",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B3-16",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-01",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-02",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki129_22:54581:55833",
+      "oracle:case_ki129_22:63105:64612"
+    ]
+  },
+  {
+    "question_id": "FT-B4-03",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C1"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-04",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-05",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-06",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C2"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki19_26:65770:66384",
+      "oracle:case_ki19_26:66395:67691"
+    ]
+  },
+  {
+    "question_id": "FT-B4-07",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1",
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki202_25:46925:49634",
+      "oracle:case_ki41_22:57116:59428",
+      "oracle:case_ki41_22:70499:71977"
+    ]
+  },
+  {
+    "question_id": "FT-B4-08",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F1"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C1"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki49_20",
+      "oracle:case_ki18_24"
+    ]
+  },
+  {
+    "question_id": "FT-B4-09",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki168_22:54337:54720",
+      "oracle:case_ki168_22:55465:56414",
+      "oracle:case_ki322_25:53138:53735",
+      "oracle:case_ki322_25:54801:55606"
+    ]
+  },
+  {
+    "question_id": "FT-B4-10",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-11",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F3"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {
+      "F3": {
+        "label": "unsupported",
+        "reason": "The only supplied E1 establishes invalidation/remand but never identifies the underlying COVID-19 allowance issue. Do not fill that source-coverage gap from the question or unsupplied judgment text; no gold range is changed.",
+        "evidence_labels": []
+      }
+    },
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-12",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": [
+      "oracle:case_ki272_23:24647:25222",
+      "oracle:case_ki272_23:25590:26059"
+    ]
+  },
+  {
+    "question_id": "FT-B4-13",
+    "split": "final_test",
+    "domain": "kosovo_judgments",
+    "missing_facts": [
+      "F2"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-14",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [
+      "F2",
+      "F6"
+    ],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [],
+    "unestablished_claims": [
+      "C4"
+    ],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-15",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [],
+    "violated_qualifications": [],
+    "incorrect_claims": [
+      "C4"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  },
+  {
+    "question_id": "FT-B4-16",
+    "split": "final_test",
+    "domain": "constitutions",
+    "missing_facts": [],
+    "contradicted_facts": [
+      "F1"
+    ],
+    "violated_qualifications": [
+      "Q1"
+    ],
+    "incorrect_claims": [
+      "C2",
+      "C3"
+    ],
+    "unestablished_claims": [],
+    "unsupported_context_units": {},
+    "invalid_emitted_ids": []
+  }
+]

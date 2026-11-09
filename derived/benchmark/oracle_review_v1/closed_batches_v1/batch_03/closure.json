@@ -1,0 +1,278 @@
+{
+  "schema": "oracle_batch_closure_v1",
+  "batch": "batch_03",
+  "status": "closed",
+  "approval": {
+    "schema": "oracle_batch_author_approval_v1",
+    "batch": "batch_03",
+    "basis": "explicit_user_instruction",
+    "instruction": "I approve the Oracle Batch 03 proposed changes, including the focused judgments. Import them, close oracle review, and compute the separate gold-context diagnostic while preserving the main results.",
+    "method": "source_based_proposals_accepted_by_author",
+    "independent_annotation_pass": false,
+    "focused_judgments_accepted": true,
+    "approved_files_sha256": {
+      "validation.json": "4341645f351f843cb9d31237e074f2ebb91b33bd1c983991657ddb60e1576271",
+      "reconciliation.json": "d719d37898b2c866574c1e7df8a14ad27a6340387bb13037624a5ba0037b9ed1",
+      "approval_changes.md": "aaabd2822a33fe0d5babe5f38cff2dd0aad3735e9dbf23a0d49bd7725627012d",
+      "01_context_worksheet_proposed.md": "56495c1f61b59b47ed473138dbe3725a65fe9673f8a328c3aab5059510e984b9",
+      "02_answer_worksheet_proposed.md": "6e9503b54375411bdfb551219013d1703554a2bb999f5c4493e852eb79e096ac"
+    }
+  },
+  "imported_answers": 31,
+  "imported_contexts": 31,
+  "material_claims": 91,
+  "citation_groups": 91,
+  "entries": [
+    {
+      "alias": "01.1",
+      "oracle_id": "Oc6df6f5235ef7368",
+      "question_id": "FT-B3-01",
+      "split": "final_test",
+      "answer_label_sha256": "c95b1ed9b86d4be59ee33d6db886db17b8cbbd5137754f7d45fe4523f1f08cb0",
+      "context_label_sha256": "8fd645f27cd6334211bc8bf8a7059e4f9a45f6810a99f482dc88005a5ac2d9e9"
+    },
+    {
+      "alias": "02.1",
+      "oracle_id": "O4742829812b222a3",
+      "question_id": "FT-B3-02",
+      "split": "final_test",
+      "answer_label_sha256": "15e29a3214ed11f36cce67ad21f231dff3f755763d38ad02584d5d3acabf56d9",
+      "context_label_sha256": "32deeaf993cbd7a29d31d35e82d03eeafb140e089869aa9929fee7a81f904cbe"
+    },
+    {
+      "alias": "03.1",
+      "oracle_id": "O452fb81902b0c85c",
+      "question_id": "FT-B3-03",
+      "split": "final_test",
+      "answer_label_sha256": "f14d6bc458819b1ee0b0f8f8191ca3f861214c1814baa1fe1f860842c95a3a31",
+      "context_label_sha256": "40f6f9c8f378af2752819d8f2716152da023534a1a3742321e64c76527e75751"
+    },
+    {
+      "alias": "04.1",
+      "oracle_id": "O68ca289df0b67930",
+      "question_id": "FT-B3-04",
+      "split": "final_test",
+      "answer_label_sha256": "cdda539ae3dcf3a34ae6834de80549248a831811980b6c33e4298de2554695be",
+      "context_label_sha256": "bd0b03528e990985cafdd907773c17bc189c24f495127cc3a40f992e181f2b35"
+    },
+    {
+      "alias": "05.1",
+      "oracle_id": "O52e1ed6d03c92fa2",
+      "question_id": "FT-B3-05",
+      "split": "final_test",
+      "answer_label_sha256": "3f7df203587b6cc1d298cb84e7c5cdcf614664dfb370114690417b613f2447ef",
+      "context_label_sha256": "bc812a37831d818eed261aa2173805c1bb0e502947589c3f5e8d8f9571261872"
+    },
+    {
+      "alias": "06.1",
+      "oracle_id": "O24cd3ad37c1059dc",
+      "question_id": "FT-B3-06",
+      "split": "final_test",
+      "answer_label_sha256": "ffbf3964fd4a5d15b05e8539e5a466a9337e570f38bb6e3bb2bd3463edcbc47a",
+      "context_label_sha256": "7a8be099511b2a9952a4e2ca1122e3aae6d54eadff8004b841d1024423f5d0cd"
+    },
+    {
+      "alias": "07.1",
+      "oracle_id": "O5b0c2dab3e8002b6",
+      "question_id": "FT-B3-07",
+      "split": "final_test",
+      "answer_label_sha256": "51120f4b710984db46e026432618ac7a5ca6cb99fa59405eeb4744080259dadc",
+      "context_label_sha256": "823ac67d4a7af768f50a74066469d303885d4a3569bbd92634ff3b68c2cfb37e"
+    },
+    {
+      "alias": "08.1",
+      "oracle_id": "O514b123d8ec21f3e",
+      "question_id": "FT-B3-08",
+      "split": "final_test",
+      "answer_label_sha256": "e22569038196e6d44ffd6f2fe6cca729ec044b498a81a77fb2b9885e38d46927",
+      "context_label_sha256": "47e7971c51a77507c15a0476198dddcf1ac23d25af2f25ed67add32c3cd346a2"
+    },
+    {
+      "alias": "09.1",
+      "oracle_id": "O166fdfc0a56d3852",
+      "question_id": "FT-B3-09",
+      "split": "final_test",
+      "answer_label_sha256": "2caacb2f7b2ec23b7208877ce3eb4111901870568e7fffd812c92d0b6e0612e8",
+      "context_label_sha256": "34b5aaa26ab68124d9defedc186de38dd28c7b6a63b67a2aca45404a0abb9108"
+    },
+    {
+      "alias": "10.1",
+      "oracle_id": "O2345d6aac9620ee6",
+      "question_id": "FT-B3-10",
+      "split": "final_test",
+      "answer_label_sha256": "7d4cc7057d679feedb41da261960cbaea7a7f1463371d30a5397b80620675b3e",
+      "context_label_sha256": "bd085c740e060611ad794b851f14142b32824c52e15e9a90673290bd416f2741"
+    },
+    {
+      "alias": "11.1",
+      "oracle_id": "O258b3d6d1bb970e3",
+      "question_id": "FT-B3-11",
+      "split": "final_test",
+      "answer_label_sha256": "4d62a145b3bebed4a2efdd906c4622c2c0fc25feca3c4556c7ef4ab8ec76d900",
+      "context_label_sha256": "581f327ce69e4db0c703207e7c5ec8833f4eb5de8368f00cdc8f58f0885515bb"
+    },
+    {
+      "alias": "12.1",
+      "oracle_id": "Ob72d92e1a8cfb018",
+      "question_id": "FT-B3-12",
+      "split": "final_test",
+      "answer_label_sha256": "d1a326d1d0c310754b6dddbce7498847ecee869e660b53d9ec52784d73856c94",
+      "context_label_sha256": "7ff856263c958c9e4e8a7f88bd3366611f3fb9d8c3d93140e3766b6d15f50746"
+    },
+    {
+      "alias": "13.1",
+      "oracle_id": "O034f6fefc17a8be1",
+      "question_id": "FT-B3-13",
+      "split": "final_test",
+      "answer_label_sha256": "d8492e8fdd4b43fb8c89786e9b57809b7c5937e9692bdfb3575870b816954dcf",
+      "context_label_sha256": "6327019dcfff3f9a316b4974969c36129b1831863fdc027fa747dce5c502511e"
+    },
+    {
+      "alias": "14.1",
+      "oracle_id": "O871c5f570947d2af",
+      "question_id": "FT-B3-15",
+      "split": "final_test",
+      "answer_label_sha256": "51ddc7b9c6777192fe1cbde5e28afe63ee7db4ffe0a45f20d833e9c09f1f03d6",
+      "context_label_sha256": "a478678336317c0ce0c5e5b0f7151dc3db7ac564d90c3ec6ac10aa64e4719d90"
+    },
+    {
+      "alias": "15.1",
+      "oracle_id": "Obffa3cfe622c398d",
+      "question_id": "FT-B3-16",
+      "split": "final_test",
+      "answer_label_sha256": "f309022706604e01f81ccb6c439f46aed5a207cec788a69d4186fc44316b9181",
+      "context_label_sha256": "63e7a465da33dd0430efcda230c4e51c56199846d50aaf7224935f830637cdb4"
+    },
+    {
+      "alias": "16.1",
+      "oracle_id": "Ob0197b2e90f196d8",
+      "question_id": "FT-B4-01",
+      "split": "final_test",
+      "answer_label_sha256": "a7f699b29e7b4e2b2ae1448eefcda31c82ff452ec26db7fc3fc1aabe2c428a57",
+      "context_label_sha256": "868d4dcf0cd8de502f95d5d89f5cf367e36c5866621549dc4837e9537edb4d46"
+    },
+    {
+      "alias": "17.1",
+      "oracle_id": "O2702998dd4a86a7a",
+      "question_id": "FT-B4-02",
+      "split": "final_test",
+      "answer_label_sha256": "5d5ed3c667c94010946e739f0feea0074fbfa2577261ea7d55d9c939f1d94527",
+      "context_label_sha256": "157568e05786cae9d0e79c91963bc2d36d295b287ce06e01a66b36eaf3d637ca"
+    },
+    {
+      "alias": "18.1",
+      "oracle_id": "O59c2846b54e2f89d",
+      "question_id": "FT-B4-03",
+      "split": "final_test",
+      "answer_label_sha256": "1a7925150fa3b8b9c03bcdb69b8c0393abbfc1f3fbaa669e47fd205a84507787",
+      "context_label_sha256": "84da6f324e8a67b2909d482e404c132cf78bf6cbebc5472a4426821185645a7d"
+    },
+    {
+      "alias": "19.1",
+      "oracle_id": "O580ca9e4563327aa",
+      "question_id": "FT-B4-04",
+      "split": "final_test",
+      "answer_label_sha256": "4eaac26870d0a1caf5699675e368682bb96e34b35ac8a82103744bc3f89d6f93",
+      "context_label_sha256": "f289110cf562988445a15848dd2c9343ce17c4cb1fbc023a2a6ed420e7eb237c"
+    },
+    {
+      "alias": "20.1",
+      "oracle_id": "O41e98974b5165fbf",
+      "question_id": "FT-B4-05",
+      "split": "final_test",
+      "answer_label_sha256": "57597d2c2c9e0c9a222f5301a0f75e0cc72eecbcc35d14fe9f8a4a4667b5c923",
+      "context_label_sha256": "587c5908cb4b23818cf1e48d101044eb4d57c2e35384d29696c446ab2cac1752"
+    },
+    {
+      "alias": "21.1",
+      "oracle_id": "O3470b179717e6601",
+      "question_id": "FT-B4-06",
+      "split": "final_test",
+      "answer_label_sha256": "8c9fbc69706ab8ea1c37c866ba42884f244c6a2d60eeeb2e776f71e0ed51156e",
+      "context_label_sha256": "fa60ea77b24e23bd5b2f1ee6761cf1b831b71248a3c813d8e842b1e708a0d0b2"
+    },
+    {
+      "alias": "22.1",
+      "oracle_id": "O1dbd8a9e363b2827",
+      "question_id": "FT-B4-07",
+      "split": "final_test",
+      "answer_label_sha256": "520be56ef78b046c7cfbfbce0246c59c94818730e4962529c34bcbed98320e8d",
+      "context_label_sha256": "2833af32aa00306dbcf550ff7cb1226edf74c96dea0bb3035466649cb119cb93"
+    },
+    {
+      "alias": "23.1",
+      "oracle_id": "O02c37e00721ad5e5",
+      "question_id": "FT-B4-08",
+      "split": "final_test",
+      "answer_label_sha256": "1d355ff5244fabe1702d1f3bd64fea9bca45800acd7f4f28c8b36b03913d0bb0",
+      "context_label_sha256": "06b592930e053a03cbfd62dc41dbfabe64e4e3021dc31f6e4e259cae77d28cbd"
+    },
+    {
+      "alias": "24.1",
+      "oracle_id": "Of50a92f86c1c20a1",
+      "question_id": "FT-B4-09",
+      "split": "final_test",
+      "answer_label_sha256": "ca5880e4eb77ddeb5f659301e973ab906e364149e509bd7f4dada01098497ddd",
+      "context_label_sha256": "e26d55064f18604eca6857daa8599b9af40084c36b1151f3bd5809b398d97ad1"
+    },
+    {
+      "alias": "25.1",
+      "oracle_id": "O549341689eaab1dc",
+      "question_id": "FT-B4-10",
+      "split": "final_test",
+      "answer_label_sha256": "91b53a74eb9a75f2174cb2287053a0382d9d2093078428605c0b770f39aad154",
+      "context_label_sha256": "e96f6c3f66380436836755515eb0276ec37f10fe5e4dc6f74bb6d7c9a58afbb7"
+    },
+    {
+      "alias": "26.1",
+      "oracle_id": "O78b68f32e6ef67dd",
+      "question_id": "FT-B4-11",
+      "split": "final_test",
+      "answer_label_sha256": "330d5ade80d5520b830bada78c520bc46e108c79a02a519e77e3d8cc07271e3a",
+      "context_label_sha256": "04f14f8ecbfd19e0876f118b087ccaf519801c7c9265e1f8ef2e51b6f7b965a2"
+    },
+    {
+      "alias": "27.1",
+      "oracle_id": "O7c8cde369992c03f",
+      "question_id": "FT-B4-12",
+      "split": "final_test",
+      "answer_label_sha256": "a0893022ab9ff16c97456f95b9fca2e29e580429a27ac576aa06fb046558e3bc",
+      "context_label_sha256": "8302c9edf4ff6ec0cb1e9996dc94b752909884e25e582d0f851ce4d7fd644619"
+    },
+    {
+      "alias": "28.1",
+      "oracle_id": "O71494b46afce8ee1",
+      "question_id": "FT-B4-13",
+      "split": "final_test",
+      "answer_label_sha256": "6962adb16b514201d205833062a347a9bd04cf1409c66627b4a7a142e53ff903",
+      "context_label_sha256": "e3780e7cd938938a99aa6671c660657183c3e2fbddf6d6c97a7be98e7d6c9bb6"
+    },
+    {
+      "alias": "29.1",
+      "oracle_id": "O07ba22e0c20407d4",
+      "question_id": "FT-B4-14",
+      "split": "final_test",
+      "answer_label_sha256": "c2437f23c2cd80e72fc1943b56f0039852f538be48d02d5bc92ba2fb4fd81e99",
+      "context_label_sha256": "77ad00ddce66b5a712d29300f2dcfed795b7fe02d666b72f7d6f242cb83f2280"
+    },
+    {
+      "alias": "30.1",
+      "oracle_id": "Oe7fe89563a8a21ef",
+      "question_id": "FT-B4-15",
+      "split": "final_test",
+      "answer_label_sha256": "0036e72e9589d7ef1ec191e238a01d62455352a84afbbb603cc88b70588b6a98",
+      "context_label_sha256": "bcb321a0fd72989a5878f8e52c152edc6c879a601a7fa7f3f709652b77d4a32b"
+    },
+    {
+      "alias": "31.1",
+      "oracle_id": "O143d19ecf7ae8d6e",
+      "question_id": "FT-B4-16",
+      "split": "final_test",
+      "answer_label_sha256": "76f41ea84aa29f60b83868ebe8a188e977d19c811e59ecfeef8d5805536566bc",
+      "context_label_sha256": "bf167489455b4c35626685916c77b43e88fd5b94dd513034c69beff6a0acb95b"
+    }
+  ],
+  "main_results_changed": false,
+  "native_oracle_templates_changed": false,
+  "new_generations": 0
+}

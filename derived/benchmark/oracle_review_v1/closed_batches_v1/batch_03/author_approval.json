@@ -1,0 +1,16 @@
+{
+  "schema": "oracle_batch_author_approval_v1",
+  "batch": "batch_03",
+  "basis": "explicit_user_instruction",
+  "instruction": "I approve the Oracle Batch 03 proposed changes, including the focused judgments. Import them, close oracle review, and compute the separate gold-context diagnostic while preserving the main results.",
+  "method": "source_based_proposals_accepted_by_author",
+  "independent_annotation_pass": false,
+  "focused_judgments_accepted": true,
+  "approved_files_sha256": {
+    "validation.json": "4341645f351f843cb9d31237e074f2ebb91b33bd1c983991657ddb60e1576271",
+    "reconciliation.json": "d719d37898b2c866574c1e7df8a14ad27a6340387bb13037624a5ba0037b9ed1",
+    "approval_changes.md": "aaabd2822a33fe0d5babe5f38cff2dd0aad3735e9dbf23a0d49bd7725627012d",
+    "01_context_worksheet_proposed.md": "56495c1f61b59b47ed473138dbe3725a65fe9673f8a328c3aab5059510e984b9",
+    "02_answer_worksheet_proposed.md": "6e9503b54375411bdfb551219013d1703554a2bb999f5c4493e852eb79e096ac"
+  }
+}

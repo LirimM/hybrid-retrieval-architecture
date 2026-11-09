@@ -2,24 +2,20 @@
   "schema": "oracle_review_current_status_v1",
   "closed_batches": [
     "batch_01",
-    "batch_02"
+    "batch_02",
+    "batch_03"
   ],
   "saved_answers": 96,
   "answers": {
-    "complete": 65,
-    "pending": 31
+    "complete": 96
   },
   "contexts": {
-    "complete": 65,
-    "pending": 31
+    "complete": 96
   },
-  "remaining_batch_sizes": {
-    "batch_03": 31
-  },
-  "oracle_aggregate_published": false,
-  "batch_03_intake": "received_pending_reconciliation",
+  "remaining_batch_sizes": {},
+  "oracle_aggregate_published": true,
   "main_and_repeats": "complete_unchanged",
-  "state_sha256": "f075718abb680658267b9c8a74a9ca724f6c543ea10315b03c62ea66e0dc58c7",
-  "batch_03_review": "reconciled_pending_author_approval",
-  "batch_03_proposals": "reconciliation_batch_03_v1/approval_changes.md"
+  "state_sha256": "056670a42d470969f8a6cc9044be2631b7b6fb1e0100e0891312288faa50915e",
+  "next": "integrate_thesis_results_and_archive_reproducibility",
+  "diagnostic_results": "derived/benchmark/oracle_diagnostic_v1/README.md"
 }
