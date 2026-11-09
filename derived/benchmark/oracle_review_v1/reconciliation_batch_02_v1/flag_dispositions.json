@@ -1,0 +1,487 @@
+{
+  "status": "proposed_reconciliation",
+  "submitted_flags": [
+    {
+      "submitted": {
+        "question": "3",
+        "question_id": "FT-B1-03",
+        "flag": "Court order mischaracterized",
+        "reason": "The judgment required the Supreme Court to NOTIFY the Constitutional Court of enforcement measures by 21 November 2025; the answer incorrectly says the judgment had to be ENFORCED by that date."
+      },
+      "alias": "03.1",
+      "proposed_changes": [
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F3": "correct",
+        "F4": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "1",
+        "question_id": "FT-B1-01",
+        "flag": "Personal attribution",
+        "reason": "The same judge served on both panels; the text says the Supreme Court panel upheld the later judgment. The answer’s “she upheld” wording over-personalizes that outcome."
+      },
+      "alias": "01.1",
+      "proposed_changes": [
+        "C1",
+        "C3",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "missing",
+        "F3": "missing"
+      }
+    },
+    {
+      "submitted": {
+        "question": "2",
+        "question_id": "FT-B1-02",
+        "flag": "Incomplete factual detail",
+        "reason": "F1 uncontested employment and the hearing participation of both applicant and Liquidation Authority omitted/partial."
+      },
+      "alias": "02.1",
+      "proposed_changes": [
+        "F2",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "missing",
+        "F3": "correct",
+        "F4": "correct",
+        "F5": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "4",
+        "question_id": "FT-B1-04",
+        "flag": "Specific legal criterion omitted",
+        "reason": "The answer never names Electricity Law Article 37(2), despite otherwise correctly identifying lack of substantive review."
+      },
+      "alias": "04.1",
+      "proposed_changes": [
+        "F1",
+        "F2",
+        "F1",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F2": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "5",
+        "question_id": "FT-B1-05",
+        "flag": "Outcome underreported",
+        "reason": "The answer describes the KI41/22 hearing defects but fails to state the Article 31 violation explicitly."
+      },
+      "alias": "05.1",
+      "proposed_changes": [
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F3": "correct",
+        "F4": "correct",
+        "F5": "missing"
+      }
+    },
+    {
+      "submitted": {
+        "question": "6",
+        "question_id": "FT-B1-06",
+        "flag": "Earlier-case-law details",
+        "reason": "The answer names KI145/18 but not its requirement to reason deviation from comparable prior case law."
+      },
+      "alias": "06.1",
+      "proposed_changes": [
+        "F1",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F2": "correct",
+        "F3": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "7",
+        "question_id": "FT-B1-07",
+        "flag": "Expert opportunity and attribution",
+        "reason": "Opportunity to challenge expert material omitted; phrase about professional general anaesthesia is witness evidence recounted by Court, not an independent medical-negligence adjudication."
+      },
+      "alias": "07.1",
+      "proposed_changes": [
+        "F4",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F3": "missing"
+      }
+    },
+    {
+      "submitted": {
+        "question": "8",
+        "question_id": "FT-B1-08",
+        "flag": "Outcome underreported",
+        "reason": "KI64/23 answer fails to name Article 31 as the violated provision."
+      },
+      "alias": "08.1",
+      "proposed_changes": [
+        "F2",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F3": "correct",
+        "F4": "correct",
+        "F5": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "9",
+        "question_id": "FT-B1-09",
+        "flag": "Material factual contradiction",
+        "reason": "The response states authorities translated no documents and proceedings were entirely in Albanian, contradicting E1: on 21 July 2023 TAK emailed a Serbian translation of the draft audit report; later decisions remained problematic."
+      },
+      "alias": "09.1",
+      "proposed_changes": [
+        "F1",
+        "F2",
+        "F3",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F4": "correct",
+        "F5": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "10",
+        "question_id": "FT-B1-10",
+        "flag": "Outcome omitted",
+        "reason": "Retrospective review right correctly explained, but the separate Art29(4) and Art32 violation results omitted."
+      },
+      "alias": "10.1",
+      "proposed_changes": [],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "missing",
+        "F3": "missing"
+      }
+    },
+    {
+      "submitted": {
+        "question": "11",
+        "question_id": "FT-B1-11",
+        "flag": "Citation-only background",
+        "reason": "E1 reports the prosecution’s later recorded receipt date, not proof of 23 October posting; it is not sufficient to justify the answer’s timeliness finding alone."
+      },
+      "alias": "11.1",
+      "proposed_changes": [
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F3": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "12",
+        "question_id": "FT-B1-12",
+        "flag": "Attribution of factual error",
+        "reason": "KI121/23 Supreme Court factual-error phrasing should be attributed to Constitutional Court interpretation; do not read it as express admission by Supreme Court."
+      },
+      "alias": "12.1",
+      "proposed_changes": [
+        "F4",
+        "F5",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F3": "correct",
+        "F6": "correct",
+        "F7": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "13",
+        "question_id": "FT-B1-13",
+        "flag": "Comparison incomplete",
+        "reason": "KI111/25 medical-care and known fatal illness facts and KI19/26 evidentiary-challenge opportunity omitted."
+      },
+      "alias": "13.1",
+      "proposed_changes": [
+        "F11",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "missing",
+        "F3": "missing",
+        "F4": "correct",
+        "F5": "correct",
+        "F6": "correct",
+        "F7": "missing",
+        "F8": "correct",
+        "F9": "correct",
+        "F10": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "17",
+        "question_id": "FT-B2-01",
+        "flag": "Process step omitted",
+        "reason": "The Supreme Court was the proper institution, but the Court of Appeals was required to refer the conflict instead of deciding it."
+      },
+      "alias": "17.1",
+      "proposed_changes": [
+        "F1"
+      ],
+      "retained_fact_labels": {}
+    },
+    {
+      "submitted": {
+        "question": "18",
+        "question_id": "FT-B2-02",
+        "flag": "Statutory dates and rule omitted",
+        "reason": "The answer omits employer 15-day period, 5 May 2016 filing, following 30-day period and the explicit Article 31 access-to-court violation."
+      },
+      "alias": "18.1",
+      "proposed_changes": [
+        "F2",
+        "F3",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "missing"
+      }
+    },
+    {
+      "submitted": {
+        "question": "19",
+        "question_id": "FT-B2-03",
+        "flag": "Inverted statutory exception",
+        "reason": "The saved answer says ten years is required for exemption, but Article 127(1.2) makes a ten-year minimum the exception that removes a relative’s exemption. The statutory-rule part of the material claim is incorrect; the seven-year minimum, illegality and declaratory relief remain supported."
+      },
+      "alias": "19.1",
+      "proposed_changes": [
+        "F3",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F4": "correct",
+        "F5": "correct",
+        "F6": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "20",
+        "question_id": "FT-B2-04",
+        "flag": "Wrong law title and overbroad statement",
+        "reason": "The statute is Law on Contested Procedure (LCP), not “Law on Constitutional Petitions”; the applicant’s claim about revision inadmissibility is case-specific, not a blanket bar to extraordinary remedies."
+      },
+      "alias": "20.1",
+      "proposed_changes": [
+        "F1",
+        "F2",
+        "complete groups"
+      ],
+      "retained_fact_labels": {}
+    },
+    {
+      "submitted": {
+        "question": "23",
+        "question_id": "FT-B2-07",
+        "flag": "Costs distinction omitted",
+        "reason": "The Supreme Court discussed costs but did not address substantive-law and wage demands; source-based Art31 result is correctly reported."
+      },
+      "alias": "23.1",
+      "proposed_changes": [
+        "F1",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F2": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "24",
+        "question_id": "FT-B2-08",
+        "flag": "Two omissions",
+        "reason": "The municipal appeal-response duty derived from Art187(2) LCP; Supreme Court itself sought the separate Ministry opinion during protection-of-legality proceedings."
+      },
+      "alias": "24.1",
+      "proposed_changes": [
+        "F4",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "missing",
+        "F3": "correct",
+        "F5": "correct",
+        "F6": "correct",
+        "F7": "correct",
+        "F8": "correct",
+        "F9": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "25",
+        "question_id": "FT-B2-09",
+        "flag": "Missing critical facts",
+        "reason": "Trademark was not revoked and the Supreme Court had not acted arbitrarily; the licence case found an Article46 violation, not physical-equipment confiscation. No exact licence-expiry date should be scored."
+      },
+      "alias": "25.1",
+      "proposed_changes": [
+        "Q1",
+        "F2",
+        "F3",
+        "F7",
+        "Q1",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "missing",
+        "F4": "correct",
+        "F5": "correct",
+        "F6": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "26",
+        "question_id": "FT-B2-10",
+        "flag": "Critical comparative omission",
+        "reason": "The saved answer covers only KI278/23 and omits the AmCham award, improper reopening, Article31 violation and continued finality in KI266/24. E2/E3/E5 citations are unsupported by answer claims."
+      },
+      "alias": "26.1",
+      "proposed_changes": [
+        "F7",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F7": "missing"
+      }
+    },
+    {
+      "submitted": {
+        "question": "28",
+        "question_id": "FT-B2-12",
+        "flag": "Merits wording",
+        "reason": "The pending merits are the underlying appeal/claim before regular courts; the Article46 complaint was not adjudicated, not found unviolated."
+      },
+      "alias": "28.1",
+      "proposed_changes": [
+        "F1",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "29",
+        "question_id": "FT-B2-13",
+        "flag": "Frozen-period inconsistency",
+        "reason": "E1 repeats May2003–Aug2004 salary period, but KI190/22 other factual passages conflict. Do not score that precise date; main approved target is the harmonization mechanism and merits reservation."
+      },
+      "alias": "29.1",
+      "proposed_changes": [
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "31",
+        "question_id": "FT-B2-15",
+        "flag": "Critical Dutch omission and subsection error",
+        "reason": "The answer omits Netherlands Art17 court access and Art18 representation/legal aid. It falsely attributes Czech compensation Art36(3) to Art36(2). E2 citation is unassigned/unsupported."
+      },
+      "alias": "31.1",
+      "proposed_changes": [
+        "F3",
+        "F4",
+        "F5",
+        "C4",
+        "C5",
+        "C6",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct"
+      }
+    },
+    {
+      "submitted": {
+        "question": "32",
+        "question_id": "FT-B2-16",
+        "flag": "German scope incomplete",
+        "reason": "The answer states the public-authority limitation but leaves out ordinary-court fallback and Article10(2) reservation. Its no-free-aid assertion is limited to Art19(4) text, not German law generally."
+      },
+      "alias": "32.1",
+      "proposed_changes": [
+        "Q1",
+        "F4",
+        "Q1",
+        "complete groups"
+      ],
+      "retained_fact_labels": {
+        "F1": "correct",
+        "F2": "correct",
+        "F3": "correct"
+      }
+    }
+  ],
+  "focused_interpretations": {
+    "07.1": "Retain the expert-evidence framing, not a new medical-negligence adjudication.",
+    "12.1": "The response attributes the assessment to the Constitutional Court; no express admission quotation is asserted.",
+    "20.1": "The remedy objection is a reported applicant argument scoped to the pending revision; the law-title error remains.",
+    "25.1": "Compensation wording is read as the Court's reason concerning the challenged measure, not a denial of later regular-court remedies.",
+    "26.1": "Restore the omitted second paragraph and four facts. The complete failure-to-implement/reopening contrast remains missing; its context sufficiency is separately flagged.",
+    "28.1": "Retain the underlying-merits reservation; no non-violation ruling on Article 46 is inferred.",
+    "29.1": "Retain the source-conflicted exact-period claim as not_established but grounded; do not change the approved mechanism/merits facts.",
+    "31.1": "Restore all three Dutch facts and claims; retain incorrect Czech compensation attribution to Article 36(2)."
+  }
+}
