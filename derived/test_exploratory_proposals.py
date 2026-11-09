@@ -4,7 +4,7 @@ from __future__ import annotations
 import unittest
 
 from evaluation_core import binding, semantic, sha
-from exploratory_review import inputs, load, subset
+from exploratory_review import inputs, load, native, subset
 from import_exploratory_review import stage, worksheet
 from review_exploratory_outputs import OUT
 
@@ -57,10 +57,13 @@ class ExploratoryProposalTests(unittest.TestCase):
         citation=next(c for c in row["citations"] if c[0]=="C1")
         self.assertEqual(citation[2],"unsupported")
 
-    def test_pending_working_labels_remain_byte_identical(self):
+    def test_original_pending_templates_and_proposals_remain_byte_identical(self):
         from pathlib import Path
         for name,digest in self.validation["working_label_files_sha256"].items():
-            self.assertEqual(sha(Path(name).read_bytes()),digest)
+            old=Path(name)
+            # Working labels legitimately change at approved import; the original
+            # native templates must retain the pre-import bytes recorded here.
+            self.assertEqual(sha((native(old.parent.name)/old.name).read_bytes()),digest)
         for name,digest in self.validation["proposal_files_sha256"].items():
             self.assertEqual(sha((OUT/name).read_bytes()),digest)
 

@@ -1,5 +1,7 @@
 # Review the remaining 40 pilot/development questions
 
+**Closed after author approval.** All six worksheets are imported: 160 answers/citations, 96 contexts and 568 passage grades. The [120-question supplementary results](../supplementary_120_results_v1/interpretation.md) are published, with the held-out 80-question results preserved. See the [approval/import closure](closure.md). The preparation instructions below describe the original blank handoff; no new main-run labeling is needed.
+
 **All responses already exist. Only the semantic judgments are pending. No rerun is needed.** Two larger batches retain split membership: Batch 01 has 20 pilot questions; Batch 02 has 20 development questions. The 80-question final-test report is already complete and is preserved.
 
 ## Start here

@@ -1,0 +1,32 @@
+{
+  "schema": "exploratory_author_approval_v1",
+  "status": "approved",
+  "approval_basis": "Explicit author instruction in this chat",
+  "approval_text": "I approve the pilot/development proposals, including the focused judgments. Import all six worksheets and generate the supplementary 120-question results while preserving the frozen responses and final-test results.",
+  "proposal_origin": "agent_proposal",
+  "adjudication": "author_approved_proposals_including_all_ten_focused_judgments",
+  "proposal_validation_sha256": "094f3409796f0206f02147d128f1afced2905d12b81e0ce6c4cf4d6887564dea",
+  "focused_judgments_sha256": "9be0f38c6f3b930152e8617719e7b13e8f72b17ed1b590ef3bfb4223db78757c",
+  "review_method_sha256": "58c7ee2f4eb3b4f882765c7ed8fedc8c4cf4229779c892139dcd48388601e4d4",
+  "approved_worksheets_sha256": {
+    "pilot/01_contexts_proposed.md": "078ad1272521086391f0a06ec5d8b7244933082647545d3b958ace3bc9c9cd1e",
+    "pilot/02_answers_proposed.md": "f142403d3d677f767bdb473c423ba93ed61d8a484903ffde3e6c966733e64f22",
+    "pilot/03_relevance_proposed.md": "41db080fc873698f89f62a0e35a96cd74a4d69f9396c91e32bce44532e28e6ee",
+    "development/01_contexts_proposed.md": "439d42fa9a11591843e8a45a4cddc5efb0e29e201fc2a82404e51cf47d26c01a",
+    "development/02_answers_proposed.md": "719e3f43237ee288b308549e71b88e065a4754187b9c3a1c285fe96b4ba243cf",
+    "development/03_relevance_proposed.md": "69470052a6a41ba3c790dc3309e7d65453b4bd2b3b766164dea69247928273f8"
+  },
+  "approved_source_records_sha256": {
+    "review_material.json": "3d5a55edf0a0ba21332d2e2dd6fb8271c970c3b5f7bf7626d2104386ebf0ac8a",
+    "source_review.json": "7e9bc620300c72a348d3abd1689e38c0f4534ec75dbefe35f6e50d4ac6a38af0",
+    "answer_review.json": "478be72743d0f32d4dd5b23a60257ef143f707caf72897bd9d807e237bbfacd2"
+  },
+  "scope": {
+    "questions": 40,
+    "answers": 160,
+    "contexts": 96,
+    "pooled_grades": 568,
+    "material_claims": 369
+  },
+  "preservation": "Frozen responses, source/gold artifacts, original native pending templates and final-test labels/results must remain unchanged"
+}

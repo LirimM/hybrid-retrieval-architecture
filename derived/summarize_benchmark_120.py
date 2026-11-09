@@ -30,10 +30,13 @@ def validate_receipts():
 
 
 def status_text(state):
+    complete=state["status"]=="ready"
     rows=["# Supplementary 120-question evaluation readiness","",
+          ("The 80-question final test and all 40 pilot/development reviews are complete. All six approved imports are recorded; "
+           "the original saved responses and held-out labels remain unchanged." if complete else
           "The 80-question final test remains complete. The 40 exploratory main questions are not yet included "
           "in a fully adjudicated combined semantic result unless all rows below are complete. "
-          "Saved mechanical retrieval coverage is already available; pending semantic labels are not zero scores.","",
+          "Saved mechanical retrieval coverage is already available; pending semantic labels are not zero scores."),"",
           "| Split | Answers complete / 80 | Contexts complete / 48 | Relevance grades | Import receipts |",
           "|---|---:|---:|---:|---:|"]
     for split,row in state["splits"].items():
@@ -41,10 +44,94 @@ def status_text(state):
                     f"{row.get('contexts',{}).get('complete',0)}/48 | {row.get('relevance_complete',0)}/{row.get('relevance_total','?')} | "
                     f"{sum(row.get('import_receipts',{}).values())}/3 |")
     rows.extend(["",f"Status: **{state['status']}**.","",
-                 "Finish [the review worksheets](README.md), source reconciliation and import. "
+                 ("Open the [published supplementary results](../supplementary_120_results_v1/README.md). " if complete else
+                  "Finish [the review worksheets](README.md), source reconciliation and import. ")+
                  "The supplementary report preserves pilot/development/final splits; the combined 120 view is descriptive. "
                  "The original 52-question Kosovo primary estimate is unchanged. Oracle/repeat labels are separate.",""])
     return "\n".join(rows)
+
+
+def interpretation(summary):
+    """Readable supplement; all cells come from the existing evaluator output."""
+    def group(groups,system,kind="answerable"):
+        return next(v for k,v in groups.items() if k.endswith(f"/{system}/{kind}"))
+    def rate(value):
+        return "N/A" if value["macro"] is None else f"{100*value['macro']:.1f}% (n={value['n_scored']})"
+    def binary(value):
+        return "N/A" if value["macro"] is None else f"{round(value['macro']*value['n_scored'])}/{value['n_scored']} ({100*value['macro']:.1f}%)"
+    def rows(groups,metrics):
+        out=["| Metric | A | B | C | D |","|---|---:|---:|---:|---:|"]
+        for key,label,kind in metrics:
+            cells=[]
+            for system in "ABCD":
+                item=group(groups,system,"negative" if kind=="negative" else "answerable")
+                if kind=="micro":cells.append(f"{100*item['micro_answer']['f1']:.1f}%")
+                elif kind=="score":cells.append("N/A" if item[key]["macro"] is None else f"{item[key]['macro']:.3f} (n={item[key]['n_scored']})")
+                else:cells.append((binary if kind in {"count","negative"} else rate)(item[key]))
+            out.append("| "+label+" | "+" | ".join(cells)+" |")
+        return out
+    primary=summary["primary"]["primary_case_family"]
+    ci=primary["ci95_percentage_points"]
+    lines=["# Interpretation of the supplementary 120-question evaluation","",
+           "All 120 main questions now have completed author-adjudicated A–D answer/citation reviews. "
+           "The six newly imported pilot/development worksheets add 160 answers, 96 applicable contexts and 568 passage grades. "
+           "Together with the held-out set, this is 480 answers, 288 applicable contexts and 1,605 relevance judgments. "
+           "All answers are the original saved outputs; no model was rerun.","",
+           "The 80 held-out questions remain the primary scientific report. "
+           "The 40 pilot/development questions and mixed 120-question analysis are supplementary/descriptive; "
+           "development exposure prevents treating them as additional independent held-out observations.","",
+           "## Held-out Kosovo primary inference remains unchanged","",
+           f"On the 52 answerable Kosovo final-test questions, complete annotated evidence is C 9/52 versus D 16/52: "
+           f"D−C = {primary['difference_percentage_points']:.2f} percentage points "
+           f"(95% paired case-family cluster-bootstrap interval {ci[0]:.2f}–{ci[1]:.2f}). "
+           "This is a retrieval result, not an answer-accuracy rate. "
+           "The saved primary comparison and all 320 held-out per-response score records are exactly unchanged.","",
+           "## Combined Kosovo domain — 76 answerable questions","",
+           "This combines 52 held-out and 24 pilot/development Kosovo questions. Rates are descriptive.","",
+           *rows(summary["combined_descriptive_by_domain"]["Kosovo"],[
+               ("fact_f1","Macro fact F1","rate"),("strict_answer_success","Strict answer success","count"),
+               ("all_evidence_at_3000","Complete annotated evidence @3000","count"),
+               ("context_sufficient","Semantically sufficient context","count"),("ndcg_at_10","Pooled nDCG@10","score")]),"",
+           "## All domains — 96 answerable questions; 24 negatives separate","",
+           *rows(summary["combined_descriptive"],[
+               ("fact_f1","Macro fact F1","rate"),("micro_answer","Pooled micro fact F1","micro"),
+               ("strict_answer_success","Strict answer success","count"),
+               ("all_evidence_at_3000","Complete annotated evidence @3000","count"),
+               ("context_sufficient","Semantically sufficient context","count"),("ndcg_at_10","Pooled nDCG@10","score"),
+               ("faithfulness","Context grounding (conditional macro)","rate"),
+               ("incorrect_claim_rate","Source-incorrect claim rate (conditional macro)","rate"),
+               ("unsupported_claim_rate","Source-unestablished claim rate (conditional macro)","rate"),
+               ("citation_precision","Citation precision (conditional macro)","rate"),
+               ("correct_abstention","Correct scoped abstention — 24 negatives","negative")]),"",
+           "D has the highest combined macro fact F1 and evidence/context coverage. C and D tie at 25/96 strict successes. "
+           "C has slightly higher conditional macro grounding and citation precision, and a lower source-incorrect claim rate. "
+           "The supplement therefore supports a domain-specific retrieval/fact-coverage advantage, with mixed secondary answer-quality outcomes.","",
+           "## Constitution comparison — 20 answerable questions","",
+           *rows(summary["combined_descriptive_by_domain"]["Constitution"],[
+               ("fact_f1","Macro fact F1","rate"),("strict_answer_success","Strict answer success","count"),
+               ("all_evidence_at_3000","Complete annotated evidence @3000","count")]),"",
+           "C performs better than D on these combined constitution questions. "
+           "This population lies outside the focused Kosovo court graph; the results do not establish a universal KG advantage.","",
+           "## Aggregation and limits","",
+           "Macro fact F1 averages the per-question F1 values, including answerable abstentions. "
+           "Micro F1 pools correct/source-checked claims and 317 mandatory fact units before computing precision, recall and F1. "
+           "A larger micro score is not the same statistic as macro F1. "
+           "Grounding/error/citation metrics show their conditional sample sizes; answers without material claims or emitted citations "
+           "do not acquire perfect grounding or citation precision. A has no supplied context, so its grounding/retrieval entries are N/A. "
+           "Source-incorrect and source-unestablished claims are reported separately; neither equals context-unsupported claims.","",
+           "The additional labels are source-based proposals explicitly accepted by the thesis author, not a second independent annotation study. "
+           "Required qualifications and claim granularity remain visible in the approved worksheets and provenance records. "
+           "No new confirmatory confidence interval or significance claim is created from the mixed 120 questions. "
+           "The original held-out uncertainty and limitations remain the basis of inference.","",
+           "## Files and remaining work","",
+           "- [Split comparison](README.md) and full [metrics including micro counts](metrics.json).",
+           "- Per-answer scores: [CSV](per_response.csv), [JSON](per_response.json).",
+           "- Separate [pilot](splits/pilot/report.md), [development](splits/development/report.md) and [final-test](splits/final_test/report.md) exports.",
+           "- Original readable [all-120 A–D answers](../final_experiment_v1/main_answers.md).",
+           "- [Approval and closure](../exploratory_review_v1/closure.md); [remaining work](remaining_work.md).","",
+           "No further main-120 labeling is needed. Repeat-label reuse and 96 oracle answer reviews remain separate diagnostics; "
+           "the original controlled-performance and retrieval-control measurements already exist.",""]
+    return "\n".join(lines)
 
 
 def export_complete(gold,bundle,output,preserved):
@@ -123,6 +210,7 @@ def export_complete(gold,bundle,output,preserved):
                    "8 pilot/development negatives, 24 combined negatives. Pooled micro counts, domain subsets, "
                    "all uncertainty and the original primary inference remain separately identified.",""])
     (output/"README.md").write_text("\n".join(report),encoding="utf-8",newline="\n")
+    (output/"interpretation.md").write_text(interpretation(summary),encoding="utf-8",newline="\n")
     check_protected(preserved)
     write_json(output/"validation.json",{"schema":"supplementary_120_validation_v1","status":"complete",
                "input_files_sha256":preserved,"input_labels_sha256":labels_hash,

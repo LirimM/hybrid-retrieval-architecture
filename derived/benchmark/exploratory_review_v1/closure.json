@@ -1,0 +1,83 @@
+{
+  "schema": "exploratory_review_closure_v1",
+  "status": "complete",
+  "approval_record_sha256": "f0b3b352d5979dd4145d63b2e68ff8ef49b3833b457466f17c243a6254f1eabd",
+  "proposal_validation_sha256": "094f3409796f0206f02147d128f1afced2905d12b81e0ce6c4cf4d6887564dea",
+  "approved_worksheet_sha256": {
+    "pilot/01_contexts_proposed.md": "078ad1272521086391f0a06ec5d8b7244933082647545d3b958ace3bc9c9cd1e",
+    "pilot/02_answers_proposed.md": "f142403d3d677f767bdb473c423ba93ed61d8a484903ffde3e6c966733e64f22",
+    "pilot/03_relevance_proposed.md": "41db080fc873698f89f62a0e35a96cd74a4d69f9396c91e32bce44532e28e6ee",
+    "development/01_contexts_proposed.md": "439d42fa9a11591843e8a45a4cddc5efb0e29e201fc2a82404e51cf47d26c01a",
+    "development/02_answers_proposed.md": "719e3f43237ee288b308549e71b88e065a4754187b9c3a1c285fe96b4ba243cf",
+    "development/03_relevance_proposed.md": "69470052a6a41ba3c790dc3309e7d65453b4bd2b3b766164dea69247928273f8"
+  },
+  "import_receipt_sha256": {
+    "pilot_contexts": "b4469d7c738c56d07a7d3864304e0082286ab6b96dc4ee2a09c133e12a9aaf3f",
+    "pilot_answers": "e103b7c08e360d6ce068199bc5e1bc649671e4a90c2e28f2c68953378247d17b",
+    "pilot_relevance": "a4f0996e551a95b9a76936250e89e10f0fe4830aa7655383085ef84d2291468a",
+    "development_contexts": "1a1cd1d66696b15e30ffbb92345e9b9fbdcc7701f00170537ada889a116417f1",
+    "development_answers": "ec9c6ee192444e4b92ec1adbb94a1815144259a307273bb8708884bb694c5666",
+    "development_relevance": "9748ec142894aaedc5d53104e8a4c9129ae3705fa0d3b6ff82eec3cd3e1c6f41"
+  },
+  "imported_labels_sha256": {
+    "pilot/answer_labels.json": "b163b0909e9e3cf07eaab40996216238a7a434e10f454d590920db35594085ea",
+    "pilot/context_labels.json": "5aab6b201e157a0b3a5abbaf09ea601cf91c5de59207949c85fa40e44b3e0b41",
+    "pilot/relevance_labels.json": "202ff338366244444092eff35c0b9157453cb6723c7c958b084428064f3cf214",
+    "development/answer_labels.json": "85fd3edc9bce6adf1760e219a94d0e92a0a1748ab4479cb8c9f932ec09d047d3",
+    "development/context_labels.json": "2977725cec84296842a958bfc729ccb73b3df31bb3202a06c35dbd196b1daea1",
+    "development/relevance_labels.json": "8ecd782530a8df160c6b140a93c7af2ea0427768d1d9f673292b0d27667b129d",
+    "final_test/answer_labels.json": "518b79c203cf54429bcc9272a2df9536eea187e6e5606b6edf57b3c228003168",
+    "final_test/context_labels.json": "1d8e57dd3f0595a3a45347d593c63cf2de000b199c0d5bb5675626ae424cb953",
+    "final_test/relevance_labels.json": "f0806566e3a49a481e1fad64bb14c89a9fa1fbf23a904110346ba5824780499b"
+  },
+  "newly_imported": {
+    "questions": 40,
+    "answers": 160,
+    "contexts": 96,
+    "pooled_grades": 568,
+    "material_claims": 369
+  },
+  "complete_main_evaluation": {
+    "questions": 120,
+    "responses": 480,
+    "answerable_questions": 96,
+    "negative_questions": 24,
+    "applicable_contexts": 288,
+    "pooled_grades": 1605
+  },
+  "protected_files_verified_unchanged": 408,
+  "frozen_responses_preserved": true,
+  "final_test_score_rows_identical": true,
+  "primary_52_question_inference_identical": true,
+  "original_native_templates_unchanged": true,
+  "approved_proposal_inputs_unchanged": true,
+  "new_generations": 0,
+  "software_checks_passed": 22,
+  "supplementary_output_files_sha256": {
+    "interpretation.md": "0b00f859cd5c741248be82e848ad54f6c0f8d8298192bb3a775e5630b916cc3c",
+    "metrics.json": "5679bc127ae09342b336dad72274df1e4caf459cebf3e188172477bc4ccb44c1",
+    "per_response.csv": "8718db131c9058798fc96ec7b4aed8989a2512cc8998d954c46ecc584a3b8f91",
+    "per_response.json": "4d232804aa6aa9e9ebd74e7e3cac7b4c42b557b66045127b837b96798e9ad947",
+    "README.md": "d013b63c3157c02b78d897aba706295113ddad85120aee7cced9d2612c85353a",
+    "remaining_work.md": "c550a3aee189a862c1114f2be59a08f08a84b9b8e65605d29cb09419dc8905f8",
+    "report.md": "7867e088f6565d90070311d5de63eb94f9d4c6884f4837bdfedb643e19e46bf6",
+    "splits/development/metrics.json": "a90878b0d998e725237a7f2c4cce239c537c7e6ba666fab6cb5f3a5de6180cc1",
+    "splits/development/per_response.csv": "0f4969045df96219331c87f3c7a688aa943ba12a3886e3898d34a29b997d92c5",
+    "splits/development/per_response.json": "432203a14450754e64506133f74bf697a7cd1dd31be11d63606f65b382f440f8",
+    "splits/development/report.md": "7d160d087c25991a5d4db895b9376245ada9e0eab4869952ae8ed88a5113a96c",
+    "splits/final_test/metrics.json": "9db9d67d3cdd4432a61d99cfe8a6dc5233bcb734db0efdd3050861a72ebf57b7",
+    "splits/final_test/per_response.csv": "6c47836b141b4e66d65f559fc3db39830c5f9df371466efb1a5f86ff273c604e",
+    "splits/final_test/per_response.json": "76574adfa0436ad7f058f3aec062cf63958e8aa24f8d93452e8eae9e3b617990",
+    "splits/final_test/report.md": "032daddce6a4aa0c9f939e92912d858e189f0039dcac2712c0e0bb9d143a212c",
+    "splits/pilot/metrics.json": "fd3848c64dbb4c113064438e49a2f6698a9aa28a6a95951e10fb3b1fb0d55bca",
+    "splits/pilot/per_response.csv": "65863c6b0eafd5e1944d46eff9b3b1e1b8f769f51d9f5823de9ae90b0310faf3",
+    "splits/pilot/per_response.json": "91917609de953753583493b6e43cfd7d5e9f39657e194dc8a7e2cbf1c1eecb6f",
+    "splits/pilot/report.md": "47de8319029d0ffd186c0b9c70f2ab00689edfb14513ba62e11e817679d38f83",
+    "validation.json": "76ba92e82902f79ffbe8d384d28fd2c27ad2531e7ed60d2b09d8ebfc0ccbcc99"
+  },
+  "remaining_work": [
+    "Provenance-bound reuse of identical repeat labels",
+    "Separate semantic review of 96 oracle generations",
+    "Supplementary results integration into thesis tables/prose and final reproducibility packaging"
+  ]
+}

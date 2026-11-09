@@ -1,136 +1,150 @@
 {
   "Sf3368fe3984cf550": {
     "binding": "f3368fe3984cf550999fa303d24336c67d4fb462006ff05754cf763b878c2862",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_011-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The response to the appeal was not notified to the applicant",
         "evidence_labels": []
       },
       "pilot_kosovo_011-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Adversarial proceedings",
         "evidence_labels": []
       },
       "pilot_kosovo_011-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The finding was declaratory; the challenged judgment was not repealed.",
         "evidence_labels": []
       }
     }
   },
   "S585c6269f6be37bc": {
     "binding": "585c6269f6be37bca5f437f9216b0e1f95ccc25b8bbc9705fca0dab89381b1e8",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_010-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Res judicata",
         "evidence_labels": []
       },
       "pilot_kosovo_010-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: do not conflate Article 31 res judicata with the separate property finding.",
         "evidence_labels": []
       }
     }
   },
   "S285662af9da876f9": {
     "binding": "285662af9da876f9ff89ac25019904f6757569197c4886c0e46dc8f479202b7c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Albania: all are equal before the law",
         "evidence_labels": []
       },
       "pilot_comparative_003-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Germany: all persons are equal before the law",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_comparative_003-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Germany expressly obliges the state to promote actual equality of women and men",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
   },
   "Sc08405563db0be82": {
     "binding": "c08405563db0be828e7d9e1a7021a5ce103b7e7124ad0c64cad2732d67232303",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_004-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Albania prohibits prior censorship of a means of communication",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "pilot_comparative_004-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Germany states that there shall be no censorship",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
   },
   "S9e65c0886c3a2be6": {
     "binding": "9e65c0886c3a2be64120614912f51c5a9b7881a254c6fbdc3a65ce53f59234d5",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_006-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Ministry of Health clarification was not sent to the applicants",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_006-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Equality of arms",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_006-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Adversarial proceedings",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court recorded one Article 31 violation, not two separate operative outcomes",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -186,48 +200,52 @@
   },
   "S7b602fba5d0bdbd4": {
     "binding": "7b602fba5d0bdbd4b659acf0f148e32872316e7e910ab8ba8ff66c54f9f40e49",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 46",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The finding concerns de facto confiscation of the applicant's property",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: keep the Article 46 confiscation finding separate from Article 31 res judicata.",
         "evidence_labels": []
       }
     }
   },
   "S74b46c9d4c07dfc7": {
     "binding": "74b46c9d4c07dfc735acb255b3cf40b803a5964d867ee85871feefeededd334d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_008-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The appeal and its substantive allegations were not reviewed",
         "evidence_labels": []
       },
       "pilot_kosovo_008-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31(1)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Court discussed an effective remedy but grounded this outcome in Article 31(1)",
         "evidence_labels": []
       }
     }
@@ -266,38 +284,40 @@
   },
   "S5ad5503dfd35d941": {
     "binding": "5ad5503dfd35d941bc9a6fff1bbe69bb59e2604d001808015c03cdbd06ff891c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_005-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No procedural violation of the right to life was found",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Court said the cause of death was known and the investigative obligation did not arise on these facts",
         "evidence_labels": []
       }
     }
   },
   "S94ef448229946302": {
     "binding": "94ef448229946302a7036b5e60a2e87e66fd88e71b92ca647a11f95b5a70d5a0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: All are equal before the law.",
+        "evidence_labels": [
+          "E4"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -317,25 +337,31 @@
   },
   "S98dba1d103bf4585": {
     "binding": "98dba1d103bf4585822da10e9cb095d903fa3057609b3e2691ceff399de580af",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_008-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The appeal and its substantive allegations were not reviewed",
+        "evidence_labels": [
+          "E5"
+        ]
       },
       "pilot_kosovo_008-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 31(1)",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court discussed an effective remedy but grounded this outcome in Article 31(1)",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
@@ -383,73 +409,83 @@
   },
   "S2b453d4396c611bc": {
     "binding": "2b453d4396c611bc1dfd63a337d7c953af48c093366d5d63c6021be6faf651cb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_002-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Trial within a reasonable time",
         "evidence_labels": []
       },
       "pilot_kosovo_002-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Legal certainty",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Report two distinct findings within the same judgment",
         "evidence_labels": []
       }
     }
   },
   "S1dc69b62e761aaf7": {
     "binding": "1dc69b62e761aaf790430435355e6938feb2b47896c96d8859e9d01c1f50ade7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 46",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "pilot_kosovo_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The finding concerns de facto confiscation of the applicant's property",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: keep the Article 46 confiscation finding separate from Article 31 res judicata.",
         "evidence_labels": []
       }
     }
   },
   "S72d2d22fb4ed31b7": {
     "binding": "72d2d22fb4ed31b70c3a662e0ef596f91bbb91251fc9d67e9ac9ad09b2b0461a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_008-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The appeal and its substantive allegations were not reviewed",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_008-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 31(1)",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court discussed an effective remedy but grounded this outcome in Article 31(1)",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -468,178 +504,196 @@
   },
   "S5adb96d42b5e43ec": {
     "binding": "5adb96d42b5e43ec1b233f24770545c8c956a15ceaf6c1e4ca023cbdb4be3ddd",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_010-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Res judicata",
         "evidence_labels": []
       },
       "pilot_kosovo_010-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: do not conflate Article 31 res judicata with the separate property finding.",
         "evidence_labels": []
       }
     }
   },
   "S9b52b4c8b72df644": {
     "binding": "9b52b4c8b72df644a3321b1d31ac0c670213cb8432994c7534944de57a6b4b8b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_007-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Lack of reasoning in the judicial decision",
         "evidence_labels": []
       },
       "pilot_kosovo_007-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Violation of access to court",
         "evidence_labels": []
       },
       "pilot_kosovo_007-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Absence of a hearing",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: These were grounds for one Article 31 finding",
         "evidence_labels": []
       }
     }
   },
   "S3280ccbdcdc88092": {
     "binding": "3280ccbdcdc880924ffb9c1d6534ed6cab8e82a66c7e931caa8d9c138291140b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_012-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Right to a hearing",
         "evidence_labels": []
       },
       "pilot_kosovo_012-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       },
       "pilot_kosovo_012-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The challenged judgment was invalidated and the case remanded for retrial",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: remand does not decide the underlying merits.",
         "evidence_labels": []
       }
     }
   },
   "Sca145871334cf69f": {
     "binding": "ca145871334cf69f5af06d82c041fd0c2e72fc23892935b64569095cca3a7d9f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 46",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The finding concerns de facto confiscation of the applicant's property",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: keep the Article 46 confiscation finding separate from Article 31 res judicata.",
         "evidence_labels": []
       }
     }
   },
   "Sb9a142abbd29782a": {
     "binding": "b9a142abbd29782a66fc6eba71fa77204b114a5ff027a9f1ab347a74be48e715",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: All are equal before the law.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
   },
   "S9ac6d0e94d2b8f4d": {
     "binding": "9ac6d0e94d2b8f4d93b9e166fa5b3e27bf265188131675b62d2c107ca5f6d600",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_006-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Ministry of Health clarification was not sent to the applicants",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_006-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Equality of arms",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_006-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Adversarial proceedings",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court recorded one Article 31 violation, not two separate operative outcomes",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
   "S41a6b15155e20864": {
     "binding": "41a6b15155e20864b3b0f5eb2addaffc1adeccc93c64532619dd36b4ce093169",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_004-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Albania prohibits prior censorship of a means of communication",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "pilot_comparative_004-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Germany states that there shall be no censorship",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -678,54 +732,60 @@
   },
   "Sa2c6a30e813e0a1d": {
     "binding": "a2c6a30e813e0a1df99d76fe4cefc297472288b29e1342609ae592ed4e80bf61",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_011-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The response to the appeal was not notified to the applicant",
         "evidence_labels": []
       },
       "pilot_kosovo_011-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Adversarial proceedings",
         "evidence_labels": []
       },
       "pilot_kosovo_011-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The finding was declaratory; the challenged judgment was not repealed.",
         "evidence_labels": []
       }
     }
   },
   "S63790bf00ba0babc": {
     "binding": "63790bf00ba0babcdbfb7c2bc4fcb16f18e90176c897f5005357077b766da35b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_009-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_009-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The challenged judgment violated Article 31",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court did not prejudge the underlying compensation claim",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -768,20 +828,24 @@
   },
   "S3876c207a6a2b4b0": {
     "binding": "3876c207a6a2b4b0aa2e7457f8c3d123de1cbf446ba28a9defee390019eed8ad",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_005-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: No procedural violation of the right to life was found",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court said the cause of death was known and the investigative obligation did not arise on these facts",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -816,72 +880,72 @@
   },
   "Scffb1606d5145dbe": {
     "binding": "cffb1606d5145dbedd67f3a01aa2420d79742f7d505a2cd65c537c9175f0bc09",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_010-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Res judicata",
         "evidence_labels": []
       },
       "pilot_kosovo_010-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: do not conflate Article 31 res judicata with the separate property finding.",
         "evidence_labels": []
       }
     }
   },
   "Sac3429c6a34a7231": {
     "binding": "ac3429c6a34a72317dc9de2b054f389be6d2cfa5e9ad0ba05115f67d3b829d2e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The challenged Supreme Court judgment was in compliance with Article 31(2)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: This is not an Article 31 violation finding",
         "evidence_labels": []
       }
     }
   },
   "Sa15a59a684ddbb40": {
     "binding": "a15a59a684ddbb40de53acfd1617c79755060923d0078a8f40980919ea3e67c7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_007-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Lack of reasoning in the judicial decision",
         "evidence_labels": []
       },
       "pilot_kosovo_007-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Violation of access to court",
         "evidence_labels": []
       },
       "pilot_kosovo_007-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Absence of a hearing",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: These were grounds for one Article 31 finding",
         "evidence_labels": []
       }
     }
@@ -917,82 +981,82 @@
   },
   "Sf06bfdf6894fca8c": {
     "binding": "f06bfdf6894fca8c39ca33e66f8e87c543dbfa38aca27f89de5bb3c0fbf1a57d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_011-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The response to the appeal was not notified to the applicant",
         "evidence_labels": []
       },
       "pilot_kosovo_011-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Adversarial proceedings",
         "evidence_labels": []
       },
       "pilot_kosovo_011-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The finding was declaratory; the challenged judgment was not repealed.",
         "evidence_labels": []
       }
     }
   },
   "S895f81c7b82a7679": {
     "binding": "895f81c7b82a767990b9645da79ffbdc26ed1ea10f2f1cffed46ac3beb3e2dd0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_012-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Right to a hearing",
         "evidence_labels": []
       },
       "pilot_kosovo_012-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       },
       "pilot_kosovo_012-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The challenged judgment was invalidated and the case remanded for retrial",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: remand does not decide the underlying merits.",
         "evidence_labels": []
       }
     }
   },
   "S27d81b3d005a8f20": {
     "binding": "27d81b3d005a8f20309958ddfeade53ca9d1b729a488fedfe9359a97049082be",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_002-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Trial within a reasonable time",
         "evidence_labels": []
       },
       "pilot_kosovo_002-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Legal certainty",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Report two distinct findings within the same judgment",
         "evidence_labels": []
       }
     }
@@ -1038,29 +1102,29 @@
   },
   "Sdc9754192db6eedf": {
     "binding": "dc9754192db6eedffaa026fff2438ccda3ff842e886a25575813b4e36919c519",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_007-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Lack of reasoning in the judicial decision",
         "evidence_labels": []
       },
       "pilot_kosovo_007-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Violation of access to court",
         "evidence_labels": []
       },
       "pilot_kosovo_007-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Absence of a hearing",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: These were grounds for one Article 31 finding",
         "evidence_labels": []
       }
     }
@@ -1080,91 +1144,103 @@
   },
   "S12cdb536724291c8": {
     "binding": "12cdb536724291c82dad41f79e09701da7b1608f9464a2b7d1c5b292e1cf50fb",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The challenged Supreme Court judgment was in compliance with Article 31(2)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: This is not an Article 31 violation finding",
         "evidence_labels": []
       }
     }
   },
   "Se542ee24fec3b765": {
     "binding": "e542ee24fec3b7659008802aabfd0f995b306e779cc28062e6b9c9cea819265a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: All are equal before the law.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
   },
   "Sd5dedfca94890fe6": {
     "binding": "d5dedfca94890fe6fbeda19dc4cc364fdc23e46f2825b111c8a597e9de7be896",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_002-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: General laws",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_comparative_002-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Protection of young persons",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_comparative_002-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Personal honour",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
   },
   "Sd85ed4699ed09a6e": {
     "binding": "d85ed4699ed09a6e98868cd372341fe585a8bbfdd268b8df3b083537d29ecc45",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_004-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Albania prohibits prior censorship of a means of communication",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "pilot_comparative_004-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Germany states that there shall be no censorship",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -1184,25 +1260,31 @@
   },
   "Se31e53975259d998": {
     "binding": "e31e53975259d9986bc64ff4e65d21a0b4e560744c214c73cf00feab5805e104",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_009-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_kosovo_009-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The challenged judgment violated Article 31",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court did not prejudge the underlying compensation claim",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -1285,72 +1367,78 @@
   },
   "Sd9c7c99b0e7f3fa4": {
     "binding": "d9c7c99b0e7f3fa493b2da31447137ffed18f132eeccbc75280917a63091d25c",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The challenged Supreme Court judgment was in compliance with Article 31(2)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: This is not an Article 31 violation finding",
         "evidence_labels": []
       }
     }
   },
   "Se5d53f44e67b0818": {
     "binding": "e5d53f44e67b0818f323463dade61097a2f394ab35030ba9a2faaf7ccbd22ecd",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_009-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Supreme Court exceeded the jurisdiction prescribed by Article 224(2) of the Law on Contested Procedure",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "pilot_kosovo_009-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The challenged judgment violated Article 31",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Court did not prejudge the underlying compensation claim",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     }
   },
   "S874e030e9ea33170": {
     "binding": "874e030e9ea33170ec6157d8554187027f00603390535108371bb2efa831bd41",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Albania: all are equal before the law",
         "evidence_labels": []
       },
       "pilot_comparative_003-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Germany: all persons are equal before the law",
         "evidence_labels": []
       },
       "pilot_comparative_003-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Germany expressly obliges the state to promote actual equality of women and men",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -1370,29 +1458,29 @@
   },
   "Se9ac2ea3da0bda25": {
     "binding": "e9ac2ea3da0bda25d3b0a8b254804f4b83dc60af95be8d131b00554f7fe0cf63",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_006-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Ministry of Health clarification was not sent to the applicants",
         "evidence_labels": []
       },
       "pilot_kosovo_006-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Equality of arms",
         "evidence_labels": []
       },
       "pilot_kosovo_006-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Adversarial proceedings",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Court recorded one Article 31 violation, not two separate operative outcomes",
         "evidence_labels": []
       }
     }
@@ -1460,48 +1548,54 @@
   },
   "S33fc107533ae980d": {
     "binding": "33fc107533ae980d7044277bddc1f0f4fbe2d379efe92f555f781c95f8660998",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_005-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No procedural violation of the right to life was found",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Court said the cause of death was known and the investigative obligation did not arise on these facts",
         "evidence_labels": []
       }
     }
   },
   "S6e58f6258d7392b8": {
     "binding": "6e58f6258d7392b8436c86c8104e9f22b6cb2a20fd6b231b842e166a8a7d11c0",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_002-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: General laws",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "pilot_comparative_002-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Protection of young persons",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "pilot_comparative_002-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Personal honour",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -1532,91 +1626,91 @@
   },
   "Sa9b4985ec2b10d9f": {
     "binding": "a9b4985ec2b10d9f01677549f7731e178005216bd84c31ed114a0e3c4b25896e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_002-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Trial within a reasonable time",
         "evidence_labels": []
       },
       "pilot_kosovo_002-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Legal certainty",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Report two distinct findings within the same judgment",
         "evidence_labels": []
       }
     }
   },
   "S4b29d08c0190bd2a": {
     "binding": "4b29d08c0190bd2a91fd4a64d2ebc5d64551f41e3a6438c85dd8504ceafbe2af",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No; the challenged decision was not contrary to Article 30(5)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The separate interim-measure request was rejected",
         "evidence_labels": []
       }
     }
   },
   "S6660449331cfabb5": {
     "binding": "6660449331cfabb59025fb45d49cd809f2ccde1cd6743c6065dcfdc2e995f17a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_012-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Right to a hearing",
         "evidence_labels": []
       },
       "pilot_kosovo_012-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 violation",
         "evidence_labels": []
       },
       "pilot_kosovo_012-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The challenged judgment was invalidated and the case remanded for retrial",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: remand does not decide the underlying merits.",
         "evidence_labels": []
       }
     }
   },
   "S9b8c80d1ece20840": {
     "binding": "9b8c80d1ece20840ea0336fdb7e0f457a355260c8079de4d7a239a520c079e87",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No; the challenged decision was not contrary to Article 30(5)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The separate interim-measure request was rejected",
         "evidence_labels": []
       }
     }
@@ -1642,29 +1736,35 @@
   },
   "Sbd34224dca78f474": {
     "binding": "bd34224dca78f4745edaeac314355ff5ca4e068e648d1e5c39826185b4010b8d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_002-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: General laws",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_comparative_002-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Protection of young persons",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_comparative_002-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Personal honour",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -1684,29 +1784,33 @@
   },
   "S3000de9931d552bd": {
     "binding": "3000de9931d552bd5cac2f1c23f98d42c0303cf5b5823750cd2830e7bf38e725",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_comparative_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Albania: all are equal before the law",
         "evidence_labels": []
       },
       "pilot_comparative_003-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Germany: all persons are equal before the law",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "pilot_comparative_003-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Germany expressly obliges the state to promote actual equality of women and men",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: use the pinned indexed snapshot; no separate affirmative fact is required from E.",
         "evidence_labels": []
       }
     }
@@ -1737,19 +1841,19 @@
   },
   "S9447f492cd4053d1": {
     "binding": "9447f492cd4053d1af2f17e8cd678cd04649b1b92eb219f3fedac529fcb31f74",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "pilot_kosovo_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No; the challenged decision was not contrary to Article 30(5)",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The separate interim-measure request was rejected",
         "evidence_labels": []
       }
     }

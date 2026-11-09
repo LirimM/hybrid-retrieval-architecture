@@ -1,12 +1,12 @@
 # Supplementary 120-question evaluation readiness
 
-The 80-question final test remains complete. The 40 exploratory main questions are not yet included in a fully adjudicated combined semantic result unless all rows below are complete. Saved mechanical retrieval coverage is already available; pending semantic labels are not zero scores.
+The 80-question final test and all 40 pilot/development reviews are complete. All six approved imports are recorded; the original saved responses and held-out labels remain unchanged.
 
 | Split | Answers complete / 80 | Contexts complete / 48 | Relevance grades | Import receipts |
 |---|---:|---:|---:|---:|
-| pilot | 0/80 | 0/48 | 0/299 | 0/3 |
-| development | 0/80 | 0/48 | 0/269 | 0/3 |
+| pilot | 80/80 | 48/48 | 299/299 | 3/3 |
+| development | 80/80 | 48/48 | 269/269 | 3/3 |
 
-Status: **awaiting_adjudication**.
+Status: **ready**.
 
-Finish [the review worksheets](README.md), source reconciliation and import. The supplementary report preserves pilot/development/final splits; the combined 120 view is descriptive. The original 52-question Kosovo primary estimate is unchanged. Oracle/repeat labels are separate.
+Open the [published supplementary results](../supplementary_120_results_v1/README.md). The supplementary report preserves pilot/development/final splits; the combined 120 view is descriptive. The original 52-question Kosovo primary estimate is unchanged. Oracle/repeat labels are separate.

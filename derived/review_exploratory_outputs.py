@@ -126,6 +126,8 @@ def answer_rows(q,decision,alias):
 def build_proposals():
     """Render reviewed proposals and dry-validate them without importing labels."""
     from import_exploratory_review import stage
+    if (HANDOFF/"author_approval.json").exists():
+        raise ValueError("Approved proposals are sealed; use the import or supplementary-report commands, not proposal regeneration")
     preserved=protected_inputs()
     pending={str(p):sha(p.read_bytes()) for split in SPLITS for p in working(split).glob("*.json")}
     gold,bundle=inputs()

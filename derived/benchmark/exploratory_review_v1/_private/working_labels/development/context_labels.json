@@ -1,135 +1,141 @@
 {
   "S24ea61df76d4b655": {
     "binding": "24ea61df76d4b655bc562af36ca35479293022913316e1e63281a46e03270977",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_011-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: KI214/23: unresolved public-interest restriction without expropriation",
         "evidence_labels": []
       },
       "dev_kosovo_011-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: KI185/21: early revocation of a still-valid license without compensation or transition",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: KI185/21 was limited to the unexpired license period",
         "evidence_labels": []
       }
     }
   },
   "S9f57dd382229f191": {
     "binding": "9f57dd382229f19109c4b0cf0e8f689f9d10aa766827d9fb2008800fd83829d8",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_010-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The arbitration decision was binding and final",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "dev_kosovo_010-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No substantial and compelling reason justified departing from it",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The arbitration decision remained in force; commercial merits were not decided anew",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
   "S703c7bcbb99d6d75": {
     "binding": "703c7bcbb99d6d750247b701cddfdd3c91b3da602a805fd98a8f951e7fa281de",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_003-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Slovenia: without undue delay",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_003-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia: within a reasonable term",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: compare only the frozen named constitution snapshots; no claim about current consolidated law.",
         "evidence_labels": []
       }
     }
   },
   "Sf1447a2f5344202c": {
     "binding": "f1447a2f5344202c674b39755eac7fb10e2558013dfe0d0b4fbafc80de6d24ce",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia protects access to defence counsel",
         "evidence_labels": []
       },
       "dev_comparative_004-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia protects free communication with defence counsel",
         "evidence_labels": []
       },
       "dev_comparative_004-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia protects choice of counsel",
         "evidence_labels": []
       },
       "dev_comparative_004-F04": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia provides for free counsel where prescribed legal/resource conditions are satisfied",
         "evidence_labels": []
       },
       "dev_comparative_004-F05": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Spain Section 24 protects defence and assistance by a lawyer",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the two indexed provisions do not imply identical procedural detail.",
         "evidence_labels": []
       }
     }
   },
   "Se36abdfdba6fb1de": {
     "binding": "e36abdfdba6fb1de41ff042b573288961a525ae1866dcfc98ea63c3120ffb8ab",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_006-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Differential treatment of comparable persons was not substantiated",
         "evidence_labels": []
       },
       "dev_kosovo_006-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Comparable reconstruction or registration procedures with a different outcome were not shown",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The allegation of differential treatment requires comparable evidence, not only assertion",
         "evidence_labels": []
       }
     }
@@ -191,59 +197,73 @@
   },
   "Sc328cdb0690384dd": {
     "binding": "c328cdb0690384dd2479ce361b0fefa18a7a5d3a77382b461814383d64601ce8",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 36 privacy violation from retroactive SMS access",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_kosovo_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: No Article 31 fair-trial violation from use of those messages",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The SMS evidence could be challenged and was not sole or decisive for conviction",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Translation guard: identify Article 36 as privacy rather than copying the mistaken operative heading; no separate answer fact about the typo is necessary.",
         "evidence_labels": []
       }
     }
   },
   "Saf66aee09f39667c": {
     "binding": "af66aee09f39667c55c25df696e5b5ae07539adf9a500b55a033a5cf63fe9508",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_008-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 31",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "dev_kosovo_008-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 32",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "dev_kosovo_008-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 54",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Article 32 and 54 allegations were linked to the rejected Article 31 claim",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
@@ -306,78 +326,98 @@
   },
   "Sdcfe8e4e1d74c45c": {
     "binding": "dcfe8e4e1d74c45c6050cf17634ada4837c2035fa94cfb5894d3d433ef699757",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_005-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "dev_kosovo_005-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Violation of Article 31 — Right to Fair and Impartial Trial.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "dev_kosovo_005-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Violation of Article 46 — Protection of Property.",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Commission decision was final and binding; the Municipality of Prishtina and Kosovo Property Comparison and Verification Agency were obliged to implement it.",
+        "evidence_labels": [
+          "E8"
+        ]
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: an implementation order or reporting deadline does not establish completed implementation.",
         "evidence_labels": []
       }
     }
   },
   "S7e6503f48a1f21d6": {
     "binding": "7e6503f48a1f21d6901b3438fc27f984d51c32f55b43ceb4da04b9f6c4b6ad88",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Morality is an allowed reason for closing hearings",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: State security is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Public order is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Protection of private life is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Another important private interest is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F06": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Judgments must be publicly announced",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: compare only the frozen named constitution snapshots; no claim about current consolidated law.",
         "evidence_labels": []
       }
     }
@@ -397,30 +437,32 @@
   },
   "S84d4293f9cff6982": {
     "binding": "84d4293f9cff69825fe206bce671d2f3bcc5cb79c94ae639e4809399cb557bfa",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_008-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31",
         "evidence_labels": []
       },
       "dev_kosovo_008-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 32",
         "evidence_labels": []
       },
       "dev_kosovo_008-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 54",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Article 32 and 54 allegations were linked to the rejected Article 31 claim",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
@@ -463,87 +505,93 @@
   },
   "Sbd8f919c2d4aa885": {
     "binding": "bd8f919c2d4aa885ec6ee0ea399b8cc0af0d7e48ce0f6b10432c319c0856cc4b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_002-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Territorial jurisdiction or court established by law",
         "evidence_labels": []
       },
       "dev_kosovo_002-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Legal certainty concerning a prior final decision",
         "evidence_labels": []
       },
       "dev_kosovo_002-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Expert evidence, impartiality, or equality of arms",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: These are three issue-specific non-violations under one operative compliance holding",
         "evidence_labels": []
       }
     }
   },
   "S8b041a87b349396b": {
     "binding": "8b041a87b349396b8e2318ba178220de0dbfd466139147270a8c2583d421c4aa",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 36 privacy violation from retroactive SMS access",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "dev_kosovo_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: No Article 31 fair-trial violation from use of those messages",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The SMS evidence could be challenged and was not sole or decisive for conviction",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Translation guard: identify Article 36 as privacy rather than copying the mistaken operative heading; no separate answer fact about the typo is necessary.",
         "evidence_labels": []
       }
     }
   },
   "Sc3b63fc4a4a75ed7": {
     "binding": "c3b63fc4a4a75ed7fe2e4a901878d85f3dcb8419bf17de3d7c4ecfcc463f8324",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_008-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31",
         "evidence_labels": []
       },
       "dev_kosovo_008-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 32",
         "evidence_labels": []
       },
       "dev_kosovo_008-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 54",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Article 32 and 54 allegations were linked to the rejected Article 31 claim",
         "evidence_labels": []
       }
     }
@@ -563,208 +611,238 @@
   },
   "S354103461cfe85f4": {
     "binding": "354103461cfe85f45a962e2023496c74155e093954adda644988ef04fd670a38",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_010-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The arbitration decision was binding and final",
+        "evidence_labels": [
+          "E4"
+        ]
       },
       "dev_kosovo_010-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: No substantial and compelling reason justified departing from it",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The arbitration decision remained in force; commercial merits were not decided anew",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     }
   },
   "Sf3b1f6397a2a29a7": {
     "binding": "f3b1f6397a2a29a784184e819a6efbe6b03ec409c6bbec466790f5153660bc1f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_007-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No violation on the court-established-by-law allegation",
         "evidence_labels": []
       },
       "dev_kosovo_007-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Violation for lack of a reasoned Supreme Court decision",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the operative Article 31 violation must not erase the separate lawful-court non-violation.",
         "evidence_labels": []
       }
     }
   },
   "Se47c0752d900f504": {
     "binding": "e47c0752d900f5049ee2c5dbd153b5f40f2adcd4f640b0d2f31bf62c050dc2bf",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_012-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Revision-value thresholds applied with excessive formalism",
         "evidence_labels": []
       },
       "dev_kosovo_012-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 access-to-court impairment in each case",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Neither decision prejudged the underlying merits",
         "evidence_labels": []
       }
     }
   },
   "S257910c183a028bc": {
     "binding": "257910c183a028bcb6e52112e56c368ee207b0259b8f5615cf187a79e4eabead",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Article 36 privacy violation from retroactive SMS access",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "dev_kosovo_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: No Article 31 fair-trial violation from use of those messages",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The SMS evidence could be challenged and was not sole or decisive for conviction",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Translation guard: identify Article 36 as privacy rather than copying the mistaken operative heading; no separate answer fact about the typo is necessary.",
         "evidence_labels": []
       }
     }
   },
   "S3e7717468f63ebc3": {
     "binding": "3e7717468f63ebc3b23f9238899625720e03dde291ff8d27b0b5461c93a3f86f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Morality is an allowed reason for closing hearings",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: State security is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Public order is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Protection of private life is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Another important private interest is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F06": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Judgments must be publicly announced",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: compare only the frozen named constitution snapshots; no claim about current consolidated law.",
         "evidence_labels": []
       }
     }
   },
   "Sbc701610d4f66d30": {
     "binding": "bc701610d4f66d3078abd6b490c1e834011742edc26b1c51397560de3b496b65",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_006-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Differential treatment of comparable persons was not substantiated",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "dev_kosovo_006-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Comparable reconstruction or registration procedures with a different outcome were not shown",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The allegation of differential treatment requires comparable evidence, not only assertion",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
   "S577f602f2f9c47c4": {
     "binding": "577f602f2f9c47c467c82deec165fb2e7770a8789e24a5f30cbe9e0272eac9b7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia protects access to defence counsel",
         "evidence_labels": []
       },
       "dev_comparative_004-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia protects free communication with defence counsel",
         "evidence_labels": []
       },
       "dev_comparative_004-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia protects choice of counsel",
         "evidence_labels": []
       },
       "dev_comparative_004-F04": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia provides for free counsel where prescribed legal/resource conditions are satisfied",
         "evidence_labels": []
       },
       "dev_comparative_004-F05": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Spain Section 24 protects defence and assistance by a lawyer",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the two indexed provisions do not imply identical procedural detail.",
         "evidence_labels": []
       }
     }
@@ -818,49 +896,56 @@
   },
   "S2d8fe3386a8c60d6": {
     "binding": "2d8fe3386a8c60d60e494b9a3bdf61e7ee0ec129dffbba3280fdd4741ea6a93f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_011-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: KI214/23: unresolved public-interest restriction without expropriation",
         "evidence_labels": []
       },
       "dev_kosovo_011-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: KI185/21: early revocation of a still-valid license without compensation or transition",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: KI185/21 was limited to the unexpired license period",
         "evidence_labels": []
       }
     }
   },
   "Sfde64957911637aa": {
     "binding": "fde64957911637aa106e160f8f8236328a42b54c259d4843716726d1fe81b48e",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_009-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Failure to address lifting the property restriction",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "dev_kosovo_009-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Failure to initiate expropriation",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The restriction was a prolonged public-interest measure; the finding is limited to the municipality’s omissions",
+        "evidence_labels": [
+          "E2",
+          "E1"
+        ]
       }
     }
   },
@@ -908,34 +993,42 @@
   },
   "S1b0c1a75e1cf834e": {
     "binding": "1b0c1a75e1cf834eaadc45d53a25e90aaac9e55f24ed039e0a8e80a6e6095eb5",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_005-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+        "evidence_labels": [
+          "E6"
+        ]
       },
       "dev_kosovo_005-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Violation of Article 31 — Right to Fair and Impartial Trial.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_kosovo_005-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Violation of Article 46 — Protection of Property.",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Commission decision was final and binding; the Municipality of Prishtina and Kosovo Property Comparison and Verification Agency were obliged to implement it.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: an implementation order or reporting deadline does not establish completed implementation.",
         "evidence_labels": []
       }
     }
@@ -981,67 +1074,75 @@
   },
   "S92d5986f78decaa4": {
     "binding": "92d5986f78decaa48d319374e130cae36afc8fb21ae4016c147c95898697ec2a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_010-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The arbitration decision was binding and final",
+        "evidence_labels": [
+          "E3"
+        ]
       },
       "dev_kosovo_010-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No substantial and compelling reason justified departing from it",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The arbitration decision remained in force; commercial merits were not decided anew",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
   "S168cf4b609b07e1c": {
     "binding": "168cf4b609b07e1cbd1801cdd64321e027f03922123daff8b2988f726d4901f1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_003-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Constitutional Court found no violation of Article 46 by the challenged Supreme Court judgment.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The finding concerns use of product signs; the applicant's trademark registration was neither revoked nor cancelled.",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
   "S0d4cb9e9578f54c6": {
     "binding": "0d4cb9e9578f54c6097e3fd3b9cafa9ebd497ad50d6ed114961b3973420b6e6b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_007-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No violation on the court-established-by-law allegation",
         "evidence_labels": []
       },
       "dev_kosovo_007-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Violation for lack of a reasoned Supreme Court decision",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the operative Article 31 violation must not erase the separate lawful-court non-violation.",
         "evidence_labels": []
       }
     }
@@ -1072,77 +1173,84 @@
   },
   "Scd147cc10c328256": {
     "binding": "cd147cc10c328256255ecb0454b466bcd8376653094d0fbc326fbf6c092c1765",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_011-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: KI214/23: unresolved public-interest restriction without expropriation",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_kosovo_011-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: KI185/21: early revocation of a still-valid license without compensation or transition",
+        "evidence_labels": [
+          "E5",
+          "E3"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: KI185/21 was limited to the unexpired license period",
+        "evidence_labels": [
+          "E3"
+        ]
       }
     }
   },
   "S909b4253cdbe4d8b": {
     "binding": "909b4253cdbe4d8b033c33af1f3a4642253ca29f0ae04148dc44713f11c6d863",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_012-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Revision-value thresholds applied with excessive formalism",
         "evidence_labels": []
       },
       "dev_kosovo_012-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 access-to-court impairment in each case",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Neither decision prejudged the underlying merits",
         "evidence_labels": []
       }
     }
   },
   "S8f0c2b2215aa318d": {
     "binding": "8f0c2b2215aa318deb857ba5d1bf1522c0c58e3d22028ed7892ffbe5d1681194",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_002-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Territorial jurisdiction or court established by law",
         "evidence_labels": []
       },
       "dev_kosovo_002-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Legal certainty concerning a prior final decision",
         "evidence_labels": []
       },
       "dev_kosovo_002-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Expert evidence, impartiality, or equality of arms",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: These are three issue-specific non-violations under one operative compliance holding",
         "evidence_labels": []
       }
     }
@@ -1188,24 +1296,24 @@
   },
   "S0908bd77f5ae2270": {
     "binding": "0908bd77f5ae227035bbc64e84f06f444195eb62c4fff75525acd38907307b49",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_007-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: No violation on the court-established-by-law allegation",
         "evidence_labels": []
       },
       "dev_kosovo_007-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Violation for lack of a reasoned Supreme Court decision",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the operative Article 31 violation must not erase the separate lawful-court non-violation.",
         "evidence_labels": []
       }
     }
@@ -1225,141 +1333,175 @@
   },
   "Sa4437931adfb6f5b": {
     "binding": "a4437931adfb6f5b0ecc28dec54c767ff44fd5236487279bcc5539504a601c45",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Constitutional Court found no violation of Article 46 by the challenged Supreme Court judgment.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The finding concerns use of product signs; the applicant's trademark registration was neither revoked nor cancelled.",
         "evidence_labels": []
       }
     }
   },
   "Sa6bbf9bc53d4d2fd": {
     "binding": "a6bbf9bc53d4d2fd5d84910bec661dcd33ad3406c62f2c34568f71be411ad279",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_001-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Morality is an allowed reason for closing hearings",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: State security is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Public order is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Protection of private life is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Another important private interest is an allowed reason",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_001-F06": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Judgments must be publicly announced",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: compare only the frozen named constitution snapshots; no claim about current consolidated law.",
         "evidence_labels": []
       }
     }
   },
   "S960badcce151c90e": {
     "binding": "960badcce151c90e45779a370f63c3bdd964f9057e054b0a2dd13f7af0be708a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_002-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Publicity of proceedings shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right to be heard shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right to receive a reasoned decision shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right of appeal shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Other guarantees of a fair trial and good governance shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The question concerns Finland 1999 (rev. 2018) snapshot and the safeguards assigned to an Act",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
   "S3ce1e6b0729f2a06": {
     "binding": "3ce1e6b0729f2a0646acadef2d74a62d16c23f8f2ab0e37d65a418fba5de933a",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_004-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Croatia protects access to defence counsel",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_004-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Croatia protects free communication with defence counsel",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_004-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Croatia protects choice of counsel",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_004-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Croatia provides for free counsel where prescribed legal/resource conditions are satisfied",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_004-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Spain Section 24 protects defence and assistance by a lawyer",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the two indexed provisions do not imply identical procedural detail.",
         "evidence_labels": []
       }
     }
@@ -1379,25 +1521,32 @@
   },
   "Sd9cd247921936a01": {
     "binding": "d9cd247921936a01f0400d5caecba2ec051349eaeb0c5d90e12b843eeeae7dc7",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_009-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Failure to address lifting the property restriction",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_kosovo_009-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Failure to initiate expropriation",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The restriction was a prolonged public-interest measure; the finding is limited to the municipality’s omissions",
+        "evidence_labels": [
+          "E1",
+          "E3"
+        ]
       }
     }
   },
@@ -1480,67 +1629,74 @@
   },
   "S692000f4a726a112": {
     "binding": "692000f4a726a11211c1ffa581ecb409f0df7eed0bd340c193e50a2123c46f4b",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Constitutional Court found no violation of Article 46 by the challenged Supreme Court judgment.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The finding concerns use of product signs; the applicant's trademark registration was neither revoked nor cancelled.",
         "evidence_labels": []
       }
     }
   },
   "Sd5ee70f8da982098": {
     "binding": "d5ee70f8da9820981f36d7dfead718567a34821397617e1fe25f7e0f176d2a78",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_009-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Failure to address lifting the property restriction",
+        "evidence_labels": [
+          "E2"
+        ]
       },
       "dev_kosovo_009-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Failure to initiate expropriation",
+        "evidence_labels": [
+          "E2"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The restriction was a prolonged public-interest measure; the finding is limited to the municipality’s omissions",
+        "evidence_labels": [
+          "E2",
+          "E5"
+        ]
       }
     }
   },
   "S5618a3097909f840": {
     "binding": "5618a3097909f84087c41c13603b9416d24f8d1934696d339a05d7fd55a9cd9d",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_003-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Slovenia: without undue delay",
         "evidence_labels": []
       },
       "dev_comparative_003-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia: within a reasonable term",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: compare only the frozen named constitution snapshots; no claim about current consolidated law.",
         "evidence_labels": []
       }
     }
@@ -1560,25 +1716,31 @@
   },
   "S8880fb0b5b1b780c": {
     "binding": "8880fb0b5b1b780ceea6a7987f7de0eeda933fbd968d7c53f08bb997bc1e4148",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_006-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Differential treatment of comparable persons was not substantiated",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "dev_kosovo_006-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Comparable reconstruction or registration procedures with a different outcome were not shown",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The allegation of differential treatment requires comparable evidence, not only assertion",
+        "evidence_labels": [
+          "E7"
+        ]
       }
     }
   },
@@ -1650,74 +1812,94 @@
   },
   "S67f242f82b304266": {
     "binding": "67f242f82b304266235cbf96f8a2e6e892ce2b063e57ab28d529b8bf9496a766",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_005-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Property Claims Commission decision KPCC/D/R/123/2011, dated 7 September 2011.",
+        "evidence_labels": [
+          "E7"
+        ]
       },
       "dev_kosovo_005-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Violation of Article 31 — Right to Fair and Impartial Trial.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_kosovo_005-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Violation of Article 46 — Protection of Property.",
+        "evidence_labels": [
+          "E6"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The Commission decision was final and binding; the Municipality of Prishtina and Kosovo Property Comparison and Verification Agency were obliged to implement it.",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: an implementation order or reporting deadline does not establish completed implementation.",
         "evidence_labels": []
       }
     }
   },
   "Sbb4f6b6cf9e17cc0": {
     "binding": "bb4f6b6cf9e17cc0166fe8fc0371ebe68231450abd66d6734c213c7400ee99e1",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_002-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Publicity of proceedings shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right to be heard shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right to receive a reasoned decision shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right of appeal shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Other guarantees of a fair trial and good governance shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The question concerns Finland 1999 (rev. 2018) snapshot and the safeguards assigned to an Act",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -1762,111 +1944,111 @@
   },
   "S63f750b680a6bf6f": {
     "binding": "63f750b680a6bf6feb6a8b40d3ec7289a597e864aa793ad7f65805a1da886426",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_002-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Territorial jurisdiction or court established by law",
         "evidence_labels": []
       },
       "dev_kosovo_002-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Legal certainty concerning a prior final decision",
         "evidence_labels": []
       },
       "dev_kosovo_002-F03": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Expert evidence, impartiality, or equality of arms",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: These are three issue-specific non-violations under one operative compliance holding",
         "evidence_labels": []
       }
     }
   },
   "S447f381358d5f8b3": {
     "binding": "447f381358d5f8b3ccb9acb090c8ff96ef5b6a984bc4a30af0fe5e403913e7db",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Constitutional Court did not itself determine a compensation type or method.",
         "evidence_labels": []
       },
       "dev_kosovo_004-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The applicant could seek fair compensation before the regular courts for the remaining valid-licence period.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the conflicting exact expiry dates are not scoring targets.",
         "evidence_labels": []
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: identifying a compensation route does not establish an award or actual payment.",
         "evidence_labels": []
       }
     }
   },
   "S9e2a38bd19109090": {
     "binding": "9e2a38bd19109090ce6cf2dcd0730a4a2c4e4401daa2766f783819e04c42244f",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_012-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Revision-value thresholds applied with excessive formalism",
         "evidence_labels": []
       },
       "dev_kosovo_012-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Article 31 access-to-court impairment in each case",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Neither decision prejudged the underlying merits",
         "evidence_labels": []
       }
     }
   },
   "Se3ead074ff06a8be": {
     "binding": "e3ead074ff06a8beb1c13057048818007a34c53a096973210bec71ee8cb060d6",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Constitutional Court did not itself determine a compensation type or method.",
         "evidence_labels": []
       },
       "dev_kosovo_004-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The applicant could seek fair compensation before the regular courts for the remaining valid-licence period.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the conflicting exact expiry dates are not scoring targets.",
         "evidence_labels": []
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: identifying a compensation route does not establish an award or actual payment.",
         "evidence_labels": []
       }
     }
@@ -1892,40 +2074,52 @@
   },
   "S476879313f287fe0": {
     "binding": "476879313f287fe0191c000426e96cb0e79245c88f61daa7319d65a25b75a8a4",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_002-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Publicity of proceedings shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F02": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right to be heard shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F03": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right to receive a reasoned decision shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F04": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Right of appeal shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_002-F05": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Other guarantees of a fair trial and good governance shall be laid down by Act",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: The question concerns Finland 1999 (rev. 2018) snapshot and the safeguards assigned to an Act",
+        "evidence_labels": [
+          "E1"
+        ]
       }
     }
   },
@@ -1944,24 +2138,26 @@
   },
   "Sf8cf2b71c02693b1": {
     "binding": "f8cf2b71c02693b1b96c8c0bccccb563b6c513059b7fa349e1fd9fb3d8e3ebef",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_comparative_003-F01": {
-        "label": "pending",
-        "reason": "",
-        "evidence_labels": []
+        "label": "supported",
+        "reason": "Supplied passage(s) establish: Slovenia: without undue delay",
+        "evidence_labels": [
+          "E1"
+        ]
       },
       "dev_comparative_003-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: Croatia: within a reasonable term",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: compare only the frozen named constitution snapshots; no claim about current consolidated law.",
         "evidence_labels": []
       }
     }
@@ -1992,29 +2188,29 @@
   },
   "S163292ca76cfa2a5": {
     "binding": "163292ca76cfa2a5208f4bd0018dcc25159a0172c5e4a9ba3cf366b22f0c07d2",
-    "status": "pending",
+    "status": "complete",
     "origin": "human",
     "facts": {
       "dev_kosovo_004-F01": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The Constitutional Court did not itself determine a compensation type or method.",
         "evidence_labels": []
       },
       "dev_kosovo_004-F02": {
-        "label": "pending",
-        "reason": "",
+        "label": "unsupported",
+        "reason": "The supplied context does not establish the complete requirement: The applicant could seek fair compensation before the regular courts for the remaining valid-licence period.",
         "evidence_labels": []
       }
     },
     "qualifications": {
       "Q1": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: the conflicting exact expiry dates are not scoring targets.",
         "evidence_labels": []
       },
       "Q2": {
-        "label": "pending",
-        "reason": "",
+        "label": "not_required",
+        "reason": "Scope guard: identifying a compensation route does not establish an award or actual payment.",
         "evidence_labels": []
       }
     }

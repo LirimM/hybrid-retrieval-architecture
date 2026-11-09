@@ -1,45 +1,45 @@
 {
   "schema": "exploratory_review_readiness_v1",
-  "status": "awaiting_adjudication",
+  "status": "ready",
   "splits": {
     "pilot": {
-      "status": "awaiting_adjudication",
+      "status": "complete",
       "questions": 20,
       "answers": {
-        "pending": 80
+        "complete": 80
       },
       "contexts": {
-        "pending": 48,
+        "complete": 48,
         "not_applicable": 32
       },
-      "relevance_complete": 0,
+      "relevance_complete": 299,
       "relevance_total": 299,
       "import_receipts": {
-        "contexts": false,
-        "answers": false,
-        "relevance": false
+        "contexts": true,
+        "answers": true,
+        "relevance": true
       }
     },
     "development": {
-      "status": "awaiting_adjudication",
+      "status": "complete",
       "questions": 20,
       "answers": {
-        "pending": 80
+        "complete": 80
       },
       "contexts": {
-        "pending": 48,
+        "complete": 48,
         "not_applicable": 32
       },
-      "relevance_complete": 0,
+      "relevance_complete": 269,
       "relevance_total": 269,
       "import_receipts": {
-        "contexts": false,
-        "answers": false,
-        "relevance": false
+        "contexts": true,
+        "answers": true,
+        "relevance": true
       }
     }
   },
   "final_test": "80 questions already adjudicated; original labels remain unchanged",
-  "supplementary_120_semantic_results_available": false,
+  "supplementary_120_semantic_results_available": true,
   "pending_is_not_zero": true
 }

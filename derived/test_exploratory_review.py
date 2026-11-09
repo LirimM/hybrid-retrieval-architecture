@@ -71,8 +71,8 @@ class ExploratoryReviewIntegrityTests(unittest.TestCase):
         with self.assertRaises(ValueError):worksheet(self.context.replace("### Context","### Response"),"contexts")
 
     def test_supplementary_report_refuses_pending_readiness(self):
-        state=readiness()
-        self.assertFalse(state["supplementary_120_semantic_results_available"])
+        # This refusal must remain testable after the real review is completed.
+        state={"status":"awaiting_adjudication","supplementary_120_semantic_results_available":False}
         with self.assertRaises(ValueError):require_complete(state)
 
     def test_existing_final_test_folder_cannot_be_a_supplementary_target(self):

@@ -1,6 +1,8 @@
 # Remaining 40 questions — reviewed proposals
 
-All 40 saved pilot/development questions have proposed source, answer and citation judgments. No new answers were generated. These are agent proposals awaiting author adjudication; no human label or final-test result has been replaced.
+**Closed after author approval.** All six exact worksheets and all ten focused judgments were accepted and imported. See [closure](../closure.md) and the [published supplementary results](../../supplementary_120_results_v1/interpretation.md).
+
+This folder preserves the source-based proposal stage for all 40 saved pilot/development questions. The proposal records and their pre-import validation snapshot retain their original provenance; author acceptance and the six import receipts are recorded separately. No new answers were generated and the original final-test results are unchanged.
 
 | Population | Questions | Answerable / negative | Contexts | Answers | Pooled passages |
 |---|---:|---:|---:|---:|---:|
@@ -8,7 +10,7 @@ All 40 saved pilot/development questions have proposed source, answer and citati
 | Development | 20 | 16 / 4 | 48 | 80 | 269 |
 | Total | 40 | 32 / 8 | 96 | 160 | 568 |
 
-Start with [approval_points.md](approval_points.md). It isolates ten interpretation points rather than asking for another complete labeling pass. All six proposed worksheets are filled. If you disagree, identify the approval-point ID and response alias; the proposals can be corrected before import.
+The [approval points](approval_points.md) preserve the ten accepted interpretation choices. All six proposed worksheets are filled and sealed. Their hashes match the imported records; do not regenerate or edit these approved proposal inputs.
 
 | Split | Contexts first | Answers and citations | Pooled relevance |
 |---|---|---|---|
@@ -19,8 +21,8 @@ The original reading files remain in `../batch_01_pilot/` and `../batch_02_devel
 
 The source pass preceded the answer pass. Judgments distinguish source correctness, supplied-context grounding, emitted-citation support and corpus-relative abstention. See [review_method.md](review_method.md) for the scope and limitations; [validation.json](validation.json) records structural/source-identity checks.
 
-The official working labels remain pending. After author approval, import the six proposed worksheets with `derived/import_exploratory_review.py`, then run `derived/summarize_benchmark_120.py`. Its readiness guard still blocks certified supplementary results before adjudication. The held-out 80-question results remain primary; the 40-question and combined 120-question reports are supplementary/descriptive. Repeats and oracle responses are outside this review.
+The separate official working labels are complete and the supplementary scorer has run. `validation.json` in this folder is the historical pre-import snapshot, not the current import status. Current status and receipt/output identities are recorded in [closure.json](../closure.json). The held-out 80-question results remain primary; the 40-question and combined 120-question reports are supplementary/descriptive. Repeats and oracle responses are outside this review.
 
-Next-step prompt:
+Next work:
 
-> I approve the pilot/development review proposals, including the judgments in approval_points.md. Import all six proposed worksheets, preserve the final-test labels and frozen responses, and generate the split-specific and supplementary 120-question results using the existing evaluator.
+See the [remaining diagnostics](../../supplementary_120_results_v1/remaining_work.md). No further approval of these same six worksheets is required.
