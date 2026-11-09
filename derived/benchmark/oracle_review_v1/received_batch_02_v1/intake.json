@@ -1,0 +1,152 @@
+{
+  "schema": "oracle_review_intake_v1",
+  "batch": "batch_02",
+  "status": "received_pending_reconciliation",
+  "contexts": 32,
+  "answers": 32,
+  "input_files_sha256": {
+    "oracle_batch_02_01_context_worksheet_completed.md": "e5dd324cd71885bdb6653c1966e7253409afd8c426653699c86501d1a185c9c0",
+    "oracle_batch_02_02_answer_worksheet_completed.md": "b5616005cf89ed96f40bad47ee259b05cbd99f6cd9955b9f09315e80256a1032",
+    "oracle_batch_02_approval_flags.csv": "8e2ba242d5ae32d56e5b0f730859ba21688e1b4eae2e3e7a91b27b82f3f7ab39",
+    "oracle_batch_02_reconciliation_notes.md": "c2dc0bf915d502786e5950e0c164f11f23e7c7b2c658d0d8f7e5710bca62400c",
+    "oracle_batch_02_validation_summary.md": "b3490efc7d95b62775af982846e98ffce0bb793d92d390d745e1f19ad3536f2d"
+  },
+  "submitted_approval_flags": 25,
+  "schema_issues": [
+    {
+      "alias": "01.1",
+      "unit": "C1 grounding",
+      "label": "partial",
+      "reason": "Resolve whether the complete material claim is supported, or explicitly revise its inventory; partial is not a frozen grounding label."
+    },
+    {
+      "alias": "02.1",
+      "unit": "F2",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "04.1",
+      "unit": "F1",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "06.1",
+      "unit": "F1",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "07.1",
+      "unit": "F4",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "09.1",
+      "unit": "F1",
+      "label": "incorrect",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "09.1",
+      "unit": "F2",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "12.1",
+      "unit": "F4",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "12.1",
+      "unit": "F5",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "13.1",
+      "unit": "F11",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "17.1",
+      "unit": "F1",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "18.1",
+      "unit": "F2",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "18.1",
+      "unit": "F3",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "19.1",
+      "unit": "F3",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "20.1",
+      "unit": "F1",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "20.1",
+      "unit": "F2",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "23.1",
+      "unit": "F1",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "24.1",
+      "unit": "F4",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "25.1",
+      "unit": "F2",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "25.1",
+      "unit": "F3",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "25.1",
+      "unit": "F7",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    },
+    {
+      "alias": "32.1",
+      "unit": "F4",
+      "label": "partial",
+      "reason": "Resolve from substance using frozen correct/missing/contradicted labels; no automatic conversion."
+    }
+  ],
+  "imported_labels": 0,
+  "semantic_judgments_reconciled": false,
+  "author_approval_applies_to": "batch_01_only"
+}

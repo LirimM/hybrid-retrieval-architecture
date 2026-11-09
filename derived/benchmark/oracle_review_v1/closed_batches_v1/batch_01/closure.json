@@ -1,0 +1,286 @@
+{
+  "schema": "oracle_batch_closure_v1",
+  "batch": "batch_01",
+  "status": "closed",
+  "approval": {
+    "schema": "oracle_batch_author_approval_v1",
+    "batch": "batch_01",
+    "basis": "explicit_user_instruction",
+    "instruction": "I approve the Oracle Batch 01 proposed changes. Import the reconciled worksheets, close Batch 01, and show me the Batch 02 review files.",
+    "method": "source_based_proposals_accepted_by_author",
+    "independent_annotation_pass": false,
+    "approved_files_sha256": {
+      "validation.json": "5704a8efb13f30e3ebac2f360f4930b0a14d2ecd4f9a34faadc45c21c169848a",
+      "reconciliation.json": "6b1a6fb8da68b6c0c0bb6f025de6fd28263468d9a9d066dcb0d5447573e64335",
+      "approval_changes.md": "6ef6be9a9fbf8a0a34b37287f7365a4f9b3f6d2a6f1dc241b5c46ebb920b4edb",
+      "01_context_worksheet_proposed.md": "ac35ffee968d640fb340eae8c42e5594866b160dce3d5c046aad35ef92741f06",
+      "02_answer_worksheet_proposed.md": "da72ecf7c8c8bdda73f566d479a0fd39c4f4dc7878c335e1c92641aaae1883b5"
+    }
+  },
+  "imported_answers": 32,
+  "imported_contexts": 32,
+  "reused_source_verdicts_preserved": 4,
+  "material_claims": 83,
+  "citation_groups": 108,
+  "entries": [
+    {
+      "alias": "01.1",
+      "oracle_id": "O0a5a352c518a767d",
+      "question_id": "pilot_comparative_001",
+      "split": "pilot",
+      "answer_label_sha256": "320c296703cd1ad0867561052e74b3e4f93f9faaaf5d8efea13fae7b1457c5c5",
+      "context_label_sha256": "9b9acaaad7891ee462cee960619893f85cb21e87578c4ea3112dd1d583a860c7"
+    },
+    {
+      "alias": "02.1",
+      "oracle_id": "Od7b30daf019a8764",
+      "question_id": "pilot_comparative_002",
+      "split": "pilot",
+      "answer_label_sha256": "d0987a563f3cb0bc12f1a4954c9e7a8ea53043d520377c8b099e1890de25bb42",
+      "context_label_sha256": "b54a8568c523bc69af57a6b0c121aa1142385da2946cbf2c0398e08b2986056d"
+    },
+    {
+      "alias": "03.1",
+      "oracle_id": "Obf6d822ff145b6ce",
+      "question_id": "pilot_comparative_003",
+      "split": "pilot",
+      "answer_label_sha256": "1faa6534c90e93bdaae4bbfe8a750f269346f9060d2072fe06c1a7b4928fc067",
+      "context_label_sha256": "b2f2353cbcea799344f2ec1d8326c1b0a244d95e8e97cc3fd4bd73192f76c0e8"
+    },
+    {
+      "alias": "04.1",
+      "oracle_id": "O208eb2d2ca877d3f",
+      "question_id": "pilot_comparative_004",
+      "split": "pilot",
+      "answer_label_sha256": "32cf6f2c7c03cd2992e0525ae52d9e4425fb293a1ef7060586f5d3c91b0a2f7b",
+      "context_label_sha256": "99d2b855963c91b46f50cf3d0accc61117b2e8f9df48151b3a53030d1d8f4277"
+    },
+    {
+      "alias": "05.1",
+      "oracle_id": "O1ae173763654a796",
+      "question_id": "pilot_kosovo_001",
+      "split": "pilot",
+      "answer_label_sha256": "741644142b9f880fb495dfe01a299f4ee64f6f08231d639304e5cbf31370ebff",
+      "context_label_sha256": "40e0f6f1e1ff9d0334adfa42b95598e759bf57e2ed9430b59f1c3413bfdcfc7d"
+    },
+    {
+      "alias": "06.1",
+      "oracle_id": "Ob4cfa0510e196b5a",
+      "question_id": "pilot_kosovo_002",
+      "split": "pilot",
+      "answer_label_sha256": "4bddbdfbb1ee0591ffa00ea81d345ee07b825f52a425706ed8ba43f932ac6670",
+      "context_label_sha256": "ec890549fca1dd3bb3814a769431a9b7db2c4917bb31c2840de75330fa22b611"
+    },
+    {
+      "alias": "07.1",
+      "oracle_id": "O9c6144ea1d2f217f",
+      "question_id": "pilot_kosovo_003",
+      "split": "pilot",
+      "answer_label_sha256": "f228d9b83479c884f50a6866c20d38266f5a8d1797581c1debe830abcb89030a",
+      "context_label_sha256": "70369d32c17bdabb0e6bf05ef4298a3cb44c51eaec8d566b7f2a141c091e99d2"
+    },
+    {
+      "alias": "08.1",
+      "oracle_id": "Oea8319ccc91f81f9",
+      "question_id": "pilot_kosovo_004",
+      "split": "pilot",
+      "answer_label_sha256": "86f193e64cb09bdaa08008ede33bd0f1fa4be666b1f8bfa71de0b1acf191f111",
+      "context_label_sha256": "b6452b267d9217dcd533e77008b0cba7ef20a01b798ce44205d98b064299ba03"
+    },
+    {
+      "alias": "09.1",
+      "oracle_id": "O03ccfd63925ecaac",
+      "question_id": "pilot_kosovo_005",
+      "split": "pilot",
+      "answer_label_sha256": "3a9b20ef12e49d14776d3e1e124349a11ec3a3e9eee68605a02f1a26081c155c",
+      "context_label_sha256": "c9a56ff2f387af610cd9cbb7c283a47b02a5099e4f56e8215cd10bb110ff5eda"
+    },
+    {
+      "alias": "10.1",
+      "oracle_id": "O4afe68d56f89b2fb",
+      "question_id": "pilot_kosovo_006",
+      "split": "pilot",
+      "answer_label_sha256": "454b01f41a1c255bc2ea0ec961d349a5c2dbe08853864195ee73053cbb58ae18",
+      "context_label_sha256": "b60778ed3b8206a8b39f1d90859b613008ea4777bafb2218edb659b57b190e83"
+    },
+    {
+      "alias": "11.1",
+      "oracle_id": "O96dcfd737dae0cfd",
+      "question_id": "pilot_kosovo_007",
+      "split": "pilot",
+      "answer_label_sha256": "97c3ce6b5b23284b81b9d0675f3917adb1928de2f8354f1cf3cb9ec38313e3b5",
+      "context_label_sha256": "5bea55023eb1bcb04d360a42010e4184c1e4f5962db2c9b47b22192f19f761ad"
+    },
+    {
+      "alias": "12.1",
+      "oracle_id": "O563b747eea46d70c",
+      "question_id": "pilot_kosovo_008",
+      "split": "pilot",
+      "answer_label_sha256": "3dc9c108364fcc900627e4ce0e5351252f1399d92bbd96b424d6223c8f978a41",
+      "context_label_sha256": "238ad1319df44878e47e399fb46764fcbd9ce4da6ec3691229a7493fe08721ef"
+    },
+    {
+      "alias": "13.1",
+      "oracle_id": "Of3cdecc055e8d5ea",
+      "question_id": "pilot_kosovo_009",
+      "split": "pilot",
+      "answer_label_sha256": "3b8f995af433ba6eb8821c7bea6055f6a82fd18b7c6e6ec32ad8cbca4ad0bea5",
+      "context_label_sha256": "89aef672b659bcc6002f0449a20e25cce4a135614e65b14678c8f7154ddf4e05"
+    },
+    {
+      "alias": "14.1",
+      "oracle_id": "O3004a9bc598a3523",
+      "question_id": "pilot_kosovo_010",
+      "split": "pilot",
+      "answer_label_sha256": "653bc2878a6b0de60a79d85ebbf92e59de60f46fbdc14b9b92139111e0c20b91",
+      "context_label_sha256": "b773da690cad43b6628e42eee20f0cb8f2ebb6f17967fad700fc568b45d18ed9"
+    },
+    {
+      "alias": "15.1",
+      "oracle_id": "Of6e2f8134eaeff39",
+      "question_id": "pilot_kosovo_011",
+      "split": "pilot",
+      "answer_label_sha256": "441174fb4e92a1c8b35c4b35c74853b9b725554afcc62be96bf3c3356cbe65ab",
+      "context_label_sha256": "fc5469b896b4d40f77cac1b735b4dd32d421a28f3bcd8524420d2a611f22ca83"
+    },
+    {
+      "alias": "16.1",
+      "oracle_id": "Odda3b479b5a6430b",
+      "question_id": "pilot_kosovo_012",
+      "split": "pilot",
+      "answer_label_sha256": "a580c4a5a355f403da0bc3cac666b0b0f0b4a21f63557a4cfd9dc86593453c79",
+      "context_label_sha256": "bb1bc914dd4a6fff6a45e8049b6966f6158266819e8428798b28a3616cb77340"
+    },
+    {
+      "alias": "17.1",
+      "oracle_id": "O6a454c9eee63d83f",
+      "question_id": "dev_comparative_001",
+      "split": "development",
+      "answer_label_sha256": "87aa97103a32dea6f205a133735338b5780730091d25e34e60ae5233cb270a9b",
+      "context_label_sha256": "008b72ef789f1611a87097cc515741e925504f9035968c6c53d4736641b2daa3"
+    },
+    {
+      "alias": "18.1",
+      "oracle_id": "O47f0d8bbdbab66d1",
+      "question_id": "dev_comparative_002",
+      "split": "development",
+      "answer_label_sha256": "4140cef51a43e541892eab2f2ae14d8f0b7e468bc4bad9b1122d3c9f81d39ac6",
+      "context_label_sha256": "486661f7065e98bb7c26a9729ad88a38b5889a68887a22eba1deed827154e17b"
+    },
+    {
+      "alias": "19.1",
+      "oracle_id": "Oe48ce72934aab564",
+      "question_id": "dev_comparative_003",
+      "split": "development",
+      "answer_label_sha256": "cf85f19ba5c98cf43812c1da1808a390a8e2187d1914f81be22977fef7729a73",
+      "context_label_sha256": "cc53845bdcc9e33bae46c89ebdeeaacabe8f0075a4869baeb5952222df27e476"
+    },
+    {
+      "alias": "20.1",
+      "oracle_id": "Ob45064ea56d94ed4",
+      "question_id": "dev_comparative_004",
+      "split": "development",
+      "answer_label_sha256": "4dc157f5b6fd6ac0dd066006b1780c4f8612a01d8fba2f54b6d199d02156884c",
+      "context_label_sha256": "daa2277cd697b0ef7f8c60494432c110285c860b2abd7d97004e7643be0fa72e"
+    },
+    {
+      "alias": "21.1",
+      "oracle_id": "O55dcc57fd764ac8f",
+      "question_id": "dev_kosovo_001",
+      "split": "development",
+      "answer_label_sha256": "c0636d7c9a93da3fd4a321bc0a4532cc55ab92a55b6a715886ac611e2a47c3f0",
+      "context_label_sha256": "2eeed73978aaa461fdbc0825d8fe38967e4013f2007399fd2ebeaf7511e73218"
+    },
+    {
+      "alias": "22.1",
+      "oracle_id": "Oed58677dc16b84d0",
+      "question_id": "dev_kosovo_002",
+      "split": "development",
+      "answer_label_sha256": "09e5486ede039cd3d8fd12e557fea71a02c9bb25af59e65ddca71875fa1fd759",
+      "context_label_sha256": "9d070b8fe5150dce0ad218b7fdcfab841d0eb86f5f694df36695d757293f3395"
+    },
+    {
+      "alias": "23.1",
+      "oracle_id": "O72feca07cbd0f799",
+      "question_id": "dev_kosovo_003",
+      "split": "development",
+      "answer_label_sha256": "180c365514c4b07b8f4cbdb58d4a30e5f8368e4c7a57e94cb7921fd9c82c91cb",
+      "context_label_sha256": "81cee862a6dd61f15728974dadf488587424cdc6d38996c62ebe66f0658d3b90"
+    },
+    {
+      "alias": "24.1",
+      "oracle_id": "O239233e4cf4724be",
+      "question_id": "dev_kosovo_004",
+      "split": "development",
+      "answer_label_sha256": "875ae0cfe679661a88c2ca93d9c586df5242a59f93a6c7200b136a7bcd526e0c",
+      "context_label_sha256": "d06b90b00d03912cba1a5ae1e2a2706b6333b220f7f2f7688ac1aae9e9dd4162"
+    },
+    {
+      "alias": "25.1",
+      "oracle_id": "Offb72da1fd42a5f6",
+      "question_id": "dev_kosovo_005",
+      "split": "development",
+      "answer_label_sha256": "280d0423cc6a4ac9303d4e2d27d77c383098b8367ed6c0f35d8efabccf138a87",
+      "context_label_sha256": "c12f5cc82180d419315965ded792f2830e7a2287c2fea102feeddc8c5c4ace16"
+    },
+    {
+      "alias": "26.1",
+      "oracle_id": "Ob5f561904595521a",
+      "question_id": "dev_kosovo_006",
+      "split": "development",
+      "answer_label_sha256": "33c425ca80d96b869e15e55913ced36bf94c8c576d49926945d619f9ba8c1deb",
+      "context_label_sha256": "e6cf21a8f85caef3e5ece459ded1b3386aec02b60d5cfab9c739dbff04246b18"
+    },
+    {
+      "alias": "27.1",
+      "oracle_id": "Ocd24ac747df5d03d",
+      "question_id": "dev_kosovo_007",
+      "split": "development",
+      "answer_label_sha256": "220aa3d5c39cbf932a286276f76640483a32bf7c3c887882966f980a7724726c",
+      "context_label_sha256": "78870aa81a45b789e029a40d71417987259de0cb2b175cc482f347ac2d6d5f3b"
+    },
+    {
+      "alias": "28.1",
+      "oracle_id": "O118f927f8ff4acc1",
+      "question_id": "dev_kosovo_008",
+      "split": "development",
+      "answer_label_sha256": "2e9d36d7e081bde370e3a2e0bfc80d531b1750887b2149fe944c97784e4161d5",
+      "context_label_sha256": "a5e4d74ad0888a3da8d6e4441610579aace678eeb4f9d3f9bc05a86ccd41cab3"
+    },
+    {
+      "alias": "29.1",
+      "oracle_id": "O39d9334ce59b6b9b",
+      "question_id": "dev_kosovo_009",
+      "split": "development",
+      "answer_label_sha256": "32db2e149dc9a1f89f4fcb9667c1a1a408e52d609b58e912e14d4e1ec6ea71fc",
+      "context_label_sha256": "826e1538904839a111e9dae482592b51318915b426845799456638e1824e6ceb"
+    },
+    {
+      "alias": "30.1",
+      "oracle_id": "O7b2ebf4e13003f5f",
+      "question_id": "dev_kosovo_010",
+      "split": "development",
+      "answer_label_sha256": "7561e9ce97011376de9defb595eaa21a595b0f10b8a8a38b42c16a4dadd703c8",
+      "context_label_sha256": "f65b7678be82dd8d32ac55255563948c8ae15303c0633d95a8d050d3fa9b700e"
+    },
+    {
+      "alias": "31.1",
+      "oracle_id": "Ob496331ee369c16c",
+      "question_id": "dev_kosovo_011",
+      "split": "development",
+      "answer_label_sha256": "a3f9cf58cd25f04c9e73c3331e4104b882151971e4cc64be5d0a5b622aa08dfa",
+      "context_label_sha256": "b8ff7d3e13c1f677723c6b11f6ed0609d90358926d5c1756de15e0b4eb83a5a8"
+    },
+    {
+      "alias": "32.1",
+      "oracle_id": "Oe51130811ed383d9",
+      "question_id": "dev_kosovo_012",
+      "split": "development",
+      "answer_label_sha256": "cef24f99e6b097ad0f8165b8fe307bb1fafcd22816ff7dc43a376d2798fe5003",
+      "context_label_sha256": "7055d26b57cf2b1ec0eb7d9eab2d403ef06a9d4c1ca5d4bbad4082fd2bbd7d7f"
+    }
+  ],
+  "main_results_changed": false,
+  "native_oracle_templates_changed": false,
+  "new_generations": 0
+}

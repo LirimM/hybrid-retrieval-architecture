@@ -1,0 +1,15 @@
+{
+  "schema": "oracle_batch_author_approval_v1",
+  "batch": "batch_01",
+  "basis": "explicit_user_instruction",
+  "instruction": "I approve the Oracle Batch 01 proposed changes. Import the reconciled worksheets, close Batch 01, and show me the Batch 02 review files.",
+  "method": "source_based_proposals_accepted_by_author",
+  "independent_annotation_pass": false,
+  "approved_files_sha256": {
+    "validation.json": "5704a8efb13f30e3ebac2f360f4930b0a14d2ecd4f9a34faadc45c21c169848a",
+    "reconciliation.json": "6b1a6fb8da68b6c0c0bb6f025de6fd28263468d9a9d066dcb0d5447573e64335",
+    "approval_changes.md": "6ef6be9a9fbf8a0a34b37287f7365a4f9b3f6d2a6f1dc241b5c46ebb920b4edb",
+    "01_context_worksheet_proposed.md": "ac35ffee968d640fb340eae8c42e5594866b160dce3d5c046aad35ef92741f06",
+    "02_answer_worksheet_proposed.md": "da72ecf7c8c8bdda73f566d479a0fd39c4f4dc7878c335e1c92641aaae1883b5"
+  }
+}
