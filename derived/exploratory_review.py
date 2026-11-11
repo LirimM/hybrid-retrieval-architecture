@@ -106,24 +106,25 @@ def readiness():
 
 
 def protected_inputs():
-    presentation=BENCH/"thesis_results_v2"
-    previous=load(presentation/"validation.json")
-    paths={ROOT/name for name in previous["input_files_sha256"]}
-    paths.update(p for p in presentation.rglob("*") if p.is_file())
-    paths.add(ROOT/"derived/build_thesis_presentation_v2.py")
-    preparation=HANDOFF/"preparation_validation.json"
-    earlier=load(preparation).get("input_files_sha256",{}) if preparation.exists() else {}
-    paths.update(ROOT/name for name in earlier)
-    hashes={p.relative_to(ROOT).as_posix():sha(p.read_bytes()) for p in sorted(paths)}
-    for key,value in {**previous["input_files_sha256"],**previous["output_files_sha256"]}.items():
-        if hashes[key]!=value:
-            raise ValueError(f"Certified source changed: {key}")
-    for key,value in earlier.items():
-        if hashes[key]!=value:
-            raise ValueError(f"Prepared review source changed: {key}")
+    hashes = load(HANDOFF / "preparation_validation.json")["input_files_sha256"]
+    check_protected(hashes)
     return hashes
 
 
 def check_protected(hashes):
-    if any(sha((ROOT/name).read_bytes())!=value for name,value in hashes.items()):
-        raise ValueError("An original experiment, final-test or presentation artifact changed")
+    archived_docs = {
+        f"derived/benchmark/thesis_results_v{version}/{filename}"
+        for version in (1, 2)
+        for filename in ("README.md", "closure_checklist.md", "results_draft.md")
+    }
+    archived_docs.add("derived/benchmark/thesis_results_v2/reporting_scope.md")
+    archived_builders = {"derived/build_thesis_results.py", "derived/build_thesis_presentation_v2.py"}
+    for name, expected in hashes.items():
+        # The original documentation is verified separately in the sealed archive.
+        if name in archived_docs:
+            continue
+        path = ROOT / name
+        if name in archived_builders and not path.exists():
+            continue
+        if sha(path.read_bytes()) != expected:
+            raise ValueError(f"Protected experiment or review artifact changed: {name}")

@@ -4,7 +4,7 @@ All paths below are relative to the repository/archive root. Historical preparat
 
 | Role | Location | Status / boundary |
 |---|---|---|
-| Current thesis presentation | [thesis_results_v3](../thesis_results_v3/README.md) | 14 tables, 7 figures, integrated prose; v1/v2 preserved |
+| Evaluation overview | [Summary and subgroup results](../evaluation_summary_v1/README.md), [tables and figures](../results_chapter_v1/README.md) | Overall descriptive, held-out, Kosovo and diagnostic results |
 | Held-out primary results | [final_test_results_v1](../final_test_results_v1/README.md) | 80 questions; F1 on 64 answerable, 16 negatives separate; primary Kosovo n=52 |
 | Split and combined main results | [supplementary_120_results_v1](../supplementary_120_results_v1/interpretation.md) | All 120 adjudicated; combined reporting descriptive |
 | Readable main answers | [main_answers.md](../final_experiment_v1/main_answers.md) | Original A-D outputs with pilot/development/final headings |

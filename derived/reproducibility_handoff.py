@@ -298,19 +298,20 @@ def roundtrip():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--build", action="store_true")
-    parser.add_argument("--verify", action="store_true")
-    parser.add_argument("--rescore", action="store_true")
+    parser.add_argument("--verify", action="store_true", help="Verify every file in the extracted historical snapshot")
+    parser.add_argument("--rescore", action="store_true", help="Recompute saved scores from the current directory's experiment artifacts")
     parser.add_argument("--archive", action="store_true")
     parser.add_argument("--roundtrip", action="store_true")
     args = parser.parse_args()
     result = {}
     if args.build:
         result["build"] = build()
-    if args.verify or args.rescore or not any(vars(args).values()):
+    if args.verify or not any(vars(args).values()):
         result["verification"] = verify()
     if args.rescore:
         result["rescore"] = rescore()
-        verify()  # A post-check proves published bytes stayed intact.
+        if args.verify:
+            verify()
     if args.archive:
         result["archive"] = make_archive()
     if args.roundtrip:

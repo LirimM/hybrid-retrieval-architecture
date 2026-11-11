@@ -22,7 +22,7 @@ The prespecified primary statistical endpoint is D-C AllEvidence@3000 on the **5
 | Pooled relevance / nDCG | Complete | 568 passage grades pending | Pending the exploratory grades |
 | Correct scoped abstention | Complete on 16 negatives | Adjudication pending on 8 negatives | Pending; use 24 negatives separately |
 
-Mechanical coverage is already available in the [collection summary](../final_experiment_summary_v1/summary.json). Pending here means missing adjudicated semantic reporting, not missing model execution. No rerun or system change is needed to evaluate the saved responses. The [closure checklist](closure_checklist.md) lists exact workloads.
+Mechanical coverage is already available in the [collection summary](../final_experiment_summary_v1/summary.json). Pending here means missing adjudicated semantic reporting, not missing model execution. No rerun or system change is needed to evaluate the saved responses. See the [completed supplementary report](../supplementary_120_results_v1/interpretation.md) and [gold-context results](../oracle_diagnostic_v1/README.md) for the adjudicated outcomes.
 
 ## Interpretation of the proposed feedback
 

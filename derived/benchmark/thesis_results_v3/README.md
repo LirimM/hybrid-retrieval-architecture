@@ -1,4 +1,4 @@
-# Thesis results v3 — completed evaluation and oracle diagnostic
+# Results exports v3 — completed evaluation and oracle diagnostic
 
 The Kosovo C-D findings remain the lead result. All previous scores, uncertainty, first 11 tables and six figures are preserved. This presentation adds the completed reference-fed diagnostic and split-specific supplementary results. It changes no system, label, frozen source or saved answer.
 
@@ -23,18 +23,9 @@ On 52 Kosovo final-test questions, gold-context F1 is 77.7%, semantic context su
 
 ## Files to use
 
-- [Results prose](results_draft.md): primary Kosovo findings, overall A-D comparison, controls/performance, oracle interpretation and completed supplementary scope.
 - [All 14 tables](tables.md), [LaTeX table inputs](tables.tex), [seven figure captions](figure_captions.md), [table data](table_data.json) and [plot data](figure_data.json).
-- [Reporting scope](reporting_scope.md), [hallucination-related measures](hallucination_measures.md) and [closure checklist](closure_checklist.md).
+- [Reporting scope](reporting_scope.md) and [hallucination-related measures](hallucination_measures.md).
 - [Main held-out results](../final_test_results_v1/README.md), [supplementary 120-question results](../supplementary_120_results_v1/interpretation.md) and [separate oracle results](../oracle_diagnostic_v1/README.md).
 - [Readable main A-D answers](../final_experiment_v1/main_answers.md), [oracle answers with scores](../oracle_diagnostic_v1/answers_with_scores.md) and [reproducibility handoff](../reproducibility_handoff_v1/README.md).
 
 The 80-question final test remains the main scientific report; 40 pilot/development questions and the mixed 120 total remain descriptive. Main, repeats, oracle and performance retain separate denominators. Every planned evaluation review is closed. Earlier pending documents and [presentation v2](../thesis_results_v2/README.md) remain historical snapshots.
-
-Reproduce or verify this presentation from the repository root:
-
-```powershell
-& derived/.venv/Scripts/python.exe derived/build_thesis_presentation_v3.py
-```
-
-An existing publication is verified without rewriting. A fresh figure build uses the pinned reporting dependencies; offline score verification needs only Python's standard library. The handoff documents both routes. No new inference, model execution or label adjustment occurs. Final thesis layout and LaTeX compilation remain manuscript tasks.

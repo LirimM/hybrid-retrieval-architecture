@@ -1,6 +1,6 @@
-# Thesis results - Kosovo findings first
+# Kosovo-first results exports v2
 
-**Presentation v2; the systems, scores, confidence intervals and approved labels are unchanged. This is not a new version of System D.** The previous [v1 package](../thesis_results_v1/README.md) is preserved.
+The v2 export leads with the Kosovo comparison. See the [v1 export](../thesis_results_v1/README.md) and the [completed evaluation summary](../evaluation_summary_v1/README.md).
 
 ## Knowledge graph domain evaluation - lead finding
 
@@ -35,16 +35,8 @@ Macro answer fact F1 is A 5.3%, B 45.8%, C 56.2% and D 58.8%. Gains over A are B
 
 - [All 11 tables](tables.md), with [LaTeX fragments](tables.tex): primary results and uncertainty first, then baselines, retrieval, domains, errors/citations, negatives, performance, controls and micro aggregation.
 - [All six figures and captions](figure_captions.md): 300-dpi PNG and text-preserving SVG.
-- [Reordered thesis results prose](results_draft.md).
 - [Reporting scope](reporting_scope.md): 80-question main report, 40 exploratory questions and optional mixed 120-question description; primary inference remains the 52-question Kosovo endpoint.
-- [Closure checklist](closure_checklist.md): pilot/development, oracle and provenance-bound repeat work remain separate.
 
-C retains higher observed constitution F1 and all-domain citation precision; B retains higher negative abstention. D is slower than C. Flat-metadata and citation controls limit topology-specific attribution. Single-author adjudication, the small frozen English-language corpus, differing conditional denominators and pending exploratory/oracle scoring remain explicit. The presentation does not imply universal D superiority or publication acceptance.
+C retains higher observed constitution F1 and all-domain citation precision; B retains higher negative abstention. D is slower than C. Flat-metadata and citation controls limit topology-specific attribution. Single-author adjudication, the small frozen English-language corpus, and differing conditional denominators limit interpretation. The presentation does not imply universal D superiority or publication acceptance.
 
-## Reproduce this presentation
-
-```powershell
-& derived/.venv/Scripts/python.exe derived/build_thesis_presentation_v2.py
-```
-
-The reporting-only dependencies from v1 are reused. No installation, generation or relabeling is performed by this command. [validation.json](validation.json) records protected-input hashes, output hashes, arithmetic checks and exact reuse of previous table cells. [Table data](table_data.json) and [plot data](figure_data.json) preserve the underlying values. LaTeX fragments require `booktabs` and `graphicx`; compile from this package folder or adjust input paths. LaTeX compilation and final thesis layout remain document-integration tasks.
+[Table data](table_data.json), [plot data](figure_data.json) and the [original validation record](validation.json) document the export.

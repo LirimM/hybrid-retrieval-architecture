@@ -1,6 +1,6 @@
-# Thesis results package
+# Held-out results exports v1
 
-**Main final-test evaluation and presentation: complete. Full 120-question exploratory/oracle/repeat semantic closeout: pending.**
+This is the original held-out results export. See the [completed evaluation summary](../evaluation_summary_v1/README.md) for the full benchmark and gold-context diagnostic.
 
 A is the LLM alone, B vector RAG, C hybrid retrieval with reranking, and D hybrid retrieval with the reviewed Kosovo KG. This package makes B/C/D gains over A explicit, alongside the separate prespecified C-D comparison. It reads saved certified scores; it does not rerun or relabel a system.
 
@@ -8,8 +8,6 @@ A is the LLM alone, B vector RAG, C hybrid retrieval with reranking, and D hybri
 
 1. [Tables](tables.md): ten thesis tables with counts, units, conditional denominators and limitations.
 2. [Figures and captions](figure_captions.md): five scientific figures, 300-dpi PNG and editable vector SVG.
-3. [Results prose](results_draft.md): source-linked draft for thesis integration.
-4. [Closure checklist](closure_checklist.md): completed work, remaining manual judgments and technical closeout.
 
 ## Observed baseline improvements
 
@@ -51,15 +49,6 @@ Controlled client-elapsed latency, with n=20 questions in each system-condition 
 
 Macro fact F1 by source domain. Kosovo has 52 answerable questions; constitutions have 12. D has the highest observed Kosovo F1, while C has the highest observed constitution F1. No new subgroup significance tests are implied.
 
-## Export and reproduction
+## Source data
 
-Markdown tables can be copied into documents. SVG figures preserve vector text and lines. [tables.tex](tables.tex) includes the ten LaTeX fragments; load `booktabs` and `graphicx`. Compile from this package folder or adjust input paths. The wide appendix tables use linewidth scaling; choose final thesis placement and font size during document integration.
-
-From the repository root, install plotting-only dependencies into the isolated ignored folder if absent:
-
-```powershell
-& derived/.venv/Scripts/python.exe -m pip install --no-deps --target derived/artifacts/reporting_dependencies_v1 -r derived/requirements-reporting.txt
-& derived/.venv/Scripts/python.exe derived/build_thesis_results.py
-```
-
-The existing experiment environment supplies its already installed numpy, Pillow, packaging, pyparsing, dateutil and six; their actual versions are recorded in [validation.json](validation.json). No package is installed into the frozen environment. The builder refuses changed certified inputs under this output version; use a new version after any new adjudication. Tables use full-precision source values and round only for display. [Table data](table_data.json), [plot inputs](figure_data.json) and [validation](validation.json) retain provenance. Only existing paired confidence intervals are displayed; no new hypothesis, metric or weighted overall score was introduced.
+[Table data](table_data.json), [plot data](figure_data.json) and the [original validation record](validation.json) document the export. The [reproducibility handoff](../reproducibility_handoff_v1/README.md) describes score verification.
