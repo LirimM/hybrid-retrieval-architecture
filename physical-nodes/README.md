@@ -12,20 +12,35 @@ against one evaluation service at the same time: its cache resets are serialized
 
 Run from the repository root in PowerShell. Ollama must be running with the
 Gemma and `nomic-embed-text:latest` models installed. The pinned Gemma digest is
-`6114515d63c17436a7c0417d82820ac65ad643e2806c5a3c89cb62846436ed0b`.
+`07ea59a474013479c8b6b802bef095c40e964a1d776ba02f264c0e30e1aede0c`.
+
+For a memory-limited local quality run, set `THESIS_LOW_MEMORY=1` before starting
+the API. This unloads the embedding model after retrieval, releases the CPU
+reranker before generation, and unloads Gemma after each answer. It changes
+model-load timing; do not compare its latency with warm-model results or use it
+for physical-node performance measurements. `--max-requests 4` stops after four
+saved answers. Restart the services with the same environment and use
+`--resume --max-requests 4` for each later batch. Each invocation also issues
+one excluded C warmup. `start-local.ps1` launches Chroma and the API as hidden
+processes; stop them with `start-local.ps1 -Stop -Corpus candidate` after a batch.
+Batching caps the work per session; it does not cap the peak RAM of one reranker
+request. On this laptop, a supervised low-memory C warmup on 2026-12-20 reduced
+free RAM to about 0.13 GiB, so collection was stopped before its first scheduled
+answer. Do not start a C/D campaign under the same memory load.
 
 ```powershell
 $env:THESIS_MODEL_LOCK = (Resolve-Path physical-nodes/configs/model-secondary.json).Path
+$env:THESIS_LOW_MEMORY = '1'
 $env:THESIS_OLLAMA_TIMEOUT = '600'
 .\derived\start-local.ps1 -Corpus candidate -EvaluationControls
 Invoke-RestMethod http://127.0.0.1:8001/health | Select-Object model,model_digest,profile,graph_status
 $units = 'derived/benchmark/final_test_atomic_units_v2.approved.json'
 $cal = 'derived/artifacts/candidate/experiments/gemma_calibration_v1'
 .\derived\.venv\Scripts\python.exe derived/run_experiment.py lock --scope calibration --experiment $cal --units $units
-.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment $cal --units $units
+.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment $cal --units $units --max-requests 4
 $main = 'derived/artifacts/candidate/experiments/gemma_main_v1'
 .\derived\.venv\Scripts\python.exe derived/run_experiment.py lock --scope main --experiment $main --units $units
-.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment $main --units $units
+.\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment $main --units $units --max-requests 4
 ```
 
 The main schedule generates 480 fresh A–D responses across 120 questions.
@@ -50,6 +65,7 @@ the API:
 
 ```powershell
 $env:THESIS_MODEL_LOCK = (Resolve-Path physical-nodes/configs/model-secondary.json).Path
+Remove-Item Env:THESIS_LOW_MEMORY -ErrorAction SilentlyContinue
 $env:THESIS_OLLAMA_URL = 'http://<model-laptop-private-ip>:11434'
 $env:THESIS_OLLAMA_TIMEOUT = '600'
 .\derived\start-local.ps1 -Corpus candidate -EvaluationControls -ApiHost 0.0.0.0

@@ -119,6 +119,31 @@ class ExperimentTests(unittest.TestCase):
             self.assertEqual(bundle["records"][0], first)
             evaluator.validate_bundle(self.gold, bundle, lock)
 
+    def test_bounded_collection_saves_prefix_then_resumes_without_repeating_it(self):
+        lock, first = self.fixture()
+        with tempfile.TemporaryDirectory() as temp, patch.object(runner, "verify_lock"), patch.object(runner, "health"):
+            folder = Path(temp)
+            calls = []
+            def response(payload):
+                calls.append(payload["system"])
+                if payload["question"] == "Warmup only":
+                    return {"excluded": True}
+                row = source_record(self.gold, self.gold.questions[first["question_id"]], payload["system"])
+                row["run"].update({key: value for key, value in first["run"].items() if key in runner.CONFIG_KEYS or key in
+                                   ("generation_settings", "request_filters", "query_cache_policy")})
+                row["run"].update(run_id="batch-" + payload["system"], reranker="fixture",
+                                  graph_hash=lock["graph_hash"], graph_status="author_reviewed")
+                return row["run"]
+            with patch.object(runner, "answer_request", side_effect=response):
+                runner.collect(self.gold, lock, folder, max_requests=1)
+                self.assertEqual(calls, ["C", "A"])
+                self.assertFalse((folder / "run/responses.json").exists())
+                self.assertEqual(len((folder / "run/responses.jsonl").read_text(encoding="utf-8").splitlines()), 1)
+                runner.collect(self.gold, lock, folder, resume=True, max_requests=3)
+            self.assertEqual(calls, ["C", "A", "C", "B", "C", "D"])
+            bundle = ec.load(folder / "run/responses.json")
+            self.assertEqual([r["run"]["system"] for r in bundle["records"]], list("ABCD"))
+
     def test_changed_data_rejected(self):
         lock, _ = self.fixture()
         lock["data_files_sha256"] = {"derived/model_lock.json": "changed"}

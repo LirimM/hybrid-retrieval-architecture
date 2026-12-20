@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import gc
 import json
 
 from pipeline import HERE
@@ -14,6 +15,12 @@ class Reranker:
         self.model = None
         self.tokenizer = None
         self.score_cache = {}
+
+    def release(self):
+        """Drop CPU model weights after retrieval in low-memory runs."""
+        self.model = None
+        self.tokenizer = None
+        gc.collect()
 
     @property
     def available(self) -> bool:

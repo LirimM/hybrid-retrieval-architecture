@@ -109,7 +109,9 @@ def make_lock(gold, scope, value):
         "filter_policy": "All systems search the same frozen 66 documents; no gold-derived filters",
         "query_cache_policy": "cleared_per_request", "concurrency": 1,
         "warmup_question": "What does a constitutional court decide?",
-        "warmup_policy": "One excluded fresh C request per collection invocation; models warm, query caches cleared",
+        "warmup_policy": ("One excluded fresh C request per collection invocation; model loads per request, query caches cleared"
+                          if value["generation_settings"].get("memory_mode") == "sequential_unload" else
+                          "One excluded fresh C request per collection invocation; models warm, query caches cleared"),
         "ordering": "ABCD cyclic Latin rotation by question and repetition; sequential requests",
         "question_ids": ids, "question_hashes": {qid: sha(canonical(gold.questions[qid])) for qid in ids},
         "schedule": schedule(ids),
@@ -118,8 +120,10 @@ def make_lock(gold, scope, value):
         "environment": {"python": sys.version, "platform": platform.platform(), "machine": platform.machine(),
                         "packages": {name: importlib.metadata.version(name) for name in
                             ("chromadb", "bm25s", "torch", "transformers", "numpy", "fastapi", "pydantic")}},
-        "limitations": ["Local sequential warm-model timing; dedicated cold-start and memory profiling are separate",
-                        "Calibration is exploratory and never replaces any response in the fresh main run"],
+        "limitations": (["Local sequential model-load timing; do not compare latency with warm-model runs"
+                         if value["generation_settings"].get("memory_mode") == "sequential_unload" else
+                         "Local sequential warm-model timing; dedicated cold-start and memory profiling are separate"] +
+                        ["Calibration is exploratory and never replaces any response in the fresh main run"]),
     }
     lock["lock_hash"] = sha(canonical(lock))
     return lock
@@ -176,7 +180,9 @@ def validate_response(gold, lock, record):
     validate_bundle(gold, bundle, lock)
 
 
-def collect(gold, lock, folder, repetition=0, resume=False):
+def collect(gold, lock, folder, repetition=0, resume=False, max_requests=None):
+    if max_requests is not None and max_requests < 1:
+        raise ValueError("--max-requests must be positive")
     verify_lock(gold, lock, health())
     if repetition and (lock["scope"] != "main" or repetition not in (1, 2, 3)):
         raise ValueError("Only main experiments have stability repetitions 1-3")
@@ -204,7 +210,8 @@ def collect(gold, lock, folder, repetition=0, resume=False):
                              "reset_query_caches": True})
         write_json(output / f"warmup_{uuid.uuid4().hex}.json", warmup, protect=True)
         print("Excluded warmup complete; collecting fresh responses", flush=True)
-    for i in range(len(records), len(plan)):
+    stop = len(plan) if max_requests is None else min(len(plan), len(records) + max_requests)
+    for i in range(len(records), stop):
         item = plan[i]
         verify_lock(gold, lock, health(), data=False)
         started = time.perf_counter()
@@ -225,6 +232,10 @@ def collect(gold, lock, folder, repetition=0, resume=False):
         records.append(record)
         seen.add(run["run_id"])
         print(f"{i+1}/{len(plan)} {item['question_id']} {item['system']} {record['client_latency_seconds']}s", flush=True)
+    if len(records) < len(plan):
+        print(json.dumps({"complete": False, "responses": len(records), "planned": len(plan),
+                          "journal": str(ledger)}), flush=True)
+        return
     verify_lock(gold, lock, health())
     bundle = {"schema": "benchmark_runs_v1", "purpose": "development_validation" if lock["scope"] == "calibration" else "final_evaluation",
               "inventory_hash": gold.manifest["inventory_hash"], "experiment_id": lock["experiment_id"],
@@ -243,6 +254,7 @@ def main():
     parser.add_argument("--units", type=Path)
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--repetition", type=int, default=0)
+    parser.add_argument("--max-requests", type=int, help="Stop after this many new saved responses; resume for the next batch")
     args = parser.parse_args()
     gold = Gold(units_path=args.units)
     path = args.experiment / "experiment_lock.json"
@@ -253,7 +265,7 @@ def main():
         write_json(path, lock, protect=True)
         print(json.dumps({"lock_hash": lock["lock_hash"], "responses_planned": len(lock["schedule"])}))
     elif args.command == "collect":
-        collect(gold, load(path), args.experiment, args.repetition, args.resume)
+        collect(gold, load(path), args.experiment, args.repetition, args.resume, args.max_requests)
     else:
         verify_lock(gold, load(path), health())
         print("Configuration lock verified")

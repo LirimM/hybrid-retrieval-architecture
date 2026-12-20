@@ -30,6 +30,8 @@ if PROFILE not in {"pilot", "candidate"}:
     raise RuntimeError(f"Unknown retrieval profile: {PROFILE}")
 PRESUPPOSITION_GUARD = "Do not infer that an event occurred solely because the question asks about it. "
 GENERATOR_OPTIONS = {"num_ctx": 8192, "num_predict": 768, "temperature": 0}
+LOW_MEMORY = os.environ.get("THESIS_LOW_MEMORY", "0") == "1"
+GENERATOR_KEEP_ALIVE = 0 if LOW_MEMORY else "30m"
 ART = HERE / "artifacts" / ("candidate" if PROFILE == "candidate" else "")
 app = FastAPI(title=f"{PROFILE.capitalize()} hybrid retrieval", version="0.2")
 state = {}
@@ -116,7 +118,8 @@ def health():
             "model_digest": state["lock"]["generator"]["digest"],
             "model": state["lock"]["generator"]["name"],
             "generator_options": GENERATOR_OPTIONS,
-            "generation_settings": {"think": False, "format": "json", "keep_alive": "30m"},
+            "generation_settings": {"think": False, "format": "json", "keep_alive": GENERATOR_KEEP_ALIVE,
+                                    **({"memory_mode": "sequential_unload"} if LOW_MEMORY else {})},
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
             "graph_retrieval_policy": getattr(state["graph"], "retrieval_policy", "pilot-two-hop-v1") if state["graph"] else None,
@@ -314,13 +317,15 @@ def answer(req: AnswerRequest):
                   "citations (array of E identifiers). Cite only evidence supplied below. "
                   "When evidence is insufficient, say so and set abstained to true.\n\n"
                   f"Question: {req.question}\n\nEvidence:\n" + ("\n\n".join(parts) or "None"))
+    if LOW_MEMORY:
+        state["reranker"].release()
     models = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
     model = state["lock"]["generator"]["name"]
     if models.get(model) != state["lock"]["generator"]["digest"]:
         raise HTTPException(503, "Pinned generator model is unavailable or changed")
     options = dict(GENERATOR_OPTIONS)
     payload = {"model": model, "prompt": prompt, "stream": False, "format": "json",
-               "options": options, "keep_alive": "30m"}
+               "options": options, "keep_alive": GENERATOR_KEEP_ALIVE}
     payload["think"] = False
     started = time.perf_counter()
     result = api("/api/generate", payload)
@@ -343,7 +348,9 @@ def answer(req: AnswerRequest):
            "raw_citations": parsed.get("citations", []),
            "request_filters": {"jurisdiction": req.jurisdiction, "version": req.version},
            "query_cache_policy": "cleared_per_request" if req.reset_query_caches else "shared",
-           "generation_settings": {"think": payload.get("think"), "format": "json", "keep_alive": "30m"},
+           "generation_settings": {"think": payload.get("think"), "format": "json",
+                                   "keep_alive": GENERATOR_KEEP_ALIVE,
+                                   **({"memory_mode": "sequential_unload"} if LOW_MEMORY else {})},
            "ollama_timings": {key: result.get(key) for key in (
                "total_duration", "load_duration", "prompt_eval_count", "prompt_eval_duration",
                "eval_count", "eval_duration", "done_reason")},

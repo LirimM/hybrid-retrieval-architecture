@@ -53,6 +53,8 @@ if (Test-LocalPort 8001) {
   }
   if ($runningProfile -ne $Corpus) { throw "Search API is serving $runningProfile; stop it before starting $Corpus" }
   if ($running.model -ne $expectedGenerator.name -or $running.model_digest -ne $expectedGenerator.digest) { throw 'Search API is serving a different generator; stop it before restarting' }
+  $expectedKeepAlive = if ($env:THESIS_LOW_MEMORY -eq '1') { '0' } else { '30m' }
+  if ([string]$running.generation_settings.keep_alive -ne $expectedKeepAlive) { throw 'Search API is serving a different memory mode; stop it before restarting' }
   if ($DevelopmentGraph -and $running.graph_status -ne 'provisional_development') { throw 'Candidate API is running without the development graph; stop it before restarting with -DevelopmentGraph' }
   if ($Corpus -eq 'candidate' -and -not $DevelopmentGraph -and
       (Test-Path (Join-Path $art 'reviewed_graph\graph_index.json')) -and

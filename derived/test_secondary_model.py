@@ -4,6 +4,8 @@ import unittest
 from unittest.mock import patch
 
 import model_selection
+import pipeline
+from reranker import Reranker
 import run_experiment
 
 
@@ -16,7 +18,7 @@ class SecondaryModelTests(unittest.TestCase):
         secondary = model_selection.ROOT / "physical-nodes/configs/model-secondary.json"
         with patch.dict(os.environ, {"THESIS_MODEL_LOCK": str(secondary)}):
             lock = model_selection.load_lock()
-            self.assertEqual(lock["generator"]["name"], "gemma4:12b-it-q4_K_M")
+            self.assertEqual(lock["generator"]["name"], "gemma4:e2b-it-qat")
             self.assertEqual(lock["reranker"], original["reranker"])
 
     def test_lock_cannot_escape_checkout(self):
@@ -35,6 +37,18 @@ class SecondaryModelTests(unittest.TestCase):
                 gold = type("GoldStub", (), {"manifest": {"corpus_hash": "corpus", "graph_freeze_hash": "graph"}})()
                 with self.assertRaisesRegex(ValueError, "effective model lock"):
                     run_experiment.check_health(gold, value)
+
+    def test_low_memory_embed_and_reranker_release(self):
+        with patch.object(pipeline, "LOW_MEMORY", True), patch.object(
+                pipeline, "api", return_value={"embeddings": [[1.0, 2.0]]}) as api:
+            pipeline.embed(["search_query: example"])
+            self.assertEqual(api.call_args.args[1]["keep_alive"], 0)
+        reranker = Reranker()
+        reranker.model = object()
+        reranker.tokenizer = object()
+        reranker.release()
+        self.assertIsNone(reranker.model)
+        self.assertIsNone(reranker.tokenizer)
 
 
 if __name__ == "__main__":

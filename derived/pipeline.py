@@ -26,6 +26,7 @@ OLLAMA = os.environ.get("THESIS_OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/
 OLLAMA_TIMEOUT = int(os.environ.get("THESIS_OLLAMA_TIMEOUT", "180"))
 if OLLAMA_TIMEOUT <= 0:
     raise ValueError("THESIS_OLLAMA_TIMEOUT must be positive")
+LOW_MEMORY = os.environ.get("THESIS_LOW_MEMORY", "0") == "1"
 EXTRACTION = "constitution-body-crop-article-carry-v4"
 TOKEN = re.compile(r"\w+|[^\w\s]", re.UNICODE)
 ARTICLE = re.compile(r"(?im)^\s*Article\s+(\d+[A-Za-z]?)\b")
@@ -51,7 +52,8 @@ def model_digest() -> str:
 
 def embed(texts: list[str]) -> np.ndarray:
     # Nomic's documented retrieval prefixes distinguish documents and questions.
-    result = api("/api/embed", {"model": MODEL, "input": texts, "truncate": False, "keep_alive": "10m"})
+    result = api("/api/embed", {"model": MODEL, "input": texts, "truncate": False,
+                                "keep_alive": 0 if LOW_MEMORY else "10m"})
     vectors = np.asarray(result["embeddings"], dtype=np.float32)
     if len(vectors) != len(texts) or not np.isfinite(vectors).all():
         raise RuntimeError("Embedding count or values invalid")
