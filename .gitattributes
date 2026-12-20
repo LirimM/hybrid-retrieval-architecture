@@ -2,3 +2,10 @@
 /derived/*.py text eol=lf
 /derived/model_lock.json text eol=lf
 /derived/benchmark/evaluation_controls_supplement_v1.md text eol=lf
+# The reviewed graph freeze hashes these checked-out bytes on every node.
+/derived/review/graph_review_decisions.csv text eol=lf
+/derived/review/review_inputs/graph_findings_author_review_2026-10-31.csv text eol=crlf
+/derived/review/reviewed_graph_coverage.json text eol=lf
+/derived/review/ki11321_citation_reconciliation.md text eol=lf
+/derived/reviewed_graph_ontology.ttl text eol=lf
+/derived/reviewed_graph_shapes.ttl text eol=lf

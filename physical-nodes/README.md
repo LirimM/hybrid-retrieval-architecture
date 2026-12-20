@@ -9,7 +9,7 @@ to the other node. Both layouts use the same A–D questions and evaluator.
 
 | Service | One machine | Two nodes |
 | --- | --- | --- |
-| Generator Ollama (`THESIS_OLLAMA_URL`) | Local port 11434 | Model node private Wi-Fi IP, port 11434 |
+| Generator Ollama (`THESIS_OLLAMA_URL`) | Local port 11434 | Model node private LAN IP, port 11434 |
 | Embedding Ollama (`THESIS_EMBED_OLLAMA_URL`) | Same local Ollama | Retrieval node loopback, port 11435 |
 | Chroma, retrieval API, BM25, graph, reranker | Local | Retrieval node |
 | Experiment client | Local | Retrieval node by default |
@@ -49,10 +49,11 @@ previous Gemma local calibration stopped at 15/24; the code changes here
 invalidate that old lock, so use a fresh experiment directory. The 12B Gemma
 that crashed the node is not selected by either launcher.
 
-## Two nodes on one private Wi-Fi
+## Two nodes on a private LAN
 
 Choose a **model node** and a **retrieval node** with stable private IPv4
-addresses. The retrieval node calls the generator over Wi-Fi. Embedding and
+addresses. The retrieval node calls the generator over the selected Wi-Fi or
+Ethernet link. Embedding and
 Chroma remain loopback on the retrieval node. No router port forwarding or
 public address is needed. Restrict access to the unauthenticated Ollama API.
 
@@ -79,7 +80,7 @@ public address is needed. Restrict access to the unauthenticated Ollama API.
 
 2. On the model node, pull the selected generator through the normal
    Ollama service, then stop that service so port 11434 is free. Replace
-   `192.168.1.20` with this node's Wi-Fi IPv4 address. The script starts
+   `192.168.1.20` with this node's private LAN IPv4 address. The script starts
    Ollama in the **foreground**, limits it to one loaded model and one parallel
    request, and stops with Ctrl+C.
 
@@ -166,21 +167,63 @@ complete answer, claim, citation, context, and relevance judgments before
 [experiment protocol](../derived/benchmark/experiment_supplement_v1.md) and
 [evaluator guide](../derived/benchmark/evaluator_v1.md).
 
-## Performance measurement after both nodes are ready
+## Two-node performance records
 
-This setup does not establish two-node results yet. For a matched measured
-run, record hardware, software versions, Wi-Fi conditions, UTC clock
-alignment, model-load policy, and both sampler CSVs. Start these **foreground**
-samplers before the workload; stop each with Ctrl+C:
+First repair and verify a cloned reviewed-graph checkout if the API reports a
+frozen graph mismatch. This command changes only line endings that reproduce
+the committed graph hash; it refuses any content change. Stop the API first:
 
 ```powershell
-# Model node:
-.\physical-nodes\scripts\sample-resources.ps1 -Node model -Output derived/artifacts/model-node-samples.csv
-# Retrieval node: API, Chroma, embedding Ollama and their children.
-.\physical-nodes\scripts\sample-resources.ps1 -Node api -EmbeddingPort 11435 -Output derived/artifacts/retrieval-node-samples.csv
+.\derived\.venv\Scripts\python.exe physical-nodes/scripts/check-graph-checkout.py
+.\derived\.venv\Scripts\python.exe physical-nodes/scripts/check-graph-checkout.py --repair
 ```
 
-The standard journal records client/API latency and Ollama timings. The
-specialized `run_research_measurements.py` process monitor still assumes
-local listeners and is **not yet a two-node collector**; adapt and validate
-it before cold-start or process-level comparisons.
+The retrieval node owns the new `experiment_lock.json`, response journal,
+evaluation review, and final measurement summary. After creating the main lock
+and **before collection**, read its `experiment_id` and give that ID to the
+model-node sampler. Run both samplers in visible, foreground terminals, one
+CSV per batch; press Ctrl+C after a batch. Each CSV has an adjacent
+`.metadata.json` file with the same basename. Use the actual Ethernet or Wi-Fi
+link and peer addresses for the run. For example, if local embeddings use port
+11434:
+
+```powershell
+# Retrieval node: replace the directory with the new main experiment.
+$main = 'derived/artifacts/candidate/experiments/gemma_two_node_main_v1'
+$id = (Get-Content "$main/experiment_lock.json" -Raw | ConvertFrom-Json).experiment_id
+.\physical-nodes\scripts\sample-resources.ps1 -Node api -EmbeddingPort 11434 -ExperimentId $id -NetworkLink ethernet -PeerAddress 10.77.77.3 -Output "$main/measurements/retrieval_batch01.csv"
+```
+
+```powershell
+# Model node: paste the same experiment ID and the retrieval node's Ethernet IP.
+$id = 'paste-experiment-id-here'
+$retrievalIp = '10.77.77.1'
+.\physical-nodes\scripts\sample-resources.ps1 -Node model -ExperimentId $id -NetworkLink ethernet -PeerAddress $retrievalIp -Output "derived/artifacts/model_measurements/model_batch01.csv"
+```
+
+The samplers record UTC timestamps, process CPU seconds and memory, free system
+RAM, and NVIDIA GPU usage when `nvidia-smi` is available. They also record the
+Git commit, hardware, node role, peer, network type, and sample interval.
+They do not start other services. The experiment journal separately records
+client/API latency, Ollama load/generation timings, token counts, and the
+selected service endpoints. Preserve the raw CSVs and response journal.
+
+After each batch, copy **both** `model_batchNN.csv` and
+`model_batchNN.metadata.json` from the model node to the retrieval node's
+`$main/measurements/` folder. Use new filenames for each batch; the samplers
+refuse overwrite. After all batches, run the summary on the retrieval node,
+repeating each `--model-samples` and `--retrieval-samples` argument for every
+batch:
+
+```powershell
+.\derived\.venv\Scripts\python.exe physical-nodes/scripts/summarize-measurements.py --experiment $main --model-samples "$main/measurements/model_batch01.csv" --retrieval-samples "$main/measurements/retrieval_batch01.csv"
+```
+
+The summary writes `$main/measurement_summary.json` with per-system response
+latency statistics, resource peaks, file hashes, and explicit limitations. It
+refuses a mismatched experiment ID, node commit, network type, or missing
+retrieval-node sampling coverage. Keep the two nodes' clocks synchronized and
+record link conditions; the summary does not isolate network latency. A
+low-memory run has different timing from a warm-model run. The specialized
+`run_research_measurements.py` monitor still assumes local listeners and is
+not a two-node cold-start collector.

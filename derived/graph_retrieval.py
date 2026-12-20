@@ -235,17 +235,24 @@ class CandidateReviewedGraph(CandidateDevelopmentGraph):
                          rdf_name="reviewed_graph.ttl",
                          projection_name="reviewed_projection.graphml")
         freeze = (HERE / "review" / "reviewed_graph_freeze.json").read_bytes()
-        if (self.index != json.loads(freeze) or
-                self.index["review_ledger_sha256"] != sha((HERE / "review" / "graph_review_decisions.csv").read_bytes()) or
-                self.index["review_input_sha256"] != sha((HERE / "review" / "review_inputs" /
-                    "graph_findings_author_review_2026-10-31.csv").read_bytes()) or
-                self.index["coverage_sha256"] != sha((HERE / "review" / "reviewed_graph_coverage.json").read_bytes()) or
-                self.index["reconciliation_sha256"] != sha((HERE / "review" /
-                    "ki11321_citation_reconciliation.md").read_bytes()) or
-                self.index["reviewed_ontology_sha256"] != sha((HERE / "reviewed_graph_ontology.ttl").read_bytes()) or
-                self.index["reviewed_shapes_sha256"] != sha((HERE / "reviewed_graph_shapes.ttl").read_bytes()) or
-                self.index["development_graph_hash"] != json.loads((ART / "candidate" /
-                    "development_graph" / "graph_index.json").read_text(encoding="utf-8"))["graph_hash"] or
-                canonical_rdf_hash(self.rdf) != self.index["rdf_triples_sha256"] or
-                projection_hash(self.projection) != self.index["projection_sha256"]):
-            raise RuntimeError("Reviewed candidate graph differs from its frozen review or content")
+        files = {
+            "review_ledger_sha256": HERE / "review/graph_review_decisions.csv",
+            "review_input_sha256": HERE / "review/review_inputs/graph_findings_author_review_2026-10-31.csv",
+            "coverage_sha256": HERE / "review/reviewed_graph_coverage.json",
+            "reconciliation_sha256": HERE / "review/ki11321_citation_reconciliation.md",
+            "reviewed_ontology_sha256": HERE / "reviewed_graph_ontology.ttl",
+            "reviewed_shapes_sha256": HERE / "reviewed_graph_shapes.ttl",
+        }
+        mismatches = [key for key, path in files.items() if self.index[key] != sha(path.read_bytes())]
+        if self.index != json.loads(freeze):
+            mismatches.append("reviewed_graph_freeze.json")
+        if self.index["development_graph_hash"] != json.loads((ART / "candidate" /
+                "development_graph/graph_index.json").read_text(encoding="utf-8"))["graph_hash"]:
+            mismatches.append("development_graph_hash")
+        if canonical_rdf_hash(self.rdf) != self.index["rdf_triples_sha256"]:
+            mismatches.append("rdf_triples_sha256")
+        if projection_hash(self.projection) != self.index["projection_sha256"]:
+            mismatches.append("projection_sha256")
+        if mismatches:
+            raise RuntimeError("Reviewed candidate graph differs from its frozen review or content: " +
+                               ", ".join(mismatches))
