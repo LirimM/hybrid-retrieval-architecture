@@ -5,7 +5,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 model_dir = HERE / "models" / "qwen3-reranker-0.6b"
-lock = json.loads((HERE / "model_lock.json").read_text(encoding="utf-8"))["reranker"]
+from model_selection import load_lock
+lock = load_lock()["reranker"]
 os.environ["HF_HOME"] = str(HERE / "models" / "hf_cache")
 
 from huggingface_hub import snapshot_download

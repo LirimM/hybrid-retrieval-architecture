@@ -40,7 +40,7 @@ def capture():
     out = {"schema": "research_environment_v1", "captured_at_utc": datetime.now(timezone.utc).isoformat(),
         "python": sys.version, "platform": platform.platform(), "machine": platform.machine(),
         "hardware": hardware, "power_scheme": power.stdout.strip() if power.returncode == 0 else None,
-        "nvidia_smi": gpu, "ollama_version": json_request("http://127.0.0.1:11434/api/version"),
+        "nvidia_smi": gpu, "ollama_version": json_request(os.environ.get("THESIS_OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/") + "/api/version"),
         "packages": {name: importlib.metadata.version(name) for name in
             ("chromadb", "bm25s", "torch", "transformers", "numpy", "fastapi", "pydantic", "networkx", "rdflib", "pyshacl")},
         "limitations": "Observed hardware/settings snapshot; no power plan, CPU affinity, GPU clocks or thermal settings were changed."}

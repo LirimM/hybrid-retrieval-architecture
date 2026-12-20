@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import importlib.metadata
 import json
+import os
 import platform
 import random
 import sys
@@ -16,8 +17,9 @@ from pathlib import Path
 from evaluation_core import ROOT, BENCH, Gold, canonical, load, sha, verify_hash
 from evaluate_benchmark import SUPPLEMENT, validate_bundle, write_json
 from local_http import json_request
+from model_selection import load_lock
 
-BASE = "http://127.0.0.1:8001"
+BASE = os.environ.get("THESIS_API_URL", "http://127.0.0.1:8001").rstrip("/")
 CALIBRATION = ["pilot_kosovo_001", "dev_kosovo_003", "dev_kosovo_005",
                "dev_kosovo_011", "dev_comparative_002", "dev_kosovo_015"]
 CODE = ("run_experiment.py", "evaluation_core.py", "evaluate_benchmark.py",
@@ -77,6 +79,9 @@ def check_health(gold, value):
             raise ValueError(f"Restart API: loaded {name} differs from disk")
     if not value.get("runtime_fingerprint"):
         raise ValueError("Restart API to load runtime provenance")
+    selected = load_lock()["generator"]
+    if value.get("model") != selected["name"] or value.get("model_digest") != selected["digest"]:
+        raise ValueError("Running API generator differs from the effective model lock")
 
 
 def make_lock(gold, scope, value):
@@ -97,7 +102,7 @@ def make_lock(gold, scope, value):
         "supplement_sha256": sha(SUPPLEMENT.read_text(encoding="utf-8").encode()),
         "configuration": {key: value[key] for key in CONFIG_KEYS},
         "generation_settings": value["generation_settings"],
-        "model_lock": load(ROOT / "derived/model_lock.json"),
+        "model_lock": load_lock(),
         "evaluator_files_sha256": {name: file_hash(ROOT / "derived" / name) for name in CODE},
         "data_files_sha256": {p.relative_to(ROOT).as_posix(): file_hash(p) for p in sorted(paths)},
         "request_filters": {"jurisdiction": None, "version": None},
@@ -126,6 +131,8 @@ def verify_lock(gold, lock, value=None, data=True):
         raise ValueError("Invalid experiment inventory")
     if lock["scoring_units_hash"] != gold.units_hash:
         raise ValueError("Scoring units changed after lock")
+    if "model_lock" in lock and lock["model_lock"] != load_lock():
+        raise ValueError("Effective model lock changed after experiment lock")
     if lock["supplement_sha256"] != sha(SUPPLEMENT.read_text(encoding="utf-8").encode()):
         raise ValueError("Scoring supplement changed after lock")
     for qid, digest in lock["question_hashes"].items():
@@ -153,6 +160,8 @@ def request_for(gold, lock, item):
 
 def validate_response(gold, lock, record):
     run = record["run"]
+    if lock.get("model_lock") and run.get("model") != lock["model_lock"]["generator"]["name"]:
+        raise ValueError("Response generator differs from experiment lock")
     if ({key: run[key] for key in CONFIG_KEYS} != lock["configuration"] or
             run["generation_settings"] != lock["generation_settings"] or
             run["request_filters"] != lock["request_filters"] or

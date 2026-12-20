@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import time
 import urllib.error
 from datetime import datetime, timezone
@@ -14,7 +15,7 @@ from pathlib import Path
 from candidate_pipeline import ART, HERE
 from local_http import json_request
 
-BASE = "http://127.0.0.1:8001"
+BASE = os.environ.get("THESIS_API_URL", "http://127.0.0.1:8001").rstrip("/")
 OUTPUT = ART / "qa" / "fact_described_smoke_11.json"
 
 

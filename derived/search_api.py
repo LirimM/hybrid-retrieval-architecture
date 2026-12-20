@@ -23,6 +23,7 @@ from pipeline import HERE, api, embed, model_digest
 from local_http import enable_local_tcp_fallback
 from reranker import Reranker
 from evaluation_traces import capture as capture_trace
+from model_selection import load_lock, lock_path
 
 PROFILE = os.environ.get("RETRIEVAL_PROFILE", "pilot")
 if PROFILE not in {"pilot", "candidate"}:
@@ -58,7 +59,7 @@ class AnswerRequest(BaseModel):
 @app.on_event("startup")
 def startup():
     info = json.loads((ART / "build.json").read_text(encoding="utf-8"))
-    lock = json.loads((HERE / "model_lock.json").read_text(encoding="utf-8"))
+    lock = load_lock()
     if model_digest() != info["model_digest"]:
         raise RuntimeError("Ollama embedding model digest differs from built index")
     tags = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
@@ -99,8 +100,12 @@ def startup():
 
 def runtime_fingerprint():
     files = ("search_api.py", "graph_retrieval.py", "evidence_packing.py",
-             "reranker.py", "pipeline.py", "local_http.py", "model_lock.json", "evaluation_traces.py")
-    return {name: hashlib.sha256((HERE / name).read_bytes()).hexdigest() for name in files}
+             "reranker.py", "pipeline.py", "local_http.py", "model_lock.json",
+             "model_selection.py", "evaluation_traces.py")
+    hashes = {name: hashlib.sha256((HERE / name).read_bytes()).hexdigest() for name in files}
+    selected = Path(os.path.relpath(lock_path(), HERE)).as_posix()
+    hashes[selected] = hashlib.sha256(lock_path().read_bytes()).hexdigest()
+    return hashes
 
 
 @app.get("/health")
@@ -109,6 +114,7 @@ def health():
             "evidence_trace_schema": "evidence_trace_v1",
             "runtime_fingerprint": state.get("runtime_fingerprint"),
             "model_digest": state["lock"]["generator"]["digest"],
+            "model": state["lock"]["generator"]["name"],
             "generator_options": GENERATOR_OPTIONS,
             "generation_settings": {"think": False, "format": "json", "keep_alive": "30m"},
             "profile": PROFILE,
@@ -315,8 +321,7 @@ def answer(req: AnswerRequest):
     options = dict(GENERATOR_OPTIONS)
     payload = {"model": model, "prompt": prompt, "stream": False, "format": "json",
                "options": options, "keep_alive": "30m"}
-    if model.startswith("qwen3.5"):
-        payload["think"] = False
+    payload["think"] = False
     started = time.perf_counter()
     result = api("/api/generate", payload)
     parse_error = False

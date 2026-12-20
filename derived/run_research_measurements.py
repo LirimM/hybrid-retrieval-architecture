@@ -23,7 +23,7 @@ from local_http import json_request
 from performance_measurements import MemoryMonitor, listener_pids, timing_summary
 from run_experiment import CALIBRATION, CODE, file_hash, make_lock, verify_lock, schedule
 
-BASE = "http://127.0.0.1:8001"
+BASE = os.environ.get("THESIS_API_URL", "http://127.0.0.1:8001").rstrip("/")
 HOME = ROOT / "derived/artifacts/candidate/experiments"
 SUPPLEMENT = BENCH / "evaluation_controls_supplement_v1.md"
 EXTRA = ("evaluation_controls.py", "evaluation_service.py", "performance_measurements.py", "run_research_measurements.py", "profile_index_construction.py", "record_curation_effort.py")
@@ -136,7 +136,7 @@ def collect_controls(gold, lock, folder, resume=False):
 
 
 def ollama_residency():
-    return json_request("http://127.0.0.1:11434/api/ps").get("models", [])
+    return json_request(os.environ.get("THESIS_OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/") + "/api/ps").get("models", [])
 
 
 def collect_performance(gold, lock, folder, resume=False):

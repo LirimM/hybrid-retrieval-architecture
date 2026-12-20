@@ -107,8 +107,7 @@ def control(req: ControlRequest):
             raise HTTPException(409, "Pinned generator changed")
         payload = {"model": model["name"], "prompt": prompt, "stream": False, "format": "json",
                    "options": dict(base.GENERATOR_OPTIONS), "keep_alive": "30m"}
-        if model["name"].startswith("qwen3.5"):
-            payload["think"] = False
+        payload["think"] = False
         before = time.perf_counter()
         response = base.api("/api/generate", payload)
         try:

@@ -21,7 +21,8 @@ class Reranker:
         marker = MODEL_DIR / "download_complete.json"
         if not weights.exists() or not marker.exists():
             return False
-        lock = json.loads((HERE / "model_lock.json").read_text(encoding="utf-8"))["reranker"]
+        from model_selection import load_lock
+        lock = load_lock()["reranker"]
         complete = json.loads(marker.read_text(encoding="utf-8"))
         return all(complete.get(k) == lock[k] for k in ("repo", "revision")) and \
             complete.get("model_bytes") == weights.stat().st_size

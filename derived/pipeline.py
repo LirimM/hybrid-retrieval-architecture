@@ -7,6 +7,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sqlite3
 import socket
@@ -21,7 +22,10 @@ ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
 ART = HERE / "artifacts"
 MODEL = "nomic-embed-text:latest"
-OLLAMA = "http://127.0.0.1:11434"
+OLLAMA = os.environ.get("THESIS_OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/")
+OLLAMA_TIMEOUT = int(os.environ.get("THESIS_OLLAMA_TIMEOUT", "180"))
+if OLLAMA_TIMEOUT <= 0:
+    raise ValueError("THESIS_OLLAMA_TIMEOUT must be positive")
 EXTRACTION = "constitution-body-crop-article-carry-v4"
 TOKEN = re.compile(r"\w+|[^\w\s]", re.UNICODE)
 ARTICLE = re.compile(r"(?im)^\s*Article\s+(\d+[A-Za-z]?)\b")
@@ -34,7 +38,7 @@ def sha(data: bytes) -> str:
 
 def api(path: str, data: dict | None = None) -> dict:
     body = None if data is None else json.dumps(data).encode()
-    return json_request(OLLAMA + path, body, timeout=180)
+    return json_request(OLLAMA + path, body, timeout=OLLAMA_TIMEOUT)
 
 
 def model_digest() -> str:
