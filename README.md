@@ -8,7 +8,7 @@ collected afresh under a configuration lock.
 - [Evaluator](derived/benchmark/evaluator_v1.md)
 - [Completed calibration mappings](derived/benchmark/calibration_mappings_v1/README.md)
 - [Controls and performance methods](derived/benchmark/evaluation_controls_supplement_v1.md)
-- [One-machine and two-laptop setup](physical-nodes/README.md)
+- [One-machine and two-node setup](physical-nodes/README.md)
 
 With Ollama already running locally, start Chroma and the retrieval API with
 research routes. Use `-Model qwen` (default) or `-Model gemma`:
