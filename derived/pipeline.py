@@ -12,6 +12,7 @@ import re
 import sqlite3
 import socket
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import numpy as np
 from pypdf import PdfReader
@@ -22,7 +23,19 @@ ROOT = Path(__file__).resolve().parents[1]
 HERE = Path(__file__).resolve().parent
 ART = HERE / "artifacts"
 MODEL = "nomic-embed-text:latest"
-OLLAMA = os.environ.get("THESIS_OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/")
+def ollama_url(value: str) -> str:
+    parsed = urlsplit(value)
+    if (parsed.scheme != "http" or not parsed.hostname or parsed.port is None or
+            parsed.username or parsed.password or parsed.path not in ("", "/") or
+            parsed.query or parsed.fragment):
+        raise ValueError("Ollama URL must be an HTTP origin with a host and port")
+    return value.rstrip("/")
+
+
+# Legacy local runs use one server. A two-node run can place embeddings beside
+# Chroma and the CPU reranker while the generator lives on the model laptop.
+OLLAMA = ollama_url(os.environ.get("THESIS_OLLAMA_URL", "http://127.0.0.1:11434"))
+EMBED_OLLAMA = ollama_url(os.environ.get("THESIS_EMBED_OLLAMA_URL", OLLAMA))
 OLLAMA_TIMEOUT = int(os.environ.get("THESIS_OLLAMA_TIMEOUT", "180"))
 if OLLAMA_TIMEOUT <= 0:
     raise ValueError("THESIS_OLLAMA_TIMEOUT must be positive")
@@ -38,6 +51,11 @@ def sha(data: bytes) -> str:
 
 
 def api(path: str, data: dict | None = None) -> dict:
+    body = None if data is None else json.dumps(data).encode()
+    return json_request(EMBED_OLLAMA + path, body, timeout=OLLAMA_TIMEOUT)
+
+
+def generator_api(path: str, data: dict | None = None) -> dict:
     body = None if data is None else json.dumps(data).encode()
     return json_request(OLLAMA + path, body, timeout=OLLAMA_TIMEOUT)
 

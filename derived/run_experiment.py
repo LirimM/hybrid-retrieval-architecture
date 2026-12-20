@@ -102,6 +102,10 @@ def make_lock(gold, scope, value):
         "supplement_sha256": sha(SUPPLEMENT.read_text(encoding="utf-8").encode()),
         "configuration": {key: value[key] for key in CONFIG_KEYS},
         "generation_settings": value["generation_settings"],
+        "service_endpoints": value["service_endpoints"],
+        "embedding_model": value["embedding_model"],
+        "embedding_digest": value["embedding_digest"],
+        "client_api_url": BASE,
         "model_lock": load_lock(),
         "evaluator_files_sha256": {name: file_hash(ROOT / "derived" / name) for name in CODE},
         "data_files_sha256": {p.relative_to(ROOT).as_posix(): file_hash(p) for p in sorted(paths)},
@@ -120,9 +124,9 @@ def make_lock(gold, scope, value):
         "environment": {"python": sys.version, "platform": platform.platform(), "machine": platform.machine(),
                         "packages": {name: importlib.metadata.version(name) for name in
                             ("chromadb", "bm25s", "torch", "transformers", "numpy", "fastapi", "pydantic")}},
-        "limitations": (["Local sequential model-load timing; do not compare latency with warm-model runs"
+        "limitations": (["Sequential model-load timing; do not compare latency with warm-model runs"
                          if value["generation_settings"].get("memory_mode") == "isolated_reranker" else
-                         "Local sequential warm-model timing; dedicated cold-start and memory profiling are separate"] +
+                         "Sequential warm-model timing; dedicated cold-start and memory profiling are separate"] +
                         ["Calibration is exploratory and never replaces any response in the fresh main run"]),
     }
     lock["lock_hash"] = sha(canonical(lock))
@@ -137,6 +141,8 @@ def verify_lock(gold, lock, value=None, data=True):
         raise ValueError("Scoring units changed after lock")
     if "model_lock" in lock and lock["model_lock"] != load_lock():
         raise ValueError("Effective model lock changed after experiment lock")
+    if lock.get("client_api_url") and lock["client_api_url"] != BASE:
+        raise ValueError("Client API URL changed after experiment lock")
     if lock["supplement_sha256"] != sha(SUPPLEMENT.read_text(encoding="utf-8").encode()):
         raise ValueError("Scoring supplement changed after lock")
     for qid, digest in lock["question_hashes"].items():
@@ -154,6 +160,9 @@ def verify_lock(gold, lock, value=None, data=True):
         if ({key: value[key] for key in CONFIG_KEYS} != lock["configuration"] or
                 value["generation_settings"] != lock["generation_settings"]):
             raise ValueError("Running API differs from experiment lock")
+        for field in ("service_endpoints", "embedding_model", "embedding_digest"):
+            if field in lock and value.get(field) != lock[field]:
+                raise ValueError(f"Running API {field} differs from experiment lock")
 
 
 def request_for(gold, lock, item):
@@ -171,6 +180,9 @@ def validate_response(gold, lock, record):
             run["request_filters"] != lock["request_filters"] or
             run["query_cache_policy"] != lock["query_cache_policy"]):
         raise ValueError("Response differs from locked request/runtime settings")
+    for field in ("service_endpoints", "embedding_model", "embedding_digest"):
+        if field in lock and run.get(field) != lock[field]:
+            raise ValueError(f"Response {field} differs from experiment lock")
     if run["system"] in "CD" and (not run.get("reranker") or "unavailable" in run["reranker"]):
         raise ValueError("Configured reranker did not run")
     if run["system"] == "D" and (run.get("graph_hash") != lock["graph_hash"] or run.get("graph_status") != "author_reviewed"):

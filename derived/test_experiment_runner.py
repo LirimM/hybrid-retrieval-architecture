@@ -83,6 +83,27 @@ class ExperimentTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "fresh experiment"):
             runner.validate_response(self.gold, lock, changed)
 
+    def test_new_lock_rejects_changed_service_topology(self):
+        lock, record = self.fixture()
+        lock["client_api_url"] = runner.BASE
+        lock["service_endpoints"] = {"generator_ollama": "http://192.168.1.20:11434",
+                                     "embedding_ollama": "http://127.0.0.1:11435",
+                                     "chroma": "http://127.0.0.1:8000"}
+        lock["embedding_model"] = "nomic-embed-text:latest"
+        lock["embedding_digest"] = "pinned-digest"
+        lock["lock_hash"] = ec.sha(ec.canonical({k: v for k, v in lock.items() if k != "lock_hash"}))
+        record["lock_hash"] = lock["lock_hash"]
+        record["run"].update({key: lock[key] for key in
+                              ("service_endpoints", "embedding_model", "embedding_digest")})
+        runner.validate_response(self.gold, lock, record)
+        changed = copy.deepcopy(record)
+        changed["run"]["service_endpoints"]["generator_ollama"] = "http://127.0.0.1:11434"
+        with self.assertRaisesRegex(ValueError, "service_endpoints"):
+            runner.validate_response(self.gold, lock, changed)
+        with patch.object(runner, "BASE", "http://192.168.1.21:8001"):
+            with self.assertRaisesRegex(ValueError, "Client API URL"):
+                runner.verify_lock(self.gold, lock, data=False)
+
     def test_new_collection_refuses_existing_folder_and_foreign_resume(self):
         lock, record = self.fixture()
         with tempfile.TemporaryDirectory() as temp, patch.object(runner, "verify_lock"), patch.object(runner, "health"), patch.object(runner, "answer_request") as request:

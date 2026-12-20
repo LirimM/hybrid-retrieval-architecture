@@ -19,7 +19,7 @@ from pydantic import BaseModel, Field
 
 from graph_retrieval import CandidateDevelopmentGraph, CandidateReviewedGraph, PilotGraph
 from evidence_packing import POLICY as ASSESSMENT_PACKING_POLICY, pack_assessment_bundles, pack_ranked
-from pipeline import HERE, api, embed, model_digest
+from pipeline import HERE, OLLAMA, EMBED_OLLAMA, api, generator_api, embed, model_digest
 from local_http import enable_local_tcp_fallback
 from reranker import Reranker
 from evaluation_traces import capture as capture_trace
@@ -64,7 +64,7 @@ def startup():
     lock = load_lock()
     if model_digest() != info["model_digest"]:
         raise RuntimeError("Ollama embedding model digest differs from built index")
-    tags = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
+    tags = {x["name"]: x["digest"] for x in generator_api("/api/tags")["models"]}
     if tags.get(lock["generator"]["name"]) != lock["generator"]["digest"]:
         raise RuntimeError("Pinned generator model is unavailable or changed")
     client = chromadb.HttpClient(host="127.0.0.1", port=8000)
@@ -117,6 +117,10 @@ def health():
             "runtime_fingerprint": state.get("runtime_fingerprint"),
             "model_digest": state["lock"]["generator"]["digest"],
             "model": state["lock"]["generator"]["name"],
+            "embedding_model": state["info"]["model"],
+            "embedding_digest": state["info"]["model_digest"],
+            "service_endpoints": {"generator_ollama": OLLAMA, "embedding_ollama": EMBED_OLLAMA,
+                                  "chroma": "http://127.0.0.1:8000"},
             "generator_options": GENERATOR_OPTIONS,
             "generation_settings": {"think": False, "format": "json", "keep_alive": GENERATOR_KEEP_ALIVE,
                                     **({"memory_mode": "isolated_reranker"} if LOW_MEMORY else {})},
@@ -319,7 +323,7 @@ def answer(req: AnswerRequest):
                   f"Question: {req.question}\n\nEvidence:\n" + ("\n\n".join(parts) or "None"))
     if LOW_MEMORY:
         state["reranker"].release()
-    models = {x["name"]: x["digest"] for x in api("/api/tags")["models"]}
+    models = {x["name"]: x["digest"] for x in generator_api("/api/tags")["models"]}
     model = state["lock"]["generator"]["name"]
     if models.get(model) != state["lock"]["generator"]["digest"]:
         raise HTTPException(503, "Pinned generator model is unavailable or changed")
@@ -328,7 +332,7 @@ def answer(req: AnswerRequest):
                "options": options, "keep_alive": GENERATOR_KEEP_ALIVE}
     payload["think"] = False
     started = time.perf_counter()
-    result = api("/api/generate", payload)
+    result = generator_api("/api/generate", payload)
     parse_error = False
     try:
         parsed = json.loads(result["response"])
@@ -366,6 +370,10 @@ def answer(req: AnswerRequest):
            "named_article_jurisdiction": article_jurisdiction if evidence_policy == "single_named_article" else None,
            "selected_assessments": selected_assessments,
            "model": model, "model_digest": models[model],
+           "embedding_model": state["info"]["model"],
+           "embedding_digest": state["info"]["model_digest"],
+           "service_endpoints": {"generator_ollama": OLLAMA, "embedding_ollama": EMBED_OLLAMA,
+                                 "chroma": "http://127.0.0.1:8000"},
            "generator_options": options, "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
            "collection": state["info"]["collection"], "extraction": state["info"]["extraction"],
            "corpus_hash": state["info"]["corpus_hash"],

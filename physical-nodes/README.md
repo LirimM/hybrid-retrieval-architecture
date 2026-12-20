@@ -1,100 +1,184 @@
-# Secondary generator and two laptop runs
+# One-machine and two-laptop setup
 
-The original `derived/model_lock.json` remains the default. The optional
-`THESIS_MODEL_LOCK` selects the pinned Gemma generator in
-`configs/model-secondary.json`. Both locks retain the same reranker revision.
-The API rejects a missing or changed Ollama digest, and the experiment runner
-checks the API model and source fingerprints before collection. Keep separate
-experiment directories for each generator. Do not run two collection processes
-against one evaluation service at the same time: its cache resets are serialized.
+The same `main` commit supports both layouts. Select **one** pinned generator
+per run: `qwen` is `qwen3.5:4b` and `gemma` is `gemma4:e2b-it-qat`.
+`nomic-embed-text:latest` is the pinned embedding model for the frozen
+candidate index. Chroma, BM25, exact matching, reviewed knowledge graph,
+CPU reranker, and retrieval API stay together. Only the generator Ollama moves
+to the other laptop. Both layouts use the same A–D questions and evaluator.
 
-## One laptop: secondary model
+| Service | One machine | Two laptops |
+| --- | --- | --- |
+| Generator Ollama (`THESIS_OLLAMA_URL`) | Local port 11434 | Model laptop private Wi-Fi IP, port 11434 |
+| Embedding Ollama (`THESIS_EMBED_OLLAMA_URL`) | Same local Ollama | Retrieval laptop loopback, port 11435 |
+| Chroma, retrieval API, BM25, graph, reranker | Local | Retrieval laptop |
+| Experiment client | Local | Retrieval laptop by default |
 
-Run from the repository root in PowerShell. Ollama must be running with the
-Gemma and `nomic-embed-text:latest` models installed. The pinned Gemma digest is
-`07ea59a474013479c8b6b802bef095c40e964a1d776ba02f264c0e30e1aede0c`.
+Run commands from the repository root in PowerShell. On the retrieval laptop,
+use Python 3.12 and install `derived/requirements.txt` in `derived/.venv`.
+Both laptops must use the **same commit**. The model-only laptop needs Ollama
+and the launcher script, but no Chroma, Python environment, or candidate data.
 
-For a memory-limited local quality run, set `THESIS_LOW_MEMORY=1` before starting
-the API. This unloads the embedding model after retrieval, scores reranker
-passages one at a time in a short-lived child process, and unloads Gemma after
-each answer. It changes
-model-load timing; do not compare its latency with warm-model results or use it
-for physical-node performance measurements. `--max-requests 4` stops after four
-saved answers. Restart the services with the same environment and use
-`--resume --max-requests 4` for each later batch. Each invocation also issues
-one excluded C warmup. `start-local.ps1` launches Chroma and the API as hidden
-processes; stop them with `start-local.ps1 -Stop -Corpus candidate` after a batch.
-Batching caps the work per session; it does not cap the peak RAM of one reranker
-request. The first low-memory approach left reranker memory in the API process:
-a supervised C warmup reduced free RAM to about 0.13 GiB and was stopped.
-The isolated-reranker version subsequently completed one exact pilot C and D
-question with a foreground 2 GiB RAM guard; the lowest observed free RAM was
-2.30 and 2.39 GiB, respectively. This is a feasibility check, not proof that
-every question or a long campaign will remain above the threshold. Attach the
-guard to the API PID in another foreground terminal before each batch:
+## One machine
+
+Use a local Ollama on `127.0.0.1:11434` with the embedding model and your
+chosen generator installed. The default remains Qwen. `start-local.ps1`
+checks the exact generator and embedding digests before starting the API.
 
 ```powershell
-$apiProcessId = (Invoke-RestMethod http://127.0.0.1:8001/research/health).pid
-.\derived\.venv\Scripts\python.exe derived/supervised_memory_guard.py --pid $apiProcessId --min-free-gib 2
+ollama pull nomic-embed-text
+ollama pull qwen3.5:4b               # if selecting qwen
+# or: ollama pull gemma4:e2b-it-qat # if selecting gemma
+Remove-Item Env:THESIS_OLLAMA_URL,Env:THESIS_EMBED_OLLAMA_URL -ErrorAction SilentlyContinue
+Remove-Item Env:THESIS_LOW_MEMORY -ErrorAction SilentlyContinue
+.\derived\start-local.ps1 -Corpus candidate -EvaluationControls -Model qwen
+# Use -Model gemma for the secondary run.
+Invoke-RestMethod http://127.0.0.1:8001/health |
+  Select-Object model,model_digest,embedding_model,embedding_digest,profile,graph_status,chunks,service_endpoints
 ```
 
+`start-local.ps1` starts Chroma and the retrieval API as **hidden background
+processes**. Ollama is separate. Stop the two hidden processes with
+`.\derived\start-local.ps1 -Stop -Corpus candidate`.
+
+For a memory-limited *quality* run, set `$env:THESIS_LOW_MEMORY='1'` before
+starting the API, and collect small `--max-requests` batches. This unloads
+models and isolates the reranker between answers; batching does not cap peak
+RAM. Its latency cannot be compared with warm-model performance runs. The
+previous Gemma local calibration stopped at 15/24; the code changes here
+invalidate that old lock, so use a fresh experiment directory. The 12B Gemma
+that crashed the laptop is not selected by either launcher.
+
+## Two laptops on one private Wi-Fi
+
+Choose a **model laptop** and a **retrieval laptop** with stable private IPv4
+addresses. The retrieval laptop calls the generator over Wi-Fi. Embedding and
+Chroma remain loopback on the retrieval laptop. No router port forwarding or
+public address is needed. Restrict access to the unauthenticated Ollama API.
+
+1. On the retrieval laptop, clone the same commit and install dependencies:
+
+   ```powershell
+   py -3.12 -m venv derived/.venv
+   .\derived\.venv\Scripts\python.exe -m pip install -r derived/requirements.txt
+   ```
+
+   If it is a new checkout, transfer the **entire** ignored
+   `derived/artifacts/candidate` directory from the original laptop while
+   Chroma and the API are stopped. It includes the Chroma index, SQLite,
+   vectors, and reviewed graph. The source files must also be present. Do not
+   rebuild the candidate index merely to move it. Download the pinned reranker
+   and verify the copied artifacts:
+
+   ```powershell
+   .\derived\.venv\Scripts\python.exe derived/download_reranker.py
+   .\derived\.venv\Scripts\python.exe derived/verify_candidate.py
+   ```
+
+2. On the model laptop, pull the selected generator through the normal
+   Ollama service, then stop that service so port 11434 is free. Replace
+   `192.168.1.20` with this laptop's Wi-Fi IPv4 address. The script starts
+   Ollama in the **foreground**, limits it to one loaded model and one parallel
+   request, and stops with Ctrl+C.
+
+   ```powershell
+   ollama pull gemma4:e2b-it-qat
+   .\physical-nodes\scripts\start-ollama.ps1 -Role Generator -Model gemma -BindAddress 192.168.1.20
+   # For Qwen, pull qwen3.5:4b and use -Model qwen.
+   ```
+
+   Allow inbound TCP 11434 only from the retrieval laptop's IP on the
+   **Private** firewall profile. Example for retrieval IP `192.168.1.21`, in
+   an elevated PowerShell on the model laptop:
+
+   ```powershell
+   New-NetFirewallRule -DisplayName 'Thesis Ollama peer 11434' -Direction Inbound -Action Allow -Protocol TCP -LocalPort 11434 -RemoteAddress 192.168.1.21 -Profile Private
+   ```
+
+3. On the retrieval laptop, pull the embedding model through its normal
+   Ollama service, then stop that service. Start an **embedding-only** Ollama
+   on loopback port 11435 in a foreground terminal:
+
+   ```powershell
+   ollama pull nomic-embed-text
+   .\physical-nodes\scripts\start-ollama.ps1 -Role Embedding
+   ```
+
+4. In another retrieval-laptop terminal, launch Chroma and the API with the
+   same generator selection. The script verifies both pinned digests and
+   endpoints first. It starts Chroma and the API as **hidden background
+   processes** and prints how to stop them.
+
+   ```powershell
+   .\physical-nodes\scripts\start-retrieval.ps1 -Model gemma -GeneratorUrl http://192.168.1.20:11434
+   $health = Invoke-RestMethod http://127.0.0.1:8001/health
+   $health | Select-Object model,model_digest,embedding_model,embedding_digest,profile,graph_status,chunks,service_endpoints
+   ```
+
+   Confirm `profile=candidate`, `graph_status=author_reviewed`, `chunks=6473`,
+   the intended generator URL, and embedding URL `http://127.0.0.1:11435`.
+   These endpoints are saved in each new experiment lock and response.
+
+Keep the experiment client on the retrieval laptop. This avoids exposing the
+API or copying candidate artifacts to a remote client: the current runner
+checks artifact hashes locally. If a remote client is required, restart with
+`-ApiHost 0.0.0.0`, restrict inbound TCP 8001 to that client on the Private
+firewall profile, set `THESIS_API_URL` to the retrieval laptop IP, and copy
+the frozen artifacts/reranker required by the runner to the client.
+
+To stop, run `.\physical-nodes\scripts\start-retrieval.ps1 -Stop` on the
+retrieval laptop, then press Ctrl+C in both foreground Ollama terminals.
+Remove the temporary model-laptop firewall rule with
+`Remove-NetFirewallRule -DisplayName 'Thesis Ollama peer 11434'` when finished.
+The scripts do not start either Ollama process in the background.
+
+## Fresh experiments and evaluation
+
+Run the following on the retrieval laptop after checking health. Set the
+matching model lock in the **client terminal**; `-Model` sets the API process
+environment only. Use new directories for each generator and topology. New
+locks record the API URL, generator/embedding identities, endpoints, source
+fingerprints, and artifact hashes, and reject a changed topology on resume.
+Do not run two collectors against one evaluation API concurrently; its cache
+resets are serialized.
+
 ```powershell
-$env:THESIS_MODEL_LOCK = (Resolve-Path physical-nodes/configs/model-secondary.json).Path
-$env:THESIS_LOW_MEMORY = '1'
-$env:THESIS_OLLAMA_TIMEOUT = '600'
-.\derived\start-local.ps1 -Corpus candidate -EvaluationControls
-Invoke-RestMethod http://127.0.0.1:8001/health | Select-Object model,model_digest,profile,graph_status
+$env:THESIS_MODEL_LOCK = (Resolve-Path physical-nodes/configs/model-secondary.json).Path # Gemma
+# For Qwen: Remove-Item Env:THESIS_MODEL_LOCK -ErrorAction SilentlyContinue
 $units = 'derived/benchmark/final_test_atomic_units_v2.approved.json'
-$cal = 'derived/artifacts/candidate/experiments/gemma_calibration_v1'
+$cal = 'derived/artifacts/candidate/experiments/gemma_two_laptop_calibration_v1'
 .\derived\.venv\Scripts\python.exe derived/run_experiment.py lock --scope calibration --experiment $cal --units $units
 .\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment $cal --units $units --max-requests 4
-$main = 'derived/artifacts/candidate/experiments/gemma_main_v1'
+# Later batches of this new lock: add --resume --max-requests 4.
+$main = 'derived/artifacts/candidate/experiments/gemma_two_laptop_main_v1'
 .\derived\.venv\Scripts\python.exe derived/run_experiment.py lock --scope main --experiment $main --units $units
 .\derived\.venv\Scripts\python.exe derived/run_experiment.py collect --experiment $main --units $units --max-requests 4
 ```
 
-The main schedule generates 480 fresh A–D responses across 120 questions.
-Evaluate the saved bundle using the existing `evaluate_benchmark.py` review
-workflow. New answer, claim, citation, and context judgments are required for
-new outputs; pending labels must remain pending. Preserve the original results.
+The main schedule has 480 fresh A–D responses across 120 questions. A
+completed collection produces `run/responses.json`. Prepare blinded review
+with `evaluate_benchmark.py prepare --input <responses.json> --output
+<new-review-dir> --units $units --experiment-lock <experiment_lock.json>`;
+complete answer, claim, citation, context, and relevance judgments before
+`score`. Pending judgments stay pending. Follow the
+[experiment protocol](../derived/benchmark/experiment_supplement_v1.md) and
+[evaluator guide](../derived/benchmark/evaluator_v1.md).
 
-## Two physical laptops
+## Performance measurement after both laptops are ready
 
-Check out the same commit and Python dependencies on both machines. Transfer
-the frozen candidate artifact directory to the API laptop while both Chroma and
-the API are stopped, and verify its hashes against the original manifest. Keep
-the benchmark gold on the client laptop. Use a trusted private LAN with stable
-addresses. Restrict inbound TCP 11434 on the Ollama laptop to the API laptop,
-and inbound TCP 8001 on the API laptop to the client laptop. Do not expose
-either unauthenticated API to the public internet.
-
-On the model laptop, run Ollama bound to its private LAN address using
-`OLLAMA_HOST`, with only the selected generator active for a measured run. On
-the API laptop, set `THESIS_OLLAMA_URL` to that address, then start Chroma and
-the API:
+This setup does not establish two-node results yet. For a matched measured
+run, record hardware, software versions, Wi-Fi conditions, UTC clock
+alignment, model-load policy, and both sampler CSVs. Start these **foreground**
+samplers before the workload; stop each with Ctrl+C:
 
 ```powershell
-$env:THESIS_MODEL_LOCK = (Resolve-Path physical-nodes/configs/model-secondary.json).Path
-Remove-Item Env:THESIS_LOW_MEMORY -ErrorAction SilentlyContinue
-$env:THESIS_OLLAMA_URL = 'http://<model-laptop-private-ip>:11434'
-$env:THESIS_OLLAMA_TIMEOUT = '600'
-.\derived\start-local.ps1 -Corpus candidate -EvaluationControls -ApiHost 0.0.0.0
+# Model laptop:
+.\physical-nodes\scripts\sample-resources.ps1 -Node model -Output derived/artifacts/model-node-samples.csv
+# Retrieval laptop: API, Chroma, embedding Ollama and their children.
+.\physical-nodes\scripts\sample-resources.ps1 -Node api -EmbeddingPort 11435 -Output derived/artifacts/retrieval-node-samples.csv
 ```
 
-On the client laptop, set `THESIS_API_URL` to
-`http://<api-laptop-private-ip>:8001`, select the same model lock, and use the
-runner commands above with new experiment directory names. Confirm health
-reports the intended model, candidate corpus, reviewed graph, and 6,473 chunks.
-Run matched local and two laptop performance schedules separately; the topology
-changes hardware placement as well as network communication. Record both
-laptops' hardware, software versions, network conditions, and resource samples
-with the saved responses before making performance claims.
-
-Start `scripts/sample-resources.ps1 -Node model -Output <new-model-csv>` on
-the Ollama laptop and `-Node api -Output <new-api-csv>` on the API laptop before
-each measured workload; stop each sampler with Ctrl+C afterward. The CSV records
-UTC time, process tree identity, cumulative CPU seconds, working set, and private
-memory. The sampling interval and any missed samples belong in the report.
-The current evaluation service serializes requests, so parallel client load
-does not establish parallel server processing without a separate concurrency
-implementation and test.
+The standard journal records client/API latency and Ollama timings. The
+specialized `run_research_measurements.py` process monitor still assumes
+local listeners and is **not yet a two-laptop collector**; adapt and validate
+it before cold-start or process-level comparisons.

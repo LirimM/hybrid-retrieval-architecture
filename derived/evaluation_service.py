@@ -102,14 +102,14 @@ def control(req: ControlRequest):
     if req.generate and (not oracle or oracle["status"] == "ready"):
         prompt = rag_prompt(req.question, evidence)
         model = base.state["lock"]["generator"]
-        tags = {r["name"]: r["digest"] for r in base.api("/api/tags")["models"]}
+        tags = {r["name"]: r["digest"] for r in base.generator_api("/api/tags")["models"]}
         if tags.get(model["name"]) != model["digest"]:
             raise HTTPException(409, "Pinned generator changed")
         payload = {"model": model["name"], "prompt": prompt, "stream": False, "format": "json",
                    "options": dict(base.GENERATOR_OPTIONS), "keep_alive": "30m"}
         payload["think"] = False
         before = time.perf_counter()
-        response = base.api("/api/generate", payload)
+        response = base.generator_api("/api/generate", payload)
         try:
             parsed = json.loads(response["response"])
             if not isinstance(parsed, dict):
@@ -137,19 +137,20 @@ def reset_models():
     reranker = base.state["reranker"]
     reranker.model = None; reranker.tokenizer = None; reranker.score_cache.clear()
     gc.collect()
-    names = [base.state["lock"]["generator"]["name"], base.state["info"]["model"]]
-    for name in names:
-        base.api("/api/generate", {"model": name, "keep_alive": 0})
+    services = [(base.generator_api, base.state["lock"]["generator"]["name"]),
+                (base.api, base.state["info"]["model"])]
+    for service, name in services:
+        service("/api/generate", {"model": name, "keep_alive": 0})
     # Ollama can acknowledge unload before /api/ps removes the model. The
     # measurement starts only after this bounded readiness check succeeds.
     started = time.monotonic()
     while True:
-        resident = base.api("/api/ps").get("models", [])
-        if not any(row.get("name", row.get("model")) in names for row in resident):
+        resident = [(name, service("/api/ps").get("models", [])) for service, name in services]
+        if not any(row.get("name", row.get("model")) == name for name, rows in resident for row in rows):
             break
         if time.monotonic() - started >= 10:
             raise HTTPException(409, "Pinned Ollama model is still resident after unload readiness timeout")
         time.sleep(.1)
-    return {"condition": "model_cold", "verified_unloaded": names, "reranker_unloaded": reranker.model is None,
+    return {"condition": "model_cold", "verified_unloaded": [name for _, name in services], "reranker_unloaded": reranker.model is None,
             "os_page_cache_flushed": False, "services_restarted": False,
             "unload_readiness_wait_seconds": time.monotonic() - started}

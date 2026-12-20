@@ -1,7 +1,8 @@
 param(
   [Parameter(Mandatory)][ValidateSet('model','api')][string]$Node,
   [Parameter(Mandatory)][string]$Output,
-  [int]$IntervalMilliseconds = 1000
+  [int]$IntervalMilliseconds = 1000,
+  [int]$EmbeddingPort = 0
 )
 $ErrorActionPreference = 'Stop'
 if ($IntervalMilliseconds -lt 250) { throw 'Use an interval of at least 250 ms' }
@@ -16,6 +17,11 @@ if ($Node -eq 'api') {
   $chroma = Get-NetTCPConnection -State Listen -LocalPort 8000 -ErrorAction Stop | Select-Object -First 1
   if (-not $chroma) { throw 'No Chroma listener found on port 8000' }
   $roots += [int]$chroma.OwningProcess
+  if ($EmbeddingPort -gt 0) {
+    $embedding = Get-NetTCPConnection -State Listen -LocalPort $EmbeddingPort -ErrorAction Stop | Select-Object -First 1
+    if (-not $embedding) { throw "No embedding Ollama listener found on port $EmbeddingPort" }
+    $roots += [int]$embedding.OwningProcess
+  }
 }
 $parent = Split-Path -Parent $resolvedOutput
 New-Item -ItemType Directory -Path $parent -Force | Out-Null

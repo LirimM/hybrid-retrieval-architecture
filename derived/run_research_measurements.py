@@ -174,6 +174,9 @@ def collect_performance(gold, lock, folder, resume=False):
             response["generation_settings"] != lock["base_experiment_lock"]["generation_settings"] or
             response["request_filters"] != {"jurisdiction": None, "version": None} or response["query_cache_policy"] != "cleared_per_request"):
             raise ValueError("Performance response configuration changed")
+        if ("service_endpoints" in lock["base_experiment_lock"] and
+                response.get("service_endpoints") != lock["base_experiment_lock"]["service_endpoints"]):
+            raise ValueError("Performance response service endpoints changed")
         timing = response["ollama_timings"]; decode = timing.get("eval_duration")
         row = {**item, "experiment_id": lock["experiment_id"], "response": response, "reset": reset,
                "residency_before": resident, "residency_after": ollama_residency(), "client_seconds": elapsed,

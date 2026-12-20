@@ -12,6 +12,21 @@ import run_experiment
 
 
 class SecondaryModelTests(unittest.TestCase):
+    def test_embedding_and_generator_use_separate_ollama_origins(self):
+        with patch.object(pipeline, "EMBED_OLLAMA", "http://127.0.0.1:11435"), patch.object(
+                pipeline, "OLLAMA", "http://192.168.1.20:11434"), patch.object(
+                pipeline, "json_request", return_value={}) as request:
+            pipeline.api("/api/tags")
+            pipeline.generator_api("/api/tags")
+        self.assertEqual(request.call_args_list[0].args[0], "http://127.0.0.1:11435/api/tags")
+        self.assertEqual(request.call_args_list[1].args[0], "http://192.168.1.20:11434/api/tags")
+
+    def test_ollama_endpoints_must_be_http_origins(self):
+        self.assertEqual(pipeline.ollama_url("http://127.0.0.1:11435/"), "http://127.0.0.1:11435")
+        for value in ("https://192.168.1.20:11434", "http://host:11434/api", "http://host"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                pipeline.ollama_url(value)
+
     def test_default_and_secondary_locks_are_distinct(self):
         with patch.dict(os.environ, {}, clear=True):
             self.assertEqual(model_selection.lock_path(), model_selection.DEFAULT_LOCK)
