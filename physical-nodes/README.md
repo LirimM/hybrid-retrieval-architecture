@@ -15,8 +15,9 @@ Gemma and `nomic-embed-text:latest` models installed. The pinned Gemma digest is
 `07ea59a474013479c8b6b802bef095c40e964a1d776ba02f264c0e30e1aede0c`.
 
 For a memory-limited local quality run, set `THESIS_LOW_MEMORY=1` before starting
-the API. This unloads the embedding model after retrieval, releases the CPU
-reranker before generation, and unloads Gemma after each answer. It changes
+the API. This unloads the embedding model after retrieval, scores reranker
+passages one at a time in a short-lived child process, and unloads Gemma after
+each answer. It changes
 model-load timing; do not compare its latency with warm-model results or use it
 for physical-node performance measurements. `--max-requests 4` stops after four
 saved answers. Restart the services with the same environment and use
@@ -24,9 +25,18 @@ saved answers. Restart the services with the same environment and use
 one excluded C warmup. `start-local.ps1` launches Chroma and the API as hidden
 processes; stop them with `start-local.ps1 -Stop -Corpus candidate` after a batch.
 Batching caps the work per session; it does not cap the peak RAM of one reranker
-request. On this laptop, a supervised low-memory C warmup on 2026-12-20 reduced
-free RAM to about 0.13 GiB, so collection was stopped before its first scheduled
-answer. Do not start a C/D campaign under the same memory load.
+request. The first low-memory approach left reranker memory in the API process:
+a supervised C warmup reduced free RAM to about 0.13 GiB and was stopped.
+The isolated-reranker version subsequently completed one exact pilot C and D
+question with a foreground 2 GiB RAM guard; the lowest observed free RAM was
+2.30 and 2.39 GiB, respectively. This is a feasibility check, not proof that
+every question or a long campaign will remain above the threshold. Attach the
+guard to the API PID in another foreground terminal before each batch:
+
+```powershell
+$apiProcessId = (Invoke-RestMethod http://127.0.0.1:8001/research/health).pid
+.\derived\.venv\Scripts\python.exe derived/supervised_memory_guard.py --pid $apiProcessId --min-free-gib 2
+```
 
 ```powershell
 $env:THESIS_MODEL_LOCK = (Resolve-Path physical-nodes/configs/model-secondary.json).Path

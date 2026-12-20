@@ -1,7 +1,9 @@
 """Effective model selection and experiment identity guards."""
 import os
+import io
+import json
 import unittest
-from unittest.mock import patch
+from unittest.mock import PropertyMock, patch
 
 import model_selection
 import pipeline
@@ -49,6 +51,44 @@ class SecondaryModelTests(unittest.TestCase):
         reranker.release()
         self.assertIsNone(reranker.model)
         self.assertIsNone(reranker.tokenizer)
+
+    def test_low_memory_reranks_in_worker_without_loading_parent_model(self):
+        items = [{"id": "one", "text": "First"}, {"id": "two", "text": "Second"}]
+        with patch("reranker.LOW_MEMORY", True), patch.object(
+                Reranker, "available", new_callable=PropertyMock, return_value=True), patch.object(
+                Reranker, "score_isolated", return_value=[0.2, 0.9]) as isolated, patch.object(
+                Reranker, "load_model") as loaded:
+            ordered, status = Reranker().rerank("question", items)
+        isolated.assert_called_once_with("question", ["First", "Second"])
+        loaded.assert_not_called()
+        self.assertEqual([item["id"] for item in ordered], ["two", "one"])
+        self.assertIn("Qwen3-Reranker", status)
+
+    def test_worker_transport_preserves_approved_unicode(self):
+        class CapturedInput(io.StringIO):
+            def close(self):
+                self.sent = self.getvalue()
+                super().close()
+
+        class Worker:
+            def __init__(self):
+                self.stdin = CapturedInput()
+                self.stdout = io.StringIO("[0.5]")
+                self.returncode = 0
+            def __enter__(self):
+                return self
+            def __exit__(self, *_):
+                return False
+            def poll(self):
+                return 0
+
+        worker = Worker()
+        sent = worker.stdin
+        with patch("reranker.subprocess.Popen", return_value=worker):
+            self.assertEqual(Reranker().score_isolated("Skënderbeu", ["Article 46 – property"]), [0.5])
+        sent.sent.encode("ascii")
+        self.assertEqual(json.loads(sent.sent),
+                         {"query": "Skënderbeu", "documents": ["Article 46 – property"]})
 
 
 if __name__ == "__main__":

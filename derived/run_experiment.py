@@ -110,7 +110,7 @@ def make_lock(gold, scope, value):
         "query_cache_policy": "cleared_per_request", "concurrency": 1,
         "warmup_question": "What does a constitutional court decide?",
         "warmup_policy": ("One excluded fresh C request per collection invocation; model loads per request, query caches cleared"
-                          if value["generation_settings"].get("memory_mode") == "sequential_unload" else
+                          if value["generation_settings"].get("memory_mode") == "isolated_reranker" else
                           "One excluded fresh C request per collection invocation; models warm, query caches cleared"),
         "ordering": "ABCD cyclic Latin rotation by question and repetition; sequential requests",
         "question_ids": ids, "question_hashes": {qid: sha(canonical(gold.questions[qid])) for qid in ids},
@@ -121,7 +121,7 @@ def make_lock(gold, scope, value):
                         "packages": {name: importlib.metadata.version(name) for name in
                             ("chromadb", "bm25s", "torch", "transformers", "numpy", "fastapi", "pydantic")}},
         "limitations": (["Local sequential model-load timing; do not compare latency with warm-model runs"
-                         if value["generation_settings"].get("memory_mode") == "sequential_unload" else
+                         if value["generation_settings"].get("memory_mode") == "isolated_reranker" else
                          "Local sequential warm-model timing; dedicated cold-start and memory profiling are separate"] +
                         ["Calibration is exploratory and never replaces any response in the fresh main run"]),
     }

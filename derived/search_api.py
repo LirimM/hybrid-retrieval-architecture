@@ -102,7 +102,7 @@ def startup():
 
 def runtime_fingerprint():
     files = ("search_api.py", "graph_retrieval.py", "evidence_packing.py",
-             "reranker.py", "pipeline.py", "local_http.py", "model_lock.json",
+             "reranker.py", "reranker_worker.py", "memory_status.py", "pipeline.py", "local_http.py", "model_lock.json",
              "model_selection.py", "evaluation_traces.py")
     hashes = {name: hashlib.sha256((HERE / name).read_bytes()).hexdigest() for name in files}
     selected = Path(os.path.relpath(lock_path(), HERE)).as_posix()
@@ -119,7 +119,7 @@ def health():
             "model": state["lock"]["generator"]["name"],
             "generator_options": GENERATOR_OPTIONS,
             "generation_settings": {"think": False, "format": "json", "keep_alive": GENERATOR_KEEP_ALIVE,
-                                    **({"memory_mode": "sequential_unload"} if LOW_MEMORY else {})},
+                                    **({"memory_mode": "isolated_reranker"} if LOW_MEMORY else {})},
             "profile": PROFILE,
             "graph_hash": state["graph"].index["graph_hash"] if state["graph"] else None,
             "graph_retrieval_policy": getattr(state["graph"], "retrieval_policy", "pilot-two-hop-v1") if state["graph"] else None,
@@ -350,7 +350,7 @@ def answer(req: AnswerRequest):
            "query_cache_policy": "cleared_per_request" if req.reset_query_caches else "shared",
            "generation_settings": {"think": payload.get("think"), "format": "json",
                                    "keep_alive": GENERATOR_KEEP_ALIVE,
-                                   **({"memory_mode": "sequential_unload"} if LOW_MEMORY else {})},
+                                   **({"memory_mode": "isolated_reranker"} if LOW_MEMORY else {})},
            "ollama_timings": {key: result.get(key) for key in (
                "total_duration", "load_duration", "prompt_eval_count", "prompt_eval_duration",
                "eval_count", "eval_duration", "done_reason")},
