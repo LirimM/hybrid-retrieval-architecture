@@ -145,48 +145,48 @@
       "resource": {
         "model": {
           "cpu_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 93,
+            "mean": 65.40860215053763,
+            "median": 69.0,
+            "p95": 84.0,
+            "stddev": 15.849315277446795,
+            "max": 88.0
           },
           "ram_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 93,
+            "mean": 93.60210143480607,
+            "median": 93.66316146185443,
+            "p95": 94.16841270547407,
+            "stddev": 0.4950312557192258,
+            "max": 94.8048629946006
           },
           "process_private_mb": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 93,
+            "mean": 6716.696320564516,
+            "median": 6803.73828125,
+            "p95": 7255.95703125,
+            "stddev": 430.56628550738736,
+            "max": 7366.57421875
           },
           "gpu_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 93,
+            "mean": 30.043010752688172,
+            "median": 29.0,
+            "p95": 47.0,
+            "stddev": 15.234339056520094,
+            "max": 95.0
           },
           "vram_used_mb": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 93,
+            "mean": 2819.7741935483873,
+            "median": 2813.0,
+            "p95": 2839.0,
+            "stddev": 11.162952149913671,
+            "max": 2854.0
           },
-          "samples": 0,
-          "network_bytes_sent_delta": null,
-          "network_bytes_received_delta": null
+          "samples": 93,
+          "network_bytes_sent_delta": 201432.0,
+          "network_bytes_received_delta": 72936.0
         },
         "retrieval": {
           "cpu_percent": {
@@ -373,48 +373,48 @@
       "resource": {
         "model": {
           "cpu_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 430,
+            "mean": 65.44186046511628,
+            "median": 70.0,
+            "p95": 82.0,
+            "stddev": 16.236455464204333,
+            "max": 91.0
           },
           "ram_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 430,
+            "mean": 88.16688304211505,
+            "median": 87.97078323423514,
+            "p95": 89.64157159780115,
+            "stddev": 1.342254986929189,
+            "max": 94.23516693540957
           },
           "process_private_mb": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 430,
+            "mean": 6441.627134811047,
+            "median": 6422.6640625,
+            "p95": 6466.6015625,
+            "stddev": 205.36900531006046,
+            "max": 7591.1796875
           },
           "gpu_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 429,
+            "mean": 38.03030303030303,
+            "median": 33.0,
+            "p95": 93.0,
+            "stddev": 21.081983164785388,
+            "max": 99.0
           },
           "vram_used_mb": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 429,
+            "mean": 2847.39627039627,
+            "median": 2847.0,
+            "p95": 2849.0,
+            "stddev": 2.6202990985701167,
+            "max": 2849.0
           },
-          "samples": 0,
-          "network_bytes_sent_delta": null,
-          "network_bytes_received_delta": null
+          "samples": 430,
+          "network_bytes_sent_delta": 918135.0,
+          "network_bytes_received_delta": 675346.0
         },
         "retrieval": {
           "cpu_percent": {
@@ -601,48 +601,48 @@
       "resource": {
         "model": {
           "cpu_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 1258,
+            "mean": 21.44912559618442,
+            "median": 10.0,
+            "p95": 75.0,
+            "stddev": 25.71422477227238,
+            "max": 88.0
           },
           "ram_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 1258,
+            "mean": 88.43586075506074,
+            "median": 88.34543101815758,
+            "p95": 90.17876568852029,
+            "stddev": 0.9820498815879101,
+            "max": 90.99060992119549
           },
           "process_private_mb": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 1258,
+            "mean": 6395.364234524046,
+            "median": 6409.39453125,
+            "p95": 6462.6875,
+            "stddev": 55.91884479592615,
+            "max": 6513.9765625
           },
           "gpu_percent": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 1258,
+            "mean": 10.659777424483307,
+            "median": 0.0,
+            "p95": 44.0,
+            "stddev": 19.608141781795315,
+            "max": 99.0
           },
           "vram_used_mb": {
-            "n": 0,
-            "mean": null,
-            "median": null,
-            "p95": null,
-            "stddev": null,
-            "max": null
+            "n": 1258,
+            "mean": 2851.0802861685215,
+            "median": 2849.0,
+            "p95": 2854.0,
+            "stddev": 3.2298443104387085,
+            "max": 2860.0
           },
-          "samples": 0,
-          "network_bytes_sent_delta": null,
-          "network_bytes_received_delta": null
+          "samples": 1258,
+          "network_bytes_sent_delta": 598409.0,
+          "network_bytes_received_delta": 442668.0
         },
         "retrieval": {
           "cpu_percent": {
@@ -1839,7 +1839,37 @@
     "D": 1.0041051331978277
   },
   "resource_files": {
-    "model": [],
+    "model": [
+      {
+        "path": "resources\\dell.csv",
+        "schema": "physical_node_sampler_v1",
+        "node": "model",
+        "experiment_id": "run_001",
+        "network_link": "ethernet",
+        "peer_address": "10.77.77.1",
+        "started_at_utc": "2026-12-21T15:40:29.3765516Z",
+        "interval_milliseconds": 1000,
+        "service_ports": [
+          11434
+        ],
+        "root_pids": [
+          35144
+        ],
+        "git_commit": "737cc9ede0392d3e70367fa14113bffa920a1610",
+        "os": "Microsoft Windows NT 10.0.26300.0",
+        "powershell_version": "5.1.26100.10248",
+        "python_version": "Python 3.12.4",
+        "ollama_version": "Warning: could not connect to a running Ollama instance",
+        "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+        "logical_processors": 20,
+        "physical_memory_bytes": 16849293312,
+        "computer_manufacturer": "Dell Inc.",
+        "computer_model": "Dell G16 7620",
+        "network_interface": "Ethernet",
+        "network_link_speed": "1 Gbps",
+        "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 610.60, 4096"
+      }
+    ],
     "retrieval": [
       {
         "path": "resources\\thinkpad_a82186c9.csv",
@@ -1875,6 +1905,18 @@
         "gpu": null
       }
     ]
+  },
+  "resource_coverage": {
+    "model": {
+      "first_sample_utc": "2026-12-21T15:40:31.428350+00:00",
+      "last_sample_utc": "2026-12-21T17:11:46.064793+00:00",
+      "full_run_covered": false
+    },
+    "retrieval": {
+      "first_sample_utc": "2026-12-21T15:44:11.945404+00:00",
+      "last_sample_utc": "2026-12-21T22:35:25.731267+00:00",
+      "full_run_covered": true
+    }
   },
   "network_probe": {
     "peer": "10.77.77.3",

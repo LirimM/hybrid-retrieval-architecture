@@ -1,4 +1,4 @@
-mode,configuration,embedding_mean_ms,vector_mean_ms,lexical_mean_ms,graph_mean_ms,reranker_mean_ms,retrieval_mean_seconds,packing_mean_seconds,generator_call_mean_seconds,api_total_mean_seconds,generator_http_minus_ollama_mean_seconds,input_tokens_mean,output_tokens_mean,output_tokens_per_second_mean
+mode,configuration,embedding_mean_ms,vector_mean_ms,lexical_mean_ms,graph_mean_ms,final_reranker_mean_ms,retrieval_mean_seconds,packing_mean_seconds,generator_call_mean_seconds,api_total_mean_seconds,generator_http_minus_ollama_mean_seconds,input_tokens_mean,output_tokens_mean,output_tokens_per_second_mean
 sequential,A,,,,,,,,5.92963795,5.99635,0.017071070000000098,152.275,106.275,20.86355773228074
 sequential,B,438.44485000000003,6.017875,,,,0.45123765,0.006951675,29.0572102,29.549225,0.028125185000000653,3719.925,349.225,13.774298831093613
 sequential,C,449.34585,7.3011,3.5458,,92217.05375,92.683754575,0.00787225,25.598309025,118.3257,0.022146392500000278,3469.05,355.85,16.362519519788073

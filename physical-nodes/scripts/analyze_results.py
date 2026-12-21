@@ -18,6 +18,14 @@ def read(path: Path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
+def matches_design_hash(path: Path, expected: str) -> bool:
+    """Accept the same frozen file checked out with LF or Windows CRLF."""
+    raw = path.read_bytes()
+    lf = raw.replace(b"\r\n", b"\n")
+    return expected in {hashlib.sha256(data).hexdigest() for data in
+                        (raw, lf, lf.replace(b"\n", b"\r\n"))}
+
+
 def stamp(value: str) -> datetime:
     return datetime.fromisoformat(value.replace("Z", "+00:00"))
 
@@ -109,8 +117,8 @@ def fmt(value, digits=2):
 def analyze(folder: Path) -> dict:
     manifest = read(folder / "manifest.json")
     config = read(HERE / "config.json")
-    if (manifest["config_sha256"] != hashlib.sha256((HERE / "config.json").read_bytes()).hexdigest() or
-            manifest["questions_sha256"] != hashlib.sha256((HERE / config["question_file"]).read_bytes()).hexdigest()):
+    if (not matches_design_hash(HERE / "config.json", manifest["config_sha256"]) or
+            not matches_design_hash(HERE / config["question_file"], manifest["questions_sha256"])):
         raise ValueError("Frozen benchmark design differs from the run manifest")
     experiment_id = manifest["experiment_id"]
     selection = read(HERE / config["question_file"])
@@ -190,7 +198,7 @@ def analyze(folder: Path) -> dict:
                 "vector_mean_ms": stages["vector_retrieval"]["mean"],
                 "lexical_mean_ms": stages["lexical_retrieval"]["mean"],
                 "graph_mean_ms": stages["graph_retrieval"]["mean"],
-                "reranker_mean_ms": stages["semantic_reranking"]["mean"],
+                "final_reranker_mean_ms": stages["semantic_reranking"]["mean"],
                 "retrieval_mean_seconds": times["retrieval_latency_seconds"]["mean"],
                 "packing_mean_seconds": times["packing_latency_seconds"]["mean"],
                 "generator_call_mean_seconds": times["generator_http_seconds"]["mean"],
@@ -201,6 +209,16 @@ def analyze(folder: Path) -> dict:
                 "output_tokens_per_second_mean": output_rate["mean"]})
     complete = len(all_records) == manifest["planned_requests"] and all(
         x["saved"] == x["planned"] for x in groups.values())
+    run_begin = min((stamp(r["request_started_utc"]) for r in all_records), default=None)
+    run_end = max((stamp(r["request_finished_utc"]) for r in all_records), default=None)
+    coverage = {}
+    for node, samples in (("model", model_samples), ("retrieval", retrieval_samples)):
+        first = samples[0]["at"] if samples else None
+        last = samples[-1]["at"] if samples else None
+        coverage[node] = {"first_sample_utc": first.isoformat() if first else None,
+                          "last_sample_utc": last.isoformat() if last else None,
+                          "full_run_covered": bool(first and last and run_begin and run_end and
+                                                   first <= run_begin and last >= run_end)}
     speedup = {}
     for system in config["configurations"]:
         seq = groups[f"sequential_{system}"]
@@ -213,6 +231,7 @@ def analyze(folder: Path) -> dict:
         "question_count": len(ids), "configurations": groups,
         "concurrent_throughput_speedup": speedup,
         "resource_files": {"model": model_metadata, "retrieval": retrieval_metadata},
+        "resource_coverage": coverage,
         "network_probe": read(folder / "network.json") if (folder / "network.json").exists() else None,
         "limitations": ["This benchmark measures response performance, not answer correctness.",
             "Generator HTTP minus Ollama duration includes HTTP handling and queueing; it is not pure network latency.",
@@ -235,18 +254,23 @@ def analyze(folder: Path) -> dict:
             f"{fmt(row['mean_seconds'])} | {fmt(row['median_seconds'])} | {fmt(row['p95_seconds'])} | "
             f"{fmt(row['successful_requests_per_minute'])} |")
     lines += ["", "## Mean processing times", "",
-              "| Mode | System | Embed (ms) | Vector (ms) | BM25 (ms) | Rerank (ms) | Graph (ms) | Packing (s) | Generator HTTP (s) | HTTP minus Ollama (s) | API total (s) |",
-              "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+              "| Mode | System | Retrieval total (s) | Embed (ms) | Vector (ms) | BM25 (ms) | Final rerank (ms) | Graph (ms) | Packing (s) | Generator HTTP (s) | HTTP minus Ollama (s) | API total (s) |",
+              "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for row in component_rows:
         lines.append(f"| {row['mode']} | {row['configuration']} | "
+            f"{fmt(row['retrieval_mean_seconds'])} | "
             f"{fmt(row['embedding_mean_ms'])} | {fmt(row['vector_mean_ms'])} | "
-            f"{fmt(row['lexical_mean_ms'])} | {fmt(row['reranker_mean_ms'])} | "
+            f"{fmt(row['lexical_mean_ms'])} | {fmt(row['final_reranker_mean_ms'])} | "
             f"{fmt(row['graph_mean_ms'])} | {fmt(row['packing_mean_seconds'])} | "
             f"{fmt(row['generator_call_mean_seconds'])} | "
             f"{fmt(row['generator_http_minus_ollama_mean_seconds'])} | "
             f"{fmt(row['api_total_mean_seconds'])} |")
-    lines += ["", "HTTP minus Ollama includes queueing and HTTP handling and must not be labelled Ethernet latency.",
-              "Resource measurements are in `summary.json`; rerun this script after copying Dell sampler files.", ""]
+    lines += ["", "D performs a baseline hybrid rerank and a final rerank. The final-rerank column records only the second pass; retrieval total includes both.",
+              "HTTP minus Ollama includes queueing and HTTP handling and must not be labelled Ethernet latency.",
+              "Resource measurements and sample coverage are in `summary.json`."]
+    if not coverage["model"]["full_run_covered"]:
+        lines.append("Dell resource sampling does not cover the full run; do not report its resource statistics as full-run measurements.")
+    lines.append("")
     (output / "thesis_tables.md").write_text("\n".join(lines), encoding="utf-8")
     return summary
 
