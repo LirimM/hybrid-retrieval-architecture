@@ -227,3 +227,76 @@ record link conditions; the summary does not isolate network latency. A
 low-memory run has different timing from a warm-model run. The specialized
 `run_research_measurements.py` monitor still assumes local listeners and is
 not a two-node cold-start collector.
+
+## Frozen 40-question physical-node performance run
+
+This separate benchmark uses **Qwen3.5-4B** as specified in
+[`config.json`](config.json). Dell hosts only the generator Ollama; ThinkPad
+hosts Chroma, embeddings, BM25, the reviewed graph, reranker, API, and the
+benchmark client. The existing retrieval and generation paths are reused.
+The [frozen selection](benchmark/questions_40.json) contains 40 distinct
+final-test questions: 26 Kosovo answerable, six constitution answerable, six
+Kosovo negative, and two constitution negative. Each question is sent to A–D
+once sequentially and once with two client requests in flight: **320 measured
+requests**. Two warm-ups before each batch are excluded. This is a performance
+experiment; it does not replace the answer-quality review.
+
+Use the same Git commit on both nodes. Start services as above, selecting
+`-Model qwen` on both launchers. On ThinkPad, clear any Gemma client lock before
+starting the Qwen API and benchmark:
+
+If PowerShell blocks `.ps1` files, run `Set-ExecutionPolicy -Scope Process
+Bypass` in each terminal that launches a script.
+
+```powershell
+Remove-Item Env:THESIS_MODEL_LOCK -ErrorAction SilentlyContinue
+.\physical-nodes\scripts\start-retrieval.ps1 -Model qwen -GeneratorUrl http://10.77.77.3:11434 -EmbeddingUrl http://127.0.0.1:11435
+```
+
+Replace the example addresses with the actual private addresses. Start the
+following **foreground** resource sampler on Dell in another terminal after
+starting its Qwen Ollama. The `run_001` ID must match the ThinkPad command.
+Press Ctrl+C after the benchmark finishes, then copy both the CSV and its
+`.metadata.json` companion to ThinkPad's matching `results/run_001/resources/`
+directory. The sampler reads CPU, RAM, GPU/VRAM where available, and the
+selected network adapter counters every second; it starts no services.
+
+```powershell
+.\physical-nodes\scripts\sample-resources.ps1 -Node model -ExperimentId run_001 -NetworkLink ethernet -PeerAddress 10.77.77.1 -NetworkInterfaceAlias Ethernet -Output physical-nodes/results/run_001/resources/dell.csv
+```
+
+On ThinkPad, with `/health` showing Qwen and the candidate corpus, run:
+
+```powershell
+.\derived\.venv\Scripts\python.exe physical-nodes/scripts/run_experiment.py --dry-run
+.\derived\.venv\Scripts\python.exe physical-nodes/scripts/run_experiment.py --run-id run_001 --network-link ethernet --peer-address 10.77.77.3 --network-interface Ethernet
+```
+
+The benchmark starts a **local ThinkPad resource sampler as a child process**,
+prints its CSV path, and stops it when the command exits. It does not start
+Ollama or the API. Each completed request, including a failed request, is
+flushed to `results/run_001/<mode>/<system>.jsonl`; `progress.json` and
+`segments.jsonl` track completion and interruptions. `manifest.json` records
+the Git commit, frozen selection, service identity, and settings. To resume
+after an interruption, repeat the command with `--resume`, keeping the same
+run ID, peer address, network interface, and services. A recorded failure
+remains a failed measurement; it is not silently retried. Use a new run ID for
+a fresh run. The `--dry-run` command checks only the frozen selection and does
+not contact services or start monitoring.
+
+After copying Dell's resource files, regenerate the summaries without making
+any model requests:
+
+```powershell
+.\derived\.venv\Scripts\python.exe physical-nodes/scripts/analyze_results.py --run-id run_001
+```
+
+The analysis writes `analysis/summary.json`, `performance.csv`,
+`component_timings.csv`, and `thesis_tables.md`. Throughput excludes pauses
+between resumed segments. The generator HTTP minus Ollama duration estimates
+transport, HTTP handling, and queueing together; **it is not an Ethernet-only
+latency measurement**. Client request overlap is reported, but does not prove
+simultaneous model inference. Keep both nodes' clocks synchronized for
+time-aligned resource summaries. The generated tables must be reviewed before
+use in the thesis. Network interface counters include any other traffic on
+the selected adapter during the run.

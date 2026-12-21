@@ -141,7 +141,10 @@ def eligible_ids(jurisdiction: str | None, version: str | None) -> set[str]:
 
 def maybe_rerank(result: dict, query: str, enabled: bool) -> dict:
     if enabled:
+        started = time.perf_counter()
         result["results"], result["reranker_status"] = state["reranker"].rerank(query, result["results"])
+        result.setdefault("stage_timings_ms", {})["semantic_reranking"] = round(
+            (time.perf_counter() - started) * 1000, 3)
     result.setdefault("stage_ids", {})["reranked_candidates"] = [x["id"] for x in result["results"]]
     return result
 
@@ -177,7 +180,10 @@ def search(req: SearchRequest):
             raise HTTPException(503, "Graph is not built for the candidate corpus")
         baseline = search(req.model_copy(update={"mode": "hybrid", "top_k": 50}))
         seeds = [x["doc_id"] for x in baseline["results"][:10]]
+        graph_started = time.perf_counter()
         expanded = state["graph"].expand(req.query, seeds, eligible, state["by_id"], limit=20)
+        stage_timings = dict(baseline.get("stage_timings_ms", {}))
+        stage_timings["graph_retrieval"] = round((time.perf_counter() - graph_started) * 1000, 3)
         ranks = {}
         for method, ids in (("baseline", [x["id"] for x in baseline["results"]]),
                             ("graph", [x["id"] for x in expanded["candidates"]])):
@@ -194,6 +200,7 @@ def search(req: SearchRequest):
                                                        stages["graph_expansion"] + stages["bundle_pool"]))
         stages["fusion_candidates"] = ordered
         return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
+                "stage_timings_ms": stage_timings,
                 "stage_ids": stages,
                 "graph_hash": expanded["graph_hash"], "graph_paths": expanded["paths"],
                 "assessment_bundles": expanded.get("assessment_bundles", []),
@@ -201,13 +208,17 @@ def search(req: SearchRequest):
                 "results": [{**state["by_id"][i], **ranks[i]} for i in ordered]}, req.query, req.rerank)
     dense = []
     lexical = []
+    stage_timings = {}
     if req.mode in ("dense", "hybrid", "exact"):
+        stage_started = time.perf_counter()
         vector = query_embedding(req.query)
+        stage_timings["embedding"] = round((time.perf_counter() - stage_started) * 1000, 3)
         if req.mode == "exact":
             matrix = state["exact_vectors"]
             score = matrix @ vector / (np.linalg.norm(matrix, axis=1) * np.linalg.norm(vector) + 1e-12)
             dense = [str(state["exact_ids"][i]) for i in np.argsort(-score) if str(state["exact_ids"][i]) in eligible][:50]
         else:
+            stage_started = time.perf_counter()
             filters = []
             if req.jurisdiction: filters.append({"jurisdiction": req.jurisdiction})
             if req.version: filters.append({"version": req.version})
@@ -215,11 +226,14 @@ def search(req: SearchRequest):
             result = state["collection"].query(query_embeddings=[vector.tolist()],
                 n_results=min(50, len(eligible)), where=where, include=["distances"])
             dense = result["ids"][0]
+            stage_timings["vector_retrieval"] = round((time.perf_counter() - stage_started) * 1000, 3)
     if req.mode in ("bm25", "hybrid"):
+        stage_started = time.perf_counter()
         indices, _ = state["bm25"].retrieve(bm25s.tokenize([req.query], show_progress=False),
                                               k=min(len(state["items"]), 100))
         lexical = [state["items"][int(i)]["id"] for i in indices[0]
                    if state["items"][int(i)]["id"] in eligible][:50]
+        stage_timings["lexical_retrieval"] = round((time.perf_counter() - stage_started) * 1000, 3)
     ranks = {}
     article_ids = {m.group(1).lower() for m in re.finditer(r"\b(?:Article|Art\.?|Section)\s+(\d+[A-Za-z]?)\b", req.query, re.I)}
     structure = [x["id"] for x in state["items"] if x["id"] in eligible and
@@ -234,6 +248,7 @@ def search(req: SearchRequest):
             record["methods"].append(method)
     ordered = sorted(ranks, key=lambda i: (-ranks[i]["score"], i))[:req.top_k]
     return maybe_rerank({"corpus_hash": state["info"]["corpus_hash"],
+            "stage_timings_ms": stage_timings,
             "stage_ids": {"dense_candidates": dense, "bm25_candidates": lexical,
                           "structure_candidates": structure if req.mode == "hybrid" else [],
                           "retrieval_pool": list(ranks), "fusion_candidates": ordered},
@@ -263,14 +278,17 @@ def answer(req: AnswerRequest):
         raise HTTPException(409, "Corpus fingerprint mismatch")
     if req.reset_query_caches:
         query_embedding.cache_clear()
-        state["reranker"].score_cache.clear()
+        state["reranker"].clear_cache()
     modes = {"A": None, "B": "dense", "C": "hybrid", "D": "graph"}
     if req.system == "D" and state["graph"] is None:
         raise HTTPException(503, "System D requires a graph built for this corpus")
     mode = modes[req.system]
+    retrieval_started = time.perf_counter()
     retrieved = None if mode is None else search(SearchRequest(query=req.question, mode=mode,
         jurisdiction=req.jurisdiction, version=req.version, top_k=50,
         rerank=req.system in "CD"))
+    retrieval_latency = None if mode is None else round(time.perf_counter() - retrieval_started, 6)
+    packing_started = time.perf_counter()
     candidates = [] if retrieved is None else retrieved["results"]
     evidence_policy = "ranked"
     named_articles = {m.group(1).lower() for m in re.finditer(r"\b(?:Article|Art\.?|Section)\s+(\d+[A-Za-z]?)\b", req.question, re.I)}
@@ -300,6 +318,7 @@ def answer(req: AnswerRequest):
     stages["packing_candidates"] = [x["id"] for x in candidates]
     stages["final_context"] = [x["id"] for x in evidence]
     evidence_trace = capture_trace(stages, state["by_id"])
+    packing_latency = None if mode is None else round(time.perf_counter() - packing_started, 6)
     parts = [f'[E{i}] {x["path"]} {x["source_location"]} span={x["id"]}\n{x["text"]}'
              for i, x in enumerate(evidence, 1)]
     if req.system == "A":
@@ -333,6 +352,7 @@ def answer(req: AnswerRequest):
     payload["think"] = False
     started = time.perf_counter()
     result = generator_api("/api/generate", payload)
+    generator_http_latency = round(time.perf_counter() - started, 6)
     parse_error = False
     try:
         parsed = json.loads(result["response"])
@@ -381,6 +401,10 @@ def answer(req: AnswerRequest):
            "graph_retrieval_policy": retrieved.get("graph_retrieval_policy") if req.system == "D" and retrieved else None,
            "graph_status": state["graph_status"] if req.system == "D" else None,
            "evidence_token_estimate": used,
+           "stage_timings_ms": retrieved.get("stage_timings_ms", {}) if retrieved else {},
+           "retrieval_latency_seconds": retrieval_latency,
+           "packing_latency_seconds": packing_latency,
+           "generator_http_seconds": generator_http_latency,
            "latency_seconds": round(time.perf_counter() - started, 3),
            "total_latency_seconds": round(time.perf_counter() - total_started, 3)}
     folder = ART / "runs"; folder.mkdir(exist_ok=True)

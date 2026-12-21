@@ -9,6 +9,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 
 from pipeline import HERE, LOW_MEMORY
@@ -22,12 +23,17 @@ class Reranker:
         self.model = None
         self.tokenizer = None
         self.score_cache = {}
+        self._lock = threading.RLock()
 
     def release(self):
         """Drop CPU model weights after retrieval in low-memory runs."""
         self.model = None
         self.tokenizer = None
         gc.collect()
+
+    def clear_cache(self):
+        with self._lock:
+            self.score_cache.clear()
 
     def load_tokenizer(self):
         if self.tokenizer is not None:
@@ -90,6 +96,12 @@ class Reranker:
             complete.get("model_bytes") == weights.stat().st_size
 
     def rerank(self, query: str, items: list[dict], limit: int = 20) -> tuple[list[dict], str]:
+        # The performance runner may submit two API requests at once. Keep the
+        # shared tokenizer/model and score cache consistent across requests.
+        with self._lock:
+            return self._rerank(query, items, limit)
+
+    def _rerank(self, query: str, items: list[dict], limit: int = 20) -> tuple[list[dict], str]:
         if not self.available:
             return items, "unavailable_unreranked_pilot"
         if not LOW_MEMORY:

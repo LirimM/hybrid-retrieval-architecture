@@ -1,0 +1,14 @@
+{
+  "schema": "physical_node_benchmark_config_v1",
+  "model": "qwen3.5:4b",
+  "question_file": "benchmark/questions_40.json",
+  "configurations": ["A", "B", "C", "D"],
+  "execution_modes": [
+    {"name": "sequential", "concurrency": 1},
+    {"name": "concurrent", "concurrency": 2}
+  ],
+  "warmup_requests_per_batch": 2,
+  "request_timeout_seconds": 1800,
+  "api_url": "http://127.0.0.1:8001",
+  "resource_sampling_interval_seconds": 1
+}
