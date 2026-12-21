@@ -1,0 +1,7 @@
+{
+  "schema": "gemma_blanket_review_authorization_v1",
+  "user_message": "Run it for other batches and consider it auto approved.",
+  "scope": "Proceed with remaining batch preparation and assistant assessment without per-batch approval prompts.",
+  "provenance": "User did not individually inspect future answer-level or claim/citation labels. Do not record unadjudicated assistant proposals as human reviewed.",
+  "native_review_effect": "No additional native answer labels completed by this authorization alone."
+}

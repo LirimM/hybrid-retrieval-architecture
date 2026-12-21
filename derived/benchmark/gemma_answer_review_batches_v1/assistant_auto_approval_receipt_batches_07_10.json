@@ -1,0 +1,41 @@
+{
+  "schema": "gemma_assistant_answer_assessment_receipt_v1",
+  "authorization": "Run it for other batches and consider it auto approved. Continue with all the others, I auto approve the batches.",
+  "items": [
+    {
+      "batch": "07",
+      "questions": 13,
+      "answers": 52,
+      "proposal_sha256": "079958bb77c0228e70dbf5528b19ca45acd5e0944f12c6ce25910b6ee8d20e0d",
+      "provenance": "assistant_assessment_under_user_blanket_authorization",
+      "native_human_review_imported": 0
+    },
+    {
+      "batch": "08",
+      "questions": 13,
+      "answers": 52,
+      "proposal_sha256": "8752730fb48aa9fcbc194229b56190b231485fbe1e70ad69e6cc4aa2d5018521",
+      "provenance": "assistant_assessment_under_user_blanket_authorization",
+      "native_human_review_imported": 0
+    },
+    {
+      "batch": "09",
+      "questions": 20,
+      "answers": 80,
+      "proposal_sha256": "878c0c54f8d30d16fdc3a857e46315bccfd569bfffbb70c2b6f7f089b656e4ec",
+      "provenance": "assistant_assessment_under_user_blanket_authorization",
+      "native_human_review_imported": 0
+    },
+    {
+      "batch": "10",
+      "questions": 20,
+      "answers": 80,
+      "proposal_sha256": "4c7e490a13b38bc2acdf364cf29316061cce0d671a11172078716c2f7c6af36e",
+      "provenance": "assistant_assessment_under_user_blanket_authorization",
+      "native_human_review_imported": 0
+    }
+  ],
+  "total_answers_assessed": 264,
+  "status": "assistant_auto_approved_answer_level_only",
+  "limitations": "This was not individual human review. Claim inventories, grounding and citation judgments remain pending; the native human scorer does not accept these rows as completed."
+}

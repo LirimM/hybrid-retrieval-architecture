@@ -1,0 +1,12 @@
+{
+  "schema": "gemma_review_approval_v1",
+  "batch": "batch_02",
+  "approved_scope": "assistant answer-level proposals in worksheet_proposed.md",
+  "proposal_sha256": "37c8f10395ccc42384842032da0f1b6d4fcfb439373ac9be03f1a48edf52377d",
+  "source": "user message: Complete whatever you need to complete. I approve batch 2 as well.",
+  "recorded_utc": "2026-12-21T13:00:45.134966+00:00",
+  "native_import_status": "partial_author_approved_after_detail_addendum",
+  "note": "Rows explicitly marked pending remain pending; no completed human labels have been imported.",
+  "native_complete_responses": 4,
+  "remaining_in_batch": 12
+}

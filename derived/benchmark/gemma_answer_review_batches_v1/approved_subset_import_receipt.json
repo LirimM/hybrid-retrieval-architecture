@@ -1,0 +1,95 @@
+{
+  "schema": "gemma_answer_review_import_v1",
+  "status": "author_approved_subset",
+  "approved_addendum_sha256": "d0978bab5f6360f909458cb42ae28055517d258eb72a3398ad575bce481c3e58",
+  "approval_message": "Looks good from me. Fill in what's needed since you have my approval after I reviewed it.",
+  "imported_count": 14,
+  "imported": [
+    {
+      "batch": "batch_01",
+      "qid": "FT-B2-01",
+      "alias": "01.3",
+      "sample_id": "S56bcc390bc8f6153"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B4-08",
+      "alias": "02.1",
+      "sample_id": "S7f6539fc186f2cb4"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B4-08",
+      "alias": "02.2",
+      "sample_id": "S9d1644935ee6093b"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B4-08",
+      "alias": "02.3",
+      "sample_id": "S403bf2a3f59c9ac2"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B4-08",
+      "alias": "02.4",
+      "sample_id": "Sa06f9d0ce0558cf7"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B1-17",
+      "alias": "04.3",
+      "sample_id": "S6f81c02c5e7b347e"
+    },
+    {
+      "batch": "batch_02",
+      "qid": "FT-B4-01",
+      "alias": "01.4",
+      "sample_id": "S03f1cccae6beee99"
+    },
+    {
+      "batch": "batch_02",
+      "qid": "FT-B1-04",
+      "alias": "02.2",
+      "sample_id": "Se1e79fa6e8e3abc6"
+    },
+    {
+      "batch": "batch_02",
+      "qid": "FT-B3-11",
+      "alias": "03.4",
+      "sample_id": "Sdee760677970e8b8"
+    },
+    {
+      "batch": "batch_02",
+      "qid": "FT-B4-09",
+      "alias": "04.1",
+      "sample_id": "S968d05a44f151e73"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B2-01",
+      "alias": "01.2",
+      "sample_id": "Sb148be7e0bdc25fd"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B3-14",
+      "alias": "03.2",
+      "sample_id": "Se910a14433e82781"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B3-14",
+      "alias": "03.3",
+      "sample_id": "S21a9765f1f22e69f"
+    },
+    {
+      "batch": "batch_01",
+      "qid": "FT-B3-14",
+      "alias": "03.4",
+      "sample_id": "See04e876a9e95407"
+    }
+  ],
+  "recorded_utc": "2026-12-21T13:07:32.394174+00:00",
+  "remaining_batch_01_02": "18 responses require further claim/citation review"
+}
