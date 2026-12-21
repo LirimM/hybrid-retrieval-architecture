@@ -1,0 +1,16 @@
+{"event": "start", "segment_id": "79e2b98103594de19531672dcc19d0d9", "mode": "sequential", "configuration": "A", "timestamp_utc": "2026-12-21T15:44:06.129395+00:00", "remaining": 40}
+{"event": "end", "segment_id": "79e2b98103594de19531672dcc19d0d9", "mode": "sequential", "configuration": "A", "timestamp_utc": "2026-12-21T15:51:58.936287+00:00"}
+{"event": "start", "segment_id": "e79b9b403d9b4468bc091e4aedecc477", "mode": "sequential", "configuration": "B", "timestamp_utc": "2026-12-21T15:51:58.959285+00:00", "remaining": 40}
+{"event": "end", "segment_id": "e79b9b403d9b4468bc091e4aedecc477", "mode": "sequential", "configuration": "B", "timestamp_utc": "2026-12-21T16:14:46.195564+00:00"}
+{"event": "start", "segment_id": "8abcfe77e05647c3bd795884fe736c58", "mode": "sequential", "configuration": "C", "timestamp_utc": "2026-12-21T16:14:46.217182+00:00", "remaining": 40}
+{"event": "end", "segment_id": "8abcfe77e05647c3bd795884fe736c58", "mode": "sequential", "configuration": "C", "timestamp_utc": "2026-12-21T17:36:42.390588+00:00"}
+{"event": "start", "segment_id": "db380bc09e66404c976991da7441071d", "mode": "sequential", "configuration": "D", "timestamp_utc": "2026-12-21T17:36:42.413406+00:00", "remaining": 40}
+{"event": "end", "segment_id": "db380bc09e66404c976991da7441071d", "mode": "sequential", "configuration": "D", "timestamp_utc": "2026-12-21T19:09:32.703041+00:00"}
+{"event": "start", "segment_id": "4c18fe075a93400e8dc4c3aec11ad85a", "mode": "concurrent", "configuration": "A", "timestamp_utc": "2026-12-21T19:09:32.725809+00:00", "remaining": 40}
+{"event": "end", "segment_id": "4c18fe075a93400e8dc4c3aec11ad85a", "mode": "concurrent", "configuration": "A", "timestamp_utc": "2026-12-21T19:16:47.200388+00:00"}
+{"event": "start", "segment_id": "42826ae1c75b4d48a35cc9feb8977b56", "mode": "concurrent", "configuration": "B", "timestamp_utc": "2026-12-21T19:16:47.216210+00:00", "remaining": 40}
+{"event": "end", "segment_id": "42826ae1c75b4d48a35cc9feb8977b56", "mode": "concurrent", "configuration": "B", "timestamp_utc": "2026-12-21T19:39:05.631109+00:00"}
+{"event": "start", "segment_id": "2683717cdb49492590aa1fdddda033dd", "mode": "concurrent", "configuration": "C", "timestamp_utc": "2026-12-21T19:39:05.652245+00:00", "remaining": 40}
+{"event": "end", "segment_id": "2683717cdb49492590aa1fdddda033dd", "mode": "concurrent", "configuration": "C", "timestamp_utc": "2026-12-21T21:02:59.567626+00:00"}
+{"event": "start", "segment_id": "3b417370ea134aa0b66fb57f73da1b9b", "mode": "concurrent", "configuration": "D", "timestamp_utc": "2026-12-21T21:02:59.588722+00:00", "remaining": 40}
+{"event": "end", "segment_id": "3b417370ea134aa0b66fb57f73da1b9b", "mode": "concurrent", "configuration": "D", "timestamp_utc": "2026-12-21T22:35:24.158927+00:00"}

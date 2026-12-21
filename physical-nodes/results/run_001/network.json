@@ -1,0 +1,17 @@
+{
+  "peer": "10.77.77.3",
+  "timestamp_utc": "2026-12-21T15:44:04.091680+00:00",
+  "command": [
+    "ping",
+    "-n",
+    "4",
+    "-w",
+    "1000",
+    "10.77.77.3"
+  ],
+  "exit_code": 0,
+  "packet_loss_fraction": 0.0,
+  "average_rtt_ms": 2.0,
+  "raw_output": "\nPinging 10.77.77.3 with 32 bytes of data:\nReply from 10.77.77.3: bytes=32 time=2ms TTL=128\nReply from 10.77.77.3: bytes=32 time=2ms TTL=128\nReply from 10.77.77.3: bytes=32 time=2ms TTL=128\nReply from 10.77.77.3: bytes=32 time=3ms TTL=128\n\nPing statistics for 10.77.77.3:\n    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),\nApproximate round trip times in milli-seconds:\n    Minimum = 2ms, Maximum = 3ms, Average = 2ms\n",
+  "note": "ICMP probe only; benchmark HTTP overhead is measured separately."
+}
