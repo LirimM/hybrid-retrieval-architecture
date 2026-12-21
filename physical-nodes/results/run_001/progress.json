@@ -1,0 +1,61 @@
+{
+  "status": "complete",
+  "active_mode": null,
+  "active_configuration": null,
+  "total_planned_requests": 320,
+  "completed_requests": 320,
+  "successful_requests": 320,
+  "failed_requests": 0,
+  "remaining_requests": 0,
+  "batches": {
+    "sequential_A": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "sequential_B": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "sequential_C": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "sequential_D": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "concurrent_A": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "concurrent_B": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "concurrent_C": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    },
+    "concurrent_D": {
+      "completed": 40,
+      "planned": 40,
+      "success": 40,
+      "failed": 0
+    }
+  },
+  "updated_at_utc": "2026-12-21T22:35:24.818451+00:00"
+}
