@@ -1,0 +1,28 @@
+﻿{
+    "schema":  "physical_node_sampler_v1",
+    "node":  "model",
+    "experiment_id":  "run_001",
+    "network_link":  "ethernet",
+    "peer_address":  "10.77.77.1",
+    "started_at_utc":  "2026-12-21T15:40:29.3765516Z",
+    "interval_milliseconds":  1000,
+    "service_ports":  [
+                          11434
+                      ],
+    "root_pids":  [
+                      35144
+                  ],
+    "git_commit":  "737cc9ede0392d3e70367fa14113bffa920a1610",
+    "os":  "Microsoft Windows NT 10.0.26300.0",
+    "powershell_version":  "5.1.26100.10248",
+    "python_version":  "Python 3.12.4",
+    "ollama_version":  "Warning: could not connect to a running Ollama instance",
+    "cpu":  "12th Gen Intel(R) Core(TM) i7-12700H",
+    "logical_processors":  20,
+    "physical_memory_bytes":  16849293312,
+    "computer_manufacturer":  "Dell Inc.",
+    "computer_model":  "Dell G16 7620",
+    "network_interface":  "Ethernet",
+    "network_link_speed":  "1 Gbps",
+    "gpu":  "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 610.60, 4096"
+}
